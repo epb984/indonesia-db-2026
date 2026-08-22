@@ -1,0 +1,249 @@
+{
+  "provinsi": {
+    "key": "sumatera_utara",
+    "kode": "12",
+    "nama": "Sumatera Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kota_tanjungbalai",
+    "kode": "12.74",
+    "nama": "Kota Tanjungbalai",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 6,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 31,
+    "jumlah_desa_kelurahan": 31
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_tanjungbalai_selatan",
+      "kode": "12.74.01",
+      "nama": "Tanjungbalai Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjungbalai_kota_i",
+          "kode": "12.74.01.1001",
+          "nama": "Tanjungbalai Kota I",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjungbalai_kota_ii",
+          "kode": "12.74.01.1002",
+          "nama": "Tanjungbalai Kota II",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_perwira",
+          "kode": "12.74.01.1003",
+          "nama": "Perwira",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karya",
+          "kode": "12.74.01.1004",
+          "nama": "Karya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pantai_burung",
+          "kode": "12.74.01.1005",
+          "nama": "Pantai Burung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_indra_sakti",
+          "kode": "12.74.01.1006",
+          "nama": "Indra Sakti",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjungbalai_utara",
+      "kode": "12.74.02",
+      "nama": "Tanjungbalai Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjungbalai_kota_iii",
+          "kode": "12.74.02.1001",
+          "nama": "Tanjungbalai Kota III",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjungbalai_kota_iv",
+          "kode": "12.74.02.1002",
+          "nama": "Tanjungbalai Kota IV",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sejahtera",
+          "kode": "12.74.02.1003",
+          "nama": "Sejahtera",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kuala_silo_bestari",
+          "kode": "12.74.02.1004",
+          "nama": "Kuala Silo Bestari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_matahalasan",
+          "kode": "12.74.02.1005",
+          "nama": "Matahalasan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sei_tualang_raso",
+      "kode": "12.74.03",
+      "nama": "Sei Tualang Raso",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_keramat_kubah",
+          "kode": "12.74.03.1001",
+          "nama": "Keramat Kubah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumber_sari",
+          "kode": "12.74.03.1002",
+          "nama": "Sumber Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_muara_sentosa",
+          "kode": "12.74.03.1003",
+          "nama": "Muara Sentosa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_baru",
+          "kode": "12.74.03.1004",
+          "nama": "Pasar Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sei_raja",
+          "kode": "12.74.03.1005",
+          "nama": "Sei Raja",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_teluk_nibung",
+      "kode": "12.74.04",
+      "nama": "Teluk Nibung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sei_merbau",
+          "kode": "12.74.04.1001",
+          "nama": "Sei Merbau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pematang_pasir",
+          "kode": "12.74.04.1002",
+          "nama": "Pematang Pasir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_perjuangan",
+          "kode": "12.74.04.1003",
+          "nama": "Perjuangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kapias_pulau_buaya",
+          "kode": "12.74.04.1004",
+          "nama": "Kapias Pulau Buaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_beting_kuala_kapias",
+          "kode": "12.74.04.1005",
+          "nama": "Beting Kuala Kapias",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_datuk_bandar",
+      "kode": "12.74.05",
+      "nama": "Datuk Bandar",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_gading",
+          "kode": "12.74.05.1003",
+          "nama": "Gading",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sirantau",
+          "kode": "12.74.05.1004",
+          "nama": "Sirantau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sijambi",
+          "kode": "12.74.05.1005",
+          "nama": "Sijambi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pahang",
+          "kode": "12.74.05.1006",
+          "nama": "Pahang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pantai_johor",
+          "kode": "12.74.05.1010",
+          "nama": "Pantai Johor",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_datuk_bandar_timur",
+      "kode": "12.74.06",
+      "nama": "Datuk Bandar Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pulau_simardan",
+          "kode": "12.74.06.1001",
+          "nama": "Pulau Simardan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_semula_jadi",
+          "kode": "12.74.06.1002",
+          "nama": "Semula Jadi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_selat_lancang",
+          "kode": "12.74.06.1003",
+          "nama": "Selat Lancang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bunga_tanjung",
+          "kode": "12.74.06.1004",
+          "nama": "Bunga Tanjung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_selat_tanjung_medan",
+          "kode": "12.74.06.1005",
+          "nama": "Selat Tanjung Medan",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

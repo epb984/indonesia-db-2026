@@ -1,0 +1,1197 @@
+{
+  "provinsi": {
+    "key": "nusa_tenggara_timur",
+    "kode": "53",
+    "nama": "Nusa Tenggara Timur"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_alor",
+    "kode": "53.05",
+    "nama": "Kabupaten Alor",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 18,
+    "jumlah_desa": 158,
+    "jumlah_kelurahan": 17,
+    "jumlah_desa_kelurahan": 175
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_teluk_mutiara",
+      "kode": "53.05.01",
+      "nama": "Teluk Mutiara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kalabahi_barat",
+          "kode": "53.05.01.1001",
+          "nama": "Kalabahi Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalabahi_kota",
+          "kode": "53.05.01.1002",
+          "nama": "Kalabahi Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalabahi_tengah",
+          "kode": "53.05.01.1003",
+          "nama": "Kalabahi Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalabahi_timur",
+          "kode": "53.05.01.1004",
+          "nama": "Kalabahi Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_binongko",
+          "kode": "53.05.01.1005",
+          "nama": "Binongko",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nusa_kenari",
+          "kode": "53.05.01.1006",
+          "nama": "Nusa Kenari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_welai_barat",
+          "kode": "53.05.01.1008",
+          "nama": "Welai Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_welai_timur",
+          "kode": "53.05.01.1009",
+          "nama": "Welai Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mutiara",
+          "kode": "53.05.01.1010",
+          "nama": "Mutiara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wetabua",
+          "kode": "53.05.01.1011",
+          "nama": "Wetabua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lendola",
+          "kode": "53.05.01.2012",
+          "nama": "Lendola",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fanating",
+          "kode": "53.05.01.2013",
+          "nama": "Fanating",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_motongbang",
+          "kode": "53.05.01.2014",
+          "nama": "Motongbang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_kenari",
+          "kode": "53.05.01.2015",
+          "nama": "Air Kenari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teluk_kenari",
+          "kode": "53.05.01.2018",
+          "nama": "Teluk Kenari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_adang_buom",
+          "kode": "53.05.01.2019",
+          "nama": "Adang Buom",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_alor_barat_laut",
+      "kode": "53.05.02",
+      "nama": "Alor Barat Laut",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_adang",
+          "kode": "53.05.02.1002",
+          "nama": "Adang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_alor_kecil",
+          "kode": "53.05.02.2003",
+          "nama": "Alor Kecil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alor_besar",
+          "kode": "53.05.02.2004",
+          "nama": "Alor Besar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ampera",
+          "kode": "53.05.02.2005",
+          "nama": "Ampera",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dulolong",
+          "kode": "53.05.02.2006",
+          "nama": "Dulolong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aimoli",
+          "kode": "53.05.02.2007",
+          "nama": "Aimoli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alila",
+          "kode": "53.05.02.2008",
+          "nama": "Alila",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_otvai",
+          "kode": "53.05.02.2009",
+          "nama": "Otvai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ternate",
+          "kode": "53.05.02.2012",
+          "nama": "Ternate",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ternate_selatan",
+          "kode": "53.05.02.2013",
+          "nama": "Ternate Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alila_selatan",
+          "kode": "53.05.02.2014",
+          "nama": "Alila Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_buaya",
+          "kode": "53.05.02.2019",
+          "nama": "Pulau Buaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hulnani",
+          "kode": "53.05.02.2020",
+          "nama": "Hulnani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_o_a_mate",
+          "kode": "53.05.02.2022",
+          "nama": "O'a Mate",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ala_ang",
+          "kode": "53.05.02.2023",
+          "nama": "Ala'ang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lefokisu",
+          "kode": "53.05.02.2024",
+          "nama": "Lefokisu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bampalola",
+          "kode": "53.05.02.2025",
+          "nama": "Bampalola",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lewalu",
+          "kode": "53.05.02.2026",
+          "nama": "Lewalu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dulolong_barat",
+          "kode": "53.05.02.2027",
+          "nama": "Dulolong Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_alor_barat_daya",
+      "kode": "53.05.03",
+      "nama": "Alor Barat Daya",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_moru",
+          "kode": "53.05.03.1001",
+          "nama": "Moru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_probur",
+          "kode": "53.05.03.2002",
+          "nama": "Probur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_morba",
+          "kode": "53.05.03.2007",
+          "nama": "Morba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pintumas",
+          "kode": "53.05.03.2008",
+          "nama": "Pintumas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wolwal",
+          "kode": "53.05.03.2009",
+          "nama": "Wolwal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_halerman",
+          "kode": "53.05.03.2010",
+          "nama": "Halerman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kafelulang",
+          "kode": "53.05.03.2013",
+          "nama": "Kafelulang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_moramam",
+          "kode": "53.05.03.2014",
+          "nama": "Moramam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pailelang",
+          "kode": "53.05.03.2015",
+          "nama": "Pailelang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wolwal_barat",
+          "kode": "53.05.03.2016",
+          "nama": "Wolwal Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wolwal_tengah",
+          "kode": "53.05.03.2017",
+          "nama": "Wolwal Tengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wolwal_selatan",
+          "kode": "53.05.03.2018",
+          "nama": "Wolwal Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_probur_utara",
+          "kode": "53.05.03.2019",
+          "nama": "Probur Utara",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_alor_selatan",
+      "kode": "53.05.04",
+      "nama": "Alor Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kelaisi_timur",
+          "kode": "53.05.04.1001",
+          "nama": "Kelaisi Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_kelaisi_barat",
+          "kode": "53.05.04.2002",
+          "nama": "Kelaisi Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidabui",
+          "kode": "53.05.04.2003",
+          "nama": "Sidabui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang_alang",
+          "kode": "53.05.04.2004",
+          "nama": "Padang Alang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuneman",
+          "kode": "53.05.04.2005",
+          "nama": "Kuneman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_silaipui",
+          "kode": "53.05.04.2006",
+          "nama": "Silaipui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kelaisi_tengah",
+          "kode": "53.05.04.2007",
+          "nama": "Kelaisi Tengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kiraman",
+          "kode": "53.05.04.2008",
+          "nama": "Kiraman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maikang",
+          "kode": "53.05.04.2009",
+          "nama": "Maikang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_malaipea",
+          "kode": "53.05.04.2010",
+          "nama": "Malaipea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tamanapui",
+          "kode": "53.05.04.2011",
+          "nama": "Tamanapui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lella",
+          "kode": "53.05.04.2012",
+          "nama": "Lella",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manmas",
+          "kode": "53.05.04.2013",
+          "nama": "Manmas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_subo",
+          "kode": "53.05.04.2014",
+          "nama": "Subo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_alor_timur",
+      "kode": "53.05.05",
+      "nama": "Alor Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kolana_utara",
+          "kode": "53.05.05.1001",
+          "nama": "Kolana Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_tanglapui",
+          "kode": "53.05.05.2004",
+          "nama": "Tanglapui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kolana_selatan",
+          "kode": "53.05.05.2005",
+          "nama": "Kolana Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang_panjang",
+          "kode": "53.05.05.2007",
+          "nama": "Padang Panjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maritaing",
+          "kode": "53.05.05.2008",
+          "nama": "Maritaing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_elok",
+          "kode": "53.05.05.2010",
+          "nama": "Elok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanglapui_timur",
+          "kode": "53.05.05.2011",
+          "nama": "Tanglapui Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mausamang",
+          "kode": "53.05.05.2012",
+          "nama": "Mausamang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_belemana",
+          "kode": "53.05.05.2013",
+          "nama": "Belemana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maukuru",
+          "kode": "53.05.05.2014",
+          "nama": "Maukuru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pantar",
+      "kode": "53.05.06",
+      "nama": "Pantar",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kabir",
+          "kode": "53.05.06.1001",
+          "nama": "Kabir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_pandai",
+          "kode": "53.05.06.2005",
+          "nama": "Pandai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bandar",
+          "kode": "53.05.06.2009",
+          "nama": "Bandar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baolang",
+          "kode": "53.05.06.2010",
+          "nama": "Baolang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_munaseli",
+          "kode": "53.05.06.2011",
+          "nama": "Munaseli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_helangdohi",
+          "kode": "53.05.06.2012",
+          "nama": "Helangdohi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wailawar",
+          "kode": "53.05.06.2013",
+          "nama": "Wailawar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bana",
+          "kode": "53.05.06.2014",
+          "nama": "Bana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bouweli",
+          "kode": "53.05.06.2016",
+          "nama": "Bouweli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_mas",
+          "kode": "53.05.06.2017",
+          "nama": "Bukit Mas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_madar",
+          "kode": "53.05.06.2019",
+          "nama": "Madar",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_alor_tengah_utara",
+      "kode": "53.05.07",
+      "nama": "Alor Tengah Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lembur_barat",
+          "kode": "53.05.07.2001",
+          "nama": "Lembur Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lembur_tengah",
+          "kode": "53.05.07.2002",
+          "nama": "Lembur Tengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_likwatang",
+          "kode": "53.05.07.2004",
+          "nama": "Likwatang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fungafeng",
+          "kode": "53.05.07.2007",
+          "nama": "Fungafeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fuisama",
+          "kode": "53.05.07.2008",
+          "nama": "Fuisama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nur_benlelang",
+          "kode": "53.05.07.2009",
+          "nama": "Nur Benlelang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kafakbeka",
+          "kode": "53.05.07.2010",
+          "nama": "Kafakbeka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manetwati",
+          "kode": "53.05.07.2011",
+          "nama": "Manetwati",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lakwati",
+          "kode": "53.05.07.2012",
+          "nama": "Lakwati",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dapitau",
+          "kode": "53.05.07.2014",
+          "nama": "Dapitau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alim_mebung",
+          "kode": "53.05.07.2017",
+          "nama": "Alim Mebung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_petleng",
+          "kode": "53.05.07.2018",
+          "nama": "Petleng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_welai_selatan",
+          "kode": "53.05.07.2019",
+          "nama": "Welai Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tominuku",
+          "kode": "53.05.07.2020",
+          "nama": "Tominuku",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_alor_timur_laut",
+      "kode": "53.05.08",
+      "nama": "Alor Timur Laut",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pido",
+          "kode": "53.05.08.2001",
+          "nama": "Pido",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waisika",
+          "kode": "53.05.08.2002",
+          "nama": "Waisika",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kamot",
+          "kode": "53.05.08.2003",
+          "nama": "Kamot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taramana",
+          "kode": "53.05.08.2004",
+          "nama": "Taramana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nailang",
+          "kode": "53.05.08.2005",
+          "nama": "Nailang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lippang",
+          "kode": "53.05.08.2006",
+          "nama": "Lippang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kenarimbala",
+          "kode": "53.05.08.2007",
+          "nama": "Kenarimbala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_mancur",
+          "kode": "53.05.08.2008",
+          "nama": "Air Mancur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pantar_barat",
+      "kode": "53.05.09",
+      "nama": "Pantar Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_baraler",
+          "kode": "53.05.09.2002",
+          "nama": "Baraler",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalondama",
+          "kode": "53.05.09.2003",
+          "nama": "Kalondama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leer",
+          "kode": "53.05.09.2007",
+          "nama": "Leer",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baranusa",
+          "kode": "53.05.09.2018",
+          "nama": "Baranusa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_merang",
+          "kode": "53.05.09.2019",
+          "nama": "Blang Merang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_illu",
+          "kode": "53.05.09.2020",
+          "nama": "Illu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_piringsina",
+          "kode": "53.05.09.2024",
+          "nama": "Piringsina",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kabola",
+      "kode": "53.05.10",
+      "nama": "Kabola",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kabola",
+          "kode": "53.05.10.1001",
+          "nama": "Kabola",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_kopidil",
+          "kode": "53.05.10.2002",
+          "nama": "Kopidil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pante_deere",
+          "kode": "53.05.10.2003",
+          "nama": "Pante Deere",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lawahing",
+          "kode": "53.05.10.2004",
+          "nama": "Lawahing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alila_timur",
+          "kode": "53.05.10.2005",
+          "nama": "Alila Timur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pulau_pura",
+      "kode": "53.05.11",
+      "nama": "Pulau Pura",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pura",
+          "kode": "53.05.11.1001",
+          "nama": "Pura",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_maru",
+          "kode": "53.05.11.2002",
+          "nama": "Maru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pura_utara",
+          "kode": "53.05.11.2003",
+          "nama": "Pura Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pura_selatan",
+          "kode": "53.05.11.2004",
+          "nama": "Pura Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pura_timur",
+          "kode": "53.05.11.2005",
+          "nama": "Pura Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pura_barat",
+          "kode": "53.05.11.2006",
+          "nama": "Pura Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mataru",
+      "kode": "53.05.12",
+      "nama": "Mataru",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mataru_selatan",
+          "kode": "53.05.12.2001",
+          "nama": "Mataru Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mataru_utara",
+          "kode": "53.05.12.2002",
+          "nama": "Mataru Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lakatuli",
+          "kode": "53.05.12.2003",
+          "nama": "Lakatuli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mataru_timur",
+          "kode": "53.05.12.2004",
+          "nama": "Mataru Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kamaifui",
+          "kode": "53.05.12.2005",
+          "nama": "Kamaifui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mataru_barat",
+          "kode": "53.05.12.2006",
+          "nama": "Mataru Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taman_mataru",
+          "kode": "53.05.12.2007",
+          "nama": "Taman Mataru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pureman",
+      "kode": "53.05.13",
+      "nama": "Pureman",
+      "desa_kelurahan": [
+        {
+          "key": "desa_langkuru",
+          "kode": "53.05.13.2001",
+          "nama": "Langkuru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purnama",
+          "kode": "53.05.13.2002",
+          "nama": "Purnama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kailesa",
+          "kode": "53.05.13.2003",
+          "nama": "Kailesa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langkuru_utara",
+          "kode": "53.05.13.2004",
+          "nama": "Langkuru Utara",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pantar_timur",
+      "kode": "53.05.14",
+      "nama": "Pantar Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_nule",
+          "kode": "53.05.14.2001",
+          "nama": "Nule",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaleb",
+          "kode": "53.05.14.2002",
+          "nama": "Kaleb",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu",
+          "kode": "53.05.14.2003",
+          "nama": "Batu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaera",
+          "kode": "53.05.14.2004",
+          "nama": "Kaera",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mawar",
+          "kode": "53.05.14.2005",
+          "nama": "Mawar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_merdeka",
+          "kode": "53.05.14.2006",
+          "nama": "Merdeka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ombay",
+          "kode": "53.05.14.2007",
+          "nama": "Ombay",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lekom",
+          "kode": "53.05.14.2008",
+          "nama": "Lekom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bungabali",
+          "kode": "53.05.14.2009",
+          "nama": "Bungabali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tereweng",
+          "kode": "53.05.14.2010",
+          "nama": "Tereweng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lalafang",
+          "kode": "53.05.14.2011",
+          "nama": "Lalafang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lembur",
+      "kode": "53.05.15",
+      "nama": "Lembur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lembur_timur",
+          "kode": "53.05.15.2001",
+          "nama": "Lembur Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_luba",
+          "kode": "53.05.15.2002",
+          "nama": "Luba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talwai",
+          "kode": "53.05.15.2003",
+          "nama": "Talwai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tulleng",
+          "kode": "53.05.15.2004",
+          "nama": "Tulleng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waimi",
+          "kode": "53.05.15.2005",
+          "nama": "Waimi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tasi",
+          "kode": "53.05.15.2006",
+          "nama": "Tasi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pantar_tengah",
+      "kode": "53.05.16",
+      "nama": "Pantar Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tude",
+          "kode": "53.05.16.2001",
+          "nama": "Tude",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mauta",
+          "kode": "53.05.16.2002",
+          "nama": "Mauta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muriabang",
+          "kode": "53.05.16.2003",
+          "nama": "Muriabang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tubbe",
+          "kode": "53.05.16.2004",
+          "nama": "Tubbe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tamakh",
+          "kode": "53.05.16.2005",
+          "nama": "Tamakh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bagang",
+          "kode": "53.05.16.2006",
+          "nama": "Bagang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toang",
+          "kode": "53.05.16.2007",
+          "nama": "Toang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_eka_jaya",
+          "kode": "53.05.16.2008",
+          "nama": "Eka Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aramaba",
+          "kode": "53.05.16.2009",
+          "nama": "Aramaba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_delaki",
+          "kode": "53.05.16.2010",
+          "nama": "Delaki",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pantar_barat_laut",
+      "kode": "53.05.17",
+      "nama": "Pantar Barat Laut",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kayang",
+          "kode": "53.05.17.2001",
+          "nama": "Kayang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marisa",
+          "kode": "53.05.17.2002",
+          "nama": "Marisa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamma",
+          "kode": "53.05.17.2003",
+          "nama": "Lamma",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_allumang",
+          "kode": "53.05.17.2004",
+          "nama": "Allumang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beangonong",
+          "kode": "53.05.17.2005",
+          "nama": "Beangonong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalondama_barat",
+          "kode": "53.05.17.2006",
+          "nama": "Kalondama Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalondama_tengah",
+          "kode": "53.05.17.2007",
+          "nama": "Kalondama Tengah",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_abad_selatan",
+      "kode": "53.05.18",
+      "nama": "Abad Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tribur",
+          "kode": "53.05.18.2001",
+          "nama": "Tribur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakapsir",
+          "kode": "53.05.18.2002",
+          "nama": "Wakapsir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manatang",
+          "kode": "53.05.18.2003",
+          "nama": "Manatang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_orgen",
+          "kode": "53.05.18.2004",
+          "nama": "Orgen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakapsir_timur",
+          "kode": "53.05.18.2005",
+          "nama": "Wakapsir Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuifana",
+          "kode": "53.05.18.2006",
+          "nama": "Kuifana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_margeta",
+          "kode": "53.05.18.2007",
+          "nama": "Margeta",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

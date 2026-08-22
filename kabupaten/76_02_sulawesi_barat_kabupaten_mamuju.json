@@ -1,0 +1,704 @@
+{
+  "provinsi": {
+    "key": "sulawesi_barat",
+    "kode": "76",
+    "nama": "Sulawesi Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_mamuju",
+    "kode": "76.02",
+    "nama": "Kabupaten Mamuju",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 11,
+    "jumlah_desa": 88,
+    "jumlah_kelurahan": 13,
+    "jumlah_desa_kelurahan": 101
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_mamuju",
+      "kode": "76.02.01",
+      "nama": "Mamuju",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_binanga",
+          "kode": "76.02.01.1002",
+          "nama": "Binanga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mamunyu",
+          "kode": "76.02.01.1003",
+          "nama": "Mamunyu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karema",
+          "kode": "76.02.01.1012",
+          "nama": "Karema",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rimuku",
+          "kode": "76.02.01.1013",
+          "nama": "Rimuku",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_bambu",
+          "kode": "76.02.01.2005",
+          "nama": "Bambu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karampuang",
+          "kode": "76.02.01.2006",
+          "nama": "Karampuang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tadui",
+          "kode": "76.02.01.2010",
+          "nama": "Tadui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_pannu",
+          "kode": "76.02.01.2014",
+          "nama": "Batu Pannu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tapalang",
+      "kode": "76.02.02",
+      "nama": "Tapalang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_galung",
+          "kode": "76.02.02.1001",
+          "nama": "Galung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kasambang",
+          "kode": "76.02.02.1002",
+          "nama": "Kasambang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dayanginna",
+          "kode": "76.02.02.1014",
+          "nama": "Dayanginna",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_orobatu",
+          "kode": "76.02.02.2003",
+          "nama": "Orobatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_takandeang",
+          "kode": "76.02.02.2006",
+          "nama": "Takandeang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bela",
+          "kode": "76.02.02.2009",
+          "nama": "Bela",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taan",
+          "kode": "76.02.02.2010",
+          "nama": "Taan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tampalang",
+          "kode": "76.02.02.2011",
+          "nama": "Tampalang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rantedoda",
+          "kode": "76.02.02.2012",
+          "nama": "Rantedoda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kopeang",
+          "kode": "76.02.02.2013",
+          "nama": "Kopeang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kalukku",
+      "kode": "76.02.03",
+      "nama": "Kalukku",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sinyonyoi",
+          "kode": "76.02.03.1001",
+          "nama": "Sinyonyoi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bebanga",
+          "kode": "76.02.03.1002",
+          "nama": "Bebanga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalukku",
+          "kode": "76.02.03.1003",
+          "nama": "Kalukku",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sinyonyoi_selatan",
+          "kode": "76.02.03.1014",
+          "nama": "Sinyonyoi Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sondoang",
+          "kode": "76.02.03.2004",
+          "nama": "Sondoang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beru_beru",
+          "kode": "76.02.03.2005",
+          "nama": "Beru-Beru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_belang_belang",
+          "kode": "76.02.03.2006",
+          "nama": "Belang Belang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kabuloang",
+          "kode": "76.02.03.2007",
+          "nama": "Kabuloang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keang",
+          "kode": "76.02.03.2008",
+          "nama": "Keang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pokkang",
+          "kode": "76.02.03.2009",
+          "nama": "Pokkang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_guliling",
+          "kode": "76.02.03.2010",
+          "nama": "Guliling",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_uhaimate",
+          "kode": "76.02.03.2011",
+          "nama": "Uhaimate",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalukku_barat",
+          "kode": "76.02.03.2012",
+          "nama": "Kalukku Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pammulukang",
+          "kode": "76.02.03.2013",
+          "nama": "Pammulukang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kalumpang",
+      "kode": "76.02.04",
+      "nama": "Kalumpang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kalumpang",
+          "kode": "76.02.04.2001",
+          "nama": "Kalumpang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karataun",
+          "kode": "76.02.04.2003",
+          "nama": "Karataun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karama",
+          "kode": "76.02.04.2004",
+          "nama": "Karama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siraun",
+          "kode": "76.02.04.2006",
+          "nama": "Siraun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumoga",
+          "kode": "76.02.04.2007",
+          "nama": "Tumoga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salumakki",
+          "kode": "76.02.04.2010",
+          "nama": "Salumakki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_polio",
+          "kode": "76.02.04.2011",
+          "nama": "Polio",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limbong",
+          "kode": "76.02.04.2012",
+          "nama": "Limbong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sandapang",
+          "kode": "76.02.04.2013",
+          "nama": "Sandapang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kondo_bulo",
+          "kode": "76.02.04.2014",
+          "nama": "Kondo Bulo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_makkaliki",
+          "kode": "76.02.04.2015",
+          "nama": "Makkaliki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_makkada",
+          "kode": "76.02.04.2016",
+          "nama": "Batu Makkada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lasa",
+          "kode": "76.02.04.2017",
+          "nama": "Lasa'",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_papalang",
+      "kode": "76.02.07",
+      "nama": "Papalang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_toabo",
+          "kode": "76.02.07.2001",
+          "nama": "Toabo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_papalang",
+          "kode": "76.02.07.2002",
+          "nama": "Papalang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonda",
+          "kode": "76.02.07.2003",
+          "nama": "Bonda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_topore",
+          "kode": "76.02.07.2004",
+          "nama": "Topore",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salukayu",
+          "kode": "76.02.07.2005",
+          "nama": "Salukayu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukadamai",
+          "kode": "76.02.07.2006",
+          "nama": "Sukadamai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_boda_boda",
+          "kode": "76.02.07.2007",
+          "nama": "Boda-Boda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sisango",
+          "kode": "76.02.07.2008",
+          "nama": "Sisango",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_ampa",
+          "kode": "76.02.07.2009",
+          "nama": "Batu Ampa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sampaga",
+      "kode": "76.02.08",
+      "nama": "Sampaga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bunde",
+          "kode": "76.02.08.2001",
+          "nama": "Bunde",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalonding",
+          "kode": "76.02.08.2002",
+          "nama": "Kalonding",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tarailu",
+          "kode": "76.02.08.2003",
+          "nama": "Tarailu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sampaga",
+          "kode": "76.02.08.2004",
+          "nama": "Sampaga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanambuah",
+          "kode": "76.02.08.2005",
+          "nama": "Tanambuah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salubarana",
+          "kode": "76.02.08.2006",
+          "nama": "Salubarana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_losso",
+          "kode": "76.02.08.2007",
+          "nama": "Losso",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tommo",
+      "kode": "76.02.11",
+      "nama": "Tommo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tommo",
+          "kode": "76.02.11.2001",
+          "nama": "Tommo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_campaloga",
+          "kode": "76.02.11.2002",
+          "nama": "Campaloga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buana_sakti",
+          "kode": "76.02.11.2003",
+          "nama": "Buana Sakti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tamemongga",
+          "kode": "76.02.11.2004",
+          "nama": "Tamemongga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tamejarra",
+          "kode": "76.02.11.2005",
+          "nama": "Tamejarra",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rantemario",
+          "kode": "76.02.11.2006",
+          "nama": "Rantemario",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_malino",
+          "kode": "76.02.11.2007",
+          "nama": "Malino",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kakullasang",
+          "kode": "76.02.11.2008",
+          "nama": "Kakullasang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leling",
+          "kode": "76.02.11.2009",
+          "nama": "Leling",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalepu",
+          "kode": "76.02.11.2010",
+          "nama": "Kalepu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sandana",
+          "kode": "76.02.11.2011",
+          "nama": "Sandana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leling_barat",
+          "kode": "76.02.11.2012",
+          "nama": "Leling Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leling_utara",
+          "kode": "76.02.11.2013",
+          "nama": "Leling Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saludengen",
+          "kode": "76.02.11.2014",
+          "nama": "Saludengen",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_simboro",
+      "kode": "76.02.12",
+      "nama": "Simboro",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_simboro",
+          "kode": "76.02.12.1001",
+          "nama": "Simboro",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rangas",
+          "kode": "76.02.12.1002",
+          "nama": "Rangas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_botteng",
+          "kode": "76.02.12.2003",
+          "nama": "Botteng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saletto",
+          "kode": "76.02.12.2004",
+          "nama": "Saletto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumare",
+          "kode": "76.02.12.2005",
+          "nama": "Sumare",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_botteng_utara",
+          "kode": "76.02.12.2007",
+          "nama": "Botteng Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tapandullu",
+          "kode": "76.02.12.2008",
+          "nama": "Tapandullu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pati_di",
+          "kode": "76.02.12.2009",
+          "nama": "Pati'di",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tapalang_barat",
+      "kode": "76.02.13",
+      "nama": "Tapalang Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_dungkait",
+          "kode": "76.02.13.2001",
+          "nama": "Dungkait",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lebani",
+          "kode": "76.02.13.2002",
+          "nama": "Lebani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labuang_rano",
+          "kode": "76.02.13.2003",
+          "nama": "Labuang Rano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasabu",
+          "kode": "76.02.13.2004",
+          "nama": "Pasabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanete_pao",
+          "kode": "76.02.13.2005",
+          "nama": "Tanete Pao",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangasaan",
+          "kode": "76.02.13.2006",
+          "nama": "Pangasaan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ahu",
+          "kode": "76.02.13.2007",
+          "nama": "Ahu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bonehau",
+      "kode": "76.02.15",
+      "nama": "Bonehau",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bonehau",
+          "kode": "76.02.15.2001",
+          "nama": "Bonehau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salutiwo",
+          "kode": "76.02.15.2002",
+          "nama": "Salutiwo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buttuada",
+          "kode": "76.02.15.2003",
+          "nama": "Buttuada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tamalea",
+          "kode": "76.02.15.2004",
+          "nama": "Tamalea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumika",
+          "kode": "76.02.15.2005",
+          "nama": "Lumika",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mappu",
+          "kode": "76.02.15.2006",
+          "nama": "Mappu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banuada",
+          "kode": "76.02.15.2009",
+          "nama": "Banuada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hinua",
+          "kode": "76.02.15.2010",
+          "nama": "Hinua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kinatang",
+          "kode": "76.02.15.2011",
+          "nama": "Kinatang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kepulauan_bala_balakang",
+      "kode": "76.02.16",
+      "nama": "Kepulauan Bala Balakang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bala_balakang",
+          "kode": "76.02.16.2001",
+          "nama": "Bala Balakang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bala_balakang_timur",
+          "kode": "76.02.16.2002",
+          "nama": "Bala-Balakang Timur",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

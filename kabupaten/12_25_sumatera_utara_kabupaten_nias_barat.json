@@ -1,0 +1,707 @@
+{
+  "provinsi": {
+    "key": "sumatera_utara",
+    "kode": "12",
+    "nama": "Sumatera Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_nias_barat",
+    "kode": "12.25",
+    "nama": "Kabupaten Nias Barat",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 105,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 105
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_lahomi",
+      "kode": "12.25.01",
+      "nama": "Lahomi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sisobaoho",
+          "kode": "12.25.01.2001",
+          "nama": "Sisobaoho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bawozamaiwo",
+          "kode": "12.25.01.2002",
+          "nama": "Bawozamaiwo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitolubanua",
+          "kode": "12.25.01.2003",
+          "nama": "Sitolubanua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lologundre",
+          "kode": "12.25.01.2004",
+          "nama": "Lologundre",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_iraonogaila",
+          "kode": "12.25.01.2005",
+          "nama": "Iraonogaila",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tigaserangkai",
+          "kode": "12.25.01.2006",
+          "nama": "Tigaserangkai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onowaembo",
+          "kode": "12.25.01.2007",
+          "nama": "Onowaembo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onolimbu",
+          "kode": "12.25.01.2008",
+          "nama": "Onolimbu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_haliadulo",
+          "kode": "12.25.01.2009",
+          "nama": "Haliadulo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sisobambowo",
+          "kode": "12.25.01.2010",
+          "nama": "Sisobambowo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolowau",
+          "kode": "12.25.01.2011",
+          "nama": "Lolowau",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sirombu",
+      "kode": "12.25.02",
+      "nama": "Sirombu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bawosaloo",
+          "kode": "12.25.02.2001",
+          "nama": "Bawosaloo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_imana",
+          "kode": "12.25.02.2002",
+          "nama": "Imana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuwa_tuwa",
+          "kode": "12.25.02.2003",
+          "nama": "Tuwa Tuwa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kafo_kafo",
+          "kode": "12.25.02.2004",
+          "nama": "Kafo Kafo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bawasawa",
+          "kode": "12.25.02.2005",
+          "nama": "Bawasawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_bogi",
+          "kode": "12.25.02.2006",
+          "nama": "Pulau Bogi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_halamona",
+          "kode": "12.25.02.2007",
+          "nama": "Halamona",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hanofa",
+          "kode": "12.25.02.2008",
+          "nama": "Hanofa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lahawa",
+          "kode": "12.25.02.2009",
+          "nama": "Lahawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hinako",
+          "kode": "12.25.02.2010",
+          "nama": "Hinako",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sineneeto",
+          "kode": "12.25.02.2011",
+          "nama": "Sineneeto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balowondrate",
+          "kode": "12.25.02.2012",
+          "nama": "Balowondrate",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilimberuanaa",
+          "kode": "12.25.02.2013",
+          "nama": "Hilimberuanaa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lahusa",
+          "kode": "12.25.02.2014",
+          "nama": "Lahusa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ombolata",
+          "kode": "12.25.02.2015",
+          "nama": "Ombolata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tetehosi",
+          "kode": "12.25.02.2016",
+          "nama": "Tetehosi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_togimbogi",
+          "kode": "12.25.02.2017",
+          "nama": "Togimbogi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sisobandrao",
+          "kode": "12.25.02.2018",
+          "nama": "Sisobandrao",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fadoro",
+          "kode": "12.25.02.2019",
+          "nama": "Fadoro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tugala_gawu",
+          "kode": "12.25.02.2020",
+          "nama": "Tugala Gawu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sirombu",
+          "kode": "12.25.02.2021",
+          "nama": "Sirombu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_togideu",
+          "kode": "12.25.02.2022",
+          "nama": "Togideu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tugala",
+          "kode": "12.25.02.2023",
+          "nama": "Tugala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_orahili",
+          "kode": "12.25.02.2024",
+          "nama": "Orahili",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunungcahaya",
+          "kode": "12.25.02.2025",
+          "nama": "Gunungcahaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mandrehe_barat",
+      "kode": "12.25.03",
+      "nama": "Mandrehe Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_onolimbu_raya",
+          "kode": "12.25.03.2001",
+          "nama": "Onolimbu Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ononamolo_iii",
+          "kode": "12.25.03.2002",
+          "nama": "Ononamolo III",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sisobaoho",
+          "kode": "12.25.03.2003",
+          "nama": "Sisobaoho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_iraonogeba",
+          "kode": "12.25.03.2004",
+          "nama": "Iraonogeba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolohia",
+          "kode": "12.25.03.2005",
+          "nama": "Lolohia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fadorosifulubanua",
+          "kode": "12.25.03.2006",
+          "nama": "Fadorosifulubanua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hillidaura",
+          "kode": "12.25.03.2007",
+          "nama": "Hillidaura",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sisarahili_ii",
+          "kode": "12.25.03.2008",
+          "nama": "Sisarahili II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lasara_bagawu",
+          "kode": "12.25.03.2009",
+          "nama": "Lasara Bagawu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sisobandrao",
+          "kode": "12.25.03.2010",
+          "nama": "Sisobandrao",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mazingo",
+          "kode": "12.25.03.2011",
+          "nama": "Mazingo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onolimbu_you",
+          "kode": "12.25.03.2012",
+          "nama": "Onolimbu You",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lasarafaga",
+          "kode": "12.25.03.2013",
+          "nama": "Lasarafaga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_orahili_badalu",
+          "kode": "12.25.03.2014",
+          "nama": "Orahili Badalu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_moro_o",
+      "kode": "12.25.04",
+      "nama": "Moro'o",
+      "desa_kelurahan": [
+        {
+          "key": "desa_hiliwaloo_ii",
+          "kode": "12.25.04.2001",
+          "nama": "Hiliwaloo II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunungbaru",
+          "kode": "12.25.04.2002",
+          "nama": "Gunungbaru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilisoromi",
+          "kode": "12.25.04.2003",
+          "nama": "Hilisoromi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siduahili",
+          "kode": "12.25.04.2004",
+          "nama": "Siduahili",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitolubanua_fadoro",
+          "kode": "12.25.04.2005",
+          "nama": "Sitolubanua Fadoro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_halifadolo",
+          "kode": "12.25.04.2006",
+          "nama": "Halifadolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lasara_bahili",
+          "kode": "12.25.04.2007",
+          "nama": "Lasara Bahili",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hiliwaele",
+          "kode": "12.25.04.2008",
+          "nama": "Hiliwaele",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitoluewali",
+          "kode": "12.25.04.2009",
+          "nama": "Sitoluewali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onozalukhu_you",
+          "kode": "12.25.04.2010",
+          "nama": "Onozalukhu You",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mandrehe",
+      "kode": "12.25.05",
+      "nama": "Mandrehe",
+      "desa_kelurahan": [
+        {
+          "key": "desa_simaeasi",
+          "kode": "12.25.05.2001",
+          "nama": "Simaeasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lologolu",
+          "kode": "12.25.05.2002",
+          "nama": "Lologolu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuwuna",
+          "kode": "12.25.05.2003",
+          "nama": "Tuwuna",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuhemberua",
+          "kode": "12.25.05.2004",
+          "nama": "Tuhemberua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolozirugi",
+          "kode": "12.25.05.2005",
+          "nama": "Lolozirugi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lakhene",
+          "kode": "12.25.05.2006",
+          "nama": "Lakhene",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hiliwaloo_i",
+          "kode": "12.25.05.2007",
+          "nama": "Hiliwaloo I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sianaa",
+          "kode": "12.25.05.2008",
+          "nama": "Sianaa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fadoro",
+          "kode": "12.25.05.2009",
+          "nama": "Fadoro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_iraonogambo",
+          "kode": "12.25.05.2010",
+          "nama": "Iraonogambo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuhoowo",
+          "kode": "12.25.05.2011",
+          "nama": "Tuhoowo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fadoro_bahili",
+          "kode": "12.25.05.2012",
+          "nama": "Fadoro Bahili",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumori",
+          "kode": "12.25.05.2013",
+          "nama": "Tumori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lasara_baene",
+          "kode": "12.25.05.2014",
+          "nama": "Lasara Baene",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tetehosi",
+          "kode": "12.25.05.2015",
+          "nama": "Tetehosi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sisarahili_i",
+          "kode": "12.25.05.2016",
+          "nama": "Sisarahili I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doli_doli",
+          "kode": "12.25.05.2017",
+          "nama": "Doli-Doli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hayo",
+          "kode": "12.25.05.2018",
+          "nama": "Hayo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_zuzundrao",
+          "kode": "12.25.05.2019",
+          "nama": "Zuzundrao",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sisobambowo",
+          "kode": "12.25.05.2020",
+          "nama": "Sisobambowo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mandrehe_utara",
+      "kode": "12.25.06",
+      "nama": "Mandrehe Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_balodano",
+          "kode": "12.25.06.2001",
+          "nama": "Balodano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hiambanua",
+          "kode": "12.25.06.2002",
+          "nama": "Hiambanua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilimayo",
+          "kode": "12.25.06.2003",
+          "nama": "Hilimayo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sihareo",
+          "kode": "12.25.06.2004",
+          "nama": "Sihareo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolomboli",
+          "kode": "12.25.06.2005",
+          "nama": "Lolomboli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ononamolo_i",
+          "kode": "12.25.06.2006",
+          "nama": "Ononamolo I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilimbaruzo",
+          "kode": "12.25.06.2007",
+          "nama": "Hilimbaruzo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tarahoso",
+          "kode": "12.25.06.2008",
+          "nama": "Tarahoso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ononamolo_ii",
+          "kode": "12.25.06.2009",
+          "nama": "Ononamolo II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taraha",
+          "kode": "12.25.06.2010",
+          "nama": "Taraha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lahagu",
+          "kode": "12.25.06.2011",
+          "nama": "Lahagu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilimbowo",
+          "kode": "12.25.06.2012",
+          "nama": "Hilimbowo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lolofitu_moi",
+      "kode": "12.25.07",
+      "nama": "Lolofitu Moi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sisobawino_ii",
+          "kode": "12.25.07.2001",
+          "nama": "Sisobawino II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_duria",
+          "kode": "12.25.07.2002",
+          "nama": "Duria",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ambukha",
+          "kode": "12.25.07.2003",
+          "nama": "Ambukha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilimbowo_mau",
+          "kode": "12.25.07.2004",
+          "nama": "Hilimbowo Mau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilimbuasi",
+          "kode": "12.25.07.2005",
+          "nama": "Hilimbuasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolofitu",
+          "kode": "12.25.07.2006",
+          "nama": "Lolofitu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hiliuso",
+          "kode": "12.25.07.2007",
+          "nama": "Hiliuso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wango",
+          "kode": "12.25.07.2008",
+          "nama": "Wango",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ulu_moro_o",
+      "kode": "12.25.08",
+      "nama": "Ulu Moro'o",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bukit_tinggi",
+          "kode": "12.25.08.2001",
+          "nama": "Bukit Tinggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lawelu",
+          "kode": "12.25.08.2002",
+          "nama": "Lawelu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saloo",
+          "kode": "12.25.08.2003",
+          "nama": "Saloo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilisangawola",
+          "kode": "12.25.08.2004",
+          "nama": "Hilisangawola",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilibadalu",
+          "kode": "12.25.08.2005",
+          "nama": "Hilibadalu",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

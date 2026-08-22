@@ -1,0 +1,659 @@
+{
+  "provinsi": {
+    "key": "papua_tengah",
+    "kode": "94",
+    "nama": "Papua Tengah"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_intan_jaya",
+    "kode": "94.07",
+    "nama": "Kabupaten Intan Jaya",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 97,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 97
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sugapa",
+      "kode": "94.07.01",
+      "nama": "Sugapa",
+      "desa_kelurahan": [
+        {
+          "key": "desa_emondi",
+          "kode": "94.07.01.2001",
+          "nama": "Emondi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mindau",
+          "kode": "94.07.01.2002",
+          "nama": "Mindau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sambili",
+          "kode": "94.07.01.2003",
+          "nama": "Sambili",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yoparu",
+          "kode": "94.07.01.2004",
+          "nama": "Yoparu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yokatapa",
+          "kode": "94.07.01.2005",
+          "nama": "Yokatapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bilogai",
+          "kode": "94.07.01.2006",
+          "nama": "Bilogai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puyagia",
+          "kode": "94.07.01.2007",
+          "nama": "Puyagia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jalae",
+          "kode": "94.07.01.2008",
+          "nama": "Jalae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mamba",
+          "kode": "94.07.01.2009",
+          "nama": "Mamba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_titigi",
+          "kode": "94.07.01.2010",
+          "nama": "Titigi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_eknemba",
+          "kode": "94.07.01.2011",
+          "nama": "Eknemba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wandoga",
+          "kode": "94.07.01.2012",
+          "nama": "Wandoga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pesiga",
+          "kode": "94.07.01.2013",
+          "nama": "Pesiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mblusiga",
+          "kode": "94.07.01.2014",
+          "nama": "Mblusiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ndugusiga",
+          "kode": "94.07.01.2015",
+          "nama": "Ndugusiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumbalagupa",
+          "kode": "94.07.01.2016",
+          "nama": "Kumbalagupa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buwisiga",
+          "kode": "94.07.01.2017",
+          "nama": "Buwisiga",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_homeyo",
+      "kode": "94.07.02",
+      "nama": "Homeyo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mapa",
+          "kode": "94.07.02.2001",
+          "nama": "Mapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bilai",
+          "kode": "94.07.02.2002",
+          "nama": "Bilai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maya",
+          "kode": "94.07.02.2003",
+          "nama": "Maya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_degesiga",
+          "kode": "94.07.02.2004",
+          "nama": "Degesiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pogapa",
+          "kode": "94.07.02.2005",
+          "nama": "Pogapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bamba",
+          "kode": "94.07.02.2006",
+          "nama": "Bamba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_zombandoga",
+          "kode": "94.07.02.2007",
+          "nama": "Zombandoga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kobae",
+          "kode": "94.07.02.2008",
+          "nama": "Kobae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selemama",
+          "kode": "94.07.02.2009",
+          "nama": "Selemama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kendetapa",
+          "kode": "94.07.02.2010",
+          "nama": "Kendetapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hiyabu",
+          "kode": "94.07.02.2011",
+          "nama": "Hiyabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ogoeapa",
+          "kode": "94.07.02.2012",
+          "nama": "Ogoeapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonogo",
+          "kode": "94.07.02.2013",
+          "nama": "Bonogo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_agapa",
+          "kode": "94.07.02.2014",
+          "nama": "Agapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_engganengga",
+          "kode": "94.07.02.2015",
+          "nama": "Engganengga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waiagepa",
+          "kode": "94.07.02.2016",
+          "nama": "Waiagepa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hugitapa",
+          "kode": "94.07.02.2017",
+          "nama": "Hugitapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bubisiga",
+          "kode": "94.07.02.2018",
+          "nama": "Bubisiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nggagemba",
+          "kode": "94.07.02.2019",
+          "nama": "Nggagemba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sanepa",
+          "kode": "94.07.02.2020",
+          "nama": "Sanepa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mbomogo",
+          "kode": "94.07.02.2021",
+          "nama": "Mbomogo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wandai",
+      "kode": "94.07.03",
+      "nama": "Wandai",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sabisa",
+          "kode": "94.07.03.2001",
+          "nama": "Sabisa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dubandoga",
+          "kode": "94.07.03.2002",
+          "nama": "Dubandoga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_debasiga_i",
+          "kode": "94.07.03.2003",
+          "nama": "Debasiga I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_debasiga_ii",
+          "kode": "94.07.03.2004",
+          "nama": "Debasiga II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_isandoga",
+          "kode": "94.07.03.2005",
+          "nama": "Isandoga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mogalo",
+          "kode": "94.07.03.2006",
+          "nama": "Mogalo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jae",
+          "kode": "94.07.03.2007",
+          "nama": "Jae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mbugulo",
+          "kode": "94.07.03.2008",
+          "nama": "Mbugulo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hulagupa",
+          "kode": "94.07.03.2009",
+          "nama": "Hulagupa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_biandoga",
+      "kode": "94.07.04",
+      "nama": "Biandoga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_danggatadi",
+          "kode": "94.07.04.2001",
+          "nama": "Danggatadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mbiandoga",
+          "kode": "94.07.04.2002",
+          "nama": "Mbiandoga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bugalaga",
+          "kode": "94.07.04.2003",
+          "nama": "Bugalaga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yagaito",
+          "kode": "94.07.04.2004",
+          "nama": "Yagaito",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalawa",
+          "kode": "94.07.04.2005",
+          "nama": "Kalawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yanei",
+          "kode": "94.07.04.2006",
+          "nama": "Yanei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maniuwo",
+          "kode": "94.07.04.2007",
+          "nama": "Maniuwo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tunggapo",
+          "kode": "94.07.04.2008",
+          "nama": "Tunggapo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pagamba",
+          "kode": "94.07.04.2009",
+          "nama": "Pagamba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maolagi",
+          "kode": "94.07.04.2010",
+          "nama": "Maolagi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aneya",
+          "kode": "94.07.04.2011",
+          "nama": "Aneya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kigitadi",
+          "kode": "94.07.04.2012",
+          "nama": "Kigitadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ndabatadi",
+          "kode": "94.07.04.2013",
+          "nama": "Ndabatadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_moyomataga",
+          "kode": "94.07.04.2014",
+          "nama": "Moyomataga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pitadi",
+          "kode": "94.07.04.2015",
+          "nama": "Pitadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ular_merah",
+          "kode": "94.07.04.2016",
+          "nama": "Ular Merah",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_agisiga",
+      "kode": "94.07.05",
+      "nama": "Agisiga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_agisiga",
+          "kode": "94.07.05.2001",
+          "nama": "Agisiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tausiga",
+          "kode": "94.07.05.2002",
+          "nama": "Tausiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_unabundoga",
+          "kode": "94.07.05.2003",
+          "nama": "Unabundoga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mbamogo",
+          "kode": "94.07.05.2004",
+          "nama": "Mbamogo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jenetapa_janasiga",
+          "kode": "94.07.05.2005",
+          "nama": "Jenetapa Janasiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_soali",
+          "kode": "94.07.05.2006",
+          "nama": "Soali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tambage",
+          "kode": "94.07.05.2007",
+          "nama": "Tambage",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nabia",
+          "kode": "94.07.05.2008",
+          "nama": "Nabia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_danggoa",
+          "kode": "94.07.05.2009",
+          "nama": "Danggoa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kombogosiga",
+          "kode": "94.07.05.2010",
+          "nama": "Kombogosiga",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_hitadipa",
+      "kode": "94.07.06",
+      "nama": "Hitadipa",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wabui",
+          "kode": "94.07.06.2001",
+          "nama": "Wabui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balaimai",
+          "kode": "94.07.06.2002",
+          "nama": "Balaimai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_janamba",
+          "kode": "94.07.06.2003",
+          "nama": "Janamba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kulapa",
+          "kode": "94.07.06.2004",
+          "nama": "Kulapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pugisiga",
+          "kode": "94.07.06.2005",
+          "nama": "Pugisiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hitadipa",
+          "kode": "94.07.06.2006",
+          "nama": "Hitadipa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_soanggama",
+          "kode": "94.07.06.2007",
+          "nama": "Soanggama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_danggomba",
+          "kode": "94.07.06.2008",
+          "nama": "Danggomba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sakumba",
+          "kode": "94.07.06.2009",
+          "nama": "Sakumba",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ugimba",
+      "kode": "94.07.07",
+      "nama": "Ugimba",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ugimba",
+          "kode": "94.07.07.2001",
+          "nama": "Ugimba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bunaopa",
+          "kode": "94.07.07.2002",
+          "nama": "Bunaopa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pigabu",
+          "kode": "94.07.07.2003",
+          "nama": "Pigabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teteopa",
+          "kode": "94.07.07.2004",
+          "nama": "Teteopa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dukendopa",
+          "kode": "94.07.07.2005",
+          "nama": "Dukendopa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nggamagae",
+          "kode": "94.07.07.2006",
+          "nama": "Nggamagae",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tomosiga",
+      "kode": "94.07.08",
+      "nama": "Tomosiga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tomosiga",
+          "kode": "94.07.08.2001",
+          "nama": "Tomosiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bigasiga",
+          "kode": "94.07.08.2002",
+          "nama": "Bigasiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dapiaga",
+          "kode": "94.07.08.2003",
+          "nama": "Dapiaga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pewesiga",
+          "kode": "94.07.08.2004",
+          "nama": "Pewesiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hegenagai",
+          "kode": "94.07.08.2005",
+          "nama": "Hegenagai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gaimigi",
+          "kode": "94.07.08.2006",
+          "nama": "Gaimigi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jawasiga",
+          "kode": "94.07.08.2007",
+          "nama": "Jawasiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_duginggobo",
+          "kode": "94.07.08.2008",
+          "nama": "Duginggobo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sugulubagala",
+          "kode": "94.07.08.2009",
+          "nama": "Sugulubagala",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1058 @@
+{
+  "provinsi": {
+    "key": "jambi",
+    "kode": "15",
+    "nama": "Jambi"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_bungo",
+    "kode": "15.08",
+    "nama": "Kabupaten Bungo",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 17,
+    "jumlah_desa": 141,
+    "jumlah_kelurahan": 12,
+    "jumlah_desa_kelurahan": 153
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_tanah_tumbuh",
+      "kode": "15.08.01",
+      "nama": "Tanah Tumbuh",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pedukun",
+          "kode": "15.08.01.2001",
+          "nama": "Pedukun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuk_niur",
+          "kode": "15.08.01.2002",
+          "nama": "Lubuk Niur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teluk_kecimbung",
+          "kode": "15.08.01.2003",
+          "nama": "Teluk Kecimbung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanah_tumbuh",
+          "kode": "15.08.01.2004",
+          "nama": "Tanah Tumbuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rambah",
+          "kode": "15.08.01.2005",
+          "nama": "Rambah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tebing_tinggi_uleh",
+          "kode": "15.08.01.2006",
+          "nama": "Tebing Tinggi Uleh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_kemang",
+          "kode": "15.08.01.2007",
+          "nama": "Bukit Kemang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panjang",
+          "kode": "15.08.01.2008",
+          "nama": "Panjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_perenti_luweh",
+          "kode": "15.08.01.2009",
+          "nama": "Perenti Luweh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_renah_jelmu",
+          "kode": "15.08.01.2015",
+          "nama": "Renah Jelmu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_jayo",
+          "kode": "15.08.01.2016",
+          "nama": "Koto Jayo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rantau_pandan",
+      "kode": "15.08.02",
+      "nama": "Rantau Pandan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_rantau_duku",
+          "kode": "15.08.02.2001",
+          "nama": "Rantau Duku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talang_sungai_bungo",
+          "kode": "15.08.02.2002",
+          "nama": "Talang Sungai Bungo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rantau_pandan",
+          "kode": "15.08.02.2003",
+          "nama": "Rantau Pandan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leban",
+          "kode": "15.08.02.2004",
+          "nama": "Leban",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuk_kayu_aro",
+          "kode": "15.08.02.2005",
+          "nama": "Lubuk Kayu Aro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuk_mayan",
+          "kode": "15.08.02.2015",
+          "nama": "Lubuk Mayan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pasar_muaro_bungo",
+      "kode": "15.08.03",
+      "nama": "Pasar Muaro Bungo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_gedang",
+          "kode": "15.08.03.1006",
+          "nama": "Tanjung Gedang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bungo_timur",
+          "kode": "15.08.03.1007",
+          "nama": "Bungo Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bungo_barat",
+          "kode": "15.08.03.1008",
+          "nama": "Bungo Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jaya_setia",
+          "kode": "15.08.03.1022",
+          "nama": "Jaya Setia",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batang_bungo",
+          "kode": "15.08.03.1023",
+          "nama": "Batang Bungo",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jujuhan",
+      "kode": "15.08.04",
+      "nama": "Jujuhan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tanjung_belit",
+          "kode": "15.08.04.2001",
+          "nama": "Tanjung Belit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rantau_ikil",
+          "kode": "15.08.04.2002",
+          "nama": "Rantau Ikil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_jelmu",
+          "kode": "15.08.04.2003",
+          "nama": "Pulau Jelmu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sirih_sekapur",
+          "kode": "15.08.04.2004",
+          "nama": "Sirih Sekapur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ujung_tanjung",
+          "kode": "15.08.04.2005",
+          "nama": "Ujung Tanjung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jumbak",
+          "kode": "15.08.04.2007",
+          "nama": "Jumbak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rantau_panjang",
+          "kode": "15.08.04.2009",
+          "nama": "Rantau Panjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talang_pamesun",
+          "kode": "15.08.04.2013",
+          "nama": "Talang Pamesun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baru_balai_panjang",
+          "kode": "15.08.04.2014",
+          "nama": "Baru Balai Panjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sirih_sekapur_perkembangan",
+          "kode": "15.08.04.2015",
+          "nama": "Sirih Sekapur Perkembangan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanah_sepenggal",
+      "kode": "15.08.05",
+      "nama": "Tanah Sepenggal",
+      "desa_kelurahan": [
+        {
+          "key": "desa_teluk_pandak",
+          "kode": "15.08.05.2001",
+          "nama": "Teluk Pandak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_empelu",
+          "kode": "15.08.05.2003",
+          "nama": "Empelu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasar_lubuk_landai",
+          "kode": "15.08.05.2006",
+          "nama": "Pasar Lubuk Landai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_gambir",
+          "kode": "15.08.05.2007",
+          "nama": "Sungai Gambir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_candi",
+          "kode": "15.08.05.2009",
+          "nama": "Candi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung",
+          "kode": "15.08.05.2010",
+          "nama": "Tanjung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanah_bekali",
+          "kode": "15.08.05.2012",
+          "nama": "Tanah Bekali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_telentam",
+          "kode": "15.08.05.2015",
+          "nama": "Telentam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasar_rantau_embacang",
+          "kode": "15.08.05.2017",
+          "nama": "Pasar Rantau Embacang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tenam",
+          "kode": "15.08.05.2019",
+          "nama": "Tenam",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pelepat",
+      "kode": "15.08.06",
+      "nama": "Pelepat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_baru_pelepat",
+          "kode": "15.08.06.2001",
+          "nama": "Baru Pelepat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dwi_karya_bakti",
+          "kode": "15.08.06.2002",
+          "nama": "Dwi Karya Bakti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rantau_keloyang",
+          "kode": "15.08.06.2003",
+          "nama": "Rantau Keloyang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balai_jaya",
+          "kode": "15.08.06.2004",
+          "nama": "Balai Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rantel",
+          "kode": "15.08.06.2005",
+          "nama": "Rantel",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_senamat",
+          "kode": "15.08.06.2006",
+          "nama": "Senamat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_beringin",
+          "kode": "15.08.06.2007",
+          "nama": "Sungai Beringin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_gurun",
+          "kode": "15.08.06.2008",
+          "nama": "Sungai Gurun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_kerbau",
+          "kode": "15.08.06.2009",
+          "nama": "Batu Kerbau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gapura_suci",
+          "kode": "15.08.06.2010",
+          "nama": "Gapura Suci",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mulya_bakti",
+          "kode": "15.08.06.2011",
+          "nama": "Mulya Bakti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mulya_jaya",
+          "kode": "15.08.06.2012",
+          "nama": "Mulya Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cilodang",
+          "kode": "15.08.06.2013",
+          "nama": "Cilodang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_telago",
+          "kode": "15.08.06.2014",
+          "nama": "Bukit Telago",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sekampil",
+          "kode": "15.08.06.2015",
+          "nama": "Sekampil",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_limbur_lubuk_mengkuang",
+      "kode": "15.08.07",
+      "nama": "Limbur Lubuk Mengkuang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tanjung_bungo",
+          "kode": "15.08.07.2001",
+          "nama": "Tanjung Bungo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuo_lbk_mengkuang",
+          "kode": "15.08.07.2002",
+          "nama": "Tuo Lbk. Mengkuang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pauh_agung",
+          "kode": "15.08.07.2003",
+          "nama": "Pauh Agung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuo_limbur",
+          "kode": "15.08.07.2004",
+          "nama": "Tuo Limbur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_renah_sungai_besar",
+          "kode": "15.08.07.2005",
+          "nama": "Renah Sungai Besar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muaro_tebo_pandak",
+          "kode": "15.08.07.2006",
+          "nama": "Muaro Tebo Pandak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rantau_tipu",
+          "kode": "15.08.07.2007",
+          "nama": "Rantau Tipu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baru_lbk_mengkuang",
+          "kode": "15.08.07.2008",
+          "nama": "Baru Lbk. Mengkuang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lbk_tanah_terban",
+          "kode": "15.08.07.2009",
+          "nama": "Lbk. Tanah Terban",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pemunyian",
+          "kode": "15.08.07.2010",
+          "nama": "Pemunyian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_renah_sungai_ipuh",
+          "kode": "15.08.07.2011",
+          "nama": "Renah Sungai Ipuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tebo_jaya",
+          "kode": "15.08.07.2012",
+          "nama": "Tebo Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sekar_mengkuang",
+          "kode": "15.08.07.2013",
+          "nama": "Sekar Mengkuang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limbur_baru",
+          "kode": "15.08.07.2014",
+          "nama": "Limbur Baru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_muko_muko_bathin_vii",
+      "kode": "15.08.08",
+      "nama": "Muko-muko Bathin VII",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mangun_jayo",
+          "kode": "15.08.08.2001",
+          "nama": "Mangun Jayo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_agung",
+          "kode": "15.08.08.2002",
+          "nama": "Tanjung Agung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tebat",
+          "kode": "15.08.08.2003",
+          "nama": "Tebat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baru_pusat_jalo",
+          "kode": "15.08.08.2004",
+          "nama": "Baru Pusat Jalo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bedaro",
+          "kode": "15.08.08.2005",
+          "nama": "Bedaro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tebing_tinggi",
+          "kode": "15.08.08.2006",
+          "nama": "Tebing Tinggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_datar",
+          "kode": "15.08.08.2007",
+          "nama": "Datar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_jaya",
+          "kode": "15.08.08.2008",
+          "nama": "Suka Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pekan_jum_at",
+          "kode": "15.08.08.2009",
+          "nama": "Pekan Jum'at",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pelepat_ilir",
+      "kode": "15.08.09",
+      "nama": "Pelepat Ilir",
+      "desa_kelurahan": [
+        {
+          "key": "desa_koto_jayo",
+          "kode": "15.08.09.2001",
+          "nama": "Koto Jayo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_danau",
+          "kode": "15.08.09.2002",
+          "nama": "Danau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muara_kuamang",
+          "kode": "15.08.09.2003",
+          "nama": "Muara Kuamang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuk",
+          "kode": "15.08.09.2004",
+          "nama": "Lubuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purwosari",
+          "kode": "15.08.09.2005",
+          "nama": "Purwosari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lembah_kuamang",
+          "kode": "15.08.09.2006",
+          "nama": "Lembah Kuamang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumber_harapan",
+          "kode": "15.08.09.2007",
+          "nama": "Sumber Harapan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daya_murni",
+          "kode": "15.08.09.2008",
+          "nama": "Daya Murni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumber_mulya",
+          "kode": "15.08.09.2009",
+          "nama": "Sumber Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maju_jaya",
+          "kode": "15.08.09.2010",
+          "nama": "Maju Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tirta_mulya",
+          "kode": "15.08.09.2011",
+          "nama": "Tirta Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lingga_kuamang",
+          "kode": "15.08.09.2012",
+          "nama": "Lingga Kuamang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bangun_harjo",
+          "kode": "15.08.09.2013",
+          "nama": "Bangun Harjo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuning_gading",
+          "kode": "15.08.09.2014",
+          "nama": "Kuning gading",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuamang_jaya",
+          "kode": "15.08.09.2015",
+          "nama": "Kuamang Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karya_harapan_mukti",
+          "kode": "15.08.09.2016",
+          "nama": "Karya Harapan Mukti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang_palangeh",
+          "kode": "15.08.09.2017",
+          "nama": "Padang Palangeh",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_batin_ii_babeko",
+      "kode": "15.08.10",
+      "nama": "Batin II Babeko",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tanjung_menanti",
+          "kode": "15.08.10.2001",
+          "nama": "Tanjung Menanti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_babeko",
+          "kode": "15.08.10.2002",
+          "nama": "Babeko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sepunggur",
+          "kode": "15.08.10.2003",
+          "nama": "Sepunggur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang_bebeko",
+          "kode": "15.08.10.2004",
+          "nama": "Simpang Bebeko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_makmur",
+          "kode": "15.08.10.2005",
+          "nama": "Suka Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuo_sepunggur",
+          "kode": "15.08.10.2006",
+          "nama": "Tuo Sepunggur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bathin_iii",
+      "kode": "15.08.11",
+      "nama": "Bathin III",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_manggis",
+          "kode": "15.08.11.1001",
+          "nama": "Manggis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bungo_taman_agung",
+          "kode": "15.08.11.1003",
+          "nama": "Bungo Taman Agung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_binjai",
+          "kode": "15.08.11.1004",
+          "nama": "Sungai Binjai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lubuk_benteng",
+          "kode": "15.08.11.2002",
+          "nama": "Lubuk Benteng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_gemuruh",
+          "kode": "15.08.11.2005",
+          "nama": "Air Gemuruh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purwo_bakti",
+          "kode": "15.08.11.2006",
+          "nama": "Purwo Bakti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sarana_jaya",
+          "kode": "15.08.11.2007",
+          "nama": "Sarana Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teluk_panjang",
+          "kode": "15.08.11.2008",
+          "nama": "Teluk Panjang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bungo_dani",
+      "kode": "15.08.12",
+      "nama": "Bungo Dani",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sungai_pinang",
+          "kode": "15.08.12.1001",
+          "nama": "Sungai Pinang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_kerjan",
+          "kode": "15.08.12.1002",
+          "nama": "Sungai Kerjan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_talang_pantai",
+          "kode": "15.08.12.2003",
+          "nama": "Talang Pantai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_arang",
+          "kode": "15.08.12.2004",
+          "nama": "Sungai Arang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_pekan",
+          "kode": "15.08.12.2005",
+          "nama": "Pulau Pekan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rimbo_tengah",
+      "kode": "15.08.13",
+      "nama": "Rimbo Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pasir_putih",
+          "kode": "15.08.13.1001",
+          "nama": "Pasir Putih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cadika",
+          "kode": "15.08.13.1002",
+          "nama": "Cadika",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sungai_mengkuang",
+          "kode": "15.08.13.2003",
+          "nama": "Sungai Mengkuang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_buluh",
+          "kode": "15.08.13.2004",
+          "nama": "Sungai Buluh",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bathin_iii_ulu",
+      "kode": "15.08.14",
+      "nama": "Bathin III Ulu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_muara_buat",
+          "kode": "15.08.14.2001",
+          "nama": "Muara Buat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buat",
+          "kode": "15.08.14.2002",
+          "nama": "Buat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laman_panjang",
+          "kode": "15.08.14.2003",
+          "nama": "Laman Panjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karak_apung",
+          "kode": "15.08.14.2004",
+          "nama": "Karak Apung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_timbolasi",
+          "kode": "15.08.14.2005",
+          "nama": "Timbolasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_senamat_ulu",
+          "kode": "15.08.14.2006",
+          "nama": "Senamat Ulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aur_cino",
+          "kode": "15.08.14.2007",
+          "nama": "Aur Cino",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuk_beringin",
+          "kode": "15.08.14.2008",
+          "nama": "Lubuk Beringin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_telang",
+          "kode": "15.08.14.2009",
+          "nama": "Sungai Telang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bathin_ii_pelayang",
+      "kode": "15.08.15",
+      "nama": "Bathin II Pelayang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pelayang",
+          "kode": "15.08.15.2001",
+          "nama": "Pelayang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peninjau",
+          "kode": "15.08.15.2002",
+          "nama": "Peninjau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talang_silungko",
+          "kode": "15.08.15.2003",
+          "nama": "Talang Silungko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_kerakap",
+          "kode": "15.08.15.2004",
+          "nama": "Pulau Kerakap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seberang_jaya",
+          "kode": "15.08.15.2005",
+          "nama": "Seberang Jaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jujuhan_ilir",
+      "kode": "15.08.16",
+      "nama": "Jujuhan Ilir",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tepian_danto",
+          "kode": "15.08.16.2001",
+          "nama": "Tepian Danto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aur_gading",
+          "kode": "15.08.16.2002",
+          "nama": "Aur Gading",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_batu",
+          "kode": "15.08.16.2003",
+          "nama": "Pulau Batu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sari_mulya",
+          "kode": "15.08.16.2004",
+          "nama": "Sari Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_sari",
+          "kode": "15.08.16.2005",
+          "nama": "Bukit Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuk_tenam",
+          "kode": "15.08.16.2006",
+          "nama": "Lubuk Tenam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuamang",
+          "kode": "15.08.16.2007",
+          "nama": "Kuamang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanah_sepenggal_lintas",
+      "kode": "15.08.17",
+      "nama": "Tanah Sepenggal Lintas",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sungai_mancur",
+          "kode": "15.08.17.2001",
+          "nama": "Sungai Mancur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanah_periuk",
+          "kode": "15.08.17.2002",
+          "nama": "Tanah Periuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuk_landai",
+          "kode": "15.08.17.2003",
+          "nama": "Lubuk Landai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rantau_embacang",
+          "kode": "15.08.17.2004",
+          "nama": "Rantau Embacang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tebing_tinggi",
+          "kode": "15.08.17.2005",
+          "nama": "Tebing Tinggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_embacang_gedang",
+          "kode": "15.08.17.2006",
+          "nama": "Embacang Gedang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_puri",
+          "kode": "15.08.17.2007",
+          "nama": "Sungai Puri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paku_aji",
+          "kode": "15.08.17.2008",
+          "nama": "Paku Aji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pematang_panjang",
+          "kode": "15.08.17.2009",
+          "nama": "Pematang Panjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_lilin",
+          "kode": "15.08.17.2010",
+          "nama": "Sungai Lilin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_tembang",
+          "kode": "15.08.17.2011",
+          "nama": "Sungai Tembang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rantau_makmur",
+          "kode": "15.08.17.2012",
+          "nama": "Rantau Makmur",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

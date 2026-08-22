@@ -1,0 +1,736 @@
+{
+  "provinsi": {
+    "key": "banten",
+    "kode": "36",
+    "nama": "Banten"
+  },
+  "kabupaten_kota": {
+    "key": "kota_tangerang",
+    "kode": "36.71",
+    "nama": "Kota Tangerang",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 13,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 104,
+    "jumlah_desa_kelurahan": 104
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_tangerang",
+      "kode": "36.71.01",
+      "nama": "Tangerang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sukarasa",
+          "kode": "36.71.01.1001",
+          "nama": "Sukarasa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukaasih",
+          "kode": "36.71.01.1002",
+          "nama": "Sukaasih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanah_tinggi",
+          "kode": "36.71.01.1003",
+          "nama": "Tanah Tinggi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_buaran_indah",
+          "kode": "36.71.01.1004",
+          "nama": "Buaran Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cikokol",
+          "kode": "36.71.01.1005",
+          "nama": "Cikokol",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kelapa_indah",
+          "kode": "36.71.01.1006",
+          "nama": "Kelapa Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukasari",
+          "kode": "36.71.01.1007",
+          "nama": "Sukasari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_babakan",
+          "kode": "36.71.01.1008",
+          "nama": "Babakan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jatiuwung",
+      "kode": "36.71.02",
+      "nama": "Jatiuwung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_keroncong",
+          "kode": "36.71.02.1001",
+          "nama": "Keroncong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatake",
+          "kode": "36.71.02.1002",
+          "nama": "Jatake",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasir_jaya",
+          "kode": "36.71.02.1003",
+          "nama": "Pasir Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gandasari",
+          "kode": "36.71.02.1004",
+          "nama": "Gandasari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_manis_jaya",
+          "kode": "36.71.02.1005",
+          "nama": "Manis Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_alam_jaya",
+          "kode": "36.71.02.1006",
+          "nama": "Alam Jaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_batuceper",
+      "kode": "36.71.03",
+      "nama": "Batuceper",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_batuceper",
+          "kode": "36.71.03.1001",
+          "nama": "Batuceper",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_jaya",
+          "kode": "36.71.03.1002",
+          "nama": "Batu Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_poris_gaga",
+          "kode": "36.71.03.1003",
+          "nama": "Poris Gaga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_poris_gaga_baru",
+          "kode": "36.71.03.1004",
+          "nama": "Poris Gaga Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebon_besar",
+          "kode": "36.71.03.1005",
+          "nama": "Kebon Besar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_sari",
+          "kode": "36.71.03.1006",
+          "nama": "Batu Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_poris_jaya",
+          "kode": "36.71.03.1007",
+          "nama": "Poris Jaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_benda",
+      "kode": "36.71.04",
+      "nama": "Benda",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_belendung",
+          "kode": "36.71.04.1001",
+          "nama": "Belendung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jurumudi",
+          "kode": "36.71.04.1002",
+          "nama": "Jurumudi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_benda",
+          "kode": "36.71.04.1003",
+          "nama": "Benda",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pajang",
+          "kode": "36.71.04.1004",
+          "nama": "Pajang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jurumudi_baru",
+          "kode": "36.71.04.1005",
+          "nama": "Jurumudi Baru",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cipondoh",
+      "kode": "36.71.05",
+      "nama": "Cipondoh",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cipondoh",
+          "kode": "36.71.05.1001",
+          "nama": "Cipondoh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipondoh_makmur",
+          "kode": "36.71.05.1002",
+          "nama": "Cipondoh Makmur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipondoh_indah",
+          "kode": "36.71.05.1003",
+          "nama": "Cipondoh Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gondrong",
+          "kode": "36.71.05.1004",
+          "nama": "Gondrong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kenanga",
+          "kode": "36.71.05.1005",
+          "nama": "Kenanga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_petir",
+          "kode": "36.71.05.1006",
+          "nama": "Petir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ketapang",
+          "kode": "36.71.05.1007",
+          "nama": "Ketapang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_poris_plawad",
+          "kode": "36.71.05.1008",
+          "nama": "Poris Plawad",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_poris_plawad_utara",
+          "kode": "36.71.05.1009",
+          "nama": "Poris Plawad Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_poris_plawad_indah",
+          "kode": "36.71.05.1010",
+          "nama": "Poris Plawad Indah",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ciledug",
+      "kode": "36.71.06",
+      "nama": "Ciledug",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_paninggilan",
+          "kode": "36.71.06.1001",
+          "nama": "Paninggilan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sudimara_barat",
+          "kode": "36.71.06.1002",
+          "nama": "Sudimara Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sudimara_timur",
+          "kode": "36.71.06.1003",
+          "nama": "Sudimara Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tajur",
+          "kode": "36.71.06.1004",
+          "nama": "Tajur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_parung_serab",
+          "kode": "36.71.06.1005",
+          "nama": "Parung Serab",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sudimara_jaya",
+          "kode": "36.71.06.1006",
+          "nama": "Sudimara Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sudimara_selatan",
+          "kode": "36.71.06.1007",
+          "nama": "Sudimara Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_paninggilan_utara",
+          "kode": "36.71.06.1008",
+          "nama": "Paninggilan Utara",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_karawaci",
+      "kode": "36.71.07",
+      "nama": "Karawaci",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_karawaci",
+          "kode": "36.71.07.1001",
+          "nama": "Karawaci",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bojong_jaya",
+          "kode": "36.71.07.1002",
+          "nama": "Bojong Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karawaci_baru",
+          "kode": "36.71.07.1003",
+          "nama": "Karawaci Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nusa_jaya",
+          "kode": "36.71.07.1004",
+          "nama": "Nusa Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cimone",
+          "kode": "36.71.07.1005",
+          "nama": "Cimone",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cimone_jaya",
+          "kode": "36.71.07.1006",
+          "nama": "Cimone Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pabuaran",
+          "kode": "36.71.07.1007",
+          "nama": "Pabuaran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumur_pacing",
+          "kode": "36.71.07.1008",
+          "nama": "Sumur Pacing",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bugel",
+          "kode": "36.71.07.1009",
+          "nama": "Bugel",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_marga_sari",
+          "kode": "36.71.07.1010",
+          "nama": "Marga Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pabuaran_tumpeng",
+          "kode": "36.71.07.1011",
+          "nama": "Pabuaran Tumpeng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nambo_jaya",
+          "kode": "36.71.07.1012",
+          "nama": "Nambo Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gerendeng",
+          "kode": "36.71.07.1013",
+          "nama": "Gerendeng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukajadi",
+          "kode": "36.71.07.1014",
+          "nama": "Sukajadi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_baru",
+          "kode": "36.71.07.1015",
+          "nama": "Pasar Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_koang_jaya",
+          "kode": "36.71.07.1016",
+          "nama": "Koang Jaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_periuk",
+      "kode": "36.71.08",
+      "nama": "Periuk",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_periuk",
+          "kode": "36.71.08.1001",
+          "nama": "Periuk",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gembor",
+          "kode": "36.71.08.1002",
+          "nama": "Gembor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gebang_raya",
+          "kode": "36.71.08.1003",
+          "nama": "Gebang Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sangiang_jaya",
+          "kode": "36.71.08.1004",
+          "nama": "Sangiang Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_periuk_jaya",
+          "kode": "36.71.08.1005",
+          "nama": "Periuk Jaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cibodas",
+      "kode": "36.71.09",
+      "nama": "Cibodas",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cibodas",
+          "kode": "36.71.09.1001",
+          "nama": "Cibodas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cibodas_sari",
+          "kode": "36.71.09.1002",
+          "nama": "Cibodas Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cibodas_baru",
+          "kode": "36.71.09.1003",
+          "nama": "Cibodas Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panunggangan_barat",
+          "kode": "36.71.09.1004",
+          "nama": "Panunggangan Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_uwung_jaya",
+          "kode": "36.71.09.1005",
+          "nama": "Uwung Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatiuwung",
+          "kode": "36.71.09.1006",
+          "nama": "Jatiuwung",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_neglasari",
+      "kode": "36.71.10",
+      "nama": "Neglasari",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_neglasari",
+          "kode": "36.71.10.1001",
+          "nama": "Neglasari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_sari",
+          "kode": "36.71.10.1002",
+          "nama": "Karang Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_selapajang_jaya",
+          "kode": "36.71.10.1003",
+          "nama": "Selapajang Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedaung_wetan",
+          "kode": "36.71.10.1004",
+          "nama": "Kedaung Wetan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mekar_sari",
+          "kode": "36.71.10.1005",
+          "nama": "Mekar Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_anyar",
+          "kode": "36.71.10.1006",
+          "nama": "Karang Anyar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedaung_baru",
+          "kode": "36.71.10.1007",
+          "nama": "Kedaung Baru",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pinang",
+      "kode": "36.71.11",
+      "nama": "Pinang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pinang",
+          "kode": "36.71.11.1001",
+          "nama": "Pinang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sudimara_pinang",
+          "kode": "36.71.11.1002",
+          "nama": "Sudimara Pinang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_neroktog",
+          "kode": "36.71.11.1003",
+          "nama": "Neroktog",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kunciran",
+          "kode": "36.71.11.1004",
+          "nama": "Kunciran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kunciran_indah",
+          "kode": "36.71.11.1005",
+          "nama": "Kunciran Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kunciran_jaya",
+          "kode": "36.71.11.1006",
+          "nama": "Kunciran Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipete",
+          "kode": "36.71.11.1007",
+          "nama": "Cipete",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pakojan",
+          "kode": "36.71.11.1008",
+          "nama": "Pakojan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panunggangan",
+          "kode": "36.71.11.1009",
+          "nama": "Panunggangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panunggangan_utara",
+          "kode": "36.71.11.1010",
+          "nama": "Panunggangan Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panunggangan_timur",
+          "kode": "36.71.11.1011",
+          "nama": "Panunggangan Timur",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_karang_tengah",
+      "kode": "36.71.12",
+      "nama": "Karang Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_karang_tengah",
+          "kode": "36.71.12.1001",
+          "nama": "Karang Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_mulya",
+          "kode": "36.71.12.1002",
+          "nama": "Karang Mulya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_bahar",
+          "kode": "36.71.12.1003",
+          "nama": "Pondok Bahar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_pucung",
+          "kode": "36.71.12.1004",
+          "nama": "Pondok Pucung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_timur",
+          "kode": "36.71.12.1005",
+          "nama": "Karang Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padurenan",
+          "kode": "36.71.12.1006",
+          "nama": "Padurenan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_parung_jaya",
+          "kode": "36.71.12.1007",
+          "nama": "Parung Jaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_larangan",
+      "kode": "36.71.13",
+      "nama": "Larangan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_larangan_utara",
+          "kode": "36.71.13.1001",
+          "nama": "Larangan Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_larangan_selatan",
+          "kode": "36.71.13.1002",
+          "nama": "Larangan Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipadu",
+          "kode": "36.71.13.1003",
+          "nama": "Cipadu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kreo",
+          "kode": "36.71.13.1004",
+          "nama": "Kreo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_larangan_indah",
+          "kode": "36.71.13.1005",
+          "nama": "Larangan Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gaga",
+          "kode": "36.71.13.1006",
+          "nama": "Gaga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipadu_jaya",
+          "kode": "36.71.13.1007",
+          "nama": "Cipadu Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kreo_selatan",
+          "kode": "36.71.13.1008",
+          "nama": "Kreo Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

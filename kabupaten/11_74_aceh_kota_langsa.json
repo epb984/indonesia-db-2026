@@ -1,0 +1,452 @@
+{
+  "provinsi": {
+    "key": "aceh",
+    "kode": "11",
+    "nama": "Aceh"
+  },
+  "kabupaten_kota": {
+    "key": "kota_langsa",
+    "kode": "11.74",
+    "nama": "Kota Langsa",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 66,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 66
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_langsa_timur",
+      "kode": "11.74.01",
+      "nama": "Langsa Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_buket_medang_ara",
+          "kode": "11.74.01.2007",
+          "nama": "Buket Medang Ara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matang_seutui",
+          "kode": "11.74.01.2009",
+          "nama": "Matang Seutui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buket_pulo",
+          "kode": "11.74.01.2010",
+          "nama": "Buket Pulo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matang_panyang",
+          "kode": "11.74.01.2011",
+          "nama": "Matang Panyang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang_wie",
+          "kode": "11.74.01.2012",
+          "nama": "Simpang Wie",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buket_rata",
+          "kode": "11.74.01.2013",
+          "nama": "Buket Rata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buket_meutuah",
+          "kode": "11.74.01.2014",
+          "nama": "Buket Meutuah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alue_merbau",
+          "kode": "11.74.01.2015",
+          "nama": "Alue Merbau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matang_cengai",
+          "kode": "11.74.01.2016",
+          "nama": "Matang Cengai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seunubok_antara",
+          "kode": "11.74.01.2017",
+          "nama": "Seunubok Antara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alue_pineung",
+          "kode": "11.74.01.2018",
+          "nama": "Alue Pineung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukarejo",
+          "kode": "11.74.01.2019",
+          "nama": "Sukarejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cinta_raja",
+          "kode": "11.74.01.2020",
+          "nama": "Cinta Raja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_lueng",
+          "kode": "11.74.01.2021",
+          "nama": "Sungai Lueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alue_pineung_timue",
+          "kode": "11.74.01.2025",
+          "nama": "Alue Pineung Timue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapa",
+          "kode": "11.74.01.2026",
+          "nama": "Kapa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_langsa_barat",
+      "kode": "11.74.02",
+      "nama": "Langsa Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lhok_banie",
+          "kode": "11.74.02.2005",
+          "nama": "Lhok Banie",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pb_teungoh",
+          "kode": "11.74.02.2006",
+          "nama": "PB. Teungoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pb_beuramo",
+          "kode": "11.74.02.2007",
+          "nama": "PB. Beuramo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang_lhee",
+          "kode": "11.74.02.2008",
+          "nama": "Simpang Lhee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seuriget",
+          "kode": "11.74.02.2009",
+          "nama": "Seuriget",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matang_seulimeng",
+          "kode": "11.74.02.2015",
+          "nama": "Matang Seulimeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_pauh",
+          "kode": "11.74.02.2016",
+          "nama": "Sungai Pauh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuala_langsa",
+          "kode": "11.74.02.2017",
+          "nama": "Kuala Langsa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teulaga_tujuh",
+          "kode": "11.74.02.2018",
+          "nama": "Teulaga Tujuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_serambi_indah",
+          "kode": "11.74.02.2019",
+          "nama": "Serambi Indah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_pauh_pusaka",
+          "kode": "11.74.02.2020",
+          "nama": "Sungai Pauh Pusaka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_pauh_tanjong",
+          "kode": "11.74.02.2021",
+          "nama": "Sungai Pauh Tanjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_pauh_firdaus",
+          "kode": "11.74.02.2022",
+          "nama": "Sungai Pauh Firdaus",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_langsa_kota",
+      "kode": "11.74.03",
+      "nama": "Langsa Kota",
+      "desa_kelurahan": [
+        {
+          "key": "desa_teungoh",
+          "kode": "11.74.03.2001",
+          "nama": "Teungoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peukan_langsa",
+          "kode": "11.74.03.2002",
+          "nama": "Peukan Langsa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jawa",
+          "kode": "11.74.03.2004",
+          "nama": "Jawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paya_bujok_blang_pase",
+          "kode": "11.74.03.2005",
+          "nama": "Paya Bujok Blang Pase",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang",
+          "kode": "11.74.03.2006",
+          "nama": "Blang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alue_beurawe",
+          "kode": "11.74.03.2007",
+          "nama": "Alue Beurawe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daulat",
+          "kode": "11.74.03.2009",
+          "nama": "Daulat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meutia",
+          "kode": "11.74.03.2010",
+          "nama": "Meutia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_seunibong",
+          "kode": "11.74.03.2011",
+          "nama": "Blang Seunibong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tualang_teungoh",
+          "kode": "11.74.03.2013",
+          "nama": "Tualang Teungoh",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_langsa_lama",
+      "kode": "11.74.04",
+      "nama": "Langsa Lama",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pondok_kemuning",
+          "kode": "11.74.04.2001",
+          "nama": "Pondok Kemuning",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seulalah",
+          "kode": "11.74.04.2002",
+          "nama": "Seulalah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pondok_pabrik",
+          "kode": "11.74.04.2003",
+          "nama": "Pondok Pabrik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidodadi",
+          "kode": "11.74.04.2004",
+          "nama": "Sidodadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidorejo",
+          "kode": "11.74.04.2005",
+          "nama": "Sidorejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baro",
+          "kode": "11.74.04.2006",
+          "nama": "Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meurandeh",
+          "kode": "11.74.04.2007",
+          "nama": "Meurandeh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_asam_peutik",
+          "kode": "11.74.04.2008",
+          "nama": "Asam Peutik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baroh_langsa_lama",
+          "kode": "11.74.04.2009",
+          "nama": "Baroh Langsa Lama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seulalah_baru",
+          "kode": "11.74.04.2010",
+          "nama": "Seulalah Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukajadi_kebun_ireng",
+          "kode": "11.74.04.2011",
+          "nama": "Sukajadi Kebun Ireng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meurandeh_tengah",
+          "kode": "11.74.04.2012",
+          "nama": "Meurandeh Tengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meurandeh_dayah",
+          "kode": "11.74.04.2013",
+          "nama": "Meurandeh Dayah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meurandeh_aceh",
+          "kode": "11.74.04.2014",
+          "nama": "Meurandeh Aceh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batee_puteh",
+          "kode": "11.74.04.2015",
+          "nama": "Batee Puteh",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_langsa_baro",
+      "kode": "11.74.05",
+      "nama": "Langsa Baro",
+      "desa_kelurahan": [
+        {
+          "key": "desa_timbang_langsa",
+          "kode": "11.74.05.2001",
+          "nama": "Timbang Langsa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alue_dua",
+          "kode": "11.74.05.2002",
+          "nama": "Alue Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_birem_puntong",
+          "kode": "11.74.05.2003",
+          "nama": "Birem Puntong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paya_bujok_seuleumak",
+          "kode": "11.74.05.2004",
+          "nama": "Paya Bujok Seuleumak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pondok_kelapa",
+          "kode": "11.74.05.2005",
+          "nama": "Pondok Kelapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karang_anyar",
+          "kode": "11.74.05.2006",
+          "nama": "Karang Anyar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paya_bujok_tunong",
+          "kode": "11.74.05.2007",
+          "nama": "Paya Bujok Tunong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_geudubang_jawa",
+          "kode": "11.74.05.2008",
+          "nama": "Geudubang Jawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_geudubang_aceh",
+          "kode": "11.74.05.2009",
+          "nama": "Geudubang Aceh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alue_dua_bakaran_batee",
+          "kode": "11.74.05.2010",
+          "nama": "Alue Dua Bakaran Batee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lengkong",
+          "kode": "11.74.05.2011",
+          "nama": "Lengkong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukajadi_makmur",
+          "kode": "11.74.05.2012",
+          "nama": "Sukajadi Makmur",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

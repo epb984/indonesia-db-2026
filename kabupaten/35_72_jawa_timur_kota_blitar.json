@@ -1,0 +1,168 @@
+{
+  "provinsi": {
+    "key": "jawa_timur",
+    "kode": "35",
+    "nama": "Jawa Timur"
+  },
+  "kabupaten_kota": {
+    "key": "kota_blitar",
+    "kode": "35.72",
+    "nama": "Kota Blitar",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 3,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 21,
+    "jumlah_desa_kelurahan": 21
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_kepanjenkidul",
+      "kode": "35.72.01",
+      "nama": "Kepanjenkidul",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kepanjenkidul",
+          "kode": "35.72.01.1001",
+          "nama": "Kepanjenkidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ngadirejo",
+          "kode": "35.72.01.1002",
+          "nama": "Ngadirejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sentul",
+          "kode": "35.72.01.1003",
+          "nama": "Sentul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kauman",
+          "kode": "35.72.01.1004",
+          "nama": "Kauman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanggung",
+          "kode": "35.72.01.1005",
+          "nama": "Tanggung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bendo",
+          "kode": "35.72.01.1006",
+          "nama": "Bendo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kepanjenlor",
+          "kode": "35.72.01.1007",
+          "nama": "Kepanjenlor",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sukorejo",
+      "kode": "35.72.02",
+      "nama": "Sukorejo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pakunden",
+          "kode": "35.72.02.1001",
+          "nama": "Pakunden",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_blitar",
+          "kode": "35.72.02.1002",
+          "nama": "Blitar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tlumpu",
+          "kode": "35.72.02.1003",
+          "nama": "Tlumpu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_turi",
+          "kode": "35.72.02.1004",
+          "nama": "Turi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karangsari",
+          "kode": "35.72.02.1005",
+          "nama": "Karangsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukorejo",
+          "kode": "35.72.02.1006",
+          "nama": "Sukorejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjungsari",
+          "kode": "35.72.02.1007",
+          "nama": "Tanjungsari",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sananwetan",
+      "kode": "35.72.03",
+      "nama": "Sananwetan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_gedog",
+          "kode": "35.72.03.1001",
+          "nama": "Gedog",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_plosokerep",
+          "kode": "35.72.03.1002",
+          "nama": "Plosokerep",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klampok",
+          "kode": "35.72.03.1003",
+          "nama": "Klampok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sananwetan",
+          "kode": "35.72.03.1004",
+          "nama": "Sananwetan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rembang",
+          "kode": "35.72.03.1005",
+          "nama": "Rembang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karangtengah",
+          "kode": "35.72.03.1006",
+          "nama": "Karangtengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bendogerit",
+          "kode": "35.72.03.1007",
+          "nama": "Bendogerit",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

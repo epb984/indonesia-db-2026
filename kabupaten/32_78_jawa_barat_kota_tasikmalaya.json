@@ -1,0 +1,505 @@
+{
+  "provinsi": {
+    "key": "jawa_barat",
+    "kode": "32",
+    "nama": "Jawa Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kota_tasikmalaya",
+    "kode": "32.78",
+    "nama": "Kota Tasikmalaya",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 10,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 69,
+    "jumlah_desa_kelurahan": 69
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_cihideung",
+      "kode": "32.78.01",
+      "nama": "Cihideung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_yudanagara",
+          "kode": "32.78.01.1001",
+          "nama": "Yudanagara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nagarawangi",
+          "kode": "32.78.01.1002",
+          "nama": "Nagarawangi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cilembang",
+          "kode": "32.78.01.1003",
+          "nama": "Cilembang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_argasari",
+          "kode": "32.78.01.1004",
+          "nama": "Argasari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tugujaya",
+          "kode": "32.78.01.1005",
+          "nama": "Tugujaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tuguraja",
+          "kode": "32.78.01.1006",
+          "nama": "Tuguraja",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cipedes",
+      "kode": "32.78.02",
+      "nama": "Cipedes",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_panglayungan",
+          "kode": "32.78.02.1001",
+          "nama": "Panglayungan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipedes",
+          "kode": "32.78.02.1002",
+          "nama": "Cipedes",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nagarasari",
+          "kode": "32.78.02.1003",
+          "nama": "Nagarasari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukamanah",
+          "kode": "32.78.02.1004",
+          "nama": "Sukamanah",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tawang",
+      "kode": "32.78.03",
+      "nama": "Tawang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tawangsari",
+          "kode": "32.78.03.1001",
+          "nama": "Tawangsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_empangsari",
+          "kode": "32.78.03.1002",
+          "nama": "Empangsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lengkongsari",
+          "kode": "32.78.03.1003",
+          "nama": "Lengkongsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cikalang",
+          "kode": "32.78.03.1004",
+          "nama": "Cikalang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kahuripan",
+          "kode": "32.78.03.1005",
+          "nama": "Kahuripan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_indihiang",
+      "kode": "32.78.04",
+      "nama": "Indihiang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_indihiang",
+          "kode": "32.78.04.1003",
+          "nama": "Indihiang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sirnagalih",
+          "kode": "32.78.04.1004",
+          "nama": "Sirnagalih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_parakannyasag",
+          "kode": "32.78.04.1005",
+          "nama": "Parakannyasag",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panyingkiran",
+          "kode": "32.78.04.1006",
+          "nama": "Panyingkiran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukamaju_kaler",
+          "kode": "32.78.04.1007",
+          "nama": "Sukamaju Kaler",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukamaju_kidul",
+          "kode": "32.78.04.1008",
+          "nama": "Sukamaju Kidul",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kawalu",
+      "kode": "32.78.05",
+      "nama": "Kawalu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kersamenak",
+          "kode": "32.78.05.1001",
+          "nama": "Kersamenak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cilamajang",
+          "kode": "32.78.05.1002",
+          "nama": "Cilamajang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_tandala",
+          "kode": "32.78.05.1003",
+          "nama": "Gunung Tandala",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_urug",
+          "kode": "32.78.05.1004",
+          "nama": "Urug",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung",
+          "kode": "32.78.05.1005",
+          "nama": "Tanjung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cibeuti",
+          "kode": "32.78.05.1006",
+          "nama": "Cibeuti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karanganyar",
+          "kode": "32.78.05.1007",
+          "nama": "Karanganyar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_talagasari",
+          "kode": "32.78.05.1008",
+          "nama": "Talagasari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_leuwiliang",
+          "kode": "32.78.05.1009",
+          "nama": "Leuwiliang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_gede",
+          "kode": "32.78.05.1010",
+          "nama": "Gunung Gede",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cibeureum",
+      "kode": "32.78.06",
+      "nama": "Cibeureum",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_setiaratu",
+          "kode": "32.78.06.1005",
+          "nama": "Setiaratu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kersanagara",
+          "kode": "32.78.06.1007",
+          "nama": "Kersanagara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kota_baru",
+          "kode": "32.78.06.1008",
+          "nama": "Kota Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_awipari",
+          "kode": "32.78.06.1009",
+          "nama": "Awipari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_setianagara",
+          "kode": "32.78.06.1010",
+          "nama": "Setianagara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ciherang",
+          "kode": "32.78.06.1011",
+          "nama": "Ciherang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ciakar",
+          "kode": "32.78.06.1012",
+          "nama": "Ciakar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_margabakti",
+          "kode": "32.78.06.1013",
+          "nama": "Margabakti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_setiajaya",
+          "kode": "32.78.06.1014",
+          "nama": "Setiajaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tamansari",
+      "kode": "32.78.07",
+      "nama": "Tamansari",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tamansari",
+          "kode": "32.78.07.1001",
+          "nama": "Tamansari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mugarsari",
+          "kode": "32.78.07.1002",
+          "nama": "Mugarsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tamanjaya",
+          "kode": "32.78.07.1003",
+          "nama": "Tamanjaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumelap",
+          "kode": "32.78.07.1004",
+          "nama": "Sumelap",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_setiawargi",
+          "kode": "32.78.07.1005",
+          "nama": "Setiawargi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mulyasari",
+          "kode": "32.78.07.1006",
+          "nama": "Mulyasari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukahurip",
+          "kode": "32.78.07.1007",
+          "nama": "Sukahurip",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_setiamulya",
+          "kode": "32.78.07.1008",
+          "nama": "Setiamulya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mangkubumi",
+      "kode": "32.78.08",
+      "nama": "Mangkubumi",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mangkubumi",
+          "kode": "32.78.08.1001",
+          "nama": "Mangkubumi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cigantang",
+          "kode": "32.78.08.1002",
+          "nama": "Cigantang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karikil",
+          "kode": "32.78.08.1003",
+          "nama": "Karikil",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_linggajaya",
+          "kode": "32.78.08.1004",
+          "nama": "Linggajaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipawitra",
+          "kode": "32.78.08.1005",
+          "nama": "Cipawitra",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sambongpari",
+          "kode": "32.78.08.1006",
+          "nama": "Sambongpari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sambongjaya",
+          "kode": "32.78.08.1007",
+          "nama": "Sambongjaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipari",
+          "kode": "32.78.08.1008",
+          "nama": "Cipari",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bungursari",
+      "kode": "32.78.09",
+      "nama": "Bungursari",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sukamulya",
+          "kode": "32.78.09.1001",
+          "nama": "Sukamulya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukarindik",
+          "kode": "32.78.09.1002",
+          "nama": "Sukarindik",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bungursari",
+          "kode": "32.78.09.1003",
+          "nama": "Bungursari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukajaya",
+          "kode": "32.78.09.1004",
+          "nama": "Sukajaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cibunigeulis",
+          "kode": "32.78.09.1005",
+          "nama": "Cibunigeulis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bantarsari",
+          "kode": "32.78.09.1006",
+          "nama": "Bantarsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukalaksana",
+          "kode": "32.78.09.1007",
+          "nama": "Sukalaksana",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_purbaratu",
+      "kode": "32.78.10",
+      "nama": "Purbaratu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sukanagara",
+          "kode": "32.78.10.1001",
+          "nama": "Sukanagara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukamenak",
+          "kode": "32.78.10.1002",
+          "nama": "Sukamenak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_purbaratu",
+          "kode": "32.78.10.1003",
+          "nama": "Purbaratu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukaasih",
+          "kode": "32.78.10.1004",
+          "nama": "Sukaasih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukajaya",
+          "kode": "32.78.10.1005",
+          "nama": "Sukajaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_singkup",
+          "kode": "32.78.10.1006",
+          "nama": "Singkup",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "provinsi": {
+    "key": "papua_barat",
+    "kode": "92",
+    "nama": "Papua Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_kaimana",
+    "kode": "92.08",
+    "nama": "Kabupaten Kaimana",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 7,
+    "jumlah_desa": 84,
+    "jumlah_kelurahan": 2,
+    "jumlah_desa_kelurahan": 86
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_kaimana",
+      "kode": "92.08.01",
+      "nama": "Kaimana",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kaimana_kota",
+          "kode": "92.08.01.1001",
+          "nama": "Kaimana Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_krooy",
+          "kode": "92.08.01.1014",
+          "nama": "Krooy",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_marsi",
+          "kode": "92.08.01.2002",
+          "nama": "Marsi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_namatota",
+          "kode": "92.08.01.2003",
+          "nama": "Namatota",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lobo",
+          "kode": "92.08.01.2004",
+          "nama": "Lobo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_trikora",
+          "kode": "92.08.01.2005",
+          "nama": "Trikora",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanggaromi",
+          "kode": "92.08.01.2006",
+          "nama": "Tanggaromi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sisir",
+          "kode": "92.08.01.2007",
+          "nama": "Sisir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_foroma_jaya",
+          "kode": "92.08.01.2008",
+          "nama": "Foroma Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_murano",
+          "kode": "92.08.01.2009",
+          "nama": "Murano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mai_mai",
+          "kode": "92.08.01.2010",
+          "nama": "Mai Mai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumira",
+          "kode": "92.08.01.2011",
+          "nama": "Lumira",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kamaka",
+          "kode": "92.08.01.2012",
+          "nama": "Kamaka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_coa",
+          "kode": "92.08.01.2013",
+          "nama": "Coa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saria",
+          "kode": "92.08.01.2015",
+          "nama": "Saria",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jarati",
+          "kode": "92.08.01.2016",
+          "nama": "Jarati",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sara",
+          "kode": "92.08.01.2017",
+          "nama": "Sara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_werua",
+          "kode": "92.08.01.2018",
+          "nama": "Werua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oray",
+          "kode": "92.08.01.2019",
+          "nama": "Oray",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_buruway",
+      "kode": "92.08.02",
+      "nama": "Buruway",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kambala",
+          "kode": "92.08.02.2001",
+          "nama": "Kambala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yarona",
+          "kode": "92.08.02.2002",
+          "nama": "Yarona",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_edor",
+          "kode": "92.08.02.2003",
+          "nama": "Edor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tairi",
+          "kode": "92.08.02.2004",
+          "nama": "Tairi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gaka",
+          "kode": "92.08.02.2005",
+          "nama": "Gaka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_guriasa",
+          "kode": "92.08.02.2006",
+          "nama": "Guriasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_adi_jaya",
+          "kode": "92.08.02.2007",
+          "nama": "Adi Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nusaulan",
+          "kode": "92.08.02.2008",
+          "nama": "Nusaulan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_esania",
+          "kode": "92.08.02.2009",
+          "nama": "Esania",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hia",
+          "kode": "92.08.02.2010",
+          "nama": "Hia",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_teluk_arguni_atas",
+      "kode": "92.08.03",
+      "nama": "Teluk Arguni Atas",
+      "desa_kelurahan": [
+        {
+          "key": "desa_furnusu",
+          "kode": "92.08.03.2001",
+          "nama": "Furnusu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_feternu",
+          "kode": "92.08.03.2002",
+          "nama": "Feternu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawi",
+          "kode": "92.08.03.2003",
+          "nama": "Sawi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tugarni",
+          "kode": "92.08.03.2004",
+          "nama": "Tugarni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawatawera",
+          "kode": "92.08.03.2010",
+          "nama": "Sawatawera",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bofuwer",
+          "kode": "92.08.03.2012",
+          "nama": "Bofuwer",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warwarsi",
+          "kode": "92.08.03.2013",
+          "nama": "Warwarsi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wanggita",
+          "kode": "92.08.03.2014",
+          "nama": "Wanggita",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fudima",
+          "kode": "92.08.03.2016",
+          "nama": "Fudima",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_weswasa",
+          "kode": "92.08.03.2017",
+          "nama": "Weswasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_borogerba",
+          "kode": "92.08.03.2018",
+          "nama": "Borogerba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_afu_afu",
+          "kode": "92.08.03.2019",
+          "nama": "Afu Afu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bayeda",
+          "kode": "92.08.03.2020",
+          "nama": "Bayeda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_moyana",
+          "kode": "92.08.03.2021",
+          "nama": "Moyana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kokoroba",
+          "kode": "92.08.03.2022",
+          "nama": "Kokoroba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wainaga",
+          "kode": "92.08.03.2023",
+          "nama": "Wainaga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maskur",
+          "kode": "92.08.03.2024",
+          "nama": "Maskur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kensi",
+          "kode": "92.08.03.2025",
+          "nama": "Kensi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_erigara",
+          "kode": "92.08.03.2027",
+          "nama": "Erigara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pigo",
+          "kode": "92.08.03.2028",
+          "nama": "Pigo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tugumawa",
+          "kode": "92.08.03.2029",
+          "nama": "Tugumawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tiwara",
+          "kode": "92.08.03.2030",
+          "nama": "Tiwara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gusi",
+          "kode": "92.08.03.2031",
+          "nama": "Gusi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warua",
+          "kode": "92.08.03.2032",
+          "nama": "Warua",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_teluk_etna",
+      "kode": "92.08.04",
+      "nama": "Teluk Etna",
+      "desa_kelurahan": [
+        {
+          "key": "desa_rurumo",
+          "kode": "92.08.04.2001",
+          "nama": "Rurumo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_boiya",
+          "kode": "92.08.04.2002",
+          "nama": "Boiya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nariki",
+          "kode": "92.08.04.2003",
+          "nama": "Nariki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bamana",
+          "kode": "92.08.04.2004",
+          "nama": "Bamana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siawatan",
+          "kode": "92.08.04.2005",
+          "nama": "Siawatan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kambrau",
+      "kode": "92.08.05",
+      "nama": "Kambrau",
+      "desa_kelurahan": [
+        {
+          "key": "desa_rauna",
+          "kode": "92.08.05.2001",
+          "nama": "Rauna",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_werafuta",
+          "kode": "92.08.05.2002",
+          "nama": "Werafuta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ubia_sermuku",
+          "kode": "92.08.05.2003",
+          "nama": "Ubia Sermuku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bahumia",
+          "kode": "92.08.05.2004",
+          "nama": "Bahumia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waho",
+          "kode": "92.08.05.2005",
+          "nama": "Waho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wamesa",
+          "kode": "92.08.05.2006",
+          "nama": "Wamesa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kooy",
+          "kode": "92.08.05.2007",
+          "nama": "Kooy",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_teluk_arguni_bawah",
+      "kode": "92.08.06",
+      "nama": "Teluk Arguni Bawah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_jawera",
+          "kode": "92.08.06.2001",
+          "nama": "Jawera",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ruara",
+          "kode": "92.08.06.2002",
+          "nama": "Ruara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wermenu",
+          "kode": "92.08.06.2003",
+          "nama": "Wermenu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_egerwara",
+          "kode": "92.08.06.2004",
+          "nama": "Egerwara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kufuriyai",
+          "kode": "92.08.06.2005",
+          "nama": "Kufuriyai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manggera",
+          "kode": "92.08.06.2006",
+          "nama": "Manggera",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanusan",
+          "kode": "92.08.06.2007",
+          "nama": "Tanusan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_urisa",
+          "kode": "92.08.06.2008",
+          "nama": "Urisa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waromi",
+          "kode": "92.08.06.2009",
+          "nama": "Waromi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ukiara",
+          "kode": "92.08.06.2010",
+          "nama": "Ukiara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nagura",
+          "kode": "92.08.06.2012",
+          "nama": "Nagura",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_inari",
+          "kode": "92.08.06.2013",
+          "nama": "Inari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wanoma",
+          "kode": "92.08.06.2014",
+          "nama": "Wanoma",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumun",
+          "kode": "92.08.06.2015",
+          "nama": "Sumun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seraran",
+          "kode": "92.08.06.2016",
+          "nama": "Seraran",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_yamor",
+      "kode": "92.08.07",
+      "nama": "Yamor",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ure",
+          "kode": "92.08.07.2001",
+          "nama": "Ure",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wosokuno",
+          "kode": "92.08.07.2002",
+          "nama": "Wosokuno",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_urubika",
+          "kode": "92.08.07.2003",
+          "nama": "Urubika",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wagoha",
+          "kode": "92.08.07.2004",
+          "nama": "Wagoha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hairapara",
+          "kode": "92.08.07.2005",
+          "nama": "Hairapara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_omba_pamuku",
+          "kode": "92.08.07.2006",
+          "nama": "Omba Pamuku",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

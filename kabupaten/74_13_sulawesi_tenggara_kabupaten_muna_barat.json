@@ -1,0 +1,614 @@
+{
+  "provinsi": {
+    "key": "sulawesi_tenggara",
+    "kode": "74",
+    "nama": "Sulawesi Tenggara"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_muna_barat",
+    "kode": "74.13",
+    "nama": "Kabupaten Muna Barat",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 11,
+    "jumlah_desa": 81,
+    "jumlah_kelurahan": 5,
+    "jumlah_desa_kelurahan": 86
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sawerigadi",
+      "kode": "74.13.01",
+      "nama": "Sawerigadi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wakoila",
+          "kode": "74.13.01.2001",
+          "nama": "Wakoila",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waukuni",
+          "kode": "74.13.01.2002",
+          "nama": "Waukuni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampobalano",
+          "kode": "74.13.01.2003",
+          "nama": "Kampobalano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maperaha",
+          "kode": "74.13.01.2004",
+          "nama": "Maperaha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nihi",
+          "kode": "74.13.01.2005",
+          "nama": "Nihi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marobea",
+          "kode": "74.13.01.2006",
+          "nama": "Marobea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ondoke",
+          "kode": "74.13.01.2007",
+          "nama": "Ondoke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lakalamba",
+          "kode": "74.13.01.2008",
+          "nama": "Lakalamba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lawada_jaya",
+          "kode": "74.13.01.2009",
+          "nama": "Lawada Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lombu_jaya",
+          "kode": "74.13.01.2010",
+          "nama": "Lombu Jaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_barangka",
+      "kode": "74.13.02",
+      "nama": "Barangka",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wuna",
+          "kode": "74.13.02.2001",
+          "nama": "Wuna",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lafinde",
+          "kode": "74.13.02.2002",
+          "nama": "Lafinde",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waulai",
+          "kode": "74.13.02.2003",
+          "nama": "Waulai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_walelei",
+          "kode": "74.13.02.2004",
+          "nama": "Walelei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawerigadi",
+          "kode": "74.13.02.2005",
+          "nama": "Sawerigadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bungkolo",
+          "kode": "74.13.02.2006",
+          "nama": "Bungkolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barangka",
+          "kode": "74.13.02.2007",
+          "nama": "Barangka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lapolea",
+          "kode": "74.13.02.2008",
+          "nama": "Lapolea",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lawa",
+      "kode": "74.13.03",
+      "nama": "Lawa",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_wamelai",
+          "kode": "74.13.03.1007",
+          "nama": "Wamelai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lapadaku",
+          "kode": "74.13.03.1008",
+          "nama": "Lapadaku",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lagadi",
+          "kode": "74.13.03.2001",
+          "nama": "Lagadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_latugho",
+          "kode": "74.13.03.2002",
+          "nama": "Latugho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_latompe",
+          "kode": "74.13.03.2003",
+          "nama": "Latompe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lalemba",
+          "kode": "74.13.03.2004",
+          "nama": "Lalemba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_madampi",
+          "kode": "74.13.03.2005",
+          "nama": "Madampi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watumela",
+          "kode": "74.13.03.2006",
+          "nama": "Watumela",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wadaga",
+      "kode": "74.13.04",
+      "nama": "Wadaga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lailangga",
+          "kode": "74.13.04.2001",
+          "nama": "Lailangga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lasosodo",
+          "kode": "74.13.04.2002",
+          "nama": "Lasosodo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakontu",
+          "kode": "74.13.04.2003",
+          "nama": "Wakontu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lakanaha",
+          "kode": "74.13.04.2004",
+          "nama": "Lakanaha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_katobu",
+          "kode": "74.13.04.2005",
+          "nama": "Katobu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lindo",
+          "kode": "74.13.04.2006",
+          "nama": "Lindo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampani",
+          "kode": "74.13.04.2007",
+          "nama": "Kampani",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tiworo_selatan",
+      "kode": "74.13.05",
+      "nama": "Tiworo Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_parura_jaya",
+          "kode": "74.13.05.2001",
+          "nama": "Parura Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_katangana",
+          "kode": "74.13.05.2002",
+          "nama": "Katangana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kasimpa_jaya",
+          "kode": "74.13.05.2003",
+          "nama": "Kasimpa Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sangia_tiworo",
+          "kode": "74.13.05.2004",
+          "nama": "Sangia Tiworo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barakkah",
+          "kode": "74.13.05.2005",
+          "nama": "Barakkah",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_maginti",
+      "kode": "74.13.06",
+      "nama": "Maginti",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kangkunawe",
+          "kode": "74.13.06.2001",
+          "nama": "Kangkunawe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maginti",
+          "kode": "74.13.06.2002",
+          "nama": "Maginti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pajala",
+          "kode": "74.13.06.2003",
+          "nama": "Pajala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_abadi_jaya",
+          "kode": "74.13.06.2004",
+          "nama": "Abadi Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gala",
+          "kode": "74.13.06.2005",
+          "nama": "Gala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasipadanga",
+          "kode": "74.13.06.2006",
+          "nama": "Pasipadanga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bangko",
+          "kode": "74.13.06.2007",
+          "nama": "Bangko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kembar_maminasa",
+          "kode": "74.13.06.2008",
+          "nama": "Kembar Maminasa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tiworo_tengah",
+      "kode": "74.13.07",
+      "nama": "Tiworo Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wanseriwu",
+          "kode": "74.13.07.2001",
+          "nama": "Wanseriwu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labukolo",
+          "kode": "74.13.07.2002",
+          "nama": "Labukolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langku_langku",
+          "kode": "74.13.07.2003",
+          "nama": "Langku-langku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekar_jaya",
+          "kode": "74.13.07.2004",
+          "nama": "Mekar Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wapae_jaya",
+          "kode": "74.13.07.2005",
+          "nama": "Wapae Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_momuntu",
+          "kode": "74.13.07.2006",
+          "nama": "Momuntu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lakabu",
+          "kode": "74.13.07.2007",
+          "nama": "Lakabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_damai",
+          "kode": "74.13.07.2008",
+          "nama": "Suka Damai",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tiworo_utara",
+      "kode": "74.13.08",
+      "nama": "Tiworo Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tasipi",
+          "kode": "74.13.08.2001",
+          "nama": "Tasipi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mandike",
+          "kode": "74.13.08.2002",
+          "nama": "Mandike",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bero",
+          "kode": "74.13.08.2003",
+          "nama": "Bero",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_santigi",
+          "kode": "74.13.08.2004",
+          "nama": "Santigi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tondasi",
+          "kode": "74.13.08.2005",
+          "nama": "Tondasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_santiri",
+          "kode": "74.13.08.2006",
+          "nama": "Santiri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tiga",
+          "kode": "74.13.08.2007",
+          "nama": "Tiga",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tiworo_kepulauan",
+      "kode": "74.13.09",
+      "nama": "Tiworo Kepulauan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_waumere",
+          "kode": "74.13.09.1004",
+          "nama": "Waumere",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tiworo",
+          "kode": "74.13.09.1005",
+          "nama": "Tiworo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_katela",
+          "kode": "74.13.09.2001",
+          "nama": "Katela",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lasama",
+          "kode": "74.13.09.2002",
+          "nama": "Lasama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sido_makmur",
+          "kode": "74.13.09.2003",
+          "nama": "Sido Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waturempe",
+          "kode": "74.13.09.2006",
+          "nama": "Waturempe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laworo",
+          "kode": "74.13.09.2007",
+          "nama": "Laworo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wulanga_jaya",
+          "kode": "74.13.09.2008",
+          "nama": "Wulanga Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wandoke",
+          "kode": "74.13.09.2009",
+          "nama": "Wandoke",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kusambi",
+      "kode": "74.13.10",
+      "nama": "Kusambi",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_konawe",
+          "kode": "74.13.10.1008",
+          "nama": "Konawe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lemoambo",
+          "kode": "74.13.10.2001",
+          "nama": "Lemoambo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kasakamu",
+          "kode": "74.13.10.2002",
+          "nama": "Kasakamu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_pinang",
+          "kode": "74.13.10.2003",
+          "nama": "Tanjung Pinang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidamangura",
+          "kode": "74.13.10.2004",
+          "nama": "Sidamangura",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lakawoghe",
+          "kode": "74.13.10.2005",
+          "nama": "Lakawoghe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lapokainse",
+          "kode": "74.13.10.2006",
+          "nama": "Lapokainse",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_guali",
+          "kode": "74.13.10.2007",
+          "nama": "Guali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kusambi",
+          "kode": "74.13.10.2009",
+          "nama": "Kusambi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bakeramba",
+          "kode": "74.13.10.2010",
+          "nama": "Bakeramba",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_napano_kusambi",
+      "kode": "74.13.11",
+      "nama": "Napano Kusambi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_masara",
+          "kode": "74.13.11.2001",
+          "nama": "Masara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lahaji",
+          "kode": "74.13.11.2002",
+          "nama": "Lahaji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_umba",
+          "kode": "74.13.11.2003",
+          "nama": "Umba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kombikuno",
+          "kode": "74.13.11.2004",
+          "nama": "Kombikuno",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_latawe",
+          "kode": "74.13.11.2005",
+          "nama": "Latawe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tangkumaho",
+          "kode": "74.13.11.2006",
+          "nama": "Tangkumaho",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

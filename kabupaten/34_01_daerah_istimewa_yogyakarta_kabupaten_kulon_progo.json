@@ -1,0 +1,633 @@
+{
+  "provinsi": {
+    "key": "di_yogyakarta",
+    "kode": "34",
+    "nama": "Daerah Istimewa Yogyakarta"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_kulon_progo",
+    "kode": "34.01",
+    "nama": "Kabupaten Kulon Progo",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 12,
+    "jumlah_desa": 87,
+    "jumlah_kelurahan": 1,
+    "jumlah_desa_kelurahan": 88
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_temon",
+      "kode": "34.01.01",
+      "nama": "Temon",
+      "desa_kelurahan": [
+        {
+          "key": "desa_jangkaran",
+          "kode": "34.01.01.2001",
+          "nama": "Jangkaran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sindutan",
+          "kode": "34.01.01.2002",
+          "nama": "Sindutan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_palihan",
+          "kode": "34.01.01.2003",
+          "nama": "Palihan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_glagah",
+          "kode": "34.01.01.2004",
+          "nama": "Glagah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalidengen",
+          "kode": "34.01.01.2005",
+          "nama": "Kalidengen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_plumbon",
+          "kode": "34.01.01.2006",
+          "nama": "Plumbon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kedundang",
+          "kode": "34.01.01.2007",
+          "nama": "Kedundang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_demen",
+          "kode": "34.01.01.2008",
+          "nama": "Demen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kulur",
+          "kode": "34.01.01.2009",
+          "nama": "Kulur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaligintung",
+          "kode": "34.01.01.2010",
+          "nama": "Kaligintung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_temon_wetan",
+          "kode": "34.01.01.2011",
+          "nama": "Temon Wetan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_temon_kulon",
+          "kode": "34.01.01.2012",
+          "nama": "Temon Kulon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kebonrejo",
+          "kode": "34.01.01.2013",
+          "nama": "Kebonrejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_janten",
+          "kode": "34.01.01.2014",
+          "nama": "Janten",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karangwuluh",
+          "kode": "34.01.01.2015",
+          "nama": "Karangwuluh",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wates",
+      "kode": "34.01.02",
+      "nama": "Wates",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_wates",
+          "kode": "34.01.02.1008",
+          "nama": "Wates",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_karangwuni",
+          "kode": "34.01.02.2001",
+          "nama": "Karangwuni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sogan",
+          "kode": "34.01.02.2002",
+          "nama": "Sogan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kulwaru",
+          "kode": "34.01.02.2003",
+          "nama": "Kulwaru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngestiharjo",
+          "kode": "34.01.02.2004",
+          "nama": "Ngestiharjo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bendungan",
+          "kode": "34.01.02.2005",
+          "nama": "Bendungan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_triharjo",
+          "kode": "34.01.02.2006",
+          "nama": "Triharjo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_giripeni",
+          "kode": "34.01.02.2007",
+          "nama": "Giripeni",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_panjatan",
+      "kode": "34.01.03",
+      "nama": "Panjatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_garongan",
+          "kode": "34.01.03.2001",
+          "nama": "Garongan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pleret",
+          "kode": "34.01.03.2002",
+          "nama": "Pleret",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bugel",
+          "kode": "34.01.03.2003",
+          "nama": "Bugel",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kanoman",
+          "kode": "34.01.03.2004",
+          "nama": "Kanoman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_depok",
+          "kode": "34.01.03.2005",
+          "nama": "Depok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojong",
+          "kode": "34.01.03.2006",
+          "nama": "Bojong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tayuban",
+          "kode": "34.01.03.2007",
+          "nama": "Tayuban",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gotakan",
+          "kode": "34.01.03.2008",
+          "nama": "Gotakan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panjatan",
+          "kode": "34.01.03.2009",
+          "nama": "Panjatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cerme",
+          "kode": "34.01.03.2010",
+          "nama": "Cerme",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krembangan",
+          "kode": "34.01.03.2011",
+          "nama": "Krembangan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_galur",
+      "kode": "34.01.04",
+      "nama": "Galur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_banaran",
+          "kode": "34.01.04.2001",
+          "nama": "Banaran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kranggan",
+          "kode": "34.01.04.2002",
+          "nama": "Kranggan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nomporejo",
+          "kode": "34.01.04.2003",
+          "nama": "Nomporejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karangsewu",
+          "kode": "34.01.04.2004",
+          "nama": "Karangsewu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tirtorahayu",
+          "kode": "34.01.04.2005",
+          "nama": "Tirtorahayu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pandowan",
+          "kode": "34.01.04.2006",
+          "nama": "Pandowan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_brosot",
+          "kode": "34.01.04.2007",
+          "nama": "Brosot",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lendah",
+      "kode": "34.01.05",
+      "nama": "Lendah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wahyuharjo",
+          "kode": "34.01.05.2001",
+          "nama": "Wahyuharjo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bumirejo",
+          "kode": "34.01.05.2002",
+          "nama": "Bumirejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jatirejo",
+          "kode": "34.01.05.2003",
+          "nama": "Jatirejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidorejo",
+          "kode": "34.01.05.2004",
+          "nama": "Sidorejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gulurejo",
+          "kode": "34.01.05.2005",
+          "nama": "Gulurejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngentakrejo",
+          "kode": "34.01.05.2006",
+          "nama": "Ngentakrejo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sentolo",
+      "kode": "34.01.06",
+      "nama": "Sentolo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_demangrejo",
+          "kode": "34.01.06.2001",
+          "nama": "Demangrejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_srikayangan",
+          "kode": "34.01.06.2002",
+          "nama": "Srikayangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuksono",
+          "kode": "34.01.06.2003",
+          "nama": "Tuksono",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salamrejo",
+          "kode": "34.01.06.2004",
+          "nama": "Salamrejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukoreno",
+          "kode": "34.01.06.2005",
+          "nama": "Sukoreno",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaliagung",
+          "kode": "34.01.06.2006",
+          "nama": "Kaliagung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sentolo",
+          "kode": "34.01.06.2007",
+          "nama": "Sentolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banguncipto",
+          "kode": "34.01.06.2008",
+          "nama": "Banguncipto",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pengasih",
+      "kode": "34.01.07",
+      "nama": "Pengasih",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tawangsari",
+          "kode": "34.01.07.2001",
+          "nama": "Tawangsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karangsari",
+          "kode": "34.01.07.2002",
+          "nama": "Karangsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kedungsari",
+          "kode": "34.01.07.2003",
+          "nama": "Kedungsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_margosari",
+          "kode": "34.01.07.2004",
+          "nama": "Margosari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pengasih",
+          "kode": "34.01.07.2005",
+          "nama": "Pengasih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sendangsari",
+          "kode": "34.01.07.2006",
+          "nama": "Sendangsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidomulyo",
+          "kode": "34.01.07.2007",
+          "nama": "Sidomulyo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kokap",
+      "kode": "34.01.08",
+      "nama": "Kokap",
+      "desa_kelurahan": [
+        {
+          "key": "desa_hargomulyo",
+          "kode": "34.01.08.2001",
+          "nama": "Hargomulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hargorejo",
+          "kode": "34.01.08.2002",
+          "nama": "Hargorejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hargowilis",
+          "kode": "34.01.08.2003",
+          "nama": "Hargowilis",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalirejo",
+          "kode": "34.01.08.2004",
+          "nama": "Kalirejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hargotirto",
+          "kode": "34.01.08.2005",
+          "nama": "Hargotirto",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_girimulyo",
+      "kode": "34.01.09",
+      "nama": "Girimulyo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_jatimulyo",
+          "kode": "34.01.09.2001",
+          "nama": "Jatimulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_giripurwo",
+          "kode": "34.01.09.2002",
+          "nama": "Giripurwo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pendoworejo",
+          "kode": "34.01.09.2003",
+          "nama": "Pendoworejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purwosari",
+          "kode": "34.01.09.2004",
+          "nama": "Purwosari",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_nanggulan",
+      "kode": "34.01.10",
+      "nama": "Nanggulan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_banyuroto",
+          "kode": "34.01.10.2001",
+          "nama": "Banyuroto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_donomulyo",
+          "kode": "34.01.10.2002",
+          "nama": "Donomulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wijimulyo",
+          "kode": "34.01.10.2003",
+          "nama": "Wijimulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjungharjo",
+          "kode": "34.01.10.2004",
+          "nama": "Tanjungharjo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jatisarono",
+          "kode": "34.01.10.2005",
+          "nama": "Jatisarono",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kembang",
+          "kode": "34.01.10.2006",
+          "nama": "Kembang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_samigaluh",
+      "kode": "34.01.11",
+      "nama": "Samigaluh",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kebonharjo",
+          "kode": "34.01.11.2001",
+          "nama": "Kebonharjo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banjarsari",
+          "kode": "34.01.11.2002",
+          "nama": "Banjarsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purwoharjo",
+          "kode": "34.01.11.2003",
+          "nama": "Purwoharjo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidoharjo",
+          "kode": "34.01.11.2004",
+          "nama": "Sidoharjo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gerbosari",
+          "kode": "34.01.11.2005",
+          "nama": "Gerbosari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngargosari",
+          "kode": "34.01.11.2006",
+          "nama": "Ngargosari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pagerharjo",
+          "kode": "34.01.11.2007",
+          "nama": "Pagerharjo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kalibawang",
+      "kode": "34.01.12",
+      "nama": "Kalibawang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_banjararum",
+          "kode": "34.01.12.2001",
+          "nama": "Banjararum",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banjarasri",
+          "kode": "34.01.12.2002",
+          "nama": "Banjarasri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banjarharjo",
+          "kode": "34.01.12.2003",
+          "nama": "Banjarharjo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banjaroyo",
+          "kode": "34.01.12.2004",
+          "nama": "Banjaroyo",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

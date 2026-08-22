@@ -1,0 +1,476 @@
+{
+  "provinsi": {
+    "key": "jawa_barat",
+    "kode": "32",
+    "nama": "Jawa Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kota_depok",
+    "kode": "32.76",
+    "nama": "Kota Depok",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 11,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 63,
+    "jumlah_desa_kelurahan": 63
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_pancoran_mas",
+      "kode": "32.76.01",
+      "nama": "Pancoran Mas",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_depok",
+          "kode": "32.76.01.1006",
+          "nama": "Depok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_depok_jaya",
+          "kode": "32.76.01.1007",
+          "nama": "Depok Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pancoran_mas",
+          "kode": "32.76.01.1008",
+          "nama": "Pancoran Mas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mampang",
+          "kode": "32.76.01.1009",
+          "nama": "Mampang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rangkapan_jaya_baru",
+          "kode": "32.76.01.1010",
+          "nama": "Rangkapan Jaya Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rangkapan_jaya",
+          "kode": "32.76.01.1011",
+          "nama": "Rangkapan Jaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cimanggis",
+      "kode": "32.76.02",
+      "nama": "Cimanggis",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_harjamukti",
+          "kode": "32.76.02.1007",
+          "nama": "Harjamukti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_curug",
+          "kode": "32.76.02.1008",
+          "nama": "Curug",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tugu",
+          "kode": "32.76.02.1009",
+          "nama": "Tugu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mekarsari",
+          "kode": "32.76.02.1010",
+          "nama": "Mekarsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasir_gunung_selatan",
+          "kode": "32.76.02.1011",
+          "nama": "Pasir Gunung Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cisalak_pasar",
+          "kode": "32.76.02.1012",
+          "nama": "Cisalak Pasar",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sawangan",
+      "kode": "32.76.03",
+      "nama": "Sawangan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pasir_putih",
+          "kode": "32.76.03.1001",
+          "nama": "Pasir Putih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bedahan",
+          "kode": "32.76.03.1002",
+          "nama": "Bedahan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pengasinan",
+          "kode": "32.76.03.1003",
+          "nama": "Pengasinan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cinangka",
+          "kode": "32.76.03.1009",
+          "nama": "Cinangka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sawangan",
+          "kode": "32.76.03.1010",
+          "nama": "Sawangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sawangan_baru",
+          "kode": "32.76.03.1011",
+          "nama": "Sawangan Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedaung",
+          "kode": "32.76.03.1012",
+          "nama": "Kedaung",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_limo",
+      "kode": "32.76.04",
+      "nama": "Limo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_meruyung",
+          "kode": "32.76.04.1001",
+          "nama": "Meruyung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_grogol",
+          "kode": "32.76.04.1002",
+          "nama": "Grogol",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_krukut",
+          "kode": "32.76.04.1003",
+          "nama": "Krukut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_limo",
+          "kode": "32.76.04.1004",
+          "nama": "Limo",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sukmajaya",
+      "kode": "32.76.05",
+      "nama": "Sukmajaya",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sukmajaya",
+          "kode": "32.76.05.1001",
+          "nama": "Sukmajaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_abadijaya",
+          "kode": "32.76.05.1003",
+          "nama": "Abadijaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mekarjaya",
+          "kode": "32.76.05.1004",
+          "nama": "Mekarjaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baktijaya",
+          "kode": "32.76.05.1005",
+          "nama": "Baktijaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cisalak",
+          "kode": "32.76.05.1008",
+          "nama": "Cisalak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tirtajaya",
+          "kode": "32.76.05.1010",
+          "nama": "Tirtajaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_beji",
+      "kode": "32.76.06",
+      "nama": "Beji",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_beji",
+          "kode": "32.76.06.1001",
+          "nama": "Beji",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kukusan",
+          "kode": "32.76.06.1002",
+          "nama": "Kukusan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanah_baru",
+          "kode": "32.76.06.1003",
+          "nama": "Tanah Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kemiri_muka",
+          "kode": "32.76.06.1004",
+          "nama": "Kemiri Muka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_cina",
+          "kode": "32.76.06.1005",
+          "nama": "Pondok Cina",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_beji_timur",
+          "kode": "32.76.06.1006",
+          "nama": "Beji Timur",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cipayung",
+      "kode": "32.76.07",
+      "nama": "Cipayung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cipayung",
+          "kode": "32.76.07.1001",
+          "nama": "Cipayung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipayung_jaya",
+          "kode": "32.76.07.1002",
+          "nama": "Cipayung Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ratu_jaya",
+          "kode": "32.76.07.1003",
+          "nama": "Ratu Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bojong_pondok_terong",
+          "kode": "32.76.07.1004",
+          "nama": "Bojong Pondok Terong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_jaya",
+          "kode": "32.76.07.1005",
+          "nama": "Pondok Jaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cilodong",
+      "kode": "32.76.08",
+      "nama": "Cilodong",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sukamaju",
+          "kode": "32.76.08.1001",
+          "nama": "Sukamaju",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cilodong",
+          "kode": "32.76.08.1002",
+          "nama": "Cilodong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalibaru",
+          "kode": "32.76.08.1003",
+          "nama": "Kalibaru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalimulya",
+          "kode": "32.76.08.1004",
+          "nama": "Kalimulya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatimulya",
+          "kode": "32.76.08.1005",
+          "nama": "Jatimulya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cinere",
+      "kode": "32.76.09",
+      "nama": "Cinere",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cinere",
+          "kode": "32.76.09.1001",
+          "nama": "Cinere",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gandul",
+          "kode": "32.76.09.1002",
+          "nama": "Gandul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pangkalan_jati",
+          "kode": "32.76.09.1003",
+          "nama": "Pangkalan Jati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pangkalan_jati_baru",
+          "kode": "32.76.09.1004",
+          "nama": "Pangkalan Jati Baru",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tapos",
+      "kode": "32.76.10",
+      "nama": "Tapos",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tapos",
+          "kode": "32.76.10.1001",
+          "nama": "Tapos",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_leuwinanggung",
+          "kode": "32.76.10.1002",
+          "nama": "Leuwinanggung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukatani",
+          "kode": "32.76.10.1003",
+          "nama": "Sukatani",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukamaju_baru",
+          "kode": "32.76.10.1004",
+          "nama": "Sukamaju Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatijajar",
+          "kode": "32.76.10.1005",
+          "nama": "Jatijajar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cilangkap",
+          "kode": "32.76.10.1006",
+          "nama": "Cilangkap",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cimpaeun",
+          "kode": "32.76.10.1007",
+          "nama": "Cimpaeun",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bojongsari",
+      "kode": "32.76.11",
+      "nama": "Bojongsari",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bojongsari",
+          "kode": "32.76.11.1001",
+          "nama": "Bojongsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bojongsari_baru",
+          "kode": "32.76.11.1002",
+          "nama": "Bojongsari Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_serua",
+          "kode": "32.76.11.1003",
+          "nama": "Serua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_petir",
+          "kode": "32.76.11.1004",
+          "nama": "Pondok Petir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_curug",
+          "kode": "32.76.11.1005",
+          "nama": "Curug",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_duren_mekar",
+          "kode": "32.76.11.1006",
+          "nama": "Duren Mekar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_duren_seribu",
+          "kode": "32.76.11.1007",
+          "nama": "Duren Seribu",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

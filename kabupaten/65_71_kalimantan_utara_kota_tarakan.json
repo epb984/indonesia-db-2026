@@ -1,0 +1,169 @@
+{
+  "provinsi": {
+    "key": "kalimantan_utara",
+    "kode": "65",
+    "nama": "Kalimantan Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kota_tarakan",
+    "kode": "65.71",
+    "nama": "Kota Tarakan",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 4,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 20,
+    "jumlah_desa_kelurahan": 20
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_tarakan_barat",
+      "kode": "65.71.01",
+      "nama": "Tarakan Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_karang_anyar",
+          "kode": "65.71.01.1001",
+          "nama": "Karang Anyar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_rejo",
+          "kode": "65.71.01.1002",
+          "nama": "Karang Rejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_anyar_pantai",
+          "kode": "65.71.01.1003",
+          "nama": "Karang Anyar Pantai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_balik",
+          "kode": "65.71.01.1004",
+          "nama": "Karang Balik",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_harapan",
+          "kode": "65.71.01.1005",
+          "nama": "Karang Harapan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tarakan_tengah",
+      "kode": "65.71.02",
+      "nama": "Tarakan Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kampung_i_skip",
+          "kode": "65.71.02.1001",
+          "nama": "Kampung I Skip",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pamusian",
+          "kode": "65.71.02.1002",
+          "nama": "Pamusian",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sebengkok",
+          "kode": "65.71.02.1003",
+          "nama": "Sebengkok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_selumit",
+          "kode": "65.71.02.1004",
+          "nama": "Selumit",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_selumit_pantai",
+          "kode": "65.71.02.1005",
+          "nama": "Selumit Pantai",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tarakan_timur",
+      "kode": "65.71.03",
+      "nama": "Tarakan Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_lingkas_ujung",
+          "kode": "65.71.03.1001",
+          "nama": "Lingkas Ujung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_lingkas",
+          "kode": "65.71.03.1002",
+          "nama": "Gunung Lingkas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_empat",
+          "kode": "65.71.03.1003",
+          "nama": "Kampung Empat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_enam",
+          "kode": "65.71.03.1004",
+          "nama": "Kampung Enam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mamburungan",
+          "kode": "65.71.03.1005",
+          "nama": "Mamburungan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pantai_amal",
+          "kode": "65.71.03.1006",
+          "nama": "Pantai Amal",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mamburungan_timur",
+          "kode": "65.71.03.1007",
+          "nama": "Mamburungan Timur",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tarakan_utara",
+      "kode": "65.71.04",
+      "nama": "Tarakan Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_juata_laut",
+          "kode": "65.71.04.1001",
+          "nama": "Juata Laut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_juata_permai",
+          "kode": "65.71.04.1002",
+          "nama": "Juata Permai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_juata_kerikil",
+          "kode": "65.71.04.1003",
+          "nama": "Juata Kerikil",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

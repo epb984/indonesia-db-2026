@@ -1,0 +1,722 @@
+{
+  "provinsi": {
+    "key": "sumatera_barat",
+    "kode": "13",
+    "nama": "Sumatera Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kota_padang",
+    "kode": "13.71",
+    "nama": "Kota Padang",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 11,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 104,
+    "jumlah_desa_kelurahan": 104
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_padang_selatan",
+      "kode": "13.71.01",
+      "nama": "Padang Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_belakang_pondok",
+          "kode": "13.71.01.1001",
+          "nama": "Belakang Pondok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_alang_laweh",
+          "kode": "13.71.01.1002",
+          "nama": "Alang Laweh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ranah_parak_rumbio",
+          "kode": "13.71.01.1003",
+          "nama": "Ranah Parak Rumbio",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasa_gadang",
+          "kode": "13.71.01.1004",
+          "nama": "Pasa Gadang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batang_arau",
+          "kode": "13.71.01.1005",
+          "nama": "Batang Arau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_seberang_palinggam",
+          "kode": "13.71.01.1006",
+          "nama": "Seberang Palinggam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_seberang_padang",
+          "kode": "13.71.01.1007",
+          "nama": "Seberang Padang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mata_air",
+          "kode": "13.71.01.1008",
+          "nama": "Mata Air",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rawang",
+          "kode": "13.71.01.1009",
+          "nama": "Rawang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teluk_bayur",
+          "kode": "13.71.01.1010",
+          "nama": "Teluk Bayur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_air_manis",
+          "kode": "13.71.01.1011",
+          "nama": "Air Manis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukit_gado_gado",
+          "kode": "13.71.01.1012",
+          "nama": "Bukit Gado-gado",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_padang_timur",
+      "kode": "13.71.02",
+      "nama": "Padang Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sawahan",
+          "kode": "13.71.02.1001",
+          "nama": "Sawahan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jati_baru",
+          "kode": "13.71.02.1002",
+          "nama": "Jati Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jati",
+          "kode": "13.71.02.1003",
+          "nama": "Jati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sawahan_timur",
+          "kode": "13.71.02.1004",
+          "nama": "Sawahan Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_simpang_haru",
+          "kode": "13.71.02.1005",
+          "nama": "Simpang Haru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kubu_marapalam",
+          "kode": "13.71.02.1006",
+          "nama": "Kubu Marapalam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_andalas",
+          "kode": "13.71.02.1007",
+          "nama": "Andalas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kubu_dalam_parak_karakah",
+          "kode": "13.71.02.1008",
+          "nama": "Kubu Dalam Parak Karakah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_parak_gadang_timur",
+          "kode": "13.71.02.1009",
+          "nama": "Parak Gadang Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ganting_parak_gadang",
+          "kode": "13.71.02.1010",
+          "nama": "Ganting Parak Gadang",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_padang_barat",
+      "kode": "13.71.03",
+      "nama": "Padang Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_flamboyan_baru",
+          "kode": "13.71.03.1001",
+          "nama": "Flamboyan Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rimbo_kaluang",
+          "kode": "13.71.03.1002",
+          "nama": "Rimbo Kaluang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ujung_gurun",
+          "kode": "13.71.03.1003",
+          "nama": "Ujung Gurun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_purus",
+          "kode": "13.71.03.1004",
+          "nama": "Purus",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padang_pasir",
+          "kode": "13.71.03.1005",
+          "nama": "Padang Pasir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_olo",
+          "kode": "13.71.03.1006",
+          "nama": "Olo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_jawa",
+          "kode": "13.71.03.1007",
+          "nama": "Kampung Jawa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_belakang_tangsi",
+          "kode": "13.71.03.1008",
+          "nama": "Belakang Tangsi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_pondok",
+          "kode": "13.71.03.1009",
+          "nama": "Kampung Pondok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_berok_nipah",
+          "kode": "13.71.03.1010",
+          "nama": "Berok Nipah",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_padang_utara",
+      "kode": "13.71.04",
+      "nama": "Padang Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_air_tawar_timur",
+          "kode": "13.71.04.1001",
+          "nama": "Air Tawar Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_air_tawar_barat",
+          "kode": "13.71.04.1002",
+          "nama": "Air Tawar Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ulak_karang_utara",
+          "kode": "13.71.04.1003",
+          "nama": "Ulak Karang Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ulak_karang_selatan",
+          "kode": "13.71.04.1004",
+          "nama": "Ulak Karang Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lolong_belanti",
+          "kode": "13.71.04.1005",
+          "nama": "Lolong Belanti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_alai_parak_kopi",
+          "kode": "13.71.04.1006",
+          "nama": "Alai Parak Kopi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_pangilun",
+          "kode": "13.71.04.1007",
+          "nama": "Gunung Pangilun",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bungus_teluk_kabung",
+      "kode": "13.71.05",
+      "nama": "Bungus Teluk Kabung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bungus_timur",
+          "kode": "13.71.05.1001",
+          "nama": "Bungus Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bungus_barat",
+          "kode": "13.71.05.1002",
+          "nama": "Bungus Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bungus_selatan",
+          "kode": "13.71.05.1003",
+          "nama": "Bungus Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teluk_kabung_utara",
+          "kode": "13.71.05.1004",
+          "nama": "Teluk Kabung Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teluk_kabung_tengah",
+          "kode": "13.71.05.1005",
+          "nama": "Teluk Kabung Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teluk_kabung_selatan",
+          "kode": "13.71.05.1006",
+          "nama": "Teluk Kabung Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lubuk_begalung",
+      "kode": "13.71.06",
+      "nama": "Lubuk Begalung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cangkeh_nan_xx",
+          "kode": "13.71.06.1001",
+          "nama": "Cangkeh Nan XX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_baru_nan_xx",
+          "kode": "13.71.06.1002",
+          "nama": "Kampung Baru Nan XX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanah_sirah_piai_nan_xx",
+          "kode": "13.71.06.1003",
+          "nama": "Tanah Sirah Piai Nan XX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_saba_pitameh_nan_xx",
+          "kode": "13.71.06.1004",
+          "nama": "Tanjung Saba Pitameh Nan XX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lubuk_begalung_nan_xx",
+          "kode": "13.71.06.1005",
+          "nama": "Lubuk Begalung Nan XX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gurun_laweh_nan_xx",
+          "kode": "13.71.06.1006",
+          "nama": "Gurun Laweh Nan XX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_aua_nan_xx",
+          "kode": "13.71.06.1007",
+          "nama": "Tanjung Aua Nan XX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_koto_baru_nan_xx",
+          "kode": "13.71.06.1008",
+          "nama": "Koto Baru Nan XX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_banuaran_nan_xx",
+          "kode": "13.71.06.1009",
+          "nama": "Banuaran Nan XX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_parak_laweh_pulau_aia_nan_xx",
+          "kode": "13.71.06.1010",
+          "nama": "Parak Laweh Pulau Aia Nan XX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batung_taba_nan_xx",
+          "kode": "13.71.06.1011",
+          "nama": "Batung Taba Nan XX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pegambiran_ampalu_nan_xx",
+          "kode": "13.71.06.1012",
+          "nama": "Pegambiran Ampalu Nan XX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pampangan_nan_xx",
+          "kode": "13.71.06.1013",
+          "nama": "Pampangan Nan XX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gates_nan_xx",
+          "kode": "13.71.06.1014",
+          "nama": "Gates Nan XX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_jua_nan_xx",
+          "kode": "13.71.06.1015",
+          "nama": "Kampung Jua Nan XX",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lubuk_kilangan",
+      "kode": "13.71.07",
+      "nama": "Lubuk Kilangan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_indarung",
+          "kode": "13.71.07.1001",
+          "nama": "Indarung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padang_besi",
+          "kode": "13.71.07.1002",
+          "nama": "Padang Besi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_gadang",
+          "kode": "13.71.07.1003",
+          "nama": "Batu Gadang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_banda_buek",
+          "kode": "13.71.07.1004",
+          "nama": "Banda Buek",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_koto_lalang",
+          "kode": "13.71.07.1005",
+          "nama": "Koto Lalang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baringin",
+          "kode": "13.71.07.1006",
+          "nama": "Baringin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tarantang",
+          "kode": "13.71.07.1007",
+          "nama": "Tarantang",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pauh",
+      "kode": "13.71.08",
+      "nama": "Pauh",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_limau_manis",
+          "kode": "13.71.08.1001",
+          "nama": "Limau Manis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_koto_lua",
+          "kode": "13.71.08.1002",
+          "nama": "Koto Lua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_limau_manis_selatan",
+          "kode": "13.71.08.1003",
+          "nama": "Limau Manis Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_piai_tangah",
+          "kode": "13.71.08.1004",
+          "nama": "Piai Tangah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cupak_tangah",
+          "kode": "13.71.08.1005",
+          "nama": "Cupak Tangah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pisang",
+          "kode": "13.71.08.1006",
+          "nama": "Pisang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_binuang_kampung_dalam",
+          "kode": "13.71.08.1007",
+          "nama": "Binuang Kampung Dalam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kapalo_koto",
+          "kode": "13.71.08.1008",
+          "nama": "Kapalo Koto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lambung_bukit",
+          "kode": "13.71.08.1009",
+          "nama": "Lambung Bukit",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kuranji",
+      "kode": "13.71.09",
+      "nama": "Kuranji",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pasar_ambacang",
+          "kode": "13.71.09.1001",
+          "nama": "Pasar Ambacang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_anduring",
+          "kode": "13.71.09.1002",
+          "nama": "Anduring",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lubuk_lintah",
+          "kode": "13.71.09.1003",
+          "nama": "Lubuk Lintah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ampang",
+          "kode": "13.71.09.1004",
+          "nama": "Ampang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalumbuk",
+          "kode": "13.71.09.1005",
+          "nama": "Kalumbuk",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_korong_gadang",
+          "kode": "13.71.09.1006",
+          "nama": "Korong Gadang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kuranji",
+          "kode": "13.71.09.1007",
+          "nama": "Kuranji",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_sarik",
+          "kode": "13.71.09.1008",
+          "nama": "Gunung Sarik",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_sapih",
+          "kode": "13.71.09.1009",
+          "nama": "Sungai Sapih",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_nanggalo",
+      "kode": "13.71.10",
+      "nama": "Nanggalo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_surau_gadang",
+          "kode": "13.71.10.1001",
+          "nama": "Surau Gadang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_olo",
+          "kode": "13.71.10.1002",
+          "nama": "Kampung Olo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kurao_pagang",
+          "kode": "13.71.10.1003",
+          "nama": "Kurao Pagang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gurun_laweh",
+          "kode": "13.71.10.1004",
+          "nama": "Gurun Laweh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tabiang_banda_gadang",
+          "kode": "13.71.10.1005",
+          "nama": "Tabiang Banda Gadang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_lapai",
+          "kode": "13.71.10.1006",
+          "nama": "Kampung Lapai",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_koto_tangah",
+      "kode": "13.71.11",
+      "nama": "Koto Tangah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_balai_gadang",
+          "kode": "13.71.11.1001",
+          "nama": "Balai Gadang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lubuk_minturun",
+          "kode": "13.71.11.1002",
+          "nama": "Lubuk Minturun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_aie_pacah",
+          "kode": "13.71.11.1003",
+          "nama": "Aie Pacah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dadok_tunggul_hitam",
+          "kode": "13.71.11.1004",
+          "nama": "Dadok Tunggul Hitam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_koto_panjang_ikua_koto",
+          "kode": "13.71.11.1005",
+          "nama": "Koto Panjang Ikua Koto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_koto_pulai",
+          "kode": "13.71.11.1006",
+          "nama": "Koto Pulai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batipuh_panjang",
+          "kode": "13.71.11.1007",
+          "nama": "Batipuh Panjang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padang_sarai",
+          "kode": "13.71.11.1008",
+          "nama": "Padang Sarai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lubuk_buaya",
+          "kode": "13.71.11.1009",
+          "nama": "Lubuk Buaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batang_kabung_ganting",
+          "kode": "13.71.11.1010",
+          "nama": "Batang Kabung Ganting",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bungo_pasang",
+          "kode": "13.71.11.1011",
+          "nama": "Bungo Pasang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_parupuk_tabing",
+          "kode": "13.71.11.1012",
+          "nama": "Parupuk Tabing",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasie_nan_tigo",
+          "kode": "13.71.11.1013",
+          "nama": "Pasie Nan Tigo",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

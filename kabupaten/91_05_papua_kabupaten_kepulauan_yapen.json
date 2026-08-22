@@ -1,0 +1,1130 @@
+{
+  "provinsi": {
+    "key": "papua",
+    "kode": "91",
+    "nama": "Papua"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_kepulauan_yapen",
+    "kode": "91.05",
+    "nama": "Kabupaten Kepulauan Yapen",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 17,
+    "jumlah_desa": 160,
+    "jumlah_kelurahan": 5,
+    "jumlah_desa_kelurahan": 165
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_yapen_selatan",
+      "kode": "91.05.01",
+      "nama": "Yapen Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tarau",
+          "kode": "91.05.01.1004",
+          "nama": "Tarau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_serui_kota",
+          "kode": "91.05.01.1005",
+          "nama": "Serui Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_serui_jaya",
+          "kode": "91.05.01.1006",
+          "nama": "Serui Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_serui_laut",
+          "kode": "91.05.01.2014",
+          "nama": "Serui Laut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banawa",
+          "kode": "91.05.01.2015",
+          "nama": "Banawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_turu",
+          "kode": "91.05.01.2017",
+          "nama": "Turu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasir_hitam",
+          "kode": "91.05.01.2019",
+          "nama": "Pasir Hitam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasir_putih",
+          "kode": "91.05.01.2020",
+          "nama": "Pasir Putih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manaini",
+          "kode": "91.05.01.2023",
+          "nama": "Manaini",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_imandoa",
+          "kode": "91.05.01.2024",
+          "nama": "Imandoa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barawaikap",
+          "kode": "91.05.01.2026",
+          "nama": "Barawaikap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bawai",
+          "kode": "91.05.01.2027",
+          "nama": "Bawai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nundawipi",
+          "kode": "91.05.01.2028",
+          "nama": "Nundawipi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_yapen_barat",
+      "kode": "91.05.02",
+      "nama": "Yapen Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_ansus",
+          "kode": "91.05.02.1003",
+          "nama": "Ansus",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_webi",
+          "kode": "91.05.02.2002",
+          "nama": "Webi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_papuama",
+          "kode": "91.05.02.2004",
+          "nama": "Papuama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kairawi",
+          "kode": "91.05.02.2007",
+          "nama": "Kairawi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_natabui",
+          "kode": "91.05.02.2008",
+          "nama": "Natabui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warabori",
+          "kode": "91.05.02.2010",
+          "nama": "Warabori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wimoni",
+          "kode": "91.05.02.2012",
+          "nama": "Wimoni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sasawa",
+          "kode": "91.05.02.2013",
+          "nama": "Sasawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_inowa",
+          "kode": "91.05.02.2015",
+          "nama": "Inowa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maniri",
+          "kode": "91.05.02.2016",
+          "nama": "Maniri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nuiwiora",
+          "kode": "91.05.02.2017",
+          "nama": "Nuiwiora",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yenusi_marau",
+          "kode": "91.05.02.2018",
+          "nama": "Yenusi Marau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marau",
+          "kode": "91.05.02.2019",
+          "nama": "Marau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toweta",
+          "kode": "91.05.02.2020",
+          "nama": "Toweta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_woiwani",
+          "kode": "91.05.02.2021",
+          "nama": "Woiwani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yarori",
+          "kode": "91.05.02.2022",
+          "nama": "Yarori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_narei",
+          "kode": "91.05.02.2023",
+          "nama": "Narei",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_yapen_timur",
+      "kode": "91.05.03",
+      "nama": "Yapen Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_korombobi",
+          "kode": "91.05.03.2004",
+          "nama": "Korombobi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dawai",
+          "kode": "91.05.03.2005",
+          "nama": "Dawai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wabo",
+          "kode": "91.05.03.2010",
+          "nama": "Wabo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nunsembai",
+          "kode": "91.05.03.2014",
+          "nama": "Nunsembai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nunsiari",
+          "kode": "91.05.03.2015",
+          "nama": "Nunsiari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_woinsupi",
+          "kode": "91.05.03.2023",
+          "nama": "Woinsupi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_awunawai",
+          "kode": "91.05.03.2024",
+          "nama": "Awunawai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mareruni",
+          "kode": "91.05.03.2025",
+          "nama": "Mareruni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wabompi",
+          "kode": "91.05.03.2031",
+          "nama": "Wabompi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_duai",
+          "kode": "91.05.03.2036",
+          "nama": "Duai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sere_sere",
+          "kode": "91.05.03.2037",
+          "nama": "Sere Sere",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_angkaisera",
+      "kode": "91.05.04",
+      "nama": "Angkaisera",
+      "desa_kelurahan": [
+        {
+          "key": "desa_menawi",
+          "kode": "91.05.04.2003",
+          "nama": "Menawi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wadapi",
+          "kode": "91.05.04.2004",
+          "nama": "Wadapi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kainui_i",
+          "kode": "91.05.04.2009",
+          "nama": "Kainui I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aitiri",
+          "kode": "91.05.04.2010",
+          "nama": "Aitiri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wawuti",
+          "kode": "91.05.04.2011",
+          "nama": "Wawuti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_roipi",
+          "kode": "91.05.04.2015",
+          "nama": "Roipi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ransarnoni",
+          "kode": "91.05.04.2016",
+          "nama": "Ransarnoni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kainui_ii",
+          "kode": "91.05.04.2021",
+          "nama": "Kainui II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wanampompi",
+          "kode": "91.05.04.2024",
+          "nama": "Wanampompi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mananayam",
+          "kode": "91.05.04.2028",
+          "nama": "Mananayam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_roipi_dua",
+          "kode": "91.05.04.2030",
+          "nama": "Roipi Dua",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_poom",
+      "kode": "91.05.05",
+      "nama": "Poom",
+      "desa_kelurahan": [
+        {
+          "key": "desa_poom_i",
+          "kode": "91.05.05.2001",
+          "nama": "Poom I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_serewen",
+          "kode": "91.05.05.2003",
+          "nama": "Serewen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_poom_ii",
+          "kode": "91.05.05.2006",
+          "nama": "Poom II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mokiroan",
+          "kode": "91.05.05.2007",
+          "nama": "Mokiroan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rarisi",
+          "kode": "91.05.05.2011",
+          "nama": "Rarisi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warioi",
+          "kode": "91.05.05.2012",
+          "nama": "Warioi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_humbe_awai",
+          "kode": "91.05.05.2015",
+          "nama": "Humbe Awai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nurawi",
+          "kode": "91.05.05.2016",
+          "nama": "Nurawi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kosiwo",
+      "kode": "91.05.06",
+      "nama": "Kosiwo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kamanap",
+          "kode": "91.05.06.2001",
+          "nama": "Kamanap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aromarea",
+          "kode": "91.05.06.2002",
+          "nama": "Aromarea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maria_rotu",
+          "kode": "91.05.06.2003",
+          "nama": "Maria Rotu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kanawa",
+          "kode": "91.05.06.2004",
+          "nama": "Kanawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tatui",
+          "kode": "91.05.06.2005",
+          "nama": "Tatui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ariepi",
+          "kode": "91.05.06.2006",
+          "nama": "Ariepi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sarawandori",
+          "kode": "91.05.06.2007",
+          "nama": "Sarawandori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ambaidiru",
+          "kode": "91.05.06.2008",
+          "nama": "Ambaidiru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mambo",
+          "kode": "91.05.06.2009",
+          "nama": "Mambo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manainin",
+          "kode": "91.05.06.2010",
+          "nama": "Manainin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_numaman",
+          "kode": "91.05.06.2011",
+          "nama": "Numaman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ramangkurani",
+          "kode": "91.05.06.2012",
+          "nama": "Ramangkurani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sarawandori_dua",
+          "kode": "91.05.06.2013",
+          "nama": "Sarawandori Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ariepi_dua",
+          "kode": "91.05.06.2014",
+          "nama": "Ariepi Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panduami",
+          "kode": "91.05.06.2015",
+          "nama": "Panduami",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_yapen_utara",
+      "kode": "91.05.07",
+      "nama": "Yapen Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tindaret",
+          "kode": "91.05.07.2001",
+          "nama": "Tindaret",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yobi",
+          "kode": "91.05.07.2002",
+          "nama": "Yobi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sambrawai",
+          "kode": "91.05.07.2003",
+          "nama": "Sambrawai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kiriyou",
+          "kode": "91.05.07.2006",
+          "nama": "Kiriyou",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_soromasen",
+          "kode": "91.05.07.2007",
+          "nama": "Soromasen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_roswari",
+          "kode": "91.05.07.2009",
+          "nama": "Roswari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doreimanona",
+          "kode": "91.05.07.2010",
+          "nama": "Doreimanona",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_raimbawi",
+      "kode": "91.05.08",
+      "nama": "Raimbawi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waindu",
+          "kode": "91.05.08.2001",
+          "nama": "Waindu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barawai",
+          "kode": "91.05.08.2008",
+          "nama": "Barawai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_woda",
+          "kode": "91.05.08.2009",
+          "nama": "Woda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kororompui",
+          "kode": "91.05.08.2010",
+          "nama": "Kororompui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aisau",
+          "kode": "91.05.08.2011",
+          "nama": "Aisau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sewenui",
+          "kode": "91.05.08.2012",
+          "nama": "Sewenui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawendui",
+          "kode": "91.05.08.2013",
+          "nama": "Sawendui",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_teluk_ampimoi",
+      "kode": "91.05.09",
+      "nama": "Teluk Ampimoi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_randawaya",
+          "kode": "91.05.09.2001",
+          "nama": "Randawaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warironi",
+          "kode": "91.05.09.2002",
+          "nama": "Warironi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ampimoi",
+          "kode": "91.05.09.2003",
+          "nama": "Ampimoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waita",
+          "kode": "91.05.09.2004",
+          "nama": "Waita",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ayari",
+          "kode": "91.05.09.2005",
+          "nama": "Ayari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koroapi",
+          "kode": "91.05.09.2006",
+          "nama": "Koroapi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wabuayar",
+          "kode": "91.05.09.2007",
+          "nama": "Wabuayar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tarei",
+          "kode": "91.05.09.2008",
+          "nama": "Tarei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bareraif",
+          "kode": "91.05.09.2009",
+          "nama": "Bareraif",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_arareni",
+          "kode": "91.05.09.2010",
+          "nama": "Arareni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siromi",
+          "kode": "91.05.09.2011",
+          "nama": "Siromi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kepulauan_ambai",
+      "kode": "91.05.10",
+      "nama": "Kepulauan Ambai",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ambai_i",
+          "kode": "91.05.10.2001",
+          "nama": "Ambai I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kawipi",
+          "kode": "91.05.10.2004",
+          "nama": "Kawipi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wamori",
+          "kode": "91.05.10.2005",
+          "nama": "Wamori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_adiwipi",
+          "kode": "91.05.10.2006",
+          "nama": "Adiwipi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ambai_ii",
+          "kode": "91.05.10.2008",
+          "nama": "Ambai II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mambawi",
+          "kode": "91.05.10.2009",
+          "nama": "Mambawi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baisore",
+          "kode": "91.05.10.2010",
+          "nama": "Baisore",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rondepi",
+          "kode": "91.05.10.2011",
+          "nama": "Rondepi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_imboriawa",
+          "kode": "91.05.10.2014",
+          "nama": "Imboriawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bairei",
+          "kode": "91.05.10.2015",
+          "nama": "Bairei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aiwaraggani",
+          "kode": "91.05.10.2016",
+          "nama": "Aiwaraggani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toroa",
+          "kode": "91.05.10.2017",
+          "nama": "Toroa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marawi",
+          "kode": "91.05.10.2019",
+          "nama": "Marawi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wonawa",
+      "kode": "91.05.11",
+      "nama": "Wonawa",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wooi",
+          "kode": "91.05.11.2001",
+          "nama": "Wooi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_woinap",
+          "kode": "91.05.11.2002",
+          "nama": "Woinap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aibondeni",
+          "kode": "91.05.11.2003",
+          "nama": "Aibondeni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kanaki",
+          "kode": "91.05.11.2004",
+          "nama": "Kanaki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dumani",
+          "kode": "91.05.11.2005",
+          "nama": "Dumani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karemoni",
+          "kode": "91.05.11.2007",
+          "nama": "Karemoni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_haihorei",
+          "kode": "91.05.11.2008",
+          "nama": "Haihorei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rembai",
+          "kode": "91.05.11.2009",
+          "nama": "Rembai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jaimaria",
+          "kode": "91.05.11.2010",
+          "nama": "Jaimaria",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_awado",
+          "kode": "91.05.11.2011",
+          "nama": "Awado",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_windesi",
+      "kode": "91.05.12",
+      "nama": "Windesi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kaonda",
+          "kode": "91.05.12.2001",
+          "nama": "Kaonda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_windesi",
+          "kode": "91.05.12.2002",
+          "nama": "Windesi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_munggui",
+          "kode": "91.05.12.2003",
+          "nama": "Munggui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karawi",
+          "kode": "91.05.12.2004",
+          "nama": "Karawi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_asai",
+          "kode": "91.05.12.2005",
+          "nama": "Asai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rosbori",
+          "kode": "91.05.12.2006",
+          "nama": "Rosbori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waisani",
+          "kode": "91.05.12.2007",
+          "nama": "Waisani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saruman",
+          "kode": "91.05.12.2008",
+          "nama": "Saruman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aryobu",
+          "kode": "91.05.12.2009",
+          "nama": "Aryobu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pulau_kurudu",
+      "kode": "91.05.13",
+      "nama": "Pulau Kurudu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kaipuri",
+          "kode": "91.05.13.2001",
+          "nama": "Kaipuri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doreianmini",
+          "kode": "91.05.13.2002",
+          "nama": "Doreianmini",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_andersaria",
+          "kode": "91.05.13.2003",
+          "nama": "Andersaria",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kurudu",
+          "kode": "91.05.13.2004",
+          "nama": "Kurudu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kirimbri",
+          "kode": "91.05.13.2005",
+          "nama": "Kirimbri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manusundu",
+          "kode": "91.05.13.2006",
+          "nama": "Manusundu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mnukwar",
+          "kode": "91.05.13.2007",
+          "nama": "Mnukwar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mansesi",
+          "kode": "91.05.13.2008",
+          "nama": "Mansesi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pulau_yerui",
+      "kode": "91.05.14",
+      "nama": "Pulau Yerui",
+      "desa_kelurahan": [
+        {
+          "key": "desa_miosnum",
+          "kode": "91.05.14.2001",
+          "nama": "Miosnum",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jeniari",
+          "kode": "91.05.14.2002",
+          "nama": "Jeniari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_umpeki",
+          "kode": "91.05.14.2003",
+          "nama": "Umpeki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ausem",
+          "kode": "91.05.14.2004",
+          "nama": "Ausem",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yeituarau",
+          "kode": "91.05.14.2005",
+          "nama": "Yeituarau",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_anotaurei",
+      "kode": "91.05.15",
+      "nama": "Anotaurei",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_anatorei",
+          "kode": "91.05.15.1001",
+          "nama": "Anatorei",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_ketu_api",
+          "kode": "91.05.15.2001",
+          "nama": "Ketu Api",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mariaderi",
+          "kode": "91.05.15.2002",
+          "nama": "Mariaderi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yapan",
+          "kode": "91.05.15.2003",
+          "nama": "Yapan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mantembu",
+          "kode": "91.05.15.2004",
+          "nama": "Mantembu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_famboaman",
+          "kode": "91.05.15.2005",
+          "nama": "Famboaman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kandowarira",
+          "kode": "91.05.15.2006",
+          "nama": "Kandowarira",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warari",
+          "kode": "91.05.15.2007",
+          "nama": "Warari",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_yawakukat",
+      "kode": "91.05.16",
+      "nama": "Yawakukat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kontinuai",
+          "kode": "91.05.16.2001",
+          "nama": "Kontinuai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_woniwon",
+          "kode": "91.05.16.2002",
+          "nama": "Woniwon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sanayoka",
+          "kode": "91.05.16.2003",
+          "nama": "Sanayoka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rambai",
+          "kode": "91.05.16.2004",
+          "nama": "Rambai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yafanani",
+          "kode": "91.05.16.2005",
+          "nama": "Yafanani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_borai",
+          "kode": "91.05.16.2006",
+          "nama": "Borai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kabuaena",
+          "kode": "91.05.16.2007",
+          "nama": "Kabuaena",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_nusawani",
+      "kode": "91.05.17",
+      "nama": "Nusawani",
+      "desa_kelurahan": [
+        {
+          "key": "desa_saweru",
+          "kode": "91.05.17.2001",
+          "nama": "Saweru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_umani",
+          "kode": "91.05.17.2002",
+          "nama": "Umani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_perea",
+          "kode": "91.05.17.2003",
+          "nama": "Perea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nuniandei",
+          "kode": "91.05.17.2004",
+          "nama": "Nuniandei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dorau",
+          "kode": "91.05.17.2005",
+          "nama": "Dorau",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

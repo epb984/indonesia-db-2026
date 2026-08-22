@@ -1,0 +1,489 @@
+{
+  "provinsi": {
+    "key": "kepulauan_riau",
+    "kode": "21",
+    "nama": "Kepulauan Riau"
+  },
+  "kabupaten_kota": {
+    "key": "kota_batam",
+    "kode": "21.71",
+    "nama": "Kota Batam",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 12,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 64,
+    "jumlah_desa_kelurahan": 64
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_belakang_padang",
+      "kode": "21.71.01",
+      "nama": "Belakang Padang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pemping",
+          "kode": "21.71.01.1002",
+          "nama": "Pemping",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kasu",
+          "kode": "21.71.01.1003",
+          "nama": "Kasu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pulau_terung",
+          "kode": "21.71.01.1004",
+          "nama": "Pulau Terung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pecong",
+          "kode": "21.71.01.1005",
+          "nama": "Pecong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_sari",
+          "kode": "21.71.01.1006",
+          "nama": "Tanjung Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sekanak_raya",
+          "kode": "21.71.01.1007",
+          "nama": "Sekanak Raya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_batu_ampar",
+      "kode": "21.71.02",
+      "nama": "Batu Ampar",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_sengkuang",
+          "kode": "21.71.02.1001",
+          "nama": "Tanjung Sengkuang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_jodoh",
+          "kode": "21.71.02.1002",
+          "nama": "Sungai Jodoh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_merah",
+          "kode": "21.71.02.1003",
+          "nama": "Batu Merah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_seraya",
+          "kode": "21.71.02.1004",
+          "nama": "Kampung Seraya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sekupang",
+      "kode": "21.71.03",
+      "nama": "Sekupang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sungai_harapan",
+          "kode": "21.71.03.1001",
+          "nama": "Sungai Harapan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_pinggir",
+          "kode": "21.71.03.1002",
+          "nama": "Tanjung Pinggir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_riau",
+          "kode": "21.71.03.1003",
+          "nama": "Tanjung Riau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tiban_indah",
+          "kode": "21.71.03.1005",
+          "nama": "Tiban Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tiban_baru",
+          "kode": "21.71.03.1006",
+          "nama": "Tiban Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tiban_lama",
+          "kode": "21.71.03.1007",
+          "nama": "Tiban Lama",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_patam_lestari",
+          "kode": "21.71.03.1008",
+          "nama": "Patam Lestari",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_nongsa",
+      "kode": "21.71.04",
+      "nama": "Nongsa",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sambau",
+          "kode": "21.71.04.1001",
+          "nama": "Sambau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_besar",
+          "kode": "21.71.04.1002",
+          "nama": "Batu Besar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kabil",
+          "kode": "21.71.04.1003",
+          "nama": "Kabil",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ngenang",
+          "kode": "21.71.04.1004",
+          "nama": "Ngenang",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bulang",
+      "kode": "21.71.05",
+      "nama": "Bulang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bulang_lintang",
+          "kode": "21.71.05.1001",
+          "nama": "Bulang Lintang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pulau_buluh",
+          "kode": "21.71.05.1002",
+          "nama": "Pulau Buluh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_temoyong",
+          "kode": "21.71.05.1003",
+          "nama": "Temoyong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_legong",
+          "kode": "21.71.05.1004",
+          "nama": "Batu Legong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pantai_gelam",
+          "kode": "21.71.05.1005",
+          "nama": "Pantai Gelam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pulau_setokok",
+          "kode": "21.71.05.1006",
+          "nama": "Pulau Setokok",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lubuk_baja",
+      "kode": "21.71.06",
+      "nama": "Lubuk Baja",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kampung_pelita",
+          "kode": "21.71.06.1001",
+          "nama": "Kampung Pelita",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lubuk_baja_kota",
+          "kode": "21.71.06.1003",
+          "nama": "Lubuk Baja Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_selicin",
+          "kode": "21.71.06.1004",
+          "nama": "Batu Selicin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_uma",
+          "kode": "21.71.06.1005",
+          "nama": "Tanjung Uma",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baloi_indah",
+          "kode": "21.71.06.1006",
+          "nama": "Baloi Indah",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sei_beduk",
+      "kode": "21.71.07",
+      "nama": "Sei Beduk",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_muka_kuning",
+          "kode": "21.71.07.1001",
+          "nama": "Muka Kuning",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_duriangkang",
+          "kode": "21.71.07.1002",
+          "nama": "Duriangkang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mangsang",
+          "kode": "21.71.07.1003",
+          "nama": "Mangsang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_piayu",
+          "kode": "21.71.07.1004",
+          "nama": "Tanjung Piayu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_galang",
+      "kode": "21.71.08",
+      "nama": "Galang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sijantung",
+          "kode": "21.71.08.1001",
+          "nama": "Sijantung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karas",
+          "kode": "21.71.08.1002",
+          "nama": "Karas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_galang_baru",
+          "kode": "21.71.08.1003",
+          "nama": "Galang Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sembulang",
+          "kode": "21.71.08.1004",
+          "nama": "Sembulang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rempang_cate",
+          "kode": "21.71.08.1005",
+          "nama": "Rempang Cate",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_subang_mas",
+          "kode": "21.71.08.1006",
+          "nama": "Subang Mas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pulau_abang",
+          "kode": "21.71.08.1007",
+          "nama": "Pulau Abang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_air_raja",
+          "kode": "21.71.08.1008",
+          "nama": "Air Raja",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bengkong",
+      "kode": "21.71.09",
+      "nama": "Bengkong",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bengkong_indah",
+          "kode": "21.71.09.1001",
+          "nama": "Bengkong Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bengkong_laut",
+          "kode": "21.71.09.1002",
+          "nama": "Bengkong Laut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sadai",
+          "kode": "21.71.09.1003",
+          "nama": "Sadai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_buntung",
+          "kode": "21.71.09.1004",
+          "nama": "Tanjung Buntung",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_batam_kota",
+      "kode": "21.71.10",
+      "nama": "Batam Kota",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_baloi_permai",
+          "kode": "21.71.10.1001",
+          "nama": "Baloi Permai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_taman_baloi",
+          "kode": "21.71.10.1002",
+          "nama": "Taman Baloi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teluk_tering",
+          "kode": "21.71.10.1003",
+          "nama": "Teluk Tering",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_belian",
+          "kode": "21.71.10.1004",
+          "nama": "Belian",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukajadi",
+          "kode": "21.71.10.1005",
+          "nama": "Sukajadi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_panas",
+          "kode": "21.71.10.1006",
+          "nama": "Sungai Panas",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sagulung",
+      "kode": "21.71.11",
+      "nama": "Sagulung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tembesi",
+          "kode": "21.71.11.1001",
+          "nama": "Tembesi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_binti",
+          "kode": "21.71.11.1002",
+          "nama": "Sungai Binti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_lekop",
+          "kode": "21.71.11.1003",
+          "nama": "Sungai Lekop",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sagulung_kota",
+          "kode": "21.71.11.1004",
+          "nama": "Sagulung Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_langkai",
+          "kode": "21.71.11.1005",
+          "nama": "Sungai Langkai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_pelunggut",
+          "kode": "21.71.11.1006",
+          "nama": "Sungai Pelunggut",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_batu_aji",
+      "kode": "21.71.12",
+      "nama": "Batu Aji",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_uncang",
+          "kode": "21.71.12.1001",
+          "nama": "Tanjung Uncang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_buliang",
+          "kode": "21.71.12.1002",
+          "nama": "Buliang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kibing",
+          "kode": "21.71.12.1003",
+          "nama": "Kibing",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukit_tempayan",
+          "kode": "21.71.12.1004",
+          "nama": "Bukit Tempayan",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

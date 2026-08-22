@@ -1,0 +1,415 @@
+{
+  "provinsi": {
+    "key": "kepulauan_riau",
+    "kode": "21",
+    "nama": "Kepulauan Riau"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_kepulauan_anambas",
+    "kode": "21.05",
+    "nama": "Kabupaten Kepulauan Anambas",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 10,
+    "jumlah_desa": 52,
+    "jumlah_kelurahan": 2,
+    "jumlah_desa_kelurahan": 54
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_siantan",
+      "kode": "21.05.01",
+      "nama": "Siantan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_terempa",
+          "kode": "21.05.01.1001",
+          "nama": "Terempa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_terempa_barat",
+          "kode": "21.05.01.2002",
+          "nama": "Terempa Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tarempa_selatan",
+          "kode": "21.05.01.2003",
+          "nama": "Tarempa Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tarempa_timur",
+          "kode": "21.05.01.2004",
+          "nama": "Tarempa Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pesisir_timur",
+          "kode": "21.05.01.2005",
+          "nama": "Pesisir Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sri_tanjung",
+          "kode": "21.05.01.2006",
+          "nama": "Sri Tanjung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tarempa_barat_daya",
+          "kode": "21.05.01.2007",
+          "nama": "Tarempa Barat Daya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_palmatak",
+      "kode": "21.05.02",
+      "nama": "Palmatak",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tebang",
+          "kode": "21.05.02.2002",
+          "nama": "Tebang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ladan",
+          "kode": "21.05.02.2003",
+          "nama": "Ladan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_piabung",
+          "kode": "21.05.02.2005",
+          "nama": "Piabung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langir",
+          "kode": "21.05.02.2006",
+          "nama": "Langir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_candi",
+          "kode": "21.05.02.2007",
+          "nama": "Candi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_putik",
+          "kode": "21.05.02.2008",
+          "nama": "Putik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_belibak",
+          "kode": "21.05.02.2015",
+          "nama": "Belibak",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siantan_timur",
+      "kode": "21.05.03",
+      "nama": "Siantan Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_nyamuk",
+          "kode": "21.05.03.2001",
+          "nama": "Nyamuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_belah",
+          "kode": "21.05.03.2002",
+          "nama": "Batu Belah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_munjan",
+          "kode": "21.05.03.2003",
+          "nama": "Munjan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_serat",
+          "kode": "21.05.03.2004",
+          "nama": "Serat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_putih",
+          "kode": "21.05.03.2005",
+          "nama": "Air Putih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_temburun",
+          "kode": "21.05.03.2006",
+          "nama": "Temburun",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siantan_selatan",
+      "kode": "21.05.04",
+      "nama": "Siantan Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kiabu",
+          "kode": "21.05.04.2001",
+          "nama": "Kiabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_telaga",
+          "kode": "21.05.04.2002",
+          "nama": "Telaga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mengkait",
+          "kode": "21.05.04.2003",
+          "nama": "Mengkait",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tiangau",
+          "kode": "21.05.04.2004",
+          "nama": "Tiangau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_telaga_kecil",
+          "kode": "21.05.04.2005",
+          "nama": "Telaga Kecil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lingai",
+          "kode": "21.05.04.2006",
+          "nama": "Lingai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_bini",
+          "kode": "21.05.04.2007",
+          "nama": "Air Bini",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jemaja_timur",
+      "kode": "21.05.05",
+      "nama": "Jemaja Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kuala_maras",
+          "kode": "21.05.05.2001",
+          "nama": "Kuala Maras",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulu_maras",
+          "kode": "21.05.05.2002",
+          "nama": "Ulu Maras",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_padi",
+          "kode": "21.05.05.2003",
+          "nama": "Bukit Padi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_genting_pulur",
+          "kode": "21.05.05.2004",
+          "nama": "Genting Pulur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jemaja",
+      "kode": "21.05.06",
+      "nama": "Jemaja",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_letung",
+          "kode": "21.05.06.1005",
+          "nama": "Letung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_mampok",
+          "kode": "21.05.06.2001",
+          "nama": "Mampok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rewak",
+          "kode": "21.05.06.2002",
+          "nama": "Rewak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_biru",
+          "kode": "21.05.06.2006",
+          "nama": "Air Biru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_berapit",
+          "kode": "21.05.06.2008",
+          "nama": "Batu Berapit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_landak",
+          "kode": "21.05.06.2009",
+          "nama": "Landak",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siantan_tengah",
+      "kode": "21.05.07",
+      "nama": "Siantan Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_air_asuk",
+          "kode": "21.05.07.2001",
+          "nama": "Air Asuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_sena",
+          "kode": "21.05.07.2002",
+          "nama": "Air Sena",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teluk_siantan",
+          "kode": "21.05.07.2003",
+          "nama": "Teluk Siantan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lidi",
+          "kode": "21.05.07.2004",
+          "nama": "Lidi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liuk",
+          "kode": "21.05.07.2005",
+          "nama": "Liuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teluk_sunting",
+          "kode": "21.05.07.2006",
+          "nama": "Teluk Sunting",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siantan_utara",
+      "kode": "21.05.08",
+      "nama": "Siantan Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mubur",
+          "kode": "21.05.08.2001",
+          "nama": "Mubur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_piasan",
+          "kode": "21.05.08.2002",
+          "nama": "Piasan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bayat",
+          "kode": "21.05.08.2003",
+          "nama": "Bayat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jemaja_barat",
+      "kode": "21.05.09",
+      "nama": "Jemaja Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_impol",
+          "kode": "21.05.09.2001",
+          "nama": "Impol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keramut",
+          "kode": "21.05.09.2002",
+          "nama": "Keramut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sunggak",
+          "kode": "21.05.09.2003",
+          "nama": "Sunggak",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kute_siantan",
+      "kode": "21.05.10",
+      "nama": "Kute Siantan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_payalaman",
+          "kode": "21.05.10.2001",
+          "nama": "Payalaman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_payamaram",
+          "kode": "21.05.10.2002",
+          "nama": "Payamaram",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_ampar",
+          "kode": "21.05.10.2003",
+          "nama": "Batu Ampar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matak",
+          "kode": "21.05.10.2004",
+          "nama": "Matak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teluk_bayur",
+          "kode": "21.05.10.2005",
+          "nama": "Teluk Bayur",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

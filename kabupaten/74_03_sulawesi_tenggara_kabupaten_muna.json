@@ -1,0 +1,1075 @@
+{
+  "provinsi": {
+    "key": "sulawesi_tenggara",
+    "kode": "74",
+    "nama": "Sulawesi Tenggara"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_muna",
+    "kode": "74.03",
+    "nama": "Kabupaten Muna",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 22,
+    "jumlah_desa": 124,
+    "jumlah_kelurahan": 26,
+    "jumlah_desa_kelurahan": 150
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_napabalano",
+      "kode": "74.03.06",
+      "nama": "Napabalano",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_napabalano",
+          "kode": "74.03.06.1004",
+          "nama": "Napabalano",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tampo",
+          "kode": "74.03.06.1005",
+          "nama": "Tampo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_napalakura",
+          "kode": "74.03.06.2003",
+          "nama": "Napalakura",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pentiro",
+          "kode": "74.03.06.2006",
+          "nama": "Pentiro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langkumapo",
+          "kode": "74.03.06.2007",
+          "nama": "Langkumapo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lambiku",
+          "kode": "74.03.06.2009",
+          "nama": "Lambiku",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_maligano",
+      "kode": "74.03.07",
+      "nama": "Maligano",
+      "desa_kelurahan": [
+        {
+          "key": "desa_langkoroni",
+          "kode": "74.03.07.2001",
+          "nama": "Langkoroni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_latompa",
+          "kode": "74.03.07.2002",
+          "nama": "Latompa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_raimuna",
+          "kode": "74.03.07.2003",
+          "nama": "Raimuna",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maligano",
+          "kode": "74.03.07.2004",
+          "nama": "Maligano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lapole",
+          "kode": "74.03.07.2005",
+          "nama": "Lapole",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pohorua",
+          "kode": "74.03.07.2007",
+          "nama": "Pohorua",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wakorumba_selatan",
+      "kode": "74.03.13",
+      "nama": "Wakorumba Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_labunia",
+          "kode": "74.03.13.1003",
+          "nama": "Labunia",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_wambona",
+          "kode": "74.03.13.2001",
+          "nama": "Wambona",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bakealu",
+          "kode": "74.03.13.2004",
+          "nama": "Bakealu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pure",
+          "kode": "74.03.13.2005",
+          "nama": "Pure",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakorumba",
+          "kode": "74.03.13.2006",
+          "nama": "Wakorumba",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lasalepa",
+      "kode": "74.03.14",
+      "nama": "Lasalepa",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bangun_sari",
+          "kode": "74.03.14.2001",
+          "nama": "Bangun Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labone",
+          "kode": "74.03.14.2002",
+          "nama": "Labone",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonea",
+          "kode": "74.03.14.2003",
+          "nama": "Bonea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kombungo",
+          "kode": "74.03.14.2004",
+          "nama": "Kombungo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labunti",
+          "kode": "74.03.14.2005",
+          "nama": "Labunti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parida",
+          "kode": "74.03.14.2006",
+          "nama": "Parida",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lasalepa",
+          "kode": "74.03.14.2007",
+          "nama": "Lasalepa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_batalaiworu",
+      "kode": "74.03.15",
+      "nama": "Batalaiworu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sidodadi",
+          "kode": "74.03.15.1003",
+          "nama": "Sidodadi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_laiworu",
+          "kode": "74.03.15.1004",
+          "nama": "Laiworu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_wawesa",
+          "kode": "74.03.15.2001",
+          "nama": "Wawesa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakorambu",
+          "kode": "74.03.15.2002",
+          "nama": "Wakorambu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_katobu",
+      "kode": "74.03.16",
+      "nama": "Katobu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_watonea",
+          "kode": "74.03.16.1001",
+          "nama": "Watonea",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_raha_iii",
+          "kode": "74.03.16.1002",
+          "nama": "Raha III",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wamponiki",
+          "kode": "74.03.16.1003",
+          "nama": "Wamponiki",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_butung_butung",
+          "kode": "74.03.16.1004",
+          "nama": "Butung Butung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_raha_ii",
+          "kode": "74.03.16.1005",
+          "nama": "Raha II",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_foo_kuni",
+          "kode": "74.03.16.1006",
+          "nama": "Foo Kuni",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_laende",
+          "kode": "74.03.16.1007",
+          "nama": "Laende",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_raha_i",
+          "kode": "74.03.16.1008",
+          "nama": "Raha I",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_duruka",
+      "kode": "74.03.17",
+      "nama": "Duruka",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_palangga",
+          "kode": "74.03.17.1002",
+          "nama": "Palangga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wapunto",
+          "kode": "74.03.17.1005",
+          "nama": "Wapunto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_ghonsume",
+          "kode": "74.03.17.2001",
+          "nama": "Ghonsume",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lagasa",
+          "kode": "74.03.17.2003",
+          "nama": "Lagasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ghone_bhalano",
+          "kode": "74.03.17.2004",
+          "nama": "Ghone Bhalano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lasunapa",
+          "kode": "74.03.17.2006",
+          "nama": "Lasunapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banggai",
+          "kode": "74.03.17.2007",
+          "nama": "Banggai",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lohia",
+      "kode": "74.03.18",
+      "nama": "Lohia",
+      "desa_kelurahan": [
+        {
+          "key": "desa_liangkobori",
+          "kode": "74.03.18.2001",
+          "nama": "Liangkobori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mabolu",
+          "kode": "74.03.18.2002",
+          "nama": "Mabolu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kondongia",
+          "kode": "74.03.18.2003",
+          "nama": "Kondongia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waara",
+          "kode": "74.03.18.2004",
+          "nama": "Waara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mantobua",
+          "kode": "74.03.18.2005",
+          "nama": "Mantobua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_loghiya",
+          "kode": "74.03.18.2006",
+          "nama": "Loghiya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lohia",
+          "kode": "74.03.18.2007",
+          "nama": "Lohia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_korihi",
+          "kode": "74.03.18.2008",
+          "nama": "Korihi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lakarinta",
+          "kode": "74.03.18.2009",
+          "nama": "Lakarinta",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_watopute",
+      "kode": "74.03.19",
+      "nama": "Watopute",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_dana",
+          "kode": "74.03.19.1004",
+          "nama": "Dana",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wali",
+          "kode": "74.03.19.1007",
+          "nama": "Wali",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lakapodo",
+          "kode": "74.03.19.2001",
+          "nama": "Lakapodo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakadia",
+          "kode": "74.03.19.2002",
+          "nama": "Wakadia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matarawa",
+          "kode": "74.03.19.2003",
+          "nama": "Matarawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bhangkali_barat",
+          "kode": "74.03.19.2005",
+          "nama": "Bhangkali Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bangkali",
+          "kode": "74.03.19.2006",
+          "nama": "Bangkali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labaha",
+          "kode": "74.03.19.2008",
+          "nama": "Labaha",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kontunaga",
+      "kode": "74.03.20",
+      "nama": "Kontunaga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_liabalano",
+          "kode": "74.03.20.2001",
+          "nama": "Liabalano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lapodidi",
+          "kode": "74.03.20.2002",
+          "nama": "Lapodidi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bungi",
+          "kode": "74.03.20.2003",
+          "nama": "Bungi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kontunaga",
+          "kode": "74.03.20.2004",
+          "nama": "Kontunaga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_madodo",
+          "kode": "74.03.20.2005",
+          "nama": "Madodo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_masalili",
+          "kode": "74.03.20.2006",
+          "nama": "Masalili",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kabangka",
+      "kode": "74.03.23",
+      "nama": "Kabangka",
+      "desa_kelurahan": [
+        {
+          "key": "desa_komba_komba",
+          "kode": "74.03.23.2001",
+          "nama": "Komba Komba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kabangka",
+          "kode": "74.03.23.2002",
+          "nama": "Kabangka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakobalu_agung",
+          "kode": "74.03.23.2003",
+          "nama": "Wakobalu Agung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lupia",
+          "kode": "74.03.23.2004",
+          "nama": "Lupia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sarimulyo",
+          "kode": "74.03.23.2007",
+          "nama": "Sarimulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oensuli",
+          "kode": "74.03.23.2008",
+          "nama": "Oensuli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wansugi",
+          "kode": "74.03.23.2009",
+          "nama": "Wansugi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wataliku",
+          "kode": "74.03.23.2010",
+          "nama": "Wataliku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lakandito",
+          "kode": "74.03.23.2011",
+          "nama": "Lakandito",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kabawo",
+      "kode": "74.03.24",
+      "nama": "Kabawo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_laimpi",
+          "kode": "74.03.24.1009",
+          "nama": "Laimpi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lamanu",
+          "kode": "74.03.24.2001",
+          "nama": "Lamanu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kawite_wite",
+          "kode": "74.03.24.2002",
+          "nama": "Kawite Wite",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bente",
+          "kode": "74.03.24.2003",
+          "nama": "Bente",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bea",
+          "kode": "74.03.24.2004",
+          "nama": "Bea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rangka",
+          "kode": "74.03.24.2006",
+          "nama": "Rangka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kambawuna",
+          "kode": "74.03.24.2010",
+          "nama": "Kambawuna",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kontumere",
+          "kode": "74.03.24.2011",
+          "nama": "Kontumere",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamaeo",
+          "kode": "74.03.24.2012",
+          "nama": "Lamaeo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wantiworo",
+          "kode": "74.03.24.2013",
+          "nama": "Wantiworo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kasaka",
+          "kode": "74.03.24.2014",
+          "nama": "Kasaka",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_parigi",
+      "kode": "74.03.25",
+      "nama": "Parigi",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_wakumoro",
+          "kode": "74.03.25.1005",
+          "nama": "Wakumoro",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_walambeno_wite",
+          "kode": "74.03.25.1006",
+          "nama": "Walambeno Wite",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kolasa",
+          "kode": "74.03.25.1007",
+          "nama": "Kolasa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wasolangka",
+          "kode": "74.03.25.1009",
+          "nama": "Wasolangka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_labulu_bulu",
+          "kode": "74.03.25.2001",
+          "nama": "Labulu Bulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_latampu",
+          "kode": "74.03.25.2002",
+          "nama": "Latampu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laiba",
+          "kode": "74.03.25.2003",
+          "nama": "Laiba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warambe",
+          "kode": "74.03.25.2004",
+          "nama": "Warambe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parigi",
+          "kode": "74.03.25.2008",
+          "nama": "Parigi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wapuale",
+          "kode": "74.03.25.2010",
+          "nama": "Wapuale",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakumoro",
+          "kode": "74.03.25.2012",
+          "nama": "Wakumoro",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bone",
+      "kode": "74.03.26",
+      "nama": "Bone",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bone_tondo",
+          "kode": "74.03.26.2006",
+          "nama": "Bone Tondo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bhone_kainsetala",
+          "kode": "74.03.26.2007",
+          "nama": "Bhone Kainsetala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bone_lolibu",
+          "kode": "74.03.26.2008",
+          "nama": "Bone Lolibu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oelongko",
+          "kode": "74.03.26.2009",
+          "nama": "Oelongko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matombura",
+          "kode": "74.03.26.2010",
+          "nama": "Matombura",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tongkuno",
+      "kode": "74.03.27",
+      "nama": "Tongkuno",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_danagoa",
+          "kode": "74.03.27.1005",
+          "nama": "Danagoa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kontumolepe",
+          "kode": "74.03.27.1007",
+          "nama": "Kontumolepe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tombula",
+          "kode": "74.03.27.1008",
+          "nama": "Tombula",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lahontohe",
+          "kode": "74.03.27.2003",
+          "nama": "Lahontohe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamorende",
+          "kode": "74.03.27.2004",
+          "nama": "Lamorende",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lakologou",
+          "kode": "74.03.27.2006",
+          "nama": "Lakologou",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matano_oe",
+          "kode": "74.03.27.2009",
+          "nama": "Matano Oe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lapadindi",
+          "kode": "74.03.27.2014",
+          "nama": "Lapadindi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oempu",
+          "kode": "74.03.27.2015",
+          "nama": "Oempu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fongkaniwa",
+          "kode": "74.03.27.2016",
+          "nama": "Fongkaniwa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung",
+          "kode": "74.03.27.2017",
+          "nama": "Tanjung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kotano_wuna",
+          "kode": "74.03.27.2019",
+          "nama": "Kotano Wuna",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pasir_putih",
+      "kode": "74.03.28",
+      "nama": "Pasir Putih",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kogholifano",
+          "kode": "74.03.28.2001",
+          "nama": "Kogholifano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pola",
+          "kode": "74.03.28.2002",
+          "nama": "Pola",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kamosope",
+          "kode": "74.03.28.2007",
+          "nama": "Kamosope",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liwumetingki",
+          "kode": "74.03.28.2008",
+          "nama": "Liwumetingki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labulawa",
+          "kode": "74.03.28.2009",
+          "nama": "Labulawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bumbu",
+          "kode": "74.03.28.2010",
+          "nama": "Bumbu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kontu_kowuna",
+      "kode": "74.03.30",
+      "nama": "Kontu Kowuna",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kafo_foo",
+          "kode": "74.03.30.2001",
+          "nama": "Kafo Foo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lembo",
+          "kode": "74.03.30.2002",
+          "nama": "Lembo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kilambibito",
+          "kode": "74.03.30.2003",
+          "nama": "Kilambibito",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bahutara",
+          "kode": "74.03.30.2004",
+          "nama": "Bahutara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kontu_kowuna",
+          "kode": "74.03.30.2005",
+          "nama": "Kontu Kowuna",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lahorio",
+          "kode": "74.03.30.2006",
+          "nama": "Lahorio",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_marobo",
+      "kode": "74.03.31",
+      "nama": "Marobo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_marobo",
+          "kode": "74.03.31.2001",
+          "nama": "Marobo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wadolao",
+          "kode": "74.03.31.2002",
+          "nama": "Wadolao",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasikuta",
+          "kode": "74.03.31.2003",
+          "nama": "Pasikuta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tapitapi",
+          "kode": "74.03.31.2004",
+          "nama": "Tapitapi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_poaroha",
+          "kode": "74.03.31.2005",
+          "nama": "Poaroha",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tongkuno_selatan",
+      "kode": "74.03.32",
+      "nama": "Tongkuno Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_lawama",
+          "kode": "74.03.32.1001",
+          "nama": "Lawama",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_wale_ale",
+          "kode": "74.03.32.2002",
+          "nama": "Wale-Ale",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kulidawa",
+          "kode": "74.03.32.2003",
+          "nama": "Kulidawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labasa",
+          "kode": "74.03.32.2004",
+          "nama": "Labasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watondo",
+          "kode": "74.03.32.2005",
+          "nama": "Watondo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lianosa",
+          "kode": "74.03.32.2006",
+          "nama": "Lianosa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pasi_kolaga",
+      "kode": "74.03.33",
+      "nama": "Pasi Kolaga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kolese",
+          "kode": "74.03.33.2001",
+          "nama": "Kolese",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tampunabale",
+          "kode": "74.03.33.2002",
+          "nama": "Tampunabale",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mata_indaha",
+          "kode": "74.03.33.2003",
+          "nama": "Mata Indaha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lambelu",
+          "kode": "74.03.33.2004",
+          "nama": "Lambelu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_batukara",
+      "kode": "74.03.34",
+      "nama": "Batukara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bone_bone",
+          "kode": "74.03.34.2001",
+          "nama": "Bone Bone",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lanobake",
+          "kode": "74.03.34.2002",
+          "nama": "Lanobake",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_moolo",
+          "kode": "74.03.34.2003",
+          "nama": "Moolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baluara",
+          "kode": "74.03.34.2004",
+          "nama": "Baluara",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_towea",
+      "kode": "74.03.37",
+      "nama": "Towea",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wangkolabu",
+          "kode": "74.03.37.2001",
+          "nama": "Wangkolabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lakarama",
+          "kode": "74.03.37.2002",
+          "nama": "Lakarama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_moasi",
+          "kode": "74.03.37.2003",
+          "nama": "Moasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_renda",
+          "kode": "74.03.37.2004",
+          "nama": "Renda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bhontu_bhontu",
+          "kode": "74.03.37.2005",
+          "nama": "Bhontu-Bhontu",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

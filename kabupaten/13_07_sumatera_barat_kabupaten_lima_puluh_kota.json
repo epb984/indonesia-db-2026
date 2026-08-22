@@ -1,0 +1,586 @@
+{
+  "provinsi": {
+    "key": "sumatera_barat",
+    "kode": "13",
+    "nama": "Sumatera Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_lima_puluh_kota",
+    "kode": "13.07",
+    "nama": "Kabupaten Lima Puluh Kota",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 13,
+    "jumlah_desa": 79,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 79
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_suliki",
+      "kode": "13.07.01",
+      "nama": "Suliki",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kurai",
+          "kode": "13.07.01.2001",
+          "nama": "Kurai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_rimbang",
+          "kode": "13.07.01.2002",
+          "nama": "Sungai Rimbang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjuang_bungo",
+          "kode": "13.07.01.2003",
+          "nama": "Tanjuang Bungo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suliki",
+          "kode": "13.07.01.2004",
+          "nama": "Suliki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limbanang",
+          "kode": "13.07.01.2005",
+          "nama": "Limbanang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_andiang",
+          "kode": "13.07.01.2006",
+          "nama": "Andiang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_guguak",
+      "kode": "13.07.02",
+      "nama": "Guguak",
+      "desa_kelurahan": [
+        {
+          "key": "desa_guguak_viii_koto",
+          "kode": "13.07.02.2001",
+          "nama": "Guguak VIII Koto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_vii_koto_talago",
+          "kode": "13.07.02.2002",
+          "nama": "VII Koto Talago",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_talang",
+          "kode": "13.07.02.2003",
+          "nama": "Sungai Talang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kubang",
+          "kode": "13.07.02.2004",
+          "nama": "Kubang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang_sugiran",
+          "kode": "13.07.02.2005",
+          "nama": "Simpang Sugiran",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_payakumbuh",
+      "kode": "13.07.03",
+      "nama": "Payakumbuh",
+      "desa_kelurahan": [
+        {
+          "key": "desa_koto_baru_simalanggang",
+          "kode": "13.07.03.2001",
+          "nama": "Koto Baru Simalanggang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taeh_bukik",
+          "kode": "13.07.03.2002",
+          "nama": "Taeh Bukik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simalanggang",
+          "kode": "13.07.03.2003",
+          "nama": "Simalanggang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_beringin",
+          "kode": "13.07.03.2004",
+          "nama": "Sungai Beringin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_piobang",
+          "kode": "13.07.03.2005",
+          "nama": "Piobang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taeh_baruah",
+          "kode": "13.07.03.2006",
+          "nama": "Taeh Baruah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_tangah_simalanggang",
+          "kode": "13.07.03.2007",
+          "nama": "Koto Tangah Simalanggang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_luak",
+      "kode": "13.07.04",
+      "nama": "Luak",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tj_haro_sikabu_kabu_pd_panjang",
+          "kode": "13.07.04.2001",
+          "nama": "Tj. Haro Sikabu-kabu Pd. Panjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mungo",
+          "kode": "13.07.04.2002",
+          "nama": "Mungo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_kamuyang",
+          "kode": "13.07.04.2003",
+          "nama": "Sungai Kamuyang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_andaleh",
+          "kode": "13.07.04.2004",
+          "nama": "Andaleh",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_harau",
+      "kode": "13.07.05",
+      "nama": "Harau",
+      "desa_kelurahan": [
+        {
+          "key": "desa_taram",
+          "kode": "13.07.05.2001",
+          "nama": "Taram",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_solok_bio_bio",
+          "kode": "13.07.05.2002",
+          "nama": "Solok Bio Bio",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tarantang",
+          "kode": "13.07.05.2003",
+          "nama": "Tarantang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukik_limbuku",
+          "kode": "13.07.05.2004",
+          "nama": "Bukik Limbuku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_harau",
+          "kode": "13.07.05.2005",
+          "nama": "Harau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_balang",
+          "kode": "13.07.05.2006",
+          "nama": "Batu Balang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sarilamak",
+          "kode": "13.07.05.2007",
+          "nama": "Sarilamak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gurun",
+          "kode": "13.07.05.2008",
+          "nama": "Gurun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuak_batingkok",
+          "kode": "13.07.05.2009",
+          "nama": "Lubuak Batingkok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_tuo",
+          "kode": "13.07.05.2010",
+          "nama": "Koto Tuo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pilubang",
+          "kode": "13.07.05.2011",
+          "nama": "Pilubang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pangkalan_koto_baru",
+      "kode": "13.07.06",
+      "nama": "Pangkalan Koto Baru",
+      "desa_kelurahan": [
+        {
+          "key": "desa_manggilang",
+          "kode": "13.07.06.2001",
+          "nama": "Manggilang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjuang_balik",
+          "kode": "13.07.06.2002",
+          "nama": "Tanjuang Balik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunuang_malintang",
+          "kode": "13.07.06.2003",
+          "nama": "Gunuang Malintang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangkalan",
+          "kode": "13.07.06.2004",
+          "nama": "Pangkalan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_alam",
+          "kode": "13.07.06.2005",
+          "nama": "Koto Alam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_pauh",
+          "kode": "13.07.06.2006",
+          "nama": "Tanjung Pauh",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kapur_ix",
+      "kode": "13.07.07",
+      "nama": "Kapur IX",
+      "desa_kelurahan": [
+        {
+          "key": "desa_muaro_paiti",
+          "kode": "13.07.07.2001",
+          "nama": "Muaro Paiti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_bangun",
+          "kode": "13.07.07.2002",
+          "nama": "Koto Bangun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuak_alai",
+          "kode": "13.07.07.2003",
+          "nama": "Lubuak Alai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_lamo",
+          "kode": "13.07.07.2004",
+          "nama": "Koto Lamo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_durian_tinggi",
+          "kode": "13.07.07.2005",
+          "nama": "Durian Tinggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sialang",
+          "kode": "13.07.07.2006",
+          "nama": "Sialang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_galugua",
+          "kode": "13.07.07.2007",
+          "nama": "Galugua",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gunuang_omeh",
+      "kode": "13.07.08",
+      "nama": "Gunuang Omeh",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pandam_gadang",
+          "kode": "13.07.08.2001",
+          "nama": "Pandam Gadang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_tinggi",
+          "kode": "13.07.08.2002",
+          "nama": "Koto Tinggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talang_anau",
+          "kode": "13.07.08.2003",
+          "nama": "Talang Anau",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lareh_sago_halaban",
+      "kode": "13.07.09",
+      "nama": "Lareh Sago Halaban",
+      "desa_kelurahan": [
+        {
+          "key": "desa_labuah_gunuang",
+          "kode": "13.07.09.2001",
+          "nama": "Labuah Gunuang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_payuang",
+          "kode": "13.07.09.2002",
+          "nama": "Batu Payuang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ampalu",
+          "kode": "13.07.09.2003",
+          "nama": "Ampalu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukik_sikumpa",
+          "kode": "13.07.09.2004",
+          "nama": "Bukik Sikumpa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balai_panjang",
+          "kode": "13.07.09.2005",
+          "nama": "Balai Panjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_halaban",
+          "kode": "13.07.09.2006",
+          "nama": "Halaban",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjuang_gadang",
+          "kode": "13.07.09.2007",
+          "nama": "Tanjuang Gadang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitanang",
+          "kode": "13.07.09.2008",
+          "nama": "Sitanang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_situjuah_limo_nagari",
+      "kode": "13.07.10",
+      "nama": "Situjuah Limo Nagari",
+      "desa_kelurahan": [
+        {
+          "key": "desa_situjuah_batua",
+          "kode": "13.07.10.2001",
+          "nama": "Situjuah Batua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_situjuah_ladang_laweh",
+          "kode": "13.07.10.2002",
+          "nama": "Situjuah Ladang Laweh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tungka",
+          "kode": "13.07.10.2003",
+          "nama": "Tungka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_situjuah_banda_dalam",
+          "kode": "13.07.10.2004",
+          "nama": "Situjuah Banda Dalam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_situjuah_gadang",
+          "kode": "13.07.10.2005",
+          "nama": "Situjuah Gadang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mungka",
+      "kode": "13.07.11",
+      "nama": "Mungka",
+      "desa_kelurahan": [
+        {
+          "key": "desa_jopang_manganti",
+          "kode": "13.07.11.2001",
+          "nama": "Jopang Manganti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang_kapuak",
+          "kode": "13.07.11.2002",
+          "nama": "Simpang Kapuak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mungka",
+          "kode": "13.07.11.2003",
+          "nama": "Mungka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talang_maur",
+          "kode": "13.07.11.2004",
+          "nama": "Talang Maur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_antuan",
+          "kode": "13.07.11.2005",
+          "nama": "Sungai Antuan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bukik_barisan",
+      "kode": "13.07.12",
+      "nama": "Bukik Barisan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_maek",
+          "kode": "13.07.12.2001",
+          "nama": "Maek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banja_loweh",
+          "kode": "13.07.12.2002",
+          "nama": "Banja Loweh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baruah_gunuang",
+          "kode": "13.07.12.2003",
+          "nama": "Baruah Gunuang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_naniang",
+          "kode": "13.07.12.2004",
+          "nama": "Sungai Naniang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_tangah",
+          "kode": "13.07.12.2005",
+          "nama": "Koto Tangah",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_akabiluru",
+      "kode": "13.07.13",
+      "nama": "Akabiluru",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sariak_laweh",
+          "kode": "13.07.13.2001",
+          "nama": "Sariak Laweh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_tangah_batu_ampa",
+          "kode": "13.07.13.2002",
+          "nama": "Koto Tangah Batu Ampa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batuhampar",
+          "kode": "13.07.13.2003",
+          "nama": "Batuhampar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suayan",
+          "kode": "13.07.13.2004",
+          "nama": "Suayan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_balantiak",
+          "kode": "13.07.13.2005",
+          "nama": "Sungai Balantiak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pauh_sangik",
+          "kode": "13.07.13.2006",
+          "nama": "Pauh Sangik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_durian_gadang",
+          "kode": "13.07.13.2007",
+          "nama": "Durian Gadang",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

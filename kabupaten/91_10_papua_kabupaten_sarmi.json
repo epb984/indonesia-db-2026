@@ -1,0 +1,655 @@
+{
+  "provinsi": {
+    "key": "papua",
+    "kode": "91",
+    "nama": "Papua"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_sarmi",
+    "kode": "91.10",
+    "nama": "Kabupaten Sarmi",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 10,
+    "jumlah_desa": 92,
+    "jumlah_kelurahan": 2,
+    "jumlah_desa_kelurahan": 94
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sarmi",
+      "kode": "91.10.01",
+      "nama": "Sarmi",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mararena",
+          "kode": "91.10.01.1001",
+          "nama": "Mararena",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sarmi_kota",
+          "kode": "91.10.01.1002",
+          "nama": "Sarmi Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sarmo",
+          "kode": "91.10.01.2003",
+          "nama": "Sarmo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liki",
+          "kode": "91.10.01.2004",
+          "nama": "Liki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawar",
+          "kode": "91.10.01.2006",
+          "nama": "Sawar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bagaiserwar",
+          "kode": "91.10.01.2007",
+          "nama": "Bagaiserwar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_armo",
+          "kode": "91.10.01.2014",
+          "nama": "Armo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bagaisewar_ii",
+          "kode": "91.10.01.2018",
+          "nama": "Bagaisewar II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_armo",
+          "kode": "91.10.01.2019",
+          "nama": "Pulau Armo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lembah_neidam",
+          "kode": "91.10.01.2020",
+          "nama": "Lembah Neidam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tefarewar",
+          "kode": "91.10.01.2021",
+          "nama": "Tefarewar",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tor_atas",
+      "kode": "91.10.02",
+      "nama": "Tor Atas",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bota_bora",
+          "kode": "91.10.02.2001",
+          "nama": "Bota-Bora",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toganto",
+          "kode": "91.10.02.2002",
+          "nama": "Toganto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_samanente",
+          "kode": "91.10.02.2003",
+          "nama": "Samanente",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kanderjan",
+          "kode": "91.10.02.2004",
+          "nama": "Kanderjan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_omte",
+          "kode": "91.10.02.2005",
+          "nama": "Omte",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_safrom_tane",
+          "kode": "91.10.02.2006",
+          "nama": "Safrom Tane",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_denender",
+          "kode": "91.10.02.2007",
+          "nama": "Denender",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_safron_tane",
+          "kode": "91.10.02.2009",
+          "nama": "Safron Tane",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_denander",
+          "kode": "91.10.02.2010",
+          "nama": "Denander",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waaf",
+          "kode": "91.10.02.2011",
+          "nama": "Waaf",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pantai_barat",
+      "kode": "91.10.03",
+      "nama": "Pantai Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mertewar",
+          "kode": "91.10.03.2005",
+          "nama": "Mertewar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_samorkena",
+          "kode": "91.10.03.2006",
+          "nama": "Samorkena",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_arbais",
+          "kode": "91.10.03.2007",
+          "nama": "Arbais",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapeso",
+          "kode": "91.10.03.2008",
+          "nama": "Kapeso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_masep",
+          "kode": "91.10.03.2009",
+          "nama": "Masep",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nisro",
+          "kode": "91.10.03.2012",
+          "nama": "Nisro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aruswar",
+          "kode": "91.10.03.2013",
+          "nama": "Aruswar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kamenawari",
+          "kode": "91.10.03.2014",
+          "nama": "Kamenawari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waim",
+          "kode": "91.10.03.2015",
+          "nama": "Waim",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_subu",
+          "kode": "91.10.03.2016",
+          "nama": "Subu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karfasia",
+          "kode": "91.10.03.2017",
+          "nama": "Karfasia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_burgena",
+          "kode": "91.10.03.2023",
+          "nama": "Burgena",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_webro",
+          "kode": "91.10.03.2024",
+          "nama": "Webro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siantoa",
+          "kode": "91.10.03.2025",
+          "nama": "Siantoa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_niwerawar",
+          "kode": "91.10.03.2026",
+          "nama": "Niwerawar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wari",
+          "kode": "91.10.03.2027",
+          "nama": "Wari",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pantai_timur",
+      "kode": "91.10.04",
+      "nama": "Pantai Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ansudu",
+          "kode": "91.10.04.2001",
+          "nama": "Ansudu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_betaf",
+          "kode": "91.10.04.2002",
+          "nama": "Betaf",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yamben",
+          "kode": "91.10.04.2003",
+          "nama": "Yamben",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sunum",
+          "kode": "91.10.04.2010",
+          "nama": "Sunum",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_komra",
+          "kode": "91.10.04.2011",
+          "nama": "Komra",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_betaf_dua",
+          "kode": "91.10.04.2013",
+          "nama": "Betaf Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ansudu_dua",
+          "kode": "91.10.04.2014",
+          "nama": "Ansudu Dua",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bonggo",
+      "kode": "91.10.05",
+      "nama": "Bonggo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_armopa",
+          "kode": "91.10.05.2004",
+          "nama": "Armopa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tarontha_srum",
+          "kode": "91.10.05.2005",
+          "nama": "Tarontha Srum",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_anus",
+          "kode": "91.10.05.2006",
+          "nama": "Anus",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kiren",
+          "kode": "91.10.05.2007",
+          "nama": "Kiren",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maweswares",
+          "kode": "91.10.05.2008",
+          "nama": "Maweswares",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bebon_jaya",
+          "kode": "91.10.05.2010",
+          "nama": "Bebon Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tetom",
+          "kode": "91.10.05.2011",
+          "nama": "Tetom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rimsersari",
+          "kode": "91.10.05.2015",
+          "nama": "Rimsersari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krim_podena",
+          "kode": "91.10.05.2017",
+          "nama": "Krim Podena",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rotea",
+          "kode": "91.10.05.2018",
+          "nama": "Rotea",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_apawer_hulu",
+      "kode": "91.10.09",
+      "nama": "Apawer Hulu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wamariri",
+          "kode": "91.10.09.2001",
+          "nama": "Wamariri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aurimi",
+          "kode": "91.10.09.2002",
+          "nama": "Aurimi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tamaja",
+          "kode": "91.10.09.2003",
+          "nama": "Tamaja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_airoran",
+          "kode": "91.10.09.2004",
+          "nama": "Airoran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_murara",
+          "kode": "91.10.09.2005",
+          "nama": "Murara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sasawapece",
+          "kode": "91.10.09.2006",
+          "nama": "Sasawapece",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maniwa",
+          "kode": "91.10.09.2011",
+          "nama": "Maniwa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_surimania",
+          "kode": "91.10.09.2012",
+          "nama": "Surimania",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kwawitania",
+          "kode": "91.10.09.2013",
+          "nama": "Kwawitania",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bina",
+          "kode": "91.10.09.2014",
+          "nama": "Bina",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sarmi_selatan",
+      "kode": "91.10.12",
+      "nama": "Sarmi Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_amsira",
+          "kode": "91.10.12.2001",
+          "nama": "Amsira",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siaratesa",
+          "kode": "91.10.12.2002",
+          "nama": "Siaratesa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_munukania",
+          "kode": "91.10.12.2003",
+          "nama": "Munukania",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kasukwe",
+          "kode": "91.10.12.2004",
+          "nama": "Kasukwe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wapo",
+          "kode": "91.10.12.2005",
+          "nama": "Wapo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_angkasa_dua",
+          "kode": "91.10.12.2008",
+          "nama": "Angkasa Dua",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sarmi_timur",
+      "kode": "91.10.13",
+      "nama": "Sarmi Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_holmafen",
+          "kode": "91.10.13.2001",
+          "nama": "Holmafen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sewan",
+          "kode": "91.10.13.2002",
+          "nama": "Sewan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waskey_tanjung_batu",
+          "kode": "91.10.13.2003",
+          "nama": "Waskey/Tanjung Batu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ebram",
+          "kode": "91.10.13.2004",
+          "nama": "Ebram",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_binyer",
+          "kode": "91.10.13.2005",
+          "nama": "Binyer",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bagaiserwar_dua",
+          "kode": "91.10.13.2006",
+          "nama": "Bagaiserwar Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waskey",
+          "kode": "91.10.13.2007",
+          "nama": "Waskey",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_batu",
+          "kode": "91.10.13.2008",
+          "nama": "Tanjung Batu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pantai_timur_bagian_barat",
+      "kode": "91.10.14",
+      "nama": "Pantai Timur Bagian Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_arare",
+          "kode": "91.10.14.2001",
+          "nama": "Arare",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakde",
+          "kode": "91.10.14.2002",
+          "nama": "Wakde",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_timron_keder",
+          "kode": "91.10.14.2003",
+          "nama": "Timron/Keder",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dabe",
+          "kode": "91.10.14.2004",
+          "nama": "Dabe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nengke",
+          "kode": "91.10.14.2005",
+          "nama": "Nengke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_finyabor",
+          "kode": "91.10.14.2006",
+          "nama": "Finyabor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tambrawar",
+          "kode": "91.10.14.2012",
+          "nama": "Tambrawar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keder_lama",
+          "kode": "91.10.14.2013",
+          "nama": "Keder Lama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_finyabor_dua",
+          "kode": "91.10.14.2014",
+          "nama": "Finyabor Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dabe_dua",
+          "kode": "91.10.14.2015",
+          "nama": "Dabe Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nengke_dua",
+          "kode": "91.10.14.2016",
+          "nama": "Nengke Dua",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bonggo_timur",
+      "kode": "91.10.15",
+      "nama": "Bonggo Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_gwinjaya",
+          "kode": "91.10.15.2001",
+          "nama": "Gwinjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tamar_sari",
+          "kode": "91.10.15.2002",
+          "nama": "Tamar Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mawes_mukti",
+          "kode": "91.10.15.2003",
+          "nama": "Mawes Mukti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mawesday",
+          "kode": "91.10.15.2004",
+          "nama": "Mawesday",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapitiau",
+          "kode": "91.10.15.2005",
+          "nama": "Kapitiau",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

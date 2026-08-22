@@ -1,0 +1,267 @@
+{
+  "provinsi": {
+    "key": "kalimantan_timur",
+    "kode": "64",
+    "nama": "Kalimantan Timur"
+  },
+  "kabupaten_kota": {
+    "key": "kota_balikpapan",
+    "kode": "64.71",
+    "nama": "Kota Balikpapan",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 6,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 34,
+    "jumlah_desa_kelurahan": 34
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_balikpapan_timur",
+      "kode": "64.71.01",
+      "nama": "Balikpapan Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_manggar",
+          "kode": "64.71.01.1001",
+          "nama": "Manggar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lamaru",
+          "kode": "64.71.01.1002",
+          "nama": "Lamaru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teritip",
+          "kode": "64.71.01.1003",
+          "nama": "Teritip",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_manggar_baru",
+          "kode": "64.71.01.1004",
+          "nama": "Manggar Baru",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_balikpapan_barat",
+      "kode": "64.71.02",
+      "nama": "Balikpapan Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_baru_ilir",
+          "kode": "64.71.02.1001",
+          "nama": "Baru Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baru_tengah",
+          "kode": "64.71.02.1002",
+          "nama": "Baru Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baru_ulu",
+          "kode": "64.71.02.1003",
+          "nama": "Baru Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kariangau",
+          "kode": "64.71.02.1004",
+          "nama": "Kariangau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_margo_mulyo",
+          "kode": "64.71.02.1005",
+          "nama": "Margo Mulyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_marga_sari",
+          "kode": "64.71.02.1006",
+          "nama": "Marga Sari",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_balikpapan_utara",
+      "kode": "64.71.03",
+      "nama": "Balikpapan Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_batu_ampar",
+          "kode": "64.71.03.1001",
+          "nama": "Batu Ampar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_samarinda",
+          "kode": "64.71.03.1002",
+          "nama": "Gunung Samarinda",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_joang",
+          "kode": "64.71.03.1003",
+          "nama": "Karang Joang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_muara_rapak",
+          "kode": "64.71.03.1004",
+          "nama": "Muara Rapak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_samarinda_baru",
+          "kode": "64.71.03.1005",
+          "nama": "Gunung Samarinda Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_graha_indah",
+          "kode": "64.71.03.1006",
+          "nama": "Graha Indah",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_balikpapan_tengah",
+      "kode": "64.71.04",
+      "nama": "Balikpapan Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_gunung_sari_ulu",
+          "kode": "64.71.04.1001",
+          "nama": "Gunung Sari Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_sari_ilir",
+          "kode": "64.71.04.1002",
+          "nama": "Gunung Sari Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_rejo",
+          "kode": "64.71.04.1003",
+          "nama": "Karang Rejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_jati",
+          "kode": "64.71.04.1004",
+          "nama": "Karang Jati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mekar_sari",
+          "kode": "64.71.04.1005",
+          "nama": "Mekar Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumber_rejo",
+          "kode": "64.71.04.1006",
+          "nama": "Sumber Rejo",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_balikpapan_selatan",
+      "kode": "64.71.05",
+      "nama": "Balikpapan Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sepinggan",
+          "kode": "64.71.05.1002",
+          "nama": "Sepinggan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_bahagia",
+          "kode": "64.71.05.1006",
+          "nama": "Gunung Bahagia",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sepinggan_baru",
+          "kode": "64.71.05.1008",
+          "nama": "Sepinggan Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sepinggan_raya",
+          "kode": "64.71.05.1009",
+          "nama": "Sepinggan Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungainangka",
+          "kode": "64.71.05.1010",
+          "nama": "Sungainangka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_damai_baru",
+          "kode": "64.71.05.1011",
+          "nama": "Damai Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_damai_bahagia",
+          "kode": "64.71.05.1012",
+          "nama": "Damai Bahagia",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_balikpapan_kota",
+      "kode": "64.71.06",
+      "nama": "Balikpapan Kota",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_prapatan",
+          "kode": "64.71.06.1001",
+          "nama": "Prapatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_telaga_sari",
+          "kode": "64.71.06.1002",
+          "nama": "Telaga Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klandasan_ulu",
+          "kode": "64.71.06.1003",
+          "nama": "Klandasan Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klandasan_ilir",
+          "kode": "64.71.06.1004",
+          "nama": "Klandasan Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_damai",
+          "kode": "64.71.06.1005",
+          "nama": "Damai",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

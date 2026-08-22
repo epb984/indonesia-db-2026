@@ -1,0 +1,335 @@
+{
+  "provinsi": {
+    "key": "banten",
+    "kode": "36",
+    "nama": "Banten"
+  },
+  "kabupaten_kota": {
+    "key": "kota_cilegon",
+    "kode": "36.72",
+    "nama": "Kota Cilegon",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 43,
+    "jumlah_desa_kelurahan": 43
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_cibeber",
+      "kode": "36.72.01",
+      "nama": "Cibeber",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cibeber",
+          "kode": "36.72.01.1001",
+          "nama": "Cibeber",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedaleman",
+          "kode": "36.72.01.1002",
+          "nama": "Kedaleman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bulakan",
+          "kode": "36.72.01.1003",
+          "nama": "Bulakan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cikerai",
+          "kode": "36.72.01.1004",
+          "nama": "Cikerai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_asem",
+          "kode": "36.72.01.1005",
+          "nama": "Karang Asem",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalitimbang",
+          "kode": "36.72.01.1006",
+          "nama": "Kalitimbang",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cilegon",
+      "kode": "36.72.02",
+      "nama": "Cilegon",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bagendung",
+          "kode": "36.72.02.1001",
+          "nama": "Bagendung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ciwedus",
+          "kode": "36.72.02.1002",
+          "nama": "Ciwedus",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bendungan",
+          "kode": "36.72.02.1003",
+          "nama": "Bendungan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ketileng",
+          "kode": "36.72.02.1004",
+          "nama": "Ketileng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ciwaduk",
+          "kode": "36.72.02.1005",
+          "nama": "Ciwaduk",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pulomerak",
+      "kode": "36.72.03",
+      "nama": "Pulomerak",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tamansari",
+          "kode": "36.72.03.1001",
+          "nama": "Tamansari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lebakgede",
+          "kode": "36.72.03.1002",
+          "nama": "Lebakgede",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mekarsari",
+          "kode": "36.72.03.1003",
+          "nama": "Mekarsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_suralaya",
+          "kode": "36.72.03.1004",
+          "nama": "Suralaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ciwandan",
+      "kode": "36.72.04",
+      "nama": "Ciwandan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_banjar_negara",
+          "kode": "36.72.04.1001",
+          "nama": "Banjar Negara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tegal_ratu",
+          "kode": "36.72.04.1002",
+          "nama": "Tegal Ratu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kubangsari",
+          "kode": "36.72.04.1003",
+          "nama": "Kubangsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_sugih",
+          "kode": "36.72.04.1004",
+          "nama": "Gunung Sugih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kepuh",
+          "kode": "36.72.04.1005",
+          "nama": "Kepuh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_randakari",
+          "kode": "36.72.04.1006",
+          "nama": "Randakari",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jombang",
+      "kode": "36.72.05",
+      "nama": "Jombang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sukmajaya",
+          "kode": "36.72.05.1001",
+          "nama": "Sukmajaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jombang_wetan",
+          "kode": "36.72.05.1002",
+          "nama": "Jombang Wetan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_masigit",
+          "kode": "36.72.05.1003",
+          "nama": "Masigit",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panggung_rawi",
+          "kode": "36.72.05.1004",
+          "nama": "Panggung Rawi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gedong_dalem",
+          "kode": "36.72.05.1005",
+          "nama": "Gedong Dalem",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gerogol",
+      "kode": "36.72.06",
+      "nama": "Gerogol",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kotasari",
+          "kode": "36.72.06.1001",
+          "nama": "Kotasari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_grogol",
+          "kode": "36.72.06.1002",
+          "nama": "Grogol",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rawa_arum",
+          "kode": "36.72.06.1003",
+          "nama": "Rawa Arum",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gerem",
+          "kode": "36.72.06.1004",
+          "nama": "Gerem",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_purwakarta",
+      "kode": "36.72.07",
+      "nama": "Purwakarta",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_ramanuju",
+          "kode": "36.72.07.1001",
+          "nama": "Ramanuju",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kotabumi",
+          "kode": "36.72.07.1002",
+          "nama": "Kotabumi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebon_dalem",
+          "kode": "36.72.07.1003",
+          "nama": "Kebon Dalem",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_purwakarta",
+          "kode": "36.72.07.1004",
+          "nama": "Purwakarta",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tegal_bunder",
+          "kode": "36.72.07.1005",
+          "nama": "Tegal Bunder",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pabean",
+          "kode": "36.72.07.1006",
+          "nama": "Pabean",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_citangkil",
+      "kode": "36.72.08",
+      "nama": "Citangkil",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_warnasari",
+          "kode": "36.72.08.1001",
+          "nama": "Warnasari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dringo",
+          "kode": "36.72.08.1002",
+          "nama": "Dringo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lebak_denok",
+          "kode": "36.72.08.1003",
+          "nama": "Lebak Denok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_taman_baru",
+          "kode": "36.72.08.1004",
+          "nama": "Taman Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebonsari",
+          "kode": "36.72.08.1005",
+          "nama": "Kebonsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_samangraya",
+          "kode": "36.72.08.1006",
+          "nama": "Samangraya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_citangkil",
+          "kode": "36.72.08.1007",
+          "nama": "Citangkil",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

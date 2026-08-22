@@ -1,0 +1,583 @@
+{
+  "provinsi": {
+    "key": "maluku",
+    "kode": "81",
+    "nama": "Maluku"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_kepulauan_tanimbar",
+    "kode": "81.03",
+    "nama": "Kabupaten Kepulauan Tanimbar",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 10,
+    "jumlah_desa": 80,
+    "jumlah_kelurahan": 2,
+    "jumlah_desa_kelurahan": 82
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_tanimbar_selatan",
+      "kode": "81.03.01",
+      "nama": "Tanimbar Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_saumlaki",
+          "kode": "81.03.01.1001",
+          "nama": "Saumlaki",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_saumlaki_utara",
+          "kode": "81.03.01.1002",
+          "nama": "Saumlaki Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_wowonda",
+          "kode": "81.03.01.2002",
+          "nama": "Wowonda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ilngei",
+          "kode": "81.03.01.2003",
+          "nama": "Ilngei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kabiarat",
+          "kode": "81.03.01.2004",
+          "nama": "Kabiarat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lauran",
+          "kode": "81.03.01.2005",
+          "nama": "Lauran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sifnana",
+          "kode": "81.03.01.2006",
+          "nama": "Sifnana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_olilit_raya",
+          "kode": "81.03.01.2007",
+          "nama": "Olilit Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lermatang",
+          "kode": "81.03.01.2008",
+          "nama": "Lermatang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_latdalam",
+          "kode": "81.03.01.2009",
+          "nama": "Latdalam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bomaki",
+          "kode": "81.03.01.2010",
+          "nama": "Bomaki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matakus",
+          "kode": "81.03.01.2011",
+          "nama": "Matakus",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_selaru",
+      "kode": "81.03.02",
+      "nama": "Selaru",
+      "desa_kelurahan": [
+        {
+          "key": "desa_adaut",
+          "kode": "81.03.02.2001",
+          "nama": "Adaut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_namtabung",
+          "kode": "81.03.02.2002",
+          "nama": "Namtabung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kandar",
+          "kode": "81.03.02.2003",
+          "nama": "Kandar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lingat",
+          "kode": "81.03.02.2004",
+          "nama": "Lingat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fursuy",
+          "kode": "81.03.02.2005",
+          "nama": "Fursuy",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_werain",
+          "kode": "81.03.02.2006",
+          "nama": "Werain",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_eliasa",
+          "kode": "81.03.02.2007",
+          "nama": "Eliasa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wertamrian",
+      "kode": "81.03.03",
+      "nama": "Wertamrian",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tumbur",
+          "kode": "81.03.03.2001",
+          "nama": "Tumbur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lorulun",
+          "kode": "81.03.03.2002",
+          "nama": "Lorulun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_atubul_dol",
+          "kode": "81.03.03.2003",
+          "nama": "Atubul Dol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_amdasa",
+          "kode": "81.03.03.2004",
+          "nama": "Amdasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sangliat_krawain",
+          "kode": "81.03.03.2005",
+          "nama": "Sangliat Krawain",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_arui_bab",
+          "kode": "81.03.03.2006",
+          "nama": "Arui Bab",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_arui_das",
+          "kode": "81.03.03.2007",
+          "nama": "Arui Das",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sangliat_dol",
+          "kode": "81.03.03.2008",
+          "nama": "Sangliat Dol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_atubul_da",
+          "kode": "81.03.03.2009",
+          "nama": "Atubul Da",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wermaktian",
+      "kode": "81.03.04",
+      "nama": "Wermaktian",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kamatubun",
+          "kode": "81.03.04.2001",
+          "nama": "Kamatubun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rumah_salut",
+          "kode": "81.03.04.2002",
+          "nama": "Rumah Salut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_welutu",
+          "kode": "81.03.04.2003",
+          "nama": "Welutu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_themin",
+          "kode": "81.03.04.2004",
+          "nama": "Themin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_weratan",
+          "kode": "81.03.04.2005",
+          "nama": "Weratan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wermatang",
+          "kode": "81.03.04.2006",
+          "nama": "Wermatang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_otemer",
+          "kode": "81.03.04.2007",
+          "nama": "Otemer",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_makatian",
+          "kode": "81.03.04.2008",
+          "nama": "Makatian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marantutul",
+          "kode": "81.03.04.2009",
+          "nama": "Marantutul",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanimbar_utara",
+      "kode": "81.03.05",
+      "nama": "Tanimbar Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lelingluan",
+          "kode": "81.03.05.2001",
+          "nama": "Lelingluan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ritabel",
+          "kode": "81.03.05.2002",
+          "nama": "Ritabel",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ridool",
+          "kode": "81.03.05.2003",
+          "nama": "Ridool",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watidal",
+          "kode": "81.03.05.2004",
+          "nama": "Watidal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keliobar",
+          "kode": "81.03.05.2005",
+          "nama": "Keliobar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kelaan",
+          "kode": "81.03.05.2006",
+          "nama": "Kelaan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamdesar_barat",
+          "kode": "81.03.05.2007",
+          "nama": "Lamdesar Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamdesar_timur",
+          "kode": "81.03.05.2008",
+          "nama": "Lamdesar Timur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_fordata",
+      "kode": "81.03.06",
+      "nama": "Fordata",
+      "desa_kelurahan": [
+        {
+          "key": "desa_romean",
+          "kode": "81.03.06.2001",
+          "nama": "Romean",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rumngeur",
+          "kode": "81.03.06.2002",
+          "nama": "Rumngeur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_awear",
+          "kode": "81.03.06.2003",
+          "nama": "Awear",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sofyanin",
+          "kode": "81.03.06.2004",
+          "nama": "Sofyanin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_walerang",
+          "kode": "81.03.06.2005",
+          "nama": "Walerang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_adodo_fordata",
+          "kode": "81.03.06.2006",
+          "nama": "Adodo Fordata",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wuar_labobar",
+      "kode": "81.03.07",
+      "nama": "Wuar Labobar",
+      "desa_kelurahan": [
+        {
+          "key": "desa_abat",
+          "kode": "81.03.07.2001",
+          "nama": "Abat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labobar",
+          "kode": "81.03.07.2002",
+          "nama": "Labobar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watmasa",
+          "kode": "81.03.07.2008",
+          "nama": "Watmasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_awear_rumngeur",
+          "kode": "81.03.07.2009",
+          "nama": "Awear Rumngeur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karatat",
+          "kode": "81.03.07.2010",
+          "nama": "Karatat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wunlah",
+          "kode": "81.03.07.2011",
+          "nama": "Wunlah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kiloon",
+          "kode": "81.03.07.2012",
+          "nama": "Kiloon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lingada",
+          "kode": "81.03.07.2013",
+          "nama": "Lingada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teineman",
+          "kode": "81.03.07.2014",
+          "nama": "Teineman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wabar",
+          "kode": "81.03.07.2015",
+          "nama": "Wabar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_romnus",
+          "kode": "81.03.07.2016",
+          "nama": "Romnus",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kormomolin",
+      "kode": "81.03.08",
+      "nama": "Kormomolin",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lumasebu",
+          "kode": "81.03.08.2001",
+          "nama": "Lumasebu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kilmasa",
+          "kode": "81.03.08.2002",
+          "nama": "Kilmasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meyano_bab",
+          "kode": "81.03.08.2003",
+          "nama": "Meyano Bab",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alusi_krawain",
+          "kode": "81.03.08.2004",
+          "nama": "Alusi Krawain",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alusi_kelaan",
+          "kode": "81.03.08.2005",
+          "nama": "Alusi Kelaan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alusi_bukjalim",
+          "kode": "81.03.08.2006",
+          "nama": "Alusi Bukjalim",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alusi_tamrian",
+          "kode": "81.03.08.2007",
+          "nama": "Alusi Tamrian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alusi_batjas",
+          "kode": "81.03.08.2008",
+          "nama": "Alusi Batjas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lorwembun",
+          "kode": "81.03.08.2009",
+          "nama": "Lorwembun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meyano_das",
+          "kode": "81.03.08.2010",
+          "nama": "Meyano Das",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_nirunmas",
+      "kode": "81.03.09",
+      "nama": "Nirunmas",
+      "desa_kelurahan": [
+        {
+          "key": "desa_arma",
+          "kode": "81.03.09.2001",
+          "nama": "Arma",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watmuri",
+          "kode": "81.03.09.2002",
+          "nama": "Watmuri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manglusi",
+          "kode": "81.03.09.2003",
+          "nama": "Manglusi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tutukembong",
+          "kode": "81.03.09.2004",
+          "nama": "Tutukembong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waturu",
+          "kode": "81.03.09.2005",
+          "nama": "Waturu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_molu_maru",
+      "kode": "81.03.18",
+      "nama": "Molu Maru",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wedangkou",
+          "kode": "81.03.18.2001",
+          "nama": "Wedangkou",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_adodo_molu",
+          "kode": "81.03.18.2002",
+          "nama": "Adodo Molu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wulmasa",
+          "kode": "81.03.18.2003",
+          "nama": "Wulmasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tutunametal",
+          "kode": "81.03.18.2004",
+          "nama": "Tutunametal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nurkat",
+          "kode": "81.03.18.2005",
+          "nama": "Nurkat",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

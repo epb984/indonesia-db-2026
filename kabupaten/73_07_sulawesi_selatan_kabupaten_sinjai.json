@@ -1,0 +1,564 @@
+{
+  "provinsi": {
+    "key": "sulawesi_selatan",
+    "kode": "73",
+    "nama": "Sulawesi Selatan"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_sinjai",
+    "kode": "73.07",
+    "nama": "Kabupaten Sinjai",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 9,
+    "jumlah_desa": 67,
+    "jumlah_kelurahan": 13,
+    "jumlah_desa_kelurahan": 80
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sinjai_barat",
+      "kode": "73.07.01",
+      "nama": "Sinjai Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tassililu",
+          "kode": "73.07.01.1001",
+          "nama": "Tassililu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_balakia",
+          "kode": "73.07.01.1002",
+          "nama": "Balakia",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_gunung_perak",
+          "kode": "73.07.01.2003",
+          "nama": "Gunung Perak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_arabika",
+          "kode": "73.07.01.2004",
+          "nama": "Arabika",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto_salama",
+          "kode": "73.07.01.2005",
+          "nama": "Bonto Salama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_turungan_baji",
+          "kode": "73.07.01.2006",
+          "nama": "Turungan Baji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barania",
+          "kode": "73.07.01.2007",
+          "nama": "Barania",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_boto_lempangan",
+          "kode": "73.07.01.2008",
+          "nama": "Boto Lempangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_terasa",
+          "kode": "73.07.01.2009",
+          "nama": "Terasa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sinjai_selatan",
+      "kode": "73.07.02",
+      "nama": "Sinjai Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sangiaseri",
+          "kode": "73.07.02.1001",
+          "nama": "Sangiaseri",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_puncak",
+          "kode": "73.07.02.2002",
+          "nama": "Puncak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_songing",
+          "kode": "73.07.02.2003",
+          "nama": "Songing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aska",
+          "kode": "73.07.02.2004",
+          "nama": "Aska",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talle",
+          "kode": "73.07.02.2005",
+          "nama": "Talle",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_palae",
+          "kode": "73.07.02.2006",
+          "nama": "Palae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulu_kamase",
+          "kode": "73.07.02.2007",
+          "nama": "Bulu Kamase",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_palangka",
+          "kode": "73.07.02.2008",
+          "nama": "Palangka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_polewali",
+          "kode": "73.07.02.2009",
+          "nama": "Polewali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gareccing",
+          "kode": "73.07.02.2010",
+          "nama": "Gareccing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alenangka",
+          "kode": "73.07.02.2011",
+          "nama": "Alenangka",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sinjai_timur",
+      "kode": "73.07.03",
+      "nama": "Sinjai Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_samataring",
+          "kode": "73.07.03.1001",
+          "nama": "Samataring",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sanjai",
+          "kode": "73.07.03.2002",
+          "nama": "Sanjai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pattalassang",
+          "kode": "73.07.03.2003",
+          "nama": "Pattalassang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panaikang",
+          "kode": "73.07.03.2004",
+          "nama": "Panaikang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saukang",
+          "kode": "73.07.03.2005",
+          "nama": "Saukang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampala",
+          "kode": "73.07.03.2006",
+          "nama": "Kampala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lasiai",
+          "kode": "73.07.03.2007",
+          "nama": "Lasiai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_biroro",
+          "kode": "73.07.03.2008",
+          "nama": "Biroro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaloling",
+          "kode": "73.07.03.2009",
+          "nama": "Kaloling",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasimarannu",
+          "kode": "73.07.03.2010",
+          "nama": "Pasimarannu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tongke_tongke",
+          "kode": "73.07.03.2011",
+          "nama": "Tongke-Tongke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salohe",
+          "kode": "73.07.03.2012",
+          "nama": "Salohe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bongki_lengkese",
+          "kode": "73.07.03.2013",
+          "nama": "Bongki Lengkese",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sinjai_tengah",
+      "kode": "73.07.04",
+      "nama": "Sinjai Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_samaenre",
+          "kode": "73.07.04.1001",
+          "nama": "Samaenre",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_mattunreng_tellue",
+          "kode": "73.07.04.2002",
+          "nama": "Mattunreng Tellue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kompang",
+          "kode": "73.07.04.2003",
+          "nama": "Kompang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baru",
+          "kode": "73.07.04.2004",
+          "nama": "Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pattongko",
+          "kode": "73.07.04.2005",
+          "nama": "Pattongko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saotengnga",
+          "kode": "73.07.04.2006",
+          "nama": "Saotengnga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saohiring",
+          "kode": "73.07.04.2007",
+          "nama": "Saohiring",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kanrung",
+          "kode": "73.07.04.2008",
+          "nama": "Kanrung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saotanre",
+          "kode": "73.07.04.2009",
+          "nama": "Saotanre",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto",
+          "kode": "73.07.04.2010",
+          "nama": "Bonto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gantarang",
+          "kode": "73.07.04.2011",
+          "nama": "Gantarang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sinjai_utara",
+      "kode": "73.07.05",
+      "nama": "Sinjai Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_biringere",
+          "kode": "73.07.05.1001",
+          "nama": "Biringere",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lamatti_rilau",
+          "kode": "73.07.05.1002",
+          "nama": "Lamatti Rilau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_balangnipa",
+          "kode": "73.07.05.1003",
+          "nama": "Balangnipa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lappa",
+          "kode": "73.07.05.1004",
+          "nama": "Lappa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bongki",
+          "kode": "73.07.05.1005",
+          "nama": "Bongki",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_alehanuae",
+          "kode": "73.07.05.1006",
+          "nama": "Alehanuae",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bulupoddo",
+      "kode": "73.07.06",
+      "nama": "Bulupoddo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lamatti_riattang",
+          "kode": "73.07.06.2001",
+          "nama": "Lamatti Riattang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamatti_riaja",
+          "kode": "73.07.06.2002",
+          "nama": "Lamatti Riaja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulu_tellue",
+          "kode": "73.07.06.2003",
+          "nama": "Bulu Tellue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_duampanuae",
+          "kode": "73.07.06.2004",
+          "nama": "Duampanuae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tompobulu",
+          "kode": "73.07.06.2005",
+          "nama": "Tompobulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamatti_riawang",
+          "kode": "73.07.06.2006",
+          "nama": "Lamatti Riawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lappacinrana",
+          "kode": "73.07.06.2007",
+          "nama": "Lappacinrana",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sinjai_borong",
+      "kode": "73.07.07",
+      "nama": "Sinjai Borong",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pasir_putih",
+          "kode": "73.07.07.1001",
+          "nama": "Pasir Putih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_batu_belerang",
+          "kode": "73.07.07.2002",
+          "nama": "Batu Belerang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_biji_nangka",
+          "kode": "73.07.07.2003",
+          "nama": "Biji Nangka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barambang",
+          "kode": "73.07.07.2004",
+          "nama": "Barambang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto_sinala",
+          "kode": "73.07.07.2005",
+          "nama": "Bonto Sinala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kassi_buleng",
+          "kode": "73.07.07.2006",
+          "nama": "Kassi Buleng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto_katute",
+          "kode": "73.07.07.2007",
+          "nama": "Bonto Katute",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto_tengnga",
+          "kode": "73.07.07.2008",
+          "nama": "Bonto Tengnga",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tellu_limpoe",
+      "kode": "73.07.08",
+      "nama": "Tellu Limpoe",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mannanti",
+          "kode": "73.07.08.1001",
+          "nama": "Mannanti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_saotengah",
+          "kode": "73.07.08.2002",
+          "nama": "Saotengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalobba",
+          "kode": "73.07.08.2003",
+          "nama": "Kalobba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tellu_limpoe",
+          "kode": "73.07.08.2004",
+          "nama": "Tellu Limpoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_massaile",
+          "kode": "73.07.08.2005",
+          "nama": "Massaile",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lembang_lohe",
+          "kode": "73.07.08.2006",
+          "nama": "Lembang Lohe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pattongko",
+          "kode": "73.07.08.2007",
+          "nama": "Pattongko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bua",
+          "kode": "73.07.08.2008",
+          "nama": "Bua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_maju",
+          "kode": "73.07.08.2009",
+          "nama": "Suka Maju",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_erabaru",
+          "kode": "73.07.08.2010",
+          "nama": "Erabaru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_samaturue",
+          "kode": "73.07.08.2011",
+          "nama": "Samaturue",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pulau_sembilan",
+      "kode": "73.07.09",
+      "nama": "Pulau Sembilan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pulau_harapan",
+          "kode": "73.07.09.2001",
+          "nama": "Pulau Harapan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_buhung_pitue",
+          "kode": "73.07.09.2002",
+          "nama": "Pulau Buhung Pitue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_padaelo",
+          "kode": "73.07.09.2003",
+          "nama": "Pulau Padaelo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_persatuan",
+          "kode": "73.07.09.2004",
+          "nama": "Pulau Persatuan",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

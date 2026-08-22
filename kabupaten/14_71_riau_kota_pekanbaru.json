@@ -1,0 +1,624 @@
+{
+  "provinsi": {
+    "key": "riau",
+    "kode": "14",
+    "nama": "Riau"
+  },
+  "kabupaten_kota": {
+    "key": "kota_pekanbaru",
+    "kode": "14.71",
+    "nama": "Kota Pekanbaru",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 15,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 83,
+    "jumlah_desa_kelurahan": 83
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sukajadi",
+      "kode": "14.71.01",
+      "nama": "Sukajadi",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_jadirejo",
+          "kode": "14.71.01.1002",
+          "nama": "Jadirejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_tengah",
+          "kode": "14.71.01.1003",
+          "nama": "Kampung Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_melayu",
+          "kode": "14.71.01.1004",
+          "nama": "Kampung Melayu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedung_sari",
+          "kode": "14.71.01.1005",
+          "nama": "Kedung Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_harjosari",
+          "kode": "14.71.01.1006",
+          "nama": "Harjosari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukajadi",
+          "kode": "14.71.01.1007",
+          "nama": "Sukajadi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pulau_karomah",
+          "kode": "14.71.01.1008",
+          "nama": "Pulau Karomah",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pekanbaru_kota",
+      "kode": "14.71.02",
+      "nama": "Pekanbaru Kota",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_simpang_empat",
+          "kode": "14.71.02.1001",
+          "nama": "Simpang Empat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumahilang",
+          "kode": "14.71.02.1002",
+          "nama": "Sumahilang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanah_datar",
+          "kode": "14.71.02.1003",
+          "nama": "Tanah Datar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kota_baru",
+          "kode": "14.71.02.1004",
+          "nama": "Kota Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukaramai",
+          "kode": "14.71.02.1005",
+          "nama": "Sukaramai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kota_tinggi",
+          "kode": "14.71.02.1006",
+          "nama": "Kota Tinggi",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sail",
+      "kode": "14.71.03",
+      "nama": "Sail",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cinta_raja",
+          "kode": "14.71.03.1001",
+          "nama": "Cinta Raja",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukamulya",
+          "kode": "14.71.03.1002",
+          "nama": "Sukamulya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukamaju",
+          "kode": "14.71.03.1003",
+          "nama": "Sukamaju",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_limapuluh",
+      "kode": "14.71.04",
+      "nama": "Limapuluh",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_rintis",
+          "kode": "14.71.04.1001",
+          "nama": "Rintis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_rhu",
+          "kode": "14.71.04.1002",
+          "nama": "Tanjung RHU",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pesisir",
+          "kode": "14.71.04.1003",
+          "nama": "Pesisir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sekip",
+          "kode": "14.71.04.1004",
+          "nama": "Sekip",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_senapelan",
+      "kode": "14.71.05",
+      "nama": "Senapelan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_padang_bulan",
+          "kode": "14.71.05.1001",
+          "nama": "Padang Bulan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sago",
+          "kode": "14.71.05.1002",
+          "nama": "Sago",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_baru",
+          "kode": "14.71.05.1003",
+          "nama": "Kampung Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_dalam",
+          "kode": "14.71.05.1004",
+          "nama": "Kampung Dalam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_bandar",
+          "kode": "14.71.05.1005",
+          "nama": "Kampung Bandar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padang_terubuk",
+          "kode": "14.71.05.1006",
+          "nama": "Padang Terubuk",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rumbai_barat",
+      "kode": "14.71.06",
+      "nama": "Rumbai Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_rumbai_bukit",
+          "kode": "14.71.06.1003",
+          "nama": "Rumbai Bukit",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_muarafajar_timur",
+          "kode": "14.71.06.1005",
+          "nama": "Muarafajar Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_muarafajar_barat",
+          "kode": "14.71.06.1010",
+          "nama": "Muarafajar Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rantaupanjang",
+          "kode": "14.71.06.1011",
+          "nama": "Rantaupanjang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_maharani",
+          "kode": "14.71.06.1012",
+          "nama": "Maharani",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_agrowisata",
+          "kode": "14.71.06.1013",
+          "nama": "Agrowisata",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bukit_raya",
+      "kode": "14.71.07",
+      "nama": "Bukit Raya",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_simpang_tiga",
+          "kode": "14.71.07.1005",
+          "nama": "Simpang Tiga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tangkerang_selatan",
+          "kode": "14.71.07.1006",
+          "nama": "Tangkerang Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tangkerang_utara",
+          "kode": "14.71.07.1008",
+          "nama": "Tangkerang Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tangkerang_labuai",
+          "kode": "14.71.07.1011",
+          "nama": "Tangkerang Labuai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_airdingin",
+          "kode": "14.71.07.1012",
+          "nama": "Airdingin",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_binawidya",
+      "kode": "14.71.08",
+      "nama": "Binawidya",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_simpangbaru",
+          "kode": "14.71.08.1001",
+          "nama": "Simpangbaru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_delima",
+          "kode": "14.71.08.1008",
+          "nama": "Delima",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tobekgodang",
+          "kode": "14.71.08.1009",
+          "nama": "Tobekgodang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_binawidya",
+          "kode": "14.71.08.1010",
+          "nama": "Binawidya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungaisibam",
+          "kode": "14.71.08.1014",
+          "nama": "Sungaisibam",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_marpoyan_damai",
+      "kode": "14.71.09",
+      "nama": "Marpoyan Damai",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tangkerang_barat",
+          "kode": "14.71.09.1001",
+          "nama": "Tangkerang Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tangkerang_tengah",
+          "kode": "14.71.09.1002",
+          "nama": "Tangkerang Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sidomulyo_timur",
+          "kode": "14.71.09.1003",
+          "nama": "Sidomulyo Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wonorejo",
+          "kode": "14.71.09.1004",
+          "nama": "Wonorejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_maharatu",
+          "kode": "14.71.09.1005",
+          "nama": "Maharatu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_perhentianmarpoyan",
+          "kode": "14.71.09.1006",
+          "nama": "Perhentianmarpoyan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tenayan_raya",
+      "kode": "14.71.10",
+      "nama": "Tenayan Raya",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bencahlesung",
+          "kode": "14.71.10.1002",
+          "nama": "Bencahlesung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tangkerang_timur",
+          "kode": "14.71.10.1003",
+          "nama": "Tangkerang Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rejosari",
+          "kode": "14.71.10.1004",
+          "nama": "Rejosari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bambukuning",
+          "kode": "14.71.10.1005",
+          "nama": "Bambukuning",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_melebung",
+          "kode": "14.71.10.1010",
+          "nama": "Melebung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_industritenayan",
+          "kode": "14.71.10.1011",
+          "nama": "Industritenayan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sialangsakti",
+          "kode": "14.71.10.1012",
+          "nama": "Sialangsakti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tuahnegeri",
+          "kode": "14.71.10.1013",
+          "nama": "Tuahnegeri",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_payung_sekaki",
+      "kode": "14.71.11",
+      "nama": "Payung Sekaki",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tampan",
+          "kode": "14.71.11.1001",
+          "nama": "Tampan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_labuh_baru_timur",
+          "kode": "14.71.11.1002",
+          "nama": "Labuh Baru Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_labuh_baru_barat",
+          "kode": "14.71.11.1003",
+          "nama": "Labuh Baru Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_air_hitam",
+          "kode": "14.71.11.1004",
+          "nama": "Air Hitam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bandarraya",
+          "kode": "14.71.11.1005",
+          "nama": "Bandarraya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tirtasiak",
+          "kode": "14.71.11.1007",
+          "nama": "Tirtasiak",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rumbai",
+      "kode": "14.71.12",
+      "nama": "Rumbai",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_meranti_pandak",
+          "kode": "14.71.12.1001",
+          "nama": "Meranti Pandak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lembah_damai",
+          "kode": "14.71.12.1004",
+          "nama": "Lembah Damai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_limbungan_baru",
+          "kode": "14.71.12.1006",
+          "nama": "Limbungan Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sri_meranti",
+          "kode": "14.71.12.1009",
+          "nama": "Sri Meranti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_palas",
+          "kode": "14.71.12.1010",
+          "nama": "Palas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_umban_sari",
+          "kode": "14.71.12.1011",
+          "nama": "Umban Sari",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tuahmadani",
+      "kode": "14.71.13",
+      "nama": "Tuahmadani",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sidomulyo_barat",
+          "kode": "14.71.13.1001",
+          "nama": "Sidomulyo Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sialangmunggu",
+          "kode": "14.71.13.1002",
+          "nama": "Sialangmunggu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tuahkarya",
+          "kode": "14.71.13.1003",
+          "nama": "Tuahkarya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tuahmadani",
+          "kode": "14.71.13.1004",
+          "nama": "Tuahmadani",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_airputih",
+          "kode": "14.71.13.1005",
+          "nama": "Airputih",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kulim",
+      "kode": "14.71.14",
+      "nama": "Kulim",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kulim",
+          "kode": "14.71.14.1001",
+          "nama": "Kulim",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mentangor",
+          "kode": "14.71.14.1002",
+          "nama": "Mentangor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sialangrampai",
+          "kode": "14.71.14.1003",
+          "nama": "Sialangrampai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pebatuan",
+          "kode": "14.71.14.1004",
+          "nama": "Pebatuan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pematangkapau",
+          "kode": "14.71.14.1005",
+          "nama": "Pematangkapau",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rumbai_timur",
+      "kode": "14.71.15",
+      "nama": "Rumbai Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tebing_tinggi_okura",
+          "kode": "14.71.15.1001",
+          "nama": "Tebing Tinggi Okura",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungaiukai",
+          "kode": "14.71.15.1002",
+          "nama": "Sungaiukai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungaiambang",
+          "kode": "14.71.15.1003",
+          "nama": "Sungaiambang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lembah_sari",
+          "kode": "14.71.15.1004",
+          "nama": "Lembah Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_limbungan",
+          "kode": "14.71.15.1005",
+          "nama": "Limbungan",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

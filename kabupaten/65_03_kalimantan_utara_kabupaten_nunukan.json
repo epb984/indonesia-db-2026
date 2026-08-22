@@ -1,0 +1,1608 @@
+{
+  "provinsi": {
+    "key": "kalimantan_utara",
+    "kode": "65",
+    "nama": "Kalimantan Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_nunukan",
+    "kode": "65.03",
+    "nama": "Kabupaten Nunukan",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 21,
+    "jumlah_desa": 232,
+    "jumlah_kelurahan": 8,
+    "jumlah_desa_kelurahan": 240
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sebatik",
+      "kode": "65.03.01",
+      "nama": "Sebatik",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tanjungkarang",
+          "kode": "65.03.01.2001",
+          "nama": "Tanjungkarang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balansiku",
+          "kode": "65.03.01.2002",
+          "nama": "Balansiku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_manurung",
+          "kode": "65.03.01.2003",
+          "nama": "Sungai Manurung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padaidi",
+          "kode": "65.03.01.2004",
+          "nama": "Padaidi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_nunukan",
+      "kode": "65.03.02",
+      "nama": "Nunukan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_nunukan_timur",
+          "kode": "65.03.02.1001",
+          "nama": "Nunukan Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nunukan_barat",
+          "kode": "65.03.02.1002",
+          "nama": "Nunukan Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nunukan_utara",
+          "kode": "65.03.02.1003",
+          "nama": "Nunukan Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nunukan_tengah",
+          "kode": "65.03.02.1005",
+          "nama": "Nunukan Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_binusan",
+          "kode": "65.03.02.2004",
+          "nama": "Binusan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sembakung",
+      "kode": "65.03.03",
+      "nama": "Sembakung",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tagul",
+          "kode": "65.03.03.2001",
+          "nama": "Tagul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubakan",
+          "kode": "65.03.03.2002",
+          "nama": "Lubakan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_atap",
+          "kode": "65.03.03.2003",
+          "nama": "Atap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manuk_bungkul",
+          "kode": "65.03.03.2004",
+          "nama": "Manuk Bungkul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tujung",
+          "kode": "65.03.03.2005",
+          "nama": "Tujung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pagar",
+          "kode": "65.03.03.2006",
+          "nama": "Pagar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labuk",
+          "kode": "65.03.03.2007",
+          "nama": "Labuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_butas_bagu",
+          "kode": "65.03.03.2008",
+          "nama": "Butas Bagu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pelaju",
+          "kode": "65.03.03.2009",
+          "nama": "Pelaju",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tepian",
+          "kode": "65.03.03.2010",
+          "nama": "Tepian",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lumbis",
+      "kode": "65.03.04",
+      "nama": "Lumbis",
+      "desa_kelurahan": [
+        {
+          "key": "desa_deralon",
+          "kode": "65.03.04.2001",
+          "nama": "Deralon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liang",
+          "kode": "65.03.04.2002",
+          "nama": "Liang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dabulon",
+          "kode": "65.03.04.2003",
+          "nama": "Dabulon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taluan",
+          "kode": "65.03.04.2004",
+          "nama": "Taluan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_podong",
+          "kode": "65.03.04.2005",
+          "nama": "Podong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_patal_i",
+          "kode": "65.03.04.2006",
+          "nama": "Patal I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siawang",
+          "kode": "65.03.04.2007",
+          "nama": "Siawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sapuyan",
+          "kode": "65.03.04.2008",
+          "nama": "Sapuyan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nainsid",
+          "kode": "65.03.04.2009",
+          "nama": "Nainsid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sasibu",
+          "kode": "65.03.04.2010",
+          "nama": "Sasibu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saludan",
+          "kode": "65.03.04.2011",
+          "nama": "Saludan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_semalat",
+          "kode": "65.03.04.2012",
+          "nama": "Semalat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_libang",
+          "kode": "65.03.04.2013",
+          "nama": "Libang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sedongon",
+          "kode": "65.03.04.2014",
+          "nama": "Sedongon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_hilir",
+          "kode": "65.03.04.2015",
+          "nama": "Tanjung Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumalumung",
+          "kode": "65.03.04.2016",
+          "nama": "Sumalumung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lintong",
+          "kode": "65.03.04.2017",
+          "nama": "Lintong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulu_bulawan",
+          "kode": "65.03.04.2018",
+          "nama": "Pulu Bulawan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_hulu",
+          "kode": "65.03.04.2019",
+          "nama": "Tanjung Hulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_patal_ii",
+          "kode": "65.03.04.2020",
+          "nama": "Patal II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_loo",
+          "kode": "65.03.04.2021",
+          "nama": "Pa'loo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sangkub",
+          "kode": "65.03.04.2022",
+          "nama": "Sangkub",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tubus",
+          "kode": "65.03.04.2023",
+          "nama": "Tubus",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_likos",
+          "kode": "65.03.04.2024",
+          "nama": "Likos",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulan_bulan",
+          "kode": "65.03.04.2025",
+          "nama": "Bulan-Bulan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalampising",
+          "kode": "65.03.04.2026",
+          "nama": "Kalampising",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_lemumut",
+          "kode": "65.03.04.2027",
+          "nama": "Pa'lemumut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mansalong",
+          "kode": "65.03.04.2028",
+          "nama": "Mansalong",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_krayan",
+      "kode": "65.03.05",
+      "nama": "Krayan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pa_padi",
+          "kode": "65.03.05.2002",
+          "nama": "Pa' Padi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cinglat",
+          "kode": "65.03.05.2003",
+          "nama": "Cinglat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liang_butan",
+          "kode": "65.03.05.2022",
+          "nama": "Liang Butan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_rupai",
+          "kode": "65.03.05.2029",
+          "nama": "Pa' Rupai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ba_sikor",
+          "kode": "65.03.05.2030",
+          "nama": "Ba Sikor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_nado",
+          "kode": "65.03.05.2031",
+          "nama": "Pa' Nado",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buduk_kinangan",
+          "kode": "65.03.05.2032",
+          "nama": "Buduk Kinangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liang_tuer",
+          "kode": "65.03.05.2033",
+          "nama": "Liang Tuer",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buduk_tumu",
+          "kode": "65.03.05.2034",
+          "nama": "Buduk Tumu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_berayang",
+          "kode": "65.03.05.2035",
+          "nama": "Long Berayang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_api",
+          "kode": "65.03.05.2036",
+          "nama": "Pa' Api",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_sire",
+          "kode": "65.03.05.2037",
+          "nama": "Pa' Sire",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wa_yanud",
+          "kode": "65.03.05.2038",
+          "nama": "Wa' Yanud",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_nawang",
+          "kode": "65.03.05.2039",
+          "nama": "Long Nawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_katung",
+          "kode": "65.03.05.2040",
+          "nama": "Long Katung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_bawan",
+          "kode": "65.03.05.2041",
+          "nama": "Long Bawan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_matung",
+          "kode": "65.03.05.2044",
+          "nama": "Long Matung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_rupan",
+          "kode": "65.03.05.2045",
+          "nama": "Long Rupan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liang_biadung",
+          "kode": "65.03.05.2046",
+          "nama": "Liang Biadung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wa_laya",
+          "kode": "65.03.05.2047",
+          "nama": "Wa' Laya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_matung",
+          "kode": "65.03.05.2048",
+          "nama": "Pa' Matung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_terutun",
+          "kode": "65.03.05.2049",
+          "nama": "Pa' Terutun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_putuk",
+          "kode": "65.03.05.2065",
+          "nama": "Pa' Putuk",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sebuku",
+      "kode": "65.03.06",
+      "nama": "Sebuku",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pembeliangan",
+          "kode": "65.03.06.2001",
+          "nama": "Pembeliangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_apas",
+          "kode": "65.03.06.2002",
+          "nama": "Apas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kunyit",
+          "kode": "65.03.06.2003",
+          "nama": "Kunyit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tetaban",
+          "kode": "65.03.06.2004",
+          "nama": "Tetaban",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kekayap",
+          "kode": "65.03.06.2005",
+          "nama": "Kekayap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bebanas",
+          "kode": "65.03.06.2006",
+          "nama": "Bebanas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lulu",
+          "kode": "65.03.06.2007",
+          "nama": "Lulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sujau",
+          "kode": "65.03.06.2008",
+          "nama": "Sujau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_melasu_baru",
+          "kode": "65.03.06.2009",
+          "nama": "Melasu Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_harapan",
+          "kode": "65.03.06.2010",
+          "nama": "Harapan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_krayan_selatan",
+      "kode": "65.03.07",
+      "nama": "Krayan Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_long_pasia",
+          "kode": "65.03.07.2001",
+          "nama": "Long Pasia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liang_lunuk",
+          "kode": "65.03.07.2002",
+          "nama": "Liang Lunuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_ibang",
+          "kode": "65.03.07.2003",
+          "nama": "Pa' Ibang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_amai",
+          "kode": "65.03.07.2004",
+          "nama": "Pa' Amai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_kaber",
+          "kode": "65.03.07.2005",
+          "nama": "Pa' Kaber",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_tera",
+          "kode": "65.03.07.2006",
+          "nama": "Pa' Tera",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_sing",
+          "kode": "65.03.07.2007",
+          "nama": "Pa' Sing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_dalan",
+          "kode": "65.03.07.2009",
+          "nama": "Pa' Dalan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_birar",
+          "kode": "65.03.07.2010",
+          "nama": "Long Birar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_upan",
+          "kode": "65.03.07.2011",
+          "nama": "Pa' Upan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_budung",
+          "kode": "65.03.07.2016",
+          "nama": "Long Budung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_pupung",
+          "kode": "65.03.07.2018",
+          "nama": "Long Pupung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_urang",
+          "kode": "65.03.07.2020",
+          "nama": "Pa' Urang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sebatik_barat",
+      "kode": "65.03.08",
+      "nama": "Sebatik Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_liang_bunyu",
+          "kode": "65.03.08.2001",
+          "nama": "Liang Bunyu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_binalawan",
+          "kode": "65.03.08.2002",
+          "nama": "Binalawan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_setabu",
+          "kode": "65.03.08.2003",
+          "nama": "Setabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bambangan",
+          "kode": "65.03.08.2004",
+          "nama": "Bambangan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_nunukan_selatan",
+      "kode": "65.03.09",
+      "nama": "Nunukan Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_selisun",
+          "kode": "65.03.09.1001",
+          "nama": "Selisun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nunukan_selatan",
+          "kode": "65.03.09.1002",
+          "nama": "Nunukan Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mansapa",
+          "kode": "65.03.09.1003",
+          "nama": "Mansapa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_harapan",
+          "kode": "65.03.09.1004",
+          "nama": "Tanjung Harapan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sebatik_timur",
+      "kode": "65.03.10",
+      "nama": "Sebatik Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sungai_nyamuk",
+          "kode": "65.03.10.2001",
+          "nama": "Sungai Nyamuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_harapan",
+          "kode": "65.03.10.2002",
+          "nama": "Tanjung Harapan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_aru_indah",
+          "kode": "65.03.10.2003",
+          "nama": "Bukit Aru Indah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_aru",
+          "kode": "65.03.10.2004",
+          "nama": "Tanjung Aru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sebatik_utara",
+      "kode": "65.03.11",
+      "nama": "Sebatik Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sungai_pancang",
+          "kode": "65.03.11.2001",
+          "nama": "Sungai Pancang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lapri",
+          "kode": "65.03.11.2002",
+          "nama": "Lapri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seberang",
+          "kode": "65.03.11.2003",
+          "nama": "Seberang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sebatik_tengah",
+      "kode": "65.03.12",
+      "nama": "Sebatik Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sungai_limau",
+          "kode": "65.03.12.2001",
+          "nama": "Sungai Limau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maspul",
+          "kode": "65.03.12.2002",
+          "nama": "Maspul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aji_kuning",
+          "kode": "65.03.12.2003",
+          "nama": "Aji Kuning",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_harapan",
+          "kode": "65.03.12.2004",
+          "nama": "Bukit Harapan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sei_menggaris",
+      "kode": "65.03.13",
+      "nama": "Sei Menggaris",
+      "desa_kelurahan": [
+        {
+          "key": "desa_srinanti",
+          "kode": "65.03.13.2001",
+          "nama": "Srinanti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tabur_lestari",
+          "kode": "65.03.13.2002",
+          "nama": "Tabur Lestari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_samaenre_semaja",
+          "kode": "65.03.13.2003",
+          "nama": "Samaenre Semaja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sekaduyan_taka",
+          "kode": "65.03.13.2004",
+          "nama": "Sekaduyan Taka",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tulin_onsoi",
+      "kode": "65.03.14",
+      "nama": "Tulin Onsoi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sanur",
+          "kode": "65.03.14.2001",
+          "nama": "Sanur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_makmur",
+          "kode": "65.03.14.2002",
+          "nama": "Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_semunad",
+          "kode": "65.03.14.2003",
+          "nama": "Semunad",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sekikilan",
+          "kode": "65.03.14.2004",
+          "nama": "Sekikilan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalunsayan",
+          "kode": "65.03.14.2005",
+          "nama": "Kalunsayan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tembalang",
+          "kode": "65.03.14.2006",
+          "nama": "Tembalang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salang",
+          "kode": "65.03.14.2007",
+          "nama": "Salang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tinampak_i",
+          "kode": "65.03.14.2008",
+          "nama": "Tinampak I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tinampak_ii",
+          "kode": "65.03.14.2009",
+          "nama": "Tinampak II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_naputi",
+          "kode": "65.03.14.2010",
+          "nama": "Naputi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tau_baru",
+          "kode": "65.03.14.2011",
+          "nama": "Tau Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balatikon",
+          "kode": "65.03.14.2012",
+          "nama": "Balatikon",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lumbis_ogong",
+      "kode": "65.03.15",
+      "nama": "Lumbis Ogong",
+      "desa_kelurahan": [
+        {
+          "key": "desa_payang",
+          "kode": "65.03.15.2001",
+          "nama": "Payang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suyadon",
+          "kode": "65.03.15.2002",
+          "nama": "Suyadon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulu_mengolom",
+          "kode": "65.03.15.2003",
+          "nama": "Bulu Mengolom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tukulon",
+          "kode": "65.03.15.2004",
+          "nama": "Tukulon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ubol_sulok",
+          "kode": "65.03.15.2005",
+          "nama": "Ubol Sulok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batung",
+          "kode": "65.03.15.2006",
+          "nama": "Batung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ubol_alung",
+          "kode": "65.03.15.2007",
+          "nama": "Ubol Alung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nansapan",
+          "kode": "65.03.15.2008",
+          "nama": "Nansapan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_samunti",
+          "kode": "65.03.15.2009",
+          "nama": "Samunti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_semata",
+          "kode": "65.03.15.2010",
+          "nama": "Semata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungoi",
+          "kode": "65.03.15.2011",
+          "nama": "Sungoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salan",
+          "kode": "65.03.15.2012",
+          "nama": "Salan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinampila_i",
+          "kode": "65.03.15.2013",
+          "nama": "Sinampila I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paluan",
+          "kode": "65.03.15.2014",
+          "nama": "Paluan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sedalit",
+          "kode": "65.03.15.2015",
+          "nama": "Sedalit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tambalang_hilir",
+          "kode": "65.03.15.2016",
+          "nama": "Tambalang Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tadungus",
+          "kode": "65.03.15.2017",
+          "nama": "Tadungus",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinampila_ii",
+          "kode": "65.03.15.2018",
+          "nama": "Sinampila II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalambuku",
+          "kode": "65.03.15.2019",
+          "nama": "Kalambuku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jukup",
+          "kode": "65.03.15.2020",
+          "nama": "Jukup",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_bulu",
+          "kode": "65.03.15.2021",
+          "nama": "Long Bulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_linsayung",
+          "kode": "65.03.15.2023",
+          "nama": "Linsayung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumantalas",
+          "kode": "65.03.15.2024",
+          "nama": "Tumantalas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sanal",
+          "kode": "65.03.15.2025",
+          "nama": "Sanal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limpakon",
+          "kode": "65.03.15.2026",
+          "nama": "Limpakon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labuk",
+          "kode": "65.03.15.2027",
+          "nama": "Labuk",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sembakung_atulai",
+      "kode": "65.03.16",
+      "nama": "Sembakung Atulai",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lubok_buat",
+          "kode": "65.03.16.2001",
+          "nama": "Lubok Buat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_katul",
+          "kode": "65.03.16.2002",
+          "nama": "Katul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mambulu",
+          "kode": "65.03.16.2003",
+          "nama": "Mambulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pagaluyon",
+          "kode": "65.03.16.2004",
+          "nama": "Pagaluyon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saduman",
+          "kode": "65.03.16.2005",
+          "nama": "Saduman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tulang",
+          "kode": "65.03.16.2006",
+          "nama": "Tulang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sabuluan",
+          "kode": "65.03.16.2007",
+          "nama": "Sabuluan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_keras",
+          "kode": "65.03.16.2008",
+          "nama": "Pulau Keras",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liuk_bulu",
+          "kode": "65.03.16.2009",
+          "nama": "Liuk Bulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_binanun",
+          "kode": "65.03.16.2010",
+          "nama": "Binanun",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_krayan_tengah",
+      "kode": "65.03.17",
+      "nama": "Krayan Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tang_paye",
+          "kode": "65.03.17.2001",
+          "nama": "Tang Paye",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_rungan",
+          "kode": "65.03.17.2002",
+          "nama": "Long Rungan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_kelupan",
+          "kode": "65.03.17.2003",
+          "nama": "Long Kelupan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_padi",
+          "kode": "65.03.17.2004",
+          "nama": "Long Padi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tang_badui",
+          "kode": "65.03.17.2005",
+          "nama": "Tang Badui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_binuang",
+          "kode": "65.03.17.2006",
+          "nama": "Binuang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_mutan",
+          "kode": "65.03.17.2007",
+          "nama": "Long Mutan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_milau",
+          "kode": "65.03.17.2008",
+          "nama": "Pa' Milau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ba_liku",
+          "kode": "65.03.17.2009",
+          "nama": "Ba' Liku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_rian",
+          "kode": "65.03.17.2010",
+          "nama": "Long Rian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_yalau",
+          "kode": "65.03.17.2011",
+          "nama": "Pa' Yalau",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_krayan_timur",
+      "kode": "65.03.18",
+      "nama": "Krayan Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pa_betung",
+          "kode": "65.03.18.2001",
+          "nama": "Pa' Betung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_sepayang",
+          "kode": "65.03.18.2002",
+          "nama": "Long Sepayang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_pawan",
+          "kode": "65.03.18.2003",
+          "nama": "Pa' Pawan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_melade",
+          "kode": "65.03.18.2004",
+          "nama": "Pa' Melade",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_kebuan",
+          "kode": "65.03.18.2005",
+          "nama": "Pa' Kebuan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_umung",
+          "kode": "65.03.18.2006",
+          "nama": "Pa' Umung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_rangeb",
+          "kode": "65.03.18.2007",
+          "nama": "Pa' Rangeb",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_umung",
+          "kode": "65.03.18.2008",
+          "nama": "Long Umung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_tenem",
+          "kode": "65.03.18.2009",
+          "nama": "Long Tenem",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_nuat",
+          "kode": "65.03.18.2010",
+          "nama": "Long Nuat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_pala",
+          "kode": "65.03.18.2011",
+          "nama": "Pa' Pala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinar_baru",
+          "kode": "65.03.18.2012",
+          "nama": "Sinar Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_lidung",
+          "kode": "65.03.18.2013",
+          "nama": "Pa' Lidung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_raye",
+          "kode": "65.03.18.2014",
+          "nama": "Pa' Raye",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bungayan",
+          "kode": "65.03.18.2015",
+          "nama": "Bungayan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wa_yagung",
+          "kode": "65.03.18.2016",
+          "nama": "Wa' Yagung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampung_baru",
+          "kode": "65.03.18.2017",
+          "nama": "Kampung Baru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_krayan_barat",
+      "kode": "65.03.19",
+      "nama": "Krayan Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pa_mulak",
+          "kode": "65.03.19.2001",
+          "nama": "Pa' Mulak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_puak",
+          "kode": "65.03.19.2002",
+          "nama": "Long Puak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_mangan",
+          "kode": "65.03.19.2003",
+          "nama": "Long Mangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buduk_kubul",
+          "kode": "65.03.19.2004",
+          "nama": "Buduk Kubul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_kabid",
+          "kode": "65.03.19.2005",
+          "nama": "Long Kabid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_inan",
+          "kode": "65.03.19.2006",
+          "nama": "Pa' Inan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lembudud",
+          "kode": "65.03.19.2007",
+          "nama": "Lembudud",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_tugul",
+          "kode": "65.03.19.2008",
+          "nama": "Long Tugul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_butal",
+          "kode": "65.03.19.2009",
+          "nama": "Pa' Butal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_delung",
+          "kode": "65.03.19.2010",
+          "nama": "Pa' Delung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_urud",
+          "kode": "65.03.19.2011",
+          "nama": "Pa' Urud",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_kemut",
+          "kode": "65.03.19.2012",
+          "nama": "Pa' Kemut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_kidang",
+          "kode": "65.03.19.2013",
+          "nama": "Pa' Kidang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lembada",
+          "kode": "65.03.19.2014",
+          "nama": "Lembada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_payak",
+          "kode": "65.03.19.2015",
+          "nama": "Pa' Payak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_pirit",
+          "kode": "65.03.19.2016",
+          "nama": "Pa' Pirit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liang_aliq",
+          "kode": "65.03.19.2017",
+          "nama": "Liang Aliq",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sembudud",
+          "kode": "65.03.19.2018",
+          "nama": "Sembudud",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liang_turan",
+          "kode": "65.03.19.2019",
+          "nama": "Liang Turan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liang_bua",
+          "kode": "65.03.19.2020",
+          "nama": "Liang Bua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lepatar",
+          "kode": "65.03.19.2021",
+          "nama": "Lepatar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_mering",
+          "kode": "65.03.19.2022",
+          "nama": "Pa' Mering",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_pani",
+          "kode": "65.03.19.2023",
+          "nama": "Pa' Pani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pa_lutut",
+          "kode": "65.03.19.2024",
+          "nama": "Pa' Lutut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ma_libu",
+          "kode": "65.03.19.2025",
+          "nama": "Ma' Libu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lumbis_pansiangan",
+      "kode": "65.03.20",
+      "nama": "Lumbis Pansiangan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sumentobol",
+          "kode": "65.03.20.2001",
+          "nama": "Sumentobol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nantukidan",
+          "kode": "65.03.20.2002",
+          "nama": "Nantukidan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labang",
+          "kode": "65.03.20.2003",
+          "nama": "Labang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumantipal",
+          "kode": "65.03.20.2004",
+          "nama": "Sumantipal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngawol",
+          "kode": "65.03.20.2005",
+          "nama": "Ngawol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bululaun_hilir",
+          "kode": "65.03.20.2006",
+          "nama": "Bululaun Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lagas",
+          "kode": "65.03.20.2007",
+          "nama": "Lagas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panas",
+          "kode": "65.03.20.2008",
+          "nama": "Panas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langgason",
+          "kode": "65.03.20.2009",
+          "nama": "Langgason",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tantalujuk",
+          "kode": "65.03.20.2010",
+          "nama": "Tantalujuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tambalang_hulu",
+          "kode": "65.03.20.2011",
+          "nama": "Tambalang Hulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuyo",
+          "kode": "65.03.20.2012",
+          "nama": "Kuyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bokok",
+          "kode": "65.03.20.2013",
+          "nama": "Bokok",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lumbis_hulu",
+      "kode": "65.03.21",
+      "nama": "Lumbis Hulu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tau_lumbis",
+          "kode": "65.03.21.2001",
+          "nama": "Tau Lumbis",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lipaga",
+          "kode": "65.03.21.2002",
+          "nama": "Lipaga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bululaun_hulu",
+          "kode": "65.03.21.2003",
+          "nama": "Bululaun Hulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalisun",
+          "kode": "65.03.21.2004",
+          "nama": "Kalisun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mamasin",
+          "kode": "65.03.21.2005",
+          "nama": "Mamasin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sibalu",
+          "kode": "65.03.21.2006",
+          "nama": "Sibalu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_duyan",
+          "kode": "65.03.21.2007",
+          "nama": "Duyan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuntulibing",
+          "kode": "65.03.21.2008",
+          "nama": "Tuntulibing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tetagas",
+          "kode": "65.03.21.2009",
+          "nama": "Tetagas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kabungolor",
+          "kode": "65.03.21.2010",
+          "nama": "Kabungolor",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

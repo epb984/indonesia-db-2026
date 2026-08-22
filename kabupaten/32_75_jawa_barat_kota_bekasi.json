@@ -1,0 +1,441 @@
+{
+  "provinsi": {
+    "key": "jawa_barat",
+    "kode": "32",
+    "nama": "Jawa Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kota_bekasi",
+    "kode": "32.75",
+    "nama": "Kota Bekasi",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 12,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 56,
+    "jumlah_desa_kelurahan": 56
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_bekasi_timur",
+      "kode": "32.75.01",
+      "nama": "Bekasi Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bekasijaya",
+          "kode": "32.75.01.1001",
+          "nama": "Bekasijaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_margahayu",
+          "kode": "32.75.01.1002",
+          "nama": "Margahayu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_durenjaya",
+          "kode": "32.75.01.1003",
+          "nama": "Durenjaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_arenjaya",
+          "kode": "32.75.01.1004",
+          "nama": "Arenjaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bekasi_barat",
+      "kode": "32.75.02",
+      "nama": "Bekasi Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bintara",
+          "kode": "32.75.02.1001",
+          "nama": "Bintara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kranji",
+          "kode": "32.75.02.1002",
+          "nama": "Kranji",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kotabaru",
+          "kode": "32.75.02.1003",
+          "nama": "Kotabaru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bintarajaya",
+          "kode": "32.75.02.1004",
+          "nama": "Bintarajaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jakasampurna",
+          "kode": "32.75.02.1005",
+          "nama": "Jakasampurna",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bekasi_utara",
+      "kode": "32.75.03",
+      "nama": "Bekasi Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kaliabang_tengah",
+          "kode": "32.75.03.1001",
+          "nama": "Kaliabang Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_perwira",
+          "kode": "32.75.03.1002",
+          "nama": "Perwira",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_harapanbaru",
+          "kode": "32.75.03.1003",
+          "nama": "Harapanbaru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teluk_pucung",
+          "kode": "32.75.03.1004",
+          "nama": "Teluk Pucung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_margamulya",
+          "kode": "32.75.03.1005",
+          "nama": "Margamulya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_harapanjaya",
+          "kode": "32.75.03.1006",
+          "nama": "Harapanjaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bekasi_selatan",
+      "kode": "32.75.04",
+      "nama": "Bekasi Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pekayonjaya",
+          "kode": "32.75.04.1001",
+          "nama": "Pekayonjaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_margajaya",
+          "kode": "32.75.04.1002",
+          "nama": "Margajaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jakamulya",
+          "kode": "32.75.04.1003",
+          "nama": "Jakamulya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jakasetia",
+          "kode": "32.75.04.1004",
+          "nama": "Jakasetia",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kayuringinjaya",
+          "kode": "32.75.04.1005",
+          "nama": "Kayuringinjaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rawalumbu",
+      "kode": "32.75.05",
+      "nama": "Rawalumbu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bojong_rawalumbu",
+          "kode": "32.75.05.1001",
+          "nama": "Bojong Rawalumbu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pengasinan",
+          "kode": "32.75.05.1002",
+          "nama": "Pengasinan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sepanjangjaya",
+          "kode": "32.75.05.1003",
+          "nama": "Sepanjangjaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bojongmenteng",
+          "kode": "32.75.05.1004",
+          "nama": "Bojongmenteng",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_medansatria",
+      "kode": "32.75.06",
+      "nama": "Medansatria",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_medansatria",
+          "kode": "32.75.06.1001",
+          "nama": "Medansatria",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_harapanmulya",
+          "kode": "32.75.06.1002",
+          "nama": "Harapanmulya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pejuang",
+          "kode": "32.75.06.1003",
+          "nama": "Pejuang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalibaru",
+          "kode": "32.75.06.1004",
+          "nama": "Kalibaru",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bantargebang",
+      "kode": "32.75.07",
+      "nama": "Bantargebang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bantargebang",
+          "kode": "32.75.07.1003",
+          "nama": "Bantargebang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cikiwul",
+          "kode": "32.75.07.1004",
+          "nama": "Cikiwul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ciketingudik",
+          "kode": "32.75.07.1007",
+          "nama": "Ciketingudik",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumurbatu",
+          "kode": "32.75.07.1008",
+          "nama": "Sumurbatu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pondokgede",
+      "kode": "32.75.08",
+      "nama": "Pondokgede",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_jatiwaringin",
+          "kode": "32.75.08.1001",
+          "nama": "Jatiwaringin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatibening",
+          "kode": "32.75.08.1002",
+          "nama": "Jatibening",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatimakmur",
+          "kode": "32.75.08.1003",
+          "nama": "Jatimakmur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatibening_baru",
+          "kode": "32.75.08.1006",
+          "nama": "Jatibening Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jaticempaka",
+          "kode": "32.75.08.1007",
+          "nama": "Jaticempaka",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jatiasih",
+      "kode": "32.75.09",
+      "nama": "Jatiasih",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_jatimekar",
+          "kode": "32.75.09.1001",
+          "nama": "Jatimekar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatiasih",
+          "kode": "32.75.09.1002",
+          "nama": "Jatiasih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatikramat",
+          "kode": "32.75.09.1003",
+          "nama": "Jatikramat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatirasa",
+          "kode": "32.75.09.1004",
+          "nama": "Jatirasa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatiluhur",
+          "kode": "32.75.09.1005",
+          "nama": "Jatiluhur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatisari",
+          "kode": "32.75.09.1006",
+          "nama": "Jatisari",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jatisampurna",
+      "kode": "32.75.10",
+      "nama": "Jatisampurna",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_jatisampurna",
+          "kode": "32.75.10.1001",
+          "nama": "Jatisampurna",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatikarya",
+          "kode": "32.75.10.1002",
+          "nama": "Jatikarya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatiranggon",
+          "kode": "32.75.10.1003",
+          "nama": "Jatiranggon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatirangga",
+          "kode": "32.75.10.1004",
+          "nama": "Jatirangga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatiraden",
+          "kode": "32.75.10.1005",
+          "nama": "Jatiraden",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mustikajaya",
+      "kode": "32.75.11",
+      "nama": "Mustikajaya",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_padurenan",
+          "kode": "32.75.11.1001",
+          "nama": "Padurenan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cimuning",
+          "kode": "32.75.11.1002",
+          "nama": "Cimuning",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mustikajaya",
+          "kode": "32.75.11.1003",
+          "nama": "Mustikajaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mustikasari",
+          "kode": "32.75.11.1004",
+          "nama": "Mustikasari",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pondokmelati",
+      "kode": "32.75.12",
+      "nama": "Pondokmelati",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_jatirahayu",
+          "kode": "32.75.12.1001",
+          "nama": "Jatirahayu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatiwarna",
+          "kode": "32.75.12.1002",
+          "nama": "Jatiwarna",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatimelati",
+          "kode": "32.75.12.1003",
+          "nama": "Jatimelati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatimurni",
+          "kode": "32.75.12.1004",
+          "nama": "Jatimurni",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+{
+  "provinsi": {
+    "key": "aceh",
+    "kode": "11",
+    "nama": "Aceh"
+  },
+  "kabupaten_kota": {
+    "key": "kota_banda_aceh",
+    "kode": "11.71",
+    "nama": "Kota Banda Aceh",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 9,
+    "jumlah_desa": 90,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 90
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_baiturrahman",
+      "kode": "11.71.01",
+      "nama": "Baiturrahman",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kampung_baru",
+          "kode": "11.71.01.2001",
+          "nama": "Kampung Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_neusu_jaya",
+          "kode": "11.71.01.2002",
+          "nama": "Neusu Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukaramai",
+          "kode": "11.71.01.2003",
+          "nama": "Sukaramai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seutui",
+          "kode": "11.71.01.2004",
+          "nama": "Seutui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peuniti",
+          "kode": "11.71.01.2005",
+          "nama": "Peuniti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_neusu_aceh",
+          "kode": "11.71.01.2006",
+          "nama": "Neusu Aceh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ateuk_pahlawan",
+          "kode": "11.71.01.2007",
+          "nama": "Ateuk Pahlawan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ateuk_jawo",
+          "kode": "11.71.01.2008",
+          "nama": "Ateuk Jawo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ateuk_deah_tanoh",
+          "kode": "11.71.01.2009",
+          "nama": "Ateuk Deah Tanoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ateuk_munjeng",
+          "kode": "11.71.01.2010",
+          "nama": "Ateuk Munjeng",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kuta_alam",
+      "kode": "11.71.02",
+      "nama": "Kuta Alam",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mulia",
+          "kode": "11.71.02.2001",
+          "nama": "Mulia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peunayong",
+          "kode": "11.71.02.2002",
+          "nama": "Peunayong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laksana",
+          "kode": "11.71.02.2003",
+          "nama": "Laksana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keuramat",
+          "kode": "11.71.02.2004",
+          "nama": "Keuramat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kota_baru",
+          "kode": "11.71.02.2005",
+          "nama": "Kota Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beurawe",
+          "kode": "11.71.02.2006",
+          "nama": "Beurawe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuta_alam",
+          "kode": "11.71.02.2007",
+          "nama": "Kuta Alam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bandar_baru",
+          "kode": "11.71.02.2008",
+          "nama": "Bandar Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamdingin",
+          "kode": "11.71.02.2009",
+          "nama": "Lamdingin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lampulo",
+          "kode": "11.71.02.2010",
+          "nama": "Lampulo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lambaro_skep",
+          "kode": "11.71.02.2011",
+          "nama": "Lambaro Skep",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_meuraxa",
+      "kode": "11.71.03",
+      "nama": "Meuraxa",
+      "desa_kelurahan": [
+        {
+          "key": "desa_punge_jurong",
+          "kode": "11.71.03.2001",
+          "nama": "Punge Jurong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulee_lheue",
+          "kode": "11.71.03.2002",
+          "nama": "Ulee Lheue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lambung",
+          "kode": "11.71.03.2003",
+          "nama": "Lambung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_deah_glumpang",
+          "kode": "11.71.03.2004",
+          "nama": "Deah Glumpang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_deah_baro",
+          "kode": "11.71.03.2005",
+          "nama": "Deah Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alue_deah_teungoh",
+          "kode": "11.71.03.2006",
+          "nama": "Alue Deah Teungoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lampaseh_aceh",
+          "kode": "11.71.03.2007",
+          "nama": "Lampaseh Aceh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_oi",
+          "kode": "11.71.03.2008",
+          "nama": "Blang Oi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_asoe_nanggroe",
+          "kode": "11.71.03.2009",
+          "nama": "Asoe Nanggroe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gampong_blang",
+          "kode": "11.71.03.2010",
+          "nama": "Gampong Blang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gampong_pie",
+          "kode": "11.71.03.2011",
+          "nama": "Gampong Pie",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamjabat",
+          "kode": "11.71.03.2012",
+          "nama": "Lamjabat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_lamkuweuh",
+          "kode": "11.71.03.2013",
+          "nama": "Cot Lamkuweuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_surien",
+          "kode": "11.71.03.2014",
+          "nama": "Surien",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gampong_baro",
+          "kode": "11.71.03.2015",
+          "nama": "Gampong Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_punge_ujong",
+          "kode": "11.71.03.2016",
+          "nama": "Punge Ujong",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_syiah_kuala",
+      "kode": "11.71.04",
+      "nama": "Syiah Kuala",
+      "desa_kelurahan": [
+        {
+          "key": "desa_jeulingke",
+          "kode": "11.71.04.2001",
+          "nama": "Jeulingke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tibang",
+          "kode": "11.71.04.2002",
+          "nama": "Tibang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_deah_raya",
+          "kode": "11.71.04.2003",
+          "nama": "Deah Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alue_naga",
+          "kode": "11.71.04.2004",
+          "nama": "Alue Naga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ie_masen_kayee_adang",
+          "kode": "11.71.04.2005",
+          "nama": "Ie Masen Kayee Adang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pineung",
+          "kode": "11.71.04.2006",
+          "nama": "Pineung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamgugob",
+          "kode": "11.71.04.2007",
+          "nama": "Lamgugob",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kopelma_darussalam",
+          "kode": "11.71.04.2008",
+          "nama": "Kopelma Darussalam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rukoh",
+          "kode": "11.71.04.2009",
+          "nama": "Rukoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peurada",
+          "kode": "11.71.04.2010",
+          "nama": "Peurada",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lueng_bata",
+      "kode": "11.71.05",
+      "nama": "Lueng Bata",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lueng_bata",
+          "kode": "11.71.05.2001",
+          "nama": "Lueng Bata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_mesjid",
+          "kode": "11.71.05.2002",
+          "nama": "Cot Mesjid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panteriek",
+          "kode": "11.71.05.2003",
+          "nama": "Panteriek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_cut",
+          "kode": "11.71.05.2004",
+          "nama": "Blang Cut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamseupeung",
+          "kode": "11.71.05.2005",
+          "nama": "Lamseupeung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batoh",
+          "kode": "11.71.05.2006",
+          "nama": "Batoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_damai",
+          "kode": "11.71.05.2007",
+          "nama": "Suka Damai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamdom",
+          "kode": "11.71.05.2008",
+          "nama": "Lamdom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lampaloh",
+          "kode": "11.71.05.2009",
+          "nama": "Lampaloh",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kuta_raja",
+      "kode": "11.71.06",
+      "nama": "Kuta Raja",
+      "desa_kelurahan": [
+        {
+          "key": "desa_keudah",
+          "kode": "11.71.06.2001",
+          "nama": "Keudah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peulanggahan",
+          "kode": "11.71.06.2002",
+          "nama": "Peulanggahan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_merduati",
+          "kode": "11.71.06.2003",
+          "nama": "Merduati",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lampaseh_kota",
+          "kode": "11.71.06.2004",
+          "nama": "Lampaseh Kota",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gampong_pande",
+          "kode": "11.71.06.2005",
+          "nama": "Gampong Pande",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gampong_jawa",
+          "kode": "11.71.06.2006",
+          "nama": "Gampong Jawa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_banda_raya",
+      "kode": "11.71.07",
+      "nama": "Banda Raya",
+      "desa_kelurahan": [
+        {
+          "key": "desa_geuceu_komplek",
+          "kode": "11.71.07.2001",
+          "nama": "Geuceu Komplek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamlagang",
+          "kode": "11.71.07.2002",
+          "nama": "Lamlagang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_geuceu_iniem",
+          "kode": "11.71.07.2003",
+          "nama": "Geuceu Iniem",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_geuceu_kayee_jato",
+          "kode": "11.71.07.2004",
+          "nama": "Geuceu Kayee Jato",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lam_ara",
+          "kode": "11.71.07.2005",
+          "nama": "Lam Ara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lhong_raya",
+          "kode": "11.71.07.2006",
+          "nama": "Lhong Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mibo",
+          "kode": "11.71.07.2007",
+          "nama": "Mibo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peunyerat",
+          "kode": "11.71.07.2008",
+          "nama": "Peunyerat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lhong_cut",
+          "kode": "11.71.07.2009",
+          "nama": "Lhong Cut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lampeuot",
+          "kode": "11.71.07.2010",
+          "nama": "Lampeuot",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jaya_baru",
+      "kode": "11.71.08",
+      "nama": "Jaya Baru",
+      "desa_kelurahan": [
+        {
+          "key": "desa_punge_blang_cut",
+          "kode": "11.71.08.2001",
+          "nama": "Punge Blang Cut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bitai",
+          "kode": "11.71.08.2002",
+          "nama": "Bitai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamjamee",
+          "kode": "11.71.08.2003",
+          "nama": "Lamjamee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulee_pata",
+          "kode": "11.71.08.2004",
+          "nama": "Ulee Pata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lampoh_daya",
+          "kode": "11.71.08.2005",
+          "nama": "Lampoh Daya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_emperom",
+          "kode": "11.71.08.2006",
+          "nama": "Emperom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_geuceu_meunara",
+          "kode": "11.71.08.2007",
+          "nama": "Geuceu Meunara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamteumen_timur",
+          "kode": "11.71.08.2008",
+          "nama": "Lamteumen Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamteumen_barat",
+          "kode": "11.71.08.2009",
+          "nama": "Lamteumen Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ulee_kareng",
+      "kode": "11.71.09",
+      "nama": "Ulee Kareng",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lambhuk",
+          "kode": "11.71.09.2001",
+          "nama": "Lambhuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamteh",
+          "kode": "11.71.09.2002",
+          "nama": "Lamteh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ilie",
+          "kode": "11.71.09.2003",
+          "nama": "Ilie",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pango_raya",
+          "kode": "11.71.09.2004",
+          "nama": "Pango Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pango_deah",
+          "kode": "11.71.09.2005",
+          "nama": "Pango Deah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ceurih",
+          "kode": "11.71.09.2006",
+          "nama": "Ceurih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doy",
+          "kode": "11.71.09.2007",
+          "nama": "Doy",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamglumpang",
+          "kode": "11.71.09.2008",
+          "nama": "Lamglumpang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ie_masen_ulee_kareng",
+          "kode": "11.71.09.2009",
+          "nama": "Ie Masen Ulee Kareng",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

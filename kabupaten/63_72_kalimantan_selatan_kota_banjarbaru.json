@@ -1,0 +1,176 @@
+{
+  "provinsi": {
+    "key": "kalimantan_selatan",
+    "kode": "63",
+    "nama": "Kalimantan Selatan"
+  },
+  "kabupaten_kota": {
+    "key": "kota_banjarbaru",
+    "kode": "63.72",
+    "nama": "Kota Banjarbaru",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 20,
+    "jumlah_desa_kelurahan": 20
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_landasan_ulin",
+      "kode": "63.72.02",
+      "nama": "Landasan Ulin",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_landasan_ulin_timur",
+          "kode": "63.72.02.1003",
+          "nama": "Landasan Ulin Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_guntung_payung",
+          "kode": "63.72.02.1004",
+          "nama": "Guntung Payung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_guntung_manggis",
+          "kode": "63.72.02.1005",
+          "nama": "Guntung Manggis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_syamsudin_noor",
+          "kode": "63.72.02.1006",
+          "nama": "Syamsudin Noor",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cempaka",
+      "kode": "63.72.03",
+      "nama": "Cempaka",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_palam",
+          "kode": "63.72.03.1001",
+          "nama": "Palam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bangkal",
+          "kode": "63.72.03.1002",
+          "nama": "Bangkal",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_tiung",
+          "kode": "63.72.03.1003",
+          "nama": "Sungai Tiung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cempaka",
+          "kode": "63.72.03.1004",
+          "nama": "Cempaka",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_banjarbaru_utara",
+      "kode": "63.72.04",
+      "nama": "Banjarbaru Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_loktabat_utara",
+          "kode": "63.72.04.1001",
+          "nama": "Loktabat Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mentaos",
+          "kode": "63.72.04.1002",
+          "nama": "Mentaos",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_komet",
+          "kode": "63.72.04.1003",
+          "nama": "Komet",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_ulin",
+          "kode": "63.72.04.1004",
+          "nama": "Sungai Ulin",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_banjarbaru_selatan",
+      "kode": "63.72.05",
+      "nama": "Banjarbaru Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sungai_besar",
+          "kode": "63.72.05.1001",
+          "nama": "Sungai Besar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_loktabat_selatan",
+          "kode": "63.72.05.1002",
+          "nama": "Loktabat Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kemuning",
+          "kode": "63.72.05.1003",
+          "nama": "Kemuning",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_guntung_paikat",
+          "kode": "63.72.05.1004",
+          "nama": "Guntung Paikat",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_liang_anggang",
+      "kode": "63.72.06",
+      "nama": "Liang Anggang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_landasan_ulin_barat",
+          "kode": "63.72.06.1001",
+          "nama": "Landasan Ulin Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_landasan_ulin_tengah",
+          "kode": "63.72.06.1002",
+          "nama": "Landasan Ulin Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_landasan_ulin_utara",
+          "kode": "63.72.06.1003",
+          "nama": "Landasan Ulin Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_landasan_ulin_selatan",
+          "kode": "63.72.06.1004",
+          "nama": "Landasan Ulin Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

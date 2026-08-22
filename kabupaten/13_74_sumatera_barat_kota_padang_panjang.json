@@ -1,0 +1,131 @@
+{
+  "provinsi": {
+    "key": "sumatera_barat",
+    "kode": "13",
+    "nama": "Sumatera Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kota_padang_panjang",
+    "kode": "13.74",
+    "nama": "Kota Padang Panjang",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 2,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 16,
+    "jumlah_desa_kelurahan": 16
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_padang_panjang_timur",
+      "kode": "13.74.01",
+      "nama": "Padang Panjang Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_ganting",
+          "kode": "13.74.01.1001",
+          "nama": "Ganting",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sigando",
+          "kode": "13.74.01.1002",
+          "nama": "Sigando",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ekor_lubuk",
+          "kode": "13.74.01.1003",
+          "nama": "Ekor Lubuk",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ngalau",
+          "kode": "13.74.01.1004",
+          "nama": "Ngalau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_guguk_malintang",
+          "kode": "13.74.01.1005",
+          "nama": "Guguk Malintang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_koto_panjang",
+          "kode": "13.74.01.1006",
+          "nama": "Koto Panjang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_koto_katik",
+          "kode": "13.74.01.1007",
+          "nama": "Koto Katik",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanah_pak_lambik",
+          "kode": "13.74.01.1008",
+          "nama": "Tanah Pak Lambik",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_padang_panjang_barat",
+      "kode": "13.74.02",
+      "nama": "Padang Panjang Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bukit_surungan",
+          "kode": "13.74.02.1001",
+          "nama": "Bukit Surungan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_usang",
+          "kode": "13.74.02.1002",
+          "nama": "Pasar Usang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_manggis",
+          "kode": "13.74.02.1003",
+          "nama": "Kampung Manggis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_silaing_bawah",
+          "kode": "13.74.02.1004",
+          "nama": "Silaing Bawah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_silaing_atas",
+          "kode": "13.74.02.1005",
+          "nama": "Silaing Atas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_baru",
+          "kode": "13.74.02.1006",
+          "nama": "Pasar Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanah_hitam",
+          "kode": "13.74.02.1007",
+          "nama": "Tanah Hitam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_balai_balai",
+          "kode": "13.74.02.1008",
+          "nama": "Balai-balai",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

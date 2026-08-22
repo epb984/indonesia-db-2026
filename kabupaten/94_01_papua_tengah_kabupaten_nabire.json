@@ -1,0 +1,612 @@
+{
+  "provinsi": {
+    "key": "papua_tengah",
+    "kode": "94",
+    "nama": "Papua Tengah"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_nabire",
+    "kode": "94.01",
+    "nama": "Kabupaten Nabire",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 15,
+    "jumlah_desa": 72,
+    "jumlah_kelurahan": 9,
+    "jumlah_desa_kelurahan": 81
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_nabire",
+      "kode": "94.01.01",
+      "nama": "Nabire",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_wonorejo",
+          "kode": "94.01.01.1001",
+          "nama": "Wonorejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kali_bobo",
+          "kode": "94.01.01.1002",
+          "nama": "Kali Bobo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_morgo",
+          "kode": "94.01.01.1003",
+          "nama": "Morgo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_girimulyo",
+          "kode": "94.01.01.1004",
+          "nama": "Girimulyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_tumaritis",
+          "kode": "94.01.01.1005",
+          "nama": "Karang Tumaritis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_oyehe",
+          "kode": "94.01.01.1006",
+          "nama": "Oyehe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_mulia",
+          "kode": "94.01.01.1007",
+          "nama": "Karang Mulia",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nabarua",
+          "kode": "94.01.01.1008",
+          "nama": "Nabarua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_siriwini",
+          "kode": "94.01.01.1009",
+          "nama": "Siriwini",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_kalisusu",
+          "kode": "94.01.01.2010",
+          "nama": "Kalisusu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kali_harapan",
+          "kode": "94.01.01.2011",
+          "nama": "Kali Harapan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sanoba",
+          "kode": "94.01.01.2012",
+          "nama": "Sanoba",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_napan",
+      "kode": "94.01.02",
+      "nama": "Napan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_napan",
+          "kode": "94.01.02.2001",
+          "nama": "Napan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_masipawa",
+          "kode": "94.01.02.2002",
+          "nama": "Masipawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_weinami",
+          "kode": "94.01.02.2003",
+          "nama": "Weinami",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_yaur",
+      "kode": "94.01.03",
+      "nama": "Yaur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_yaur",
+          "kode": "94.01.03.2001",
+          "nama": "Yaur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_akudiomi",
+          "kode": "94.01.03.2002",
+          "nama": "Akudiomi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sima",
+          "kode": "94.01.03.2003",
+          "nama": "Sima",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wami",
+          "kode": "94.01.03.2004",
+          "nama": "Wami",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_uwapa",
+      "kode": "94.01.04",
+      "nama": "Uwapa",
+      "desa_kelurahan": [
+        {
+          "key": "desa_topo",
+          "kode": "94.01.04.2001",
+          "nama": "Topo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_urumusu",
+          "kode": "94.01.04.2002",
+          "nama": "Urumusu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marga_jaya",
+          "kode": "94.01.04.2003",
+          "nama": "Marga Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_argo_mulyo",
+          "kode": "94.01.04.2004",
+          "nama": "Argo Mulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_topo_jaya",
+          "kode": "94.01.04.2005",
+          "nama": "Topo Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gamei_jaya",
+          "kode": "94.01.04.2006",
+          "nama": "Gamei Jaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wanggar",
+      "kode": "94.01.05",
+      "nama": "Wanggar",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bumi_mulia",
+          "kode": "94.01.05.2001",
+          "nama": "Bumi Mulia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karadiri",
+          "kode": "94.01.05.2002",
+          "nama": "Karadiri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wanggar_makmur",
+          "kode": "94.01.05.2003",
+          "nama": "Wanggar Makmur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siriwo",
+      "kode": "94.01.06",
+      "nama": "Siriwo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_unipo",
+          "kode": "94.01.06.2001",
+          "nama": "Unipo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aibore",
+          "kode": "94.01.06.2002",
+          "nama": "Aibore",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_epomani",
+          "kode": "94.01.06.2003",
+          "nama": "Epomani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tibai",
+          "kode": "94.01.06.2004",
+          "nama": "Tibai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mabou",
+          "kode": "94.01.06.2005",
+          "nama": "Mabou",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ugida",
+          "kode": "94.01.06.2006",
+          "nama": "Ugida",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_makimi",
+      "kode": "94.01.07",
+      "nama": "Makimi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_makimi",
+          "kode": "94.01.07.2001",
+          "nama": "Makimi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nifasi",
+          "kode": "94.01.07.2002",
+          "nama": "Nifasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_biha",
+          "kode": "94.01.07.2003",
+          "nama": "Biha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lagari_jaya",
+          "kode": "94.01.07.2004",
+          "nama": "Lagari Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maidei",
+          "kode": "94.01.07.2005",
+          "nama": "Maidei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manunggal_jaya",
+          "kode": "94.01.07.2006",
+          "nama": "Manunggal Jaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_teluk_umar",
+      "kode": "94.01.08",
+      "nama": "Teluk Umar",
+      "desa_kelurahan": [
+        {
+          "key": "desa_napan_yaur",
+          "kode": "94.01.08.2001",
+          "nama": "Napan Yaur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yeretuar",
+          "kode": "94.01.08.2002",
+          "nama": "Yeretuar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bawei",
+          "kode": "94.01.08.2003",
+          "nama": "Bawei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_goni",
+          "kode": "94.01.08.2004",
+          "nama": "Goni",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_teluk_kimi",
+      "kode": "94.01.09",
+      "nama": "Teluk Kimi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_samabusa",
+          "kode": "94.01.09.2001",
+          "nama": "Samabusa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waharia",
+          "kode": "94.01.09.2002",
+          "nama": "Waharia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kimi",
+          "kode": "94.01.09.2003",
+          "nama": "Kimi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lani",
+          "kode": "94.01.09.2004",
+          "nama": "Lani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_mandidi",
+          "kode": "94.01.09.2005",
+          "nama": "Air Mandidi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_yaro",
+      "kode": "94.01.10",
+      "nama": "Yaro",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wanggar_sari",
+          "kode": "94.01.10.2001",
+          "nama": "Wanggar Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wiraska",
+          "kode": "94.01.10.2002",
+          "nama": "Wiraska",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yaro_makmur",
+          "kode": "94.01.10.2003",
+          "nama": "Yaro Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jaya_mukti",
+          "kode": "94.01.10.2004",
+          "nama": "Jaya Mukti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wanggar_pantai",
+          "kode": "94.01.10.2005",
+          "nama": "Wanggar Pantai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ororodo",
+          "kode": "94.01.10.2006",
+          "nama": "Ororodo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bomopai",
+          "kode": "94.01.10.2007",
+          "nama": "Bomopai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parauto",
+          "kode": "94.01.10.2008",
+          "nama": "Parauto",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wapoga",
+      "kode": "94.01.11",
+      "nama": "Wapoga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_totoberi",
+          "kode": "94.01.11.2001",
+          "nama": "Totoberi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_samanui",
+          "kode": "94.01.11.2002",
+          "nama": "Samanui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kamarisano",
+          "kode": "94.01.11.2003",
+          "nama": "Kamarisano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taumi",
+          "kode": "94.01.11.2004",
+          "nama": "Taumi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keuw",
+          "kode": "94.01.11.2005",
+          "nama": "Keuw",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_nabire_barat",
+      "kode": "94.01.12",
+      "nama": "Nabire Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bumi_raya",
+          "kode": "94.01.12.2001",
+          "nama": "Bumi Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waroki",
+          "kode": "94.01.12.2002",
+          "nama": "Waroki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gerbang_sadu",
+          "kode": "94.01.12.2003",
+          "nama": "Gerbang Sadu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kali_semen",
+          "kode": "94.01.12.2004",
+          "nama": "Kali Semen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wadio",
+          "kode": "94.01.12.2005",
+          "nama": "Wadio",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_moora",
+      "kode": "94.01.13",
+      "nama": "Moora",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mambor",
+          "kode": "94.01.13.2001",
+          "nama": "Mambor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hariti",
+          "kode": "94.01.13.2002",
+          "nama": "Hariti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_moor",
+          "kode": "94.01.13.2003",
+          "nama": "Moor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kama",
+          "kode": "94.01.13.2004",
+          "nama": "Kama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_arui",
+          "kode": "94.01.13.2005",
+          "nama": "Arui",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dipa",
+      "kode": "94.01.14",
+      "nama": "Dipa",
+      "desa_kelurahan": [
+        {
+          "key": "desa_epouwa",
+          "kode": "94.01.14.2001",
+          "nama": "Epouwa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dikiya",
+          "kode": "94.01.14.2002",
+          "nama": "Dikiya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tagauto",
+          "kode": "94.01.14.2003",
+          "nama": "Tagauto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jigikebo",
+          "kode": "94.01.14.2004",
+          "nama": "Jigikebo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jainoa",
+          "kode": "94.01.14.2005",
+          "nama": "Jainoa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_menou",
+      "kode": "94.01.15",
+      "nama": "Menou",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kunupi",
+          "kode": "94.01.15.2001",
+          "nama": "Kunupi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ogiyai",
+          "kode": "94.01.15.2002",
+          "nama": "Ogiyai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lokodimi",
+          "kode": "94.01.15.2003",
+          "nama": "Lokodimi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yegeugi",
+          "kode": "94.01.15.2004",
+          "nama": "Yegeugi",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

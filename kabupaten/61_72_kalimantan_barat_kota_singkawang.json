@@ -1,0 +1,212 @@
+{
+  "provinsi": {
+    "key": "kalimantan_barat",
+    "kode": "61",
+    "nama": "Kalimantan Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kota_singkawang",
+    "kode": "61.72",
+    "nama": "Kota Singkawang",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 26,
+    "jumlah_desa_kelurahan": 26
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_singkawang_tengah",
+      "kode": "61.72.01",
+      "nama": "Singkawang Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_roban",
+          "kode": "61.72.01.1001",
+          "nama": "Roban",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_condong",
+          "kode": "61.72.01.1002",
+          "nama": "Condong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sekip_lama",
+          "kode": "61.72.01.1003",
+          "nama": "Sekip Lama",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jawa",
+          "kode": "61.72.01.1004",
+          "nama": "Jawa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukit_batu",
+          "kode": "61.72.01.1005",
+          "nama": "Bukit Batu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_wie",
+          "kode": "61.72.01.1006",
+          "nama": "Sungai Wie",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_singkawang_barat",
+      "kode": "61.72.02",
+      "nama": "Singkawang Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pasiran",
+          "kode": "61.72.02.1001",
+          "nama": "Pasiran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_melayu",
+          "kode": "61.72.02.1002",
+          "nama": "Melayu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tengah",
+          "kode": "61.72.02.1003",
+          "nama": "Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kuala",
+          "kode": "61.72.02.1004",
+          "nama": "Kuala",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_singkawang_timur",
+      "kode": "61.72.03",
+      "nama": "Singkawang Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pajintan",
+          "kode": "61.72.03.1001",
+          "nama": "Pajintan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nyarumkop",
+          "kode": "61.72.03.1002",
+          "nama": "Nyarumkop",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_maya_sopa",
+          "kode": "61.72.03.1003",
+          "nama": "Maya Sopa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bagak_sahwa",
+          "kode": "61.72.03.1004",
+          "nama": "Bagak Sahwa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sanggau_kulor",
+          "kode": "61.72.03.1005",
+          "nama": "Sanggau Kulor",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_singkawang_utara",
+      "kode": "61.72.04",
+      "nama": "Singkawang Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sungai_garam_hilir",
+          "kode": "61.72.04.1001",
+          "nama": "Sungai Garam Hilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_naram",
+          "kode": "61.72.04.1002",
+          "nama": "Naram",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_bulan",
+          "kode": "61.72.04.1003",
+          "nama": "Sungai Bulan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_rasau",
+          "kode": "61.72.04.1004",
+          "nama": "Sungai Rasau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_setapuk_kecil",
+          "kode": "61.72.04.1005",
+          "nama": "Setapuk Kecil",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_setapuk_besar",
+          "kode": "61.72.04.1006",
+          "nama": "Setapuk Besar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_semelagi_kecil",
+          "kode": "61.72.04.1007",
+          "nama": "Semelagi Kecil",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_singkawang_selatan",
+      "kode": "61.72.05",
+      "nama": "Singkawang Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sedau",
+          "kode": "61.72.05.1001",
+          "nama": "Sedau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sagatani",
+          "kode": "61.72.05.1002",
+          "nama": "Sagatani",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sijangkung",
+          "kode": "61.72.05.1003",
+          "nama": "Sijangkung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pangmilang",
+          "kode": "61.72.05.1004",
+          "nama": "Pangmilang",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

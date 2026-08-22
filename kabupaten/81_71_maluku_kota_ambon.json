@@ -1,0 +1,356 @@
+{
+  "provinsi": {
+    "key": "maluku",
+    "kode": "81",
+    "nama": "Maluku"
+  },
+  "kabupaten_kota": {
+    "key": "kota_ambon",
+    "kode": "81.71",
+    "nama": "Kota Ambon",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 30,
+    "jumlah_kelurahan": 20,
+    "jumlah_desa_kelurahan": 50
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_nusaniwe",
+      "kode": "81.71.01",
+      "nama": "Nusaniwe",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_nusaniwe",
+          "kode": "81.71.01.1006",
+          "nama": "Nusaniwe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wainitu",
+          "kode": "81.71.01.1007",
+          "nama": "Wainitu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_benteng",
+          "kode": "81.71.01.1008",
+          "nama": "Benteng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kudamati",
+          "kode": "81.71.01.1009",
+          "nama": "Kudamati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mangga_dua",
+          "kode": "81.71.01.1010",
+          "nama": "Mangga Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_urimessing",
+          "kode": "81.71.01.1011",
+          "nama": "Urimessing",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_waihaong",
+          "kode": "81.71.01.1012",
+          "nama": "Waihaong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_silale",
+          "kode": "81.71.01.1013",
+          "nama": "Silale",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_latuhalat",
+          "kode": "81.71.01.2001",
+          "nama": "Latuhalat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seilale",
+          "kode": "81.71.01.2002",
+          "nama": "Seilale",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nusaniwe",
+          "kode": "81.71.01.2003",
+          "nama": "Nusaniwe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_amahusu",
+          "kode": "81.71.01.2004",
+          "nama": "Amahusu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_urimessing",
+          "kode": "81.71.01.2005",
+          "nama": "Urimessing",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sirimau",
+      "kode": "81.71.02",
+      "nama": "Sirimau",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pandan_kasturi",
+          "kode": "81.71.02.1010",
+          "nama": "Pandan Kasturi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rijali",
+          "kode": "81.71.02.1011",
+          "nama": "Rijali",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_amantelu",
+          "kode": "81.71.02.1012",
+          "nama": "Amantelu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_panjang",
+          "kode": "81.71.02.1013",
+          "nama": "Karang Panjang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_waihoka",
+          "kode": "81.71.02.1014",
+          "nama": "Waihoka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_meja",
+          "kode": "81.71.02.1015",
+          "nama": "Batu Meja",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_gajah",
+          "kode": "81.71.02.1016",
+          "nama": "Batu Gajah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_uritetu",
+          "kode": "81.71.02.1017",
+          "nama": "Uritetu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_honipopu",
+          "kode": "81.71.02.1018",
+          "nama": "Honipopu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ahusen",
+          "kode": "81.71.02.1019",
+          "nama": "Ahusen",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_hative_kecil",
+          "kode": "81.71.02.2001",
+          "nama": "Hative Kecil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_galala",
+          "kode": "81.71.02.2002",
+          "nama": "Galala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_merah",
+          "kode": "81.71.02.2003",
+          "nama": "Batu Merah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_soya",
+          "kode": "81.71.02.2009",
+          "nama": "Soya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_baguala",
+      "kode": "81.71.03",
+      "nama": "Baguala",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_lateri",
+          "kode": "81.71.03.1018",
+          "nama": "Lateri",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_passo",
+          "kode": "81.71.03.2001",
+          "nama": "Passo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_halong",
+          "kode": "81.71.03.2002",
+          "nama": "Halong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_latta",
+          "kode": "81.71.03.2003",
+          "nama": "Latta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_negeri_lama",
+          "kode": "81.71.03.2004",
+          "nama": "Negeri Lama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nania",
+          "kode": "81.71.03.2005",
+          "nama": "Nania",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waiheru",
+          "kode": "81.71.03.2006",
+          "nama": "Waiheru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_teluk_ambon",
+      "kode": "81.71.04",
+      "nama": "Teluk Ambon",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tihu",
+          "kode": "81.71.04.1008",
+          "nama": "Tihu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_hunuth_durian_patah",
+          "kode": "81.71.04.2001",
+          "nama": "Hunuth/Durian Patah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_poka",
+          "kode": "81.71.04.2002",
+          "nama": "Poka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rumah_tiga",
+          "kode": "81.71.04.2003",
+          "nama": "Rumah Tiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wayame",
+          "kode": "81.71.04.2004",
+          "nama": "Wayame",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tawiri",
+          "kode": "81.71.04.2005",
+          "nama": "Tawiri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hative_besar",
+          "kode": "81.71.04.2006",
+          "nama": "Hative Besar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laha",
+          "kode": "81.71.04.2007",
+          "nama": "Laha",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_leitimur_selatan",
+      "kode": "81.71.05",
+      "nama": "Leitimur Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_hukurila",
+          "kode": "81.71.05.2001",
+          "nama": "Hukurila",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ema",
+          "kode": "81.71.05.2002",
+          "nama": "Ema",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kilang",
+          "kode": "81.71.05.2003",
+          "nama": "Kilang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_naku",
+          "kode": "81.71.05.2004",
+          "nama": "Naku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hatalai",
+          "kode": "81.71.05.2005",
+          "nama": "Hatalai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutumury",
+          "kode": "81.71.05.2006",
+          "nama": "Hutumury",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rutong",
+          "kode": "81.71.05.2007",
+          "nama": "Rutong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leahari",
+          "kode": "81.71.05.2008",
+          "nama": "Leahari",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

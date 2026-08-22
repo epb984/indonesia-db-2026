@@ -1,0 +1,700 @@
+{
+  "provinsi": {
+    "key": "lampung",
+    "kode": "18",
+    "nama": "Lampung"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_mesuji",
+    "kode": "18.11",
+    "nama": "Kabupaten Mesuji",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 7,
+    "jumlah_desa": 105,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 105
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_mesuji",
+      "kode": "18.11.01",
+      "nama": "Mesuji",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wiralaga_i",
+          "kode": "18.11.01.2001",
+          "nama": "Wiralaga I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wiralaga_ii",
+          "kode": "18.11.01.2002",
+          "nama": "Wiralaga II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_badak",
+          "kode": "18.11.01.2003",
+          "nama": "Sungai Badak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nipah_kuning",
+          "kode": "18.11.01.2004",
+          "nama": "Nipah Kuning",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sido_mulyo",
+          "kode": "18.11.01.2005",
+          "nama": "Sido Mulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tirta_laga",
+          "kode": "18.11.01.2006",
+          "nama": "Tirta Laga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_serayan",
+          "kode": "18.11.01.2007",
+          "nama": "Tanjung Serayan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumber_makmur",
+          "kode": "18.11.01.2008",
+          "nama": "Sumber Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mulya_sari",
+          "kode": "18.11.01.2009",
+          "nama": "Mulya Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wiralaga_mulya",
+          "kode": "18.11.01.2010",
+          "nama": "Wiralaga Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_maju",
+          "kode": "18.11.01.2011",
+          "nama": "Suka Maju",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mesuji_timur",
+      "kode": "18.11.02",
+      "nama": "Mesuji Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_talang_batu",
+          "kode": "18.11.02.2001",
+          "nama": "Talang Batu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_cambai",
+          "kode": "18.11.02.2002",
+          "nama": "Sungai Cambai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_mas_makmur",
+          "kode": "18.11.02.2003",
+          "nama": "Tanjung Mas Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_margo_jadi",
+          "kode": "18.11.02.2004",
+          "nama": "Margo Jadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_menang",
+          "kode": "18.11.02.2005",
+          "nama": "Tanjung Menang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_eka_mulya",
+          "kode": "18.11.02.2006",
+          "nama": "Eka Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wono_sari",
+          "kode": "18.11.02.2007",
+          "nama": "Wono Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dwi_karya_mustika",
+          "kode": "18.11.02.2008",
+          "nama": "Dwi Karya Mustika",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangkal_mas_jaya",
+          "kode": "18.11.02.2009",
+          "nama": "Pangkal Mas Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangkal_mas_mulya",
+          "kode": "18.11.02.2010",
+          "nama": "Pangkal Mas Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_mas_mulya",
+          "kode": "18.11.02.2011",
+          "nama": "Tanjung Mas Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muara_mas",
+          "kode": "18.11.02.2012",
+          "nama": "Muara Mas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_mas_jaya",
+          "kode": "18.11.02.2013",
+          "nama": "Tanjung Mas Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_margo_jaya",
+          "kode": "18.11.02.2014",
+          "nama": "Margo Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangkal_mas",
+          "kode": "18.11.02.2015",
+          "nama": "Pangkal Mas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_menang_raya",
+          "kode": "18.11.02.2016",
+          "nama": "Tanjung Menang Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tebing_karya_mandiri",
+          "kode": "18.11.02.2017",
+          "nama": "Tebing Karya Mandiri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_mas_rejo",
+          "kode": "18.11.02.2018",
+          "nama": "Tanjung Mas Rejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_margo_mulyo",
+          "kode": "18.11.02.2019",
+          "nama": "Margo Mulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muara_asri",
+          "kode": "18.11.02.2020",
+          "nama": "Muara Asri",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rawa_jitu_utara",
+      "kode": "18.11.03",
+      "nama": "Rawa Jitu Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sungai_buaya",
+          "kode": "18.11.03.2001",
+          "nama": "Sungai Buaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panggung_jaya",
+          "kode": "18.11.03.2002",
+          "nama": "Panggung Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_sidang",
+          "kode": "18.11.03.2003",
+          "nama": "Sungai Sidang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidang_sido_rahayu",
+          "kode": "18.11.03.2004",
+          "nama": "Sidang Sido Rahayu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidang_way_puji",
+          "kode": "18.11.03.2005",
+          "nama": "Sidang Way Puji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidang_bandar_anom",
+          "kode": "18.11.03.2006",
+          "nama": "Sidang Bandar Anom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panggung_rejo",
+          "kode": "18.11.03.2007",
+          "nama": "Panggung Rejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidang_iso_mukti",
+          "kode": "18.11.03.2008",
+          "nama": "Sidang Iso Mukti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidang_kurnia_agung",
+          "kode": "18.11.03.2009",
+          "nama": "Sidang Kurnia Agung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_telogo_rejo",
+          "kode": "18.11.03.2010",
+          "nama": "Telogo Rejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidang_gunung_tiga",
+          "kode": "18.11.03.2011",
+          "nama": "Sidang Gunung Tiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidang_muara_jaya",
+          "kode": "18.11.03.2012",
+          "nama": "Sidang Muara Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidang_makmur",
+          "kode": "18.11.03.2013",
+          "nama": "Sidang Makmur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_way_serdang",
+      "kode": "18.11.04",
+      "nama": "Way Serdang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_buko_poso",
+          "kode": "18.11.04.2001",
+          "nama": "Buko Poso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kejadian",
+          "kode": "18.11.04.2002",
+          "nama": "Kejadian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bumi_harapan",
+          "kode": "18.11.04.2003",
+          "nama": "Bumi Harapan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kebun_dalam",
+          "kode": "18.11.04.2004",
+          "nama": "Kebun Dalam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panca_warna",
+          "kode": "18.11.04.2005",
+          "nama": "Panca Warna",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gedung_boga",
+          "kode": "18.11.04.2006",
+          "nama": "Gedung Boga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_agung",
+          "kode": "18.11.04.2007",
+          "nama": "Suka Agung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rejo_mulyo",
+          "kode": "18.11.04.2008",
+          "nama": "Rejo Mulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hadi_mulyo",
+          "kode": "18.11.04.2009",
+          "nama": "Hadi Mulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labuhan_batin",
+          "kode": "18.11.04.2010",
+          "nama": "Labuhan Batin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labuhan_baru",
+          "kode": "18.11.04.2011",
+          "nama": "Labuhan Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labuhan_makmur",
+          "kode": "18.11.04.2012",
+          "nama": "Labuhan Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gedung_sri_mulyo",
+          "kode": "18.11.04.2013",
+          "nama": "Gedung Sri Mulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labuhan_permai",
+          "kode": "18.11.04.2014",
+          "nama": "Labuhan Permai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumber_rejo",
+          "kode": "18.11.04.2015",
+          "nama": "Sumber Rejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_margo_bhakti",
+          "kode": "18.11.04.2016",
+          "nama": "Margo Bhakti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labuhan_mulya",
+          "kode": "18.11.04.2017",
+          "nama": "Labuhan Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karang_mulya",
+          "kode": "18.11.04.2018",
+          "nama": "Karang Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tri_tunggal_jaya",
+          "kode": "18.11.04.2019",
+          "nama": "Tri Tunggal Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_mandiri",
+          "kode": "18.11.04.2020",
+          "nama": "Suka Mandiri",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_simpang_pematang",
+      "kode": "18.11.05",
+      "nama": "Simpang Pematang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_simpang_pematang",
+          "kode": "18.11.05.2001",
+          "nama": "Simpang Pematang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_budi_aji",
+          "kode": "18.11.05.2002",
+          "nama": "Budi Aji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_margo_rahayu",
+          "kode": "18.11.05.2003",
+          "nama": "Margo Rahayu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_harapan_jaya",
+          "kode": "18.11.05.2004",
+          "nama": "Harapan Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wira_bangun",
+          "kode": "18.11.05.2005",
+          "nama": "Wira Bangun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_agung_batin",
+          "kode": "18.11.05.2006",
+          "nama": "Agung Batin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bangun_mulyo",
+          "kode": "18.11.05.2007",
+          "nama": "Bangun Mulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jaya_sakti",
+          "kode": "18.11.05.2008",
+          "nama": "Jaya Sakti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rejo_binangun",
+          "kode": "18.11.05.2009",
+          "nama": "Rejo Binangun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang_mesuji",
+          "kode": "18.11.05.2010",
+          "nama": "Simpang Mesuji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_margo_makmur",
+          "kode": "18.11.05.2011",
+          "nama": "Margo Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aji_jaya",
+          "kode": "18.11.05.2012",
+          "nama": "Aji Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mulya_agung",
+          "kode": "18.11.05.2013",
+          "nama": "Mulya Agung",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_panca_jaya",
+      "kode": "18.11.06",
+      "nama": "Panca Jaya",
+      "desa_kelurahan": [
+        {
+          "key": "desa_adi_luhur",
+          "kode": "18.11.06.2001",
+          "nama": "Adi Luhur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mukti_karya",
+          "kode": "18.11.06.2002",
+          "nama": "Mukti Karya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fajar_baru",
+          "kode": "18.11.06.2003",
+          "nama": "Fajar Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_adi_mulyo",
+          "kode": "18.11.06.2004",
+          "nama": "Adi Mulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fajar_asri",
+          "kode": "18.11.06.2005",
+          "nama": "Fajar Asri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fajar_indah",
+          "kode": "18.11.06.2006",
+          "nama": "Fajar Indah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_adi_karya_mulya",
+          "kode": "18.11.06.2007",
+          "nama": "Adi Karya Mulya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjung_raya",
+      "kode": "18.11.07",
+      "nama": "Tanjung Raya",
+      "desa_kelurahan": [
+        {
+          "key": "desa_brabasan",
+          "kode": "18.11.07.2001",
+          "nama": "Brabasan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gedung_ram",
+          "kode": "18.11.07.2002",
+          "nama": "Gedung Ram",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekar_sari",
+          "kode": "18.11.07.2003",
+          "nama": "Mekar Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bujung_buring",
+          "kode": "18.11.07.2004",
+          "nama": "Bujung Buring",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kagungan_dalam",
+          "kode": "18.11.07.2005",
+          "nama": "Kagungan Dalam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_sari",
+          "kode": "18.11.07.2006",
+          "nama": "Tanjung Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_harapan_mukti",
+          "kode": "18.11.07.2007",
+          "nama": "Harapan Mukti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sri_tanjung",
+          "kode": "18.11.07.2008",
+          "nama": "Sri Tanjung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bangun_jaya",
+          "kode": "18.11.07.2009",
+          "nama": "Bangun Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muara_tenang",
+          "kode": "18.11.07.2010",
+          "nama": "Muara Tenang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wira_jaya",
+          "kode": "18.11.07.2011",
+          "nama": "Wira Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinar_laga",
+          "kode": "18.11.07.2012",
+          "nama": "Sinar Laga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tri_karya_mulya",
+          "kode": "18.11.07.2013",
+          "nama": "Tri Karya Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_berasan_makmur",
+          "kode": "18.11.07.2014",
+          "nama": "Berasan Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekar_jaya",
+          "kode": "18.11.07.2015",
+          "nama": "Mekar Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gedung_mulya",
+          "kode": "18.11.07.2016",
+          "nama": "Gedung Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_harapan",
+          "kode": "18.11.07.2017",
+          "nama": "Tanjung Harapan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muara_tenang_timur",
+          "kode": "18.11.07.2018",
+          "nama": "Muara Tenang Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sriwijaya",
+          "kode": "18.11.07.2019",
+          "nama": "Sriwijaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mukti_jaya",
+          "kode": "18.11.07.2020",
+          "nama": "Mukti Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bujung_buring_baru",
+          "kode": "18.11.07.2021",
+          "nama": "Bujung Buring Baru",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

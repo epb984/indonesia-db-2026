@@ -1,0 +1,650 @@
+{
+  "provinsi": {
+    "key": "maluku",
+    "kode": "81",
+    "nama": "Maluku"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_seram_bagian_barat",
+    "kode": "81.06",
+    "nama": "Kabupaten Seram Bagian Barat",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 11,
+    "jumlah_desa": 92,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 92
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_kairatu",
+      "kode": "81.06.01",
+      "nama": "Kairatu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kamarian",
+          "kode": "81.06.01.2008",
+          "nama": "Kamarian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seruawan",
+          "kode": "81.06.01.2009",
+          "nama": "Seruawan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kairatu",
+          "kode": "81.06.01.2010",
+          "nama": "Kairatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waimital",
+          "kode": "81.06.01.2011",
+          "nama": "Waimital",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hatusua",
+          "kode": "81.06.01.2012",
+          "nama": "Hatusua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waipirit",
+          "kode": "81.06.01.2014",
+          "nama": "Waipirit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_uraur",
+          "kode": "81.06.01.2015",
+          "nama": "Uraur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_seram_barat",
+      "kode": "81.06.02",
+      "nama": "Seram Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kawa",
+          "kode": "81.06.02.2002",
+          "nama": "Kawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_piru",
+          "kode": "81.06.02.2003",
+          "nama": "Piru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_neniari",
+          "kode": "81.06.02.2004",
+          "nama": "Neniari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_morekau",
+          "kode": "81.06.02.2005",
+          "nama": "Morekau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumoli",
+          "kode": "81.06.02.2006",
+          "nama": "Lumoli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_eti",
+          "kode": "81.06.02.2007",
+          "nama": "Eti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaibobo",
+          "kode": "81.06.02.2008",
+          "nama": "Kaibobo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_taniwel",
+      "kode": "81.06.03",
+      "nama": "Taniwel",
+      "desa_kelurahan": [
+        {
+          "key": "desa_murnaten",
+          "kode": "81.06.03.2001",
+          "nama": "Murnaten",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nikulukan",
+          "kode": "81.06.03.2002",
+          "nama": "Nikulukan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_niwelehu",
+          "kode": "81.06.03.2003",
+          "nama": "Niwelehu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nuniali",
+          "kode": "81.06.03.2004",
+          "nama": "Nuniali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lisabata",
+          "kode": "81.06.03.2005",
+          "nama": "Lisabata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakolo",
+          "kode": "81.06.03.2006",
+          "nama": "Wakolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_patahuwe",
+          "kode": "81.06.03.2007",
+          "nama": "Patahuwe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taniwel",
+          "kode": "81.06.03.2008",
+          "nama": "Taniwel",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hulung",
+          "kode": "81.06.03.2009",
+          "nama": "Hulung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kasieh",
+          "kode": "81.06.03.2010",
+          "nama": "Kasieh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nukuhai",
+          "kode": "81.06.03.2011",
+          "nama": "Nukuhai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasinalo",
+          "kode": "81.06.03.2012",
+          "nama": "Pasinalo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_uweth",
+          "kode": "81.06.03.2028",
+          "nama": "Uweth",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laturake",
+          "kode": "81.06.03.2029",
+          "nama": "Laturake",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buria",
+          "kode": "81.06.03.2030",
+          "nama": "Buria",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_riring",
+          "kode": "81.06.03.2031",
+          "nama": "Riring",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rumahsoal",
+          "kode": "81.06.03.2032",
+          "nama": "Rumahsoal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lohiasapalewa",
+          "kode": "81.06.03.2033",
+          "nama": "Lohiasapalewa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_niniari",
+          "kode": "81.06.03.2034",
+          "nama": "Niniari",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_huamual_belakang",
+      "kode": "81.06.04",
+      "nama": "Huamual Belakang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waesala",
+          "kode": "81.06.04.2001",
+          "nama": "Waesala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_allang_asaude",
+          "kode": "81.06.04.2002",
+          "nama": "Allang Asaude",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sole",
+          "kode": "81.06.04.2003",
+          "nama": "Sole",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tonu_jaya",
+          "kode": "81.06.04.2004",
+          "nama": "Tonu Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tahalupu",
+          "kode": "81.06.04.2005",
+          "nama": "Tahalupu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buano_utara",
+          "kode": "81.06.04.2006",
+          "nama": "Buano Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buano_selatan",
+          "kode": "81.06.04.2007",
+          "nama": "Buano Selatan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_amalatu",
+      "kode": "81.06.05",
+      "nama": "Amalatu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tihulale",
+          "kode": "81.06.05.2001",
+          "nama": "Tihulale",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rumahkay",
+          "kode": "81.06.05.2002",
+          "nama": "Rumahkay",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_latu",
+          "kode": "81.06.05.2003",
+          "nama": "Latu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tomalehu",
+          "kode": "81.06.05.2004",
+          "nama": "Tomalehu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hualoy",
+          "kode": "81.06.05.2005",
+          "nama": "Hualoy",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seriholo",
+          "kode": "81.06.05.2006",
+          "nama": "Seriholo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tala",
+          "kode": "81.06.05.2007",
+          "nama": "Tala",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_inamosol",
+      "kode": "81.06.06",
+      "nama": "Inamosol",
+      "desa_kelurahan": [
+        {
+          "key": "desa_manusa",
+          "kode": "81.06.06.2001",
+          "nama": "Manusa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rambatu",
+          "kode": "81.06.06.2002",
+          "nama": "Rambatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rumberu",
+          "kode": "81.06.06.2003",
+          "nama": "Rumberu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_honitetu",
+          "kode": "81.06.06.2004",
+          "nama": "Honitetu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hukuanakota",
+          "kode": "81.06.06.2005",
+          "nama": "Hukuanakota",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kairatu_barat",
+      "kode": "81.06.07",
+      "nama": "Kairatu Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waihatu",
+          "kode": "81.06.07.2001",
+          "nama": "Waihatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lohiatala",
+          "kode": "81.06.07.2002",
+          "nama": "Lohiatala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waisamu",
+          "kode": "81.06.07.2003",
+          "nama": "Waisamu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nuruwe",
+          "kode": "81.06.07.2004",
+          "nama": "Nuruwe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kamal",
+          "kode": "81.06.07.2005",
+          "nama": "Kamal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waisarisa",
+          "kode": "81.06.07.2006",
+          "nama": "Waisarisa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_huamual",
+      "kode": "81.06.08",
+      "nama": "Huamual",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ariate",
+          "kode": "81.06.08.2001",
+          "nama": "Ariate",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lokki",
+          "kode": "81.06.08.2002",
+          "nama": "Lokki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_luhu",
+          "kode": "81.06.08.2003",
+          "nama": "Luhu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_iha",
+          "kode": "81.06.08.2004",
+          "nama": "Iha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kulur",
+          "kode": "81.06.08.2005",
+          "nama": "Kulur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kepulauan_manipa",
+      "kode": "81.06.09",
+      "nama": "Kepulauan Manipa",
+      "desa_kelurahan": [
+        {
+          "key": "desa_luhutuban",
+          "kode": "81.06.09.2001",
+          "nama": "Luhutuban",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_masawoy",
+          "kode": "81.06.09.2002",
+          "nama": "Masawoy",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuniwara",
+          "kode": "81.06.09.2003",
+          "nama": "Tuniwara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kelang_asaude",
+          "kode": "81.06.09.2004",
+          "nama": "Kelang Asaude",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tomalehu_barat",
+          "kode": "81.06.09.2005",
+          "nama": "Tomalehu Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tomalehu_timur",
+          "kode": "81.06.09.2006",
+          "nama": "Tomalehu Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buano_hatuputih",
+          "kode": "81.06.09.2007",
+          "nama": "Buano Hatuputih",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_taniwel_timur",
+      "kode": "81.06.10",
+      "nama": "Taniwel Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sohuwe",
+          "kode": "81.06.10.2001",
+          "nama": "Sohuwe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maloang",
+          "kode": "81.06.10.2002",
+          "nama": "Maloang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumahlatal",
+          "kode": "81.06.10.2003",
+          "nama": "Lumahlatal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matapa",
+          "kode": "81.06.10.2004",
+          "nama": "Matapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seakasale",
+          "kode": "81.06.10.2005",
+          "nama": "Seakasale",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_makububui",
+          "kode": "81.06.10.2006",
+          "nama": "Makububui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukaraja",
+          "kode": "81.06.10.2007",
+          "nama": "Sukaraja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_uwen_pantai",
+          "kode": "81.06.10.2008",
+          "nama": "Uwen Pantai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tounussa",
+          "kode": "81.06.10.2009",
+          "nama": "Tounussa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_musihuwey",
+          "kode": "81.06.10.2010",
+          "nama": "Musihuwey",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_solea",
+          "kode": "81.06.10.2011",
+          "nama": "Solea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waraloin",
+          "kode": "81.06.10.2012",
+          "nama": "Waraloin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_walakone",
+          "kode": "81.06.10.2013",
+          "nama": "Walakone",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hatunuru",
+          "kode": "81.06.10.2014",
+          "nama": "Hatunuru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumahpelu",
+          "kode": "81.06.10.2015",
+          "nama": "Lumahpelu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_elpaputih",
+      "kode": "81.06.11",
+      "nama": "Elpaputih",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sanahu",
+          "kode": "81.06.11.2002",
+          "nama": "Sanahu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wasia",
+          "kode": "81.06.11.2003",
+          "nama": "Wasia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumeith_pasinaro",
+          "kode": "81.06.11.2004",
+          "nama": "Sumeith Pasinaro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watui",
+          "kode": "81.06.11.2005",
+          "nama": "Watui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_abio_ahiolo",
+          "kode": "81.06.11.2006",
+          "nama": "Abio Ahiolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_huku_kecil",
+          "kode": "81.06.11.2007",
+          "nama": "Huku Kecil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_elpaputih",
+          "kode": "81.06.11.2008",
+          "nama": "Elpaputih",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

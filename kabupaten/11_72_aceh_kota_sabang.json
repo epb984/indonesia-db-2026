@@ -1,0 +1,150 @@
+{
+  "provinsi": {
+    "key": "aceh",
+    "kode": "11",
+    "nama": "Aceh"
+  },
+  "kabupaten_kota": {
+    "key": "kota_sabang",
+    "kode": "11.72",
+    "nama": "Kota Sabang",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 3,
+    "jumlah_desa": 18,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 18
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sukakarya",
+      "kode": "11.72.01",
+      "nama": "Sukakarya",
+      "desa_kelurahan": [
+        {
+          "key": "desa_krueng_raya",
+          "kode": "11.72.01.2004",
+          "nama": "Krueng Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aneuk_laot",
+          "kode": "11.72.01.2005",
+          "nama": "Aneuk Laot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuta_timu",
+          "kode": "11.72.01.2006",
+          "nama": "Kuta Timu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuta_barat",
+          "kode": "11.72.01.2007",
+          "nama": "Kuta Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuta_ateuh",
+          "kode": "11.72.01.2008",
+          "nama": "Kuta Ateuh",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sukajaya",
+      "kode": "11.72.02",
+      "nama": "Sukajaya",
+      "desa_kelurahan": [
+        {
+          "key": "desa_jaboi",
+          "kode": "11.72.02.2004",
+          "nama": "Jaboi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balohan",
+          "kode": "11.72.02.2005",
+          "nama": "Balohan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_abeuk",
+          "kode": "11.72.02.2006",
+          "nama": "Cot Abeuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_ba_u",
+          "kode": "11.72.02.2007",
+          "nama": "Cot Ba U",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ie_meulee",
+          "kode": "11.72.02.2008",
+          "nama": "Ie Meulee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ujoeng_kareung",
+          "kode": "11.72.02.2009",
+          "nama": "Ujoeng Kareung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_anoe_itam",
+          "kode": "11.72.02.2010",
+          "nama": "Anoe Itam",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sukamakmue",
+      "kode": "11.72.03",
+      "nama": "Sukamakmue",
+      "desa_kelurahan": [
+        {
+          "key": "desa_iboih",
+          "kode": "11.72.03.2001",
+          "nama": "Iboih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batee_shok",
+          "kode": "11.72.03.2002",
+          "nama": "Batee Shok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paya_seunara",
+          "kode": "11.72.03.2003",
+          "nama": "Paya Seunara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paya",
+          "kode": "11.72.03.2004",
+          "nama": "Paya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keunekai",
+          "kode": "11.72.03.2005",
+          "nama": "Keunekai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beurawang",
+          "kode": "11.72.03.2006",
+          "nama": "Beurawang",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

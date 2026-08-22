@@ -1,0 +1,413 @@
+{
+  "provinsi": {
+    "key": "dki_jakarta",
+    "kode": "31",
+    "nama": "Daerah Khusus Ibukota Jakarta"
+  },
+  "kabupaten_kota": {
+    "key": "kota_administrasi_jakarta_barat",
+    "kode": "31.73",
+    "nama": "Kota Administrasi Jakarta Barat",
+    "tipe": "kota_administrasi"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 56,
+    "jumlah_desa_kelurahan": 56
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_cengkareng",
+      "kode": "31.73.01",
+      "nama": "Cengkareng",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cengkareng_barat",
+          "kode": "31.73.01.1001",
+          "nama": "Cengkareng Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_duri_kosambi",
+          "kode": "31.73.01.1002",
+          "nama": "Duri Kosambi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rawa_buaya",
+          "kode": "31.73.01.1003",
+          "nama": "Rawa Buaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedaung_kali_angke",
+          "kode": "31.73.01.1004",
+          "nama": "Kedaung Kali Angke",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kapuk",
+          "kode": "31.73.01.1005",
+          "nama": "Kapuk",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cengkareng_timur",
+          "kode": "31.73.01.1006",
+          "nama": "Cengkareng Timur",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_grogol_petamburan",
+      "kode": "31.73.02",
+      "nama": "Grogol Petamburan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_grogol",
+          "kode": "31.73.02.1001",
+          "nama": "Grogol",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_duren_utara",
+          "kode": "31.73.02.1002",
+          "nama": "Tanjung Duren Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tomang",
+          "kode": "31.73.02.1003",
+          "nama": "Tomang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jelambar",
+          "kode": "31.73.02.1004",
+          "nama": "Jelambar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_duren_selatan",
+          "kode": "31.73.02.1005",
+          "nama": "Tanjung Duren Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jelambar_baru",
+          "kode": "31.73.02.1006",
+          "nama": "Jelambar Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wijaya_kusuma",
+          "kode": "31.73.02.1007",
+          "nama": "Wijaya Kusuma",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_taman_sari",
+      "kode": "31.73.03",
+      "nama": "Taman Sari",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_taman_sari",
+          "kode": "31.73.03.1001",
+          "nama": "Taman Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_krukut",
+          "kode": "31.73.03.1002",
+          "nama": "Krukut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_maphar",
+          "kode": "31.73.03.1003",
+          "nama": "Maphar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tangki",
+          "kode": "31.73.03.1004",
+          "nama": "Tangki",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mangga_besar",
+          "kode": "31.73.03.1005",
+          "nama": "Mangga Besar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_keagungan",
+          "kode": "31.73.03.1006",
+          "nama": "Keagungan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_glodok",
+          "kode": "31.73.03.1007",
+          "nama": "Glodok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pinangsia",
+          "kode": "31.73.03.1008",
+          "nama": "Pinangsia",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tambora",
+      "kode": "31.73.04",
+      "nama": "Tambora",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tambora",
+          "kode": "31.73.04.1001",
+          "nama": "Tambora",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kali_anyar",
+          "kode": "31.73.04.1002",
+          "nama": "Kali Anyar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_duri_utara",
+          "kode": "31.73.04.1003",
+          "nama": "Duri Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanah_sereal",
+          "kode": "31.73.04.1004",
+          "nama": "Tanah Sereal",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_krendang",
+          "kode": "31.73.04.1005",
+          "nama": "Krendang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jembatan_besi",
+          "kode": "31.73.04.1006",
+          "nama": "Jembatan Besi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_angke",
+          "kode": "31.73.04.1007",
+          "nama": "Angke",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jembatan_lima",
+          "kode": "31.73.04.1008",
+          "nama": "Jembatan Lima",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pekojan",
+          "kode": "31.73.04.1009",
+          "nama": "Pekojan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_roa_malaka",
+          "kode": "31.73.04.1010",
+          "nama": "Roa Malaka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_duri_selatan",
+          "kode": "31.73.04.1011",
+          "nama": "Duri Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kebon_jeruk",
+      "kode": "31.73.05",
+      "nama": "Kebon Jeruk",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kebon_jeruk",
+          "kode": "31.73.05.1001",
+          "nama": "Kebon Jeruk",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukabumi_utara",
+          "kode": "31.73.05.1002",
+          "nama": "Sukabumi Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukabumi_selatan",
+          "kode": "31.73.05.1003",
+          "nama": "Sukabumi Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kelapa_dua",
+          "kode": "31.73.05.1004",
+          "nama": "Kelapa Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_duri_kepa",
+          "kode": "31.73.05.1005",
+          "nama": "Duri Kepa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedoya_utara",
+          "kode": "31.73.05.1006",
+          "nama": "Kedoya Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedoya_selatan",
+          "kode": "31.73.05.1007",
+          "nama": "Kedoya Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kalideres",
+      "kode": "31.73.06",
+      "nama": "Kalideres",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kalideres",
+          "kode": "31.73.06.1001",
+          "nama": "Kalideres",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_semanan",
+          "kode": "31.73.06.1002",
+          "nama": "Semanan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tegal_alur",
+          "kode": "31.73.06.1003",
+          "nama": "Tegal Alur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kamal",
+          "kode": "31.73.06.1004",
+          "nama": "Kamal",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pegadungan",
+          "kode": "31.73.06.1005",
+          "nama": "Pegadungan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pal_merah",
+      "kode": "31.73.07",
+      "nama": "Pal Merah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_palmerah",
+          "kode": "31.73.07.1001",
+          "nama": "Palmerah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_slipi",
+          "kode": "31.73.07.1002",
+          "nama": "Slipi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kota_bambu_utara",
+          "kode": "31.73.07.1003",
+          "nama": "Kota Bambu Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatipulo",
+          "kode": "31.73.07.1004",
+          "nama": "Jatipulo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kemanggisan",
+          "kode": "31.73.07.1005",
+          "nama": "Kemanggisan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kota_bambu_selatan",
+          "kode": "31.73.07.1006",
+          "nama": "Kota Bambu Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kembangan",
+      "kode": "31.73.08",
+      "nama": "Kembangan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kembangan_utara",
+          "kode": "31.73.08.1001",
+          "nama": "Kembangan Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_meruya_utara",
+          "kode": "31.73.08.1002",
+          "nama": "Meruya Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_meruya_selatan",
+          "kode": "31.73.08.1003",
+          "nama": "Meruya Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_srengseng",
+          "kode": "31.73.08.1004",
+          "nama": "Srengseng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_joglo",
+          "kode": "31.73.08.1005",
+          "nama": "Joglo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kembangan_selatan",
+          "kode": "31.73.08.1006",
+          "nama": "Kembangan Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

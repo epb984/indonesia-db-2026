@@ -1,0 +1,353 @@
+{
+  "provinsi": {
+    "key": "sulawesi_tengah",
+    "kode": "72",
+    "nama": "Sulawesi Tengah"
+  },
+  "kabupaten_kota": {
+    "key": "kota_palu",
+    "kode": "72.71",
+    "nama": "Kota Palu",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 46,
+    "jumlah_desa_kelurahan": 46
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_palu_timur",
+      "kode": "72.71.01",
+      "nama": "Palu Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_besusu_barat",
+          "kode": "72.71.01.1004",
+          "nama": "Besusu Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_besusu_tengah",
+          "kode": "72.71.01.1006",
+          "nama": "Besusu Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_besusu_timur",
+          "kode": "72.71.01.1007",
+          "nama": "Besusu Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lolu_selatan",
+          "kode": "72.71.01.1009",
+          "nama": "Lolu Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lolu_utara",
+          "kode": "72.71.01.1010",
+          "nama": "Lolu Utara",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_palu_barat",
+      "kode": "72.71.02",
+      "nama": "Palu Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_ujuna",
+          "kode": "72.71.02.1002",
+          "nama": "Ujuna",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_balaroa",
+          "kode": "72.71.02.1005",
+          "nama": "Balaroa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kamonji",
+          "kode": "72.71.02.1007",
+          "nama": "Kamonji",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baru",
+          "kode": "72.71.02.1008",
+          "nama": "Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lere",
+          "kode": "72.71.02.1009",
+          "nama": "Lere",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_siranindi",
+          "kode": "72.71.02.1015",
+          "nama": "Siranindi",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_palu_selatan",
+      "kode": "72.71.03",
+      "nama": "Palu Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tatura_utara",
+          "kode": "72.71.03.1001",
+          "nama": "Tatura Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_birobuli_utara",
+          "kode": "72.71.03.1002",
+          "nama": "Birobuli Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_petobo",
+          "kode": "72.71.03.1003",
+          "nama": "Petobo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_birobuli_selatan",
+          "kode": "72.71.03.1011",
+          "nama": "Birobuli Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tatura_selatan",
+          "kode": "72.71.03.1012",
+          "nama": "Tatura Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_palu_utara",
+      "kode": "72.71.04",
+      "nama": "Palu Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mamboro",
+          "kode": "72.71.04.1001",
+          "nama": "Mamboro",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_taipa",
+          "kode": "72.71.04.1002",
+          "nama": "Taipa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kayumalue_ngapa",
+          "kode": "72.71.04.1003",
+          "nama": "Kayumalue Ngapa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kayumalue_pajeko",
+          "kode": "72.71.04.1004",
+          "nama": "Kayumalue Pajeko",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mamboro_barat",
+          "kode": "72.71.04.1010",
+          "nama": "Mamboro Barat",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ulujadi",
+      "kode": "72.71.05",
+      "nama": "Ulujadi",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_buluri",
+          "kode": "72.71.05.1001",
+          "nama": "Buluri",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_donggala_kodi",
+          "kode": "72.71.05.1002",
+          "nama": "Donggala Kodi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kabonena",
+          "kode": "72.71.05.1003",
+          "nama": "Kabonena",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_silae",
+          "kode": "72.71.05.1004",
+          "nama": "Silae",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_watusampu",
+          "kode": "72.71.05.1005",
+          "nama": "Watusampu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tipo",
+          "kode": "72.71.05.1006",
+          "nama": "Tipo",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tatanga",
+      "kode": "72.71.06",
+      "nama": "Tatanga",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_nunu",
+          "kode": "72.71.06.1001",
+          "nama": "Nunu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_palupi",
+          "kode": "72.71.06.1002",
+          "nama": "Palupi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tawanjuka",
+          "kode": "72.71.06.1003",
+          "nama": "Tawanjuka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pengawu",
+          "kode": "72.71.06.1004",
+          "nama": "Pengawu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_duyu",
+          "kode": "72.71.06.1005",
+          "nama": "Duyu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_boyaoge",
+          "kode": "72.71.06.1006",
+          "nama": "Boyaoge",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tawaeli",
+      "kode": "72.71.07",
+      "nama": "Tawaeli",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pantoloan",
+          "kode": "72.71.07.1001",
+          "nama": "Pantoloan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pantoloan_boya",
+          "kode": "72.71.07.1002",
+          "nama": "Pantoloan Boya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baiya",
+          "kode": "72.71.07.1003",
+          "nama": "Baiya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lambara",
+          "kode": "72.71.07.1004",
+          "nama": "Lambara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panawu",
+          "kode": "72.71.07.1005",
+          "nama": "Panawu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mantikulore",
+      "kode": "72.71.08",
+      "nama": "Mantikulore",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_layana_indah",
+          "kode": "72.71.08.1001",
+          "nama": "Layana Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tondo",
+          "kode": "72.71.08.1002",
+          "nama": "Tondo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_talise",
+          "kode": "72.71.08.1003",
+          "nama": "Talise",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanamodindi",
+          "kode": "72.71.08.1004",
+          "nama": "Tanamodindi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lasoani",
+          "kode": "72.71.08.1005",
+          "nama": "Lasoani",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_poboya",
+          "kode": "72.71.08.1006",
+          "nama": "Poboya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kawatuna",
+          "kode": "72.71.08.1007",
+          "nama": "Kawatuna",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_talise_valangguni",
+          "kode": "72.71.08.1008",
+          "nama": "Talise Valangguni",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

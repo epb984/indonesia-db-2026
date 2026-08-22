@@ -1,0 +1,649 @@
+{
+  "provinsi": {
+    "key": "sulawesi_utara",
+    "kode": "71",
+    "nama": "Sulawesi Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_kep_siau_tagulandang_biaro",
+    "kode": "71.09",
+    "nama": "Kabupaten Kep. Siau Tagulandang Biaro",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 10,
+    "jumlah_desa": 83,
+    "jumlah_kelurahan": 10,
+    "jumlah_desa_kelurahan": 93
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_siau_timur",
+      "kode": "71.09.01",
+      "nama": "Siau Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bebali",
+          "kode": "71.09.01.1009",
+          "nama": "Bebali",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tatahadeng",
+          "kode": "71.09.01.1010",
+          "nama": "Tatahadeng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tarorane",
+          "kode": "71.09.01.1011",
+          "nama": "Tarorane",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_akesimbeka",
+          "kode": "71.09.01.1012",
+          "nama": "Akesimbeka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bahu",
+          "kode": "71.09.01.1013",
+          "nama": "Bahu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_bukide",
+          "kode": "71.09.01.2001",
+          "nama": "Bukide",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_apelawo",
+          "kode": "71.09.01.2002",
+          "nama": "Apelawo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_deahe",
+          "kode": "71.09.01.2003",
+          "nama": "Deahe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lia",
+          "kode": "71.09.01.2004",
+          "nama": "Lia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kanang",
+          "kode": "71.09.01.2005",
+          "nama": "Kanang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buise",
+          "kode": "71.09.01.2006",
+          "nama": "Buise",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karalung",
+          "kode": "71.09.01.2007",
+          "nama": "Karalung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dame",
+          "kode": "71.09.01.2008",
+          "nama": "Dame",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dame_i",
+          "kode": "71.09.01.2014",
+          "nama": "Dame I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lia_satu",
+          "kode": "71.09.01.2015",
+          "nama": "Lia Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karalung_satu",
+          "kode": "71.09.01.2016",
+          "nama": "Karalung Satu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siau_barat",
+      "kode": "71.09.02",
+      "nama": "Siau Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_paseng",
+          "kode": "71.09.02.1002",
+          "nama": "Paseng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_paniki",
+          "kode": "71.09.02.1003",
+          "nama": "Paniki",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ondong",
+          "kode": "71.09.02.1004",
+          "nama": "Ondong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_peling_sawang",
+          "kode": "71.09.02.2001",
+          "nama": "Peling Sawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kanawong",
+          "kode": "71.09.02.2005",
+          "nama": "Kanawong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bumbiha",
+          "kode": "71.09.02.2006",
+          "nama": "Bumbiha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pehe",
+          "kode": "71.09.02.2007",
+          "nama": "Pehe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lehi",
+          "kode": "71.09.02.2008",
+          "nama": "Lehi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peling",
+          "kode": "71.09.02.2009",
+          "nama": "Peling",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_makalehi",
+          "kode": "71.09.02.2010",
+          "nama": "Makalehi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_makalehi_utara",
+          "kode": "71.09.02.2011",
+          "nama": "Makalehi Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_makalehi_timur",
+          "kode": "71.09.02.2012",
+          "nama": "Makalehi Timur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tagulandang",
+      "kode": "71.09.03",
+      "nama": "Tagulandang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bahoi",
+          "kode": "71.09.03.1001",
+          "nama": "Bahoi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_balehumara",
+          "kode": "71.09.03.1002",
+          "nama": "Balehumara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lesah",
+          "kode": "71.09.03.2003",
+          "nama": "Lesah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_boto",
+          "kode": "71.09.03.2004",
+          "nama": "Boto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mohongsawang",
+          "kode": "71.09.03.2005",
+          "nama": "Mohongsawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_apengsala",
+          "kode": "71.09.03.2006",
+          "nama": "Apengsala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mulengan",
+          "kode": "71.09.03.2007",
+          "nama": "Mulengan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mahangiang",
+          "kode": "71.09.03.2008",
+          "nama": "Mahangiang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tulusan",
+          "kode": "71.09.03.2009",
+          "nama": "Tulusan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_haasi",
+          "kode": "71.09.03.2010",
+          "nama": "Haasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pumpente",
+          "kode": "71.09.03.2011",
+          "nama": "Pumpente",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laingpatehi",
+          "kode": "71.09.03.2012",
+          "nama": "Laingpatehi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lesah_rende",
+          "kode": "71.09.03.2013",
+          "nama": "Lesah Rende",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barangka_pehe",
+          "kode": "71.09.03.2014",
+          "nama": "Barangka Pehe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pahiama",
+          "kode": "71.09.03.2015",
+          "nama": "Pahiama",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siau_timur_selatan",
+      "kode": "71.09.04",
+      "nama": "Siau Timur Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mala",
+          "kode": "71.09.04.2001",
+          "nama": "Mala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangirolong",
+          "kode": "71.09.04.2002",
+          "nama": "Pangirolong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawang",
+          "kode": "71.09.04.2003",
+          "nama": "Sawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bandil",
+          "kode": "71.09.04.2004",
+          "nama": "Bandil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_biau",
+          "kode": "71.09.04.2005",
+          "nama": "Biau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balirangeng",
+          "kode": "71.09.04.2006",
+          "nama": "Balirangeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buhias",
+          "kode": "71.09.04.2007",
+          "nama": "Buhias",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tapile",
+          "kode": "71.09.04.2008",
+          "nama": "Tapile",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lahopang",
+          "kode": "71.09.04.2009",
+          "nama": "Lahopang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_binalu",
+          "kode": "71.09.04.2010",
+          "nama": "Binalu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalihiang",
+          "kode": "71.09.04.2011",
+          "nama": "Kalihiang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pahepa",
+          "kode": "71.09.04.2012",
+          "nama": "Pahepa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_biau_seha",
+          "kode": "71.09.04.2013",
+          "nama": "Biau Seha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matole",
+          "kode": "71.09.04.2014",
+          "nama": "Matole",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siau_barat_selatan",
+      "kode": "71.09.05",
+      "nama": "Siau Barat Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tanaki",
+          "kode": "71.09.05.2001",
+          "nama": "Tanaki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapeta",
+          "kode": "71.09.05.2002",
+          "nama": "Kapeta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talawid",
+          "kode": "71.09.05.2003",
+          "nama": "Talawid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laghaeng",
+          "kode": "71.09.05.2004",
+          "nama": "Laghaeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_makoa",
+          "kode": "71.09.05.2005",
+          "nama": "Makoa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batusenggo",
+          "kode": "71.09.05.2006",
+          "nama": "Batusenggo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mahuneni",
+          "kode": "71.09.05.2007",
+          "nama": "Mahuneni",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tagulandang_utara",
+      "kode": "71.09.06",
+      "nama": "Tagulandang Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bulangan",
+          "kode": "71.09.06.2001",
+          "nama": "Bulangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_minanga",
+          "kode": "71.09.06.2002",
+          "nama": "Minanga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wo",
+          "kode": "71.09.06.2003",
+          "nama": "Wo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bawoleu",
+          "kode": "71.09.06.2004",
+          "nama": "Bawoleu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumbo",
+          "kode": "71.09.06.2005",
+          "nama": "Lumbo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bawo",
+          "kode": "71.09.06.2006",
+          "nama": "Bawo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_biaro",
+      "kode": "71.09.07",
+      "nama": "Biaro",
+      "desa_kelurahan": [
+        {
+          "key": "desa_buang",
+          "kode": "71.09.07.2001",
+          "nama": "Buang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karungo",
+          "kode": "71.09.07.2002",
+          "nama": "Karungo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamanggo",
+          "kode": "71.09.07.2003",
+          "nama": "Lamanggo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dalinsaheng",
+          "kode": "71.09.07.2004",
+          "nama": "Dalinsaheng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tope",
+          "kode": "71.09.07.2005",
+          "nama": "Tope",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siau_barat_utara",
+      "kode": "71.09.08",
+      "nama": "Siau Barat Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kinali",
+          "kode": "71.09.08.2001",
+          "nama": "Kinali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hiung",
+          "kode": "71.09.08.2002",
+          "nama": "Hiung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kiawang",
+          "kode": "71.09.08.2003",
+          "nama": "Kiawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kawahang",
+          "kode": "71.09.08.2004",
+          "nama": "Kawahang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batubulan",
+          "kode": "71.09.08.2005",
+          "nama": "Batubulan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nameng",
+          "kode": "71.09.08.2006",
+          "nama": "Nameng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mini",
+          "kode": "71.09.08.2007",
+          "nama": "Mini",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_winangun",
+          "kode": "71.09.08.2008",
+          "nama": "Winangun",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siau_tengah",
+      "kode": "71.09.09",
+      "nama": "Siau Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_salili",
+          "kode": "71.09.09.2001",
+          "nama": "Salili",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beong",
+          "kode": "71.09.09.2002",
+          "nama": "Beong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lai",
+          "kode": "71.09.09.2003",
+          "nama": "Lai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dompase",
+          "kode": "71.09.09.2004",
+          "nama": "Dompase",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tagulandang_selatan",
+      "kode": "71.09.10",
+      "nama": "Tagulandang Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_humbia",
+          "kode": "71.09.10.2001",
+          "nama": "Humbia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kisihang",
+          "kode": "71.09.10.2002",
+          "nama": "Kisihang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bira_kiama",
+          "kode": "71.09.10.2003",
+          "nama": "Bira Kiama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buha",
+          "kode": "71.09.10.2004",
+          "nama": "Buha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batumawira",
+          "kode": "71.09.10.2005",
+          "nama": "Batumawira",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_birarikei",
+          "kode": "71.09.10.2006",
+          "nama": "Birarikei",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

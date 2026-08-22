@@ -1,0 +1,437 @@
+{
+  "provinsi": {
+    "key": "papua",
+    "kode": "91",
+    "nama": "Papua"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_mamberamo_raya",
+    "kode": "91.20",
+    "nama": "Kabupaten Mamberamo Raya",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 60,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 60
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_mamberamo_tengah",
+      "kode": "91.20.01",
+      "nama": "Mamberamo Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_burmeso",
+          "kode": "91.20.01.2001",
+          "nama": "Burmeso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_anggreso",
+          "kode": "91.20.01.2002",
+          "nama": "Anggreso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kasonaweja",
+          "kode": "91.20.01.2003",
+          "nama": "Kasonaweja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_metaweja",
+          "kode": "91.20.01.2004",
+          "nama": "Metaweja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_namunaweja",
+          "kode": "91.20.01.2005",
+          "nama": "Namunaweja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_danau_bira",
+          "kode": "91.20.01.2006",
+          "nama": "Danau Bira",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muru_mare",
+          "kode": "91.20.01.2007",
+          "nama": "Muru Mare",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kwerba",
+          "kode": "91.20.01.2008",
+          "nama": "Kwerba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sasakwesar",
+          "kode": "91.20.01.2009",
+          "nama": "Sasakwesar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_babija",
+          "kode": "91.20.01.2010",
+          "nama": "Babija",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marina_valen",
+          "kode": "91.20.01.2011",
+          "nama": "Marina Valen",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mamberamo_hulu",
+      "kode": "91.20.02",
+      "nama": "Mamberamo Hulu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_dabra",
+          "kode": "91.20.02.2001",
+          "nama": "Dabra",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taiyeve",
+          "kode": "91.20.02.2002",
+          "nama": "Taiyeve",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fuao",
+          "kode": "91.20.02.2003",
+          "nama": "Fuao",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_papasena_i",
+          "kode": "91.20.02.2004",
+          "nama": "Papasena I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_papasena_ii",
+          "kode": "91.20.02.2005",
+          "nama": "Papasena II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dou",
+          "kode": "91.20.02.2006",
+          "nama": "Dou",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fokri",
+          "kode": "91.20.02.2008",
+          "nama": "Fokri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taria",
+          "kode": "91.20.02.2015",
+          "nama": "Taria",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rufaer",
+      "kode": "91.20.03",
+      "nama": "Rufaer",
+      "desa_kelurahan": [
+        {
+          "key": "desa_fona",
+          "kode": "91.20.03.2001",
+          "nama": "Fona",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tayai",
+          "kode": "91.20.03.2002",
+          "nama": "Tayai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bareri",
+          "kode": "91.20.03.2003",
+          "nama": "Bareri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sikari",
+          "kode": "91.20.03.2004",
+          "nama": "Sikari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kai",
+          "kode": "91.20.03.2006",
+          "nama": "Kai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_haya",
+          "kode": "91.20.03.2007",
+          "nama": "Haya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mamberamo_tengah_timur",
+      "kode": "91.20.04",
+      "nama": "Mamberamo Tengah Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kustra",
+          "kode": "91.20.04.2001",
+          "nama": "Kustra",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_noyadi",
+          "kode": "91.20.04.2002",
+          "nama": "Noyadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_obogoi",
+          "kode": "91.20.04.2003",
+          "nama": "Obogoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_biri",
+          "kode": "91.20.04.2004",
+          "nama": "Biri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakeyadi",
+          "kode": "91.20.04.2005",
+          "nama": "Wakeyadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_eri",
+          "kode": "91.20.04.2006",
+          "nama": "Eri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_towao",
+          "kode": "91.20.04.2007",
+          "nama": "Towao",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mamberamo_hilir",
+      "kode": "91.20.05",
+      "nama": "Mamberamo Hilir",
+      "desa_kelurahan": [
+        {
+          "key": "desa_baudi",
+          "kode": "91.20.05.2001",
+          "nama": "Baudi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_trimuris",
+          "kode": "91.20.05.2002",
+          "nama": "Trimuris",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bagusa",
+          "kode": "91.20.05.2003",
+          "nama": "Bagusa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapeso",
+          "kode": "91.20.05.2004",
+          "nama": "Kapeso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suaseso",
+          "kode": "91.20.05.2005",
+          "nama": "Suaseso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warembori",
+          "kode": "91.20.05.2006",
+          "nama": "Warembori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yoke",
+          "kode": "91.20.05.2007",
+          "nama": "Yoke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taya",
+          "kode": "91.20.05.2008",
+          "nama": "Taya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_waropen_atas",
+      "kode": "91.20.06",
+      "nama": "Waropen Atas",
+      "desa_kelurahan": [
+        {
+          "key": "desa_nadofoai",
+          "kode": "91.20.06.2001",
+          "nama": "Nadofoai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barapasi",
+          "kode": "91.20.06.2002",
+          "nama": "Barapasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sipisi",
+          "kode": "91.20.06.2003",
+          "nama": "Sipisi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bariwaro",
+          "kode": "91.20.06.2004",
+          "nama": "Bariwaro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bensor",
+          "kode": "91.20.06.2005",
+          "nama": "Bensor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rawiwa",
+          "kode": "91.20.06.2006",
+          "nama": "Rawiwa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marikai",
+          "kode": "91.20.06.2007",
+          "nama": "Marikai",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_benuki",
+      "kode": "91.20.07",
+      "nama": "Benuki",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kamai",
+          "kode": "91.20.07.2001",
+          "nama": "Kamai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dadat",
+          "kode": "91.20.07.2002",
+          "nama": "Dadat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kerema",
+          "kode": "91.20.07.2003",
+          "nama": "Kerema",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teuw",
+          "kode": "91.20.07.2005",
+          "nama": "Teuw",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watiaro",
+          "kode": "91.20.07.2006",
+          "nama": "Watiaro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gesa_baru",
+          "kode": "91.20.07.2007",
+          "nama": "Gesa Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baitanisa",
+          "kode": "91.20.07.2008",
+          "nama": "Baitanisa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sawai",
+      "kode": "91.20.08",
+      "nama": "Sawai",
+      "desa_kelurahan": [
+        {
+          "key": "desa_poiwai",
+          "kode": "91.20.08.2001",
+          "nama": "Poiwai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tamakuri",
+          "kode": "91.20.08.2002",
+          "nama": "Tamakuri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonoi",
+          "kode": "91.20.08.2003",
+          "nama": "Bonoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sorabi",
+          "kode": "91.20.08.2004",
+          "nama": "Sorabi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rapamerei",
+          "kode": "91.20.08.2005",
+          "nama": "Rapamerei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_anasi",
+          "kode": "91.20.08.2006",
+          "nama": "Anasi",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

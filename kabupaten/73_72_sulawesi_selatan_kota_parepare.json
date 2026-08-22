@@ -1,0 +1,181 @@
+{
+  "provinsi": {
+    "key": "sulawesi_selatan",
+    "kode": "73",
+    "nama": "Sulawesi Selatan"
+  },
+  "kabupaten_kota": {
+    "key": "kota_parepare",
+    "kode": "73.72",
+    "nama": "Kota Parepare",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 4,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 22,
+    "jumlah_desa_kelurahan": 22
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_bacukiki",
+      "kode": "73.72.01",
+      "nama": "Bacukiki",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_lompoe",
+          "kode": "73.72.01.1004",
+          "nama": "Lompoe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_watang_bacukiki",
+          "kode": "73.72.01.1005",
+          "nama": "Watang Bacukiki",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lemoe",
+          "kode": "73.72.01.1009",
+          "nama": "Lemoe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_galung_maloang",
+          "kode": "73.72.01.1010",
+          "nama": "Galung Maloang",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ujung",
+      "kode": "73.72.02",
+      "nama": "Ujung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_labukkang",
+          "kode": "73.72.02.1001",
+          "nama": "Labukkang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ujung_sabbang",
+          "kode": "73.72.02.1002",
+          "nama": "Ujung Sabbang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ujung_bulu",
+          "kode": "73.72.02.1003",
+          "nama": "Ujung Bulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lapadde",
+          "kode": "73.72.02.1004",
+          "nama": "Lapadde",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mallusetasi",
+          "kode": "73.72.02.1005",
+          "nama": "Mallusetasi",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_soreang",
+      "kode": "73.72.03",
+      "nama": "Soreang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_lakessi",
+          "kode": "73.72.03.1001",
+          "nama": "Lakessi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ujung_baru",
+          "kode": "73.72.03.1002",
+          "nama": "Ujung Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_watang_soreang",
+          "kode": "73.72.03.1003",
+          "nama": "Watang Soreang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_pisang",
+          "kode": "73.72.03.1004",
+          "nama": "Kampung Pisang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ujung_lare",
+          "kode": "73.72.03.1005",
+          "nama": "Ujung Lare",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukit_indah",
+          "kode": "73.72.03.1006",
+          "nama": "Bukit Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukit_harapan",
+          "kode": "73.72.03.1007",
+          "nama": "Bukit Harapan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bacukiki_barat",
+      "kode": "73.72.04",
+      "nama": "Bacukiki Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kampung_baru",
+          "kode": "73.72.04.1001",
+          "nama": "Kampung Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cappa_galung",
+          "kode": "73.72.04.1002",
+          "nama": "Cappa Galung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lumpue",
+          "kode": "73.72.04.1003",
+          "nama": "Lumpue",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tiro_sompe",
+          "kode": "73.72.04.1004",
+          "nama": "Tiro Sompe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumpang_minangae",
+          "kode": "73.72.04.1005",
+          "nama": "Sumpang Minangae",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bumi_harapan",
+          "kode": "73.72.04.1006",
+          "nama": "Bumi Harapan",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

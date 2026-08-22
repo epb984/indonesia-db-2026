@@ -1,0 +1,737 @@
+{
+  "provinsi": {
+    "key": "sulawesi_selatan",
+    "kode": "73",
+    "nama": "Sulawesi Selatan"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_maros",
+    "kode": "73.09",
+    "nama": "Kabupaten Maros",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 14,
+    "jumlah_desa": 80,
+    "jumlah_kelurahan": 23,
+    "jumlah_desa_kelurahan": 103
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_mandai",
+      "kode": "73.09.01",
+      "nama": "Mandai",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_hasanuddin",
+          "kode": "73.09.01.1001",
+          "nama": "Hasanuddin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bontoa",
+          "kode": "73.09.01.1002",
+          "nama": "Bontoa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_tenrigangkae",
+          "kode": "73.09.01.2003",
+          "nama": "Tenrigangkae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pattontongang",
+          "kode": "73.09.01.2004",
+          "nama": "Pattontongang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto_mate_ne",
+          "kode": "73.09.01.2005",
+          "nama": "Bonto Mate'ne",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baji_mangngai",
+          "kode": "73.09.01.2006",
+          "nama": "Baji Mangngai",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_camba",
+      "kode": "73.09.02",
+      "nama": "Camba",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cempaniga",
+          "kode": "73.09.02.1001",
+          "nama": "Cempaniga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mario_pulana",
+          "kode": "73.09.02.1002",
+          "nama": "Mario Pulana",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_timpuseng",
+          "kode": "73.09.02.2003",
+          "nama": "Timpuseng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cenrana",
+          "kode": "73.09.02.2004",
+          "nama": "Cenrana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawaru",
+          "kode": "73.09.02.2005",
+          "nama": "Sawaru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_patanyamang",
+          "kode": "73.09.02.2006",
+          "nama": "Patanyamang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pattiro_deceng",
+          "kode": "73.09.02.2007",
+          "nama": "Pattiro Deceng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_benteng",
+          "kode": "73.09.02.2008",
+          "nama": "Benteng",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bantimurung",
+      "kode": "73.09.03",
+      "nama": "Bantimurung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kalabbirang",
+          "kode": "73.09.03.1001",
+          "nama": "Kalabbirang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_leang_leang",
+          "kode": "73.09.03.1002",
+          "nama": "Leang-Leang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_alatengae",
+          "kode": "73.09.03.2003",
+          "nama": "Alatengae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_minasa_baji",
+          "kode": "73.09.03.2004",
+          "nama": "Minasa Baji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tukamasea",
+          "kode": "73.09.03.2005",
+          "nama": "Tukamasea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mattoanging",
+          "kode": "73.09.03.2006",
+          "nama": "Mattoanging",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mangeloreng",
+          "kode": "73.09.03.2007",
+          "nama": "Mangeloreng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baruga",
+          "kode": "73.09.03.2008",
+          "nama": "Baruga",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_maros_baru",
+      "kode": "73.09.04",
+      "nama": "Maros Baru",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_baji_pa_mai",
+          "kode": "73.09.04.1001",
+          "nama": "Baji Pa'mai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pallantikang",
+          "kode": "73.09.04.1002",
+          "nama": "Pallantikang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baju_bodoa",
+          "kode": "73.09.04.1003",
+          "nama": "Baju Bodoa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_borikamase",
+          "kode": "73.09.04.2004",
+          "nama": "Borikamase",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mattirotasi",
+          "kode": "73.09.04.2005",
+          "nama": "Mattirotasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_majannang",
+          "kode": "73.09.04.2006",
+          "nama": "Majannang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_borimasunggu",
+          "kode": "73.09.04.2007",
+          "nama": "Borimasunggu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bontoa",
+      "kode": "73.09.05",
+      "nama": "Bontoa",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bontoa",
+          "kode": "73.09.05.1001",
+          "nama": "Bontoa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_pajjukukang",
+          "kode": "73.09.05.2002",
+          "nama": "Pajjukukang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tunikamaseang",
+          "kode": "73.09.05.2003",
+          "nama": "Tunikamaseang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tupabbiring",
+          "kode": "73.09.05.2004",
+          "nama": "Tupabbiring",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_botolempangang",
+          "kode": "73.09.05.2005",
+          "nama": "Botolempangang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salenrang",
+          "kode": "73.09.05.2006",
+          "nama": "Salenrang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_minasa_upa",
+          "kode": "73.09.05.2007",
+          "nama": "Minasa Upa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ampekale",
+          "kode": "73.09.05.2008",
+          "nama": "Ampekale",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto_bahari",
+          "kode": "73.09.05.2009",
+          "nama": "Bonto Bahari",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_malllawa",
+      "kode": "73.09.06",
+      "nama": "Malllawa",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sabila",
+          "kode": "73.09.06.1001",
+          "nama": "Sabila",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_padaelo",
+          "kode": "73.09.06.2002",
+          "nama": "Padaelo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_putih",
+          "kode": "73.09.06.2003",
+          "nama": "Batu Putih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wanua_waru",
+          "kode": "73.09.06.2004",
+          "nama": "Wanua Waru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_telumpanuae",
+          "kode": "73.09.06.2005",
+          "nama": "Telumpanuae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_samaenre",
+          "kode": "73.09.06.2006",
+          "nama": "Samaenre",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bentenge",
+          "kode": "73.09.06.2007",
+          "nama": "Bentenge",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mattampapole",
+          "kode": "73.09.06.2008",
+          "nama": "Mattampapole",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_uludaya",
+          "kode": "73.09.06.2009",
+          "nama": "Uludaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gattareng_matinggi",
+          "kode": "73.09.06.2010",
+          "nama": "Gattareng Matinggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barugae",
+          "kode": "73.09.06.2011",
+          "nama": "Barugae",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanralili",
+      "kode": "73.09.07",
+      "nama": "Tanralili",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_borong",
+          "kode": "73.09.07.1001",
+          "nama": "Borong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_allaere",
+          "kode": "73.09.07.2002",
+          "nama": "Allaere",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toddopulia",
+          "kode": "73.09.07.2003",
+          "nama": "Toddopulia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kurusumange",
+          "kode": "73.09.07.2004",
+          "nama": "Kurusumange",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lekopancing",
+          "kode": "73.09.07.2005",
+          "nama": "Lekopancing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_damai",
+          "kode": "73.09.07.2006",
+          "nama": "Damai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sudirman",
+          "kode": "73.09.07.2007",
+          "nama": "Sudirman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purnakarya",
+          "kode": "73.09.07.2008",
+          "nama": "Purnakarya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_marusu",
+      "kode": "73.09.08",
+      "nama": "Marusu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_temmapaduae",
+          "kode": "73.09.08.2001",
+          "nama": "Temmapaduae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nisombalia",
+          "kode": "73.09.08.2002",
+          "nama": "Nisombalia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tellumpoccoe",
+          "kode": "73.09.08.2003",
+          "nama": "Tellumpoccoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ma_rumpa",
+          "kode": "73.09.08.2004",
+          "nama": "Ma'rumpa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto_mate_ne",
+          "kode": "73.09.08.2005",
+          "nama": "Bonto Mate'ne",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_abbulosibatang",
+          "kode": "73.09.08.2006",
+          "nama": "Abbulosibatang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pabbentengang",
+          "kode": "73.09.08.2007",
+          "nama": "Pabbentengang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_simbang",
+      "kode": "73.09.09",
+      "nama": "Simbang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_jenetaesa",
+          "kode": "73.09.09.2001",
+          "nama": "Jenetaesa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto_tallasa",
+          "kode": "73.09.09.2002",
+          "nama": "Bonto Tallasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sambueja",
+          "kode": "73.09.09.2003",
+          "nama": "Sambueja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanete",
+          "kode": "73.09.09.2004",
+          "nama": "Tanete",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_samangki",
+          "kode": "73.09.09.2005",
+          "nama": "Samangki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simbang",
+          "kode": "73.09.09.2006",
+          "nama": "Simbang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cenrana",
+      "kode": "73.09.10",
+      "nama": "Cenrana",
+      "desa_kelurahan": [
+        {
+          "key": "desa_laiya",
+          "kode": "73.09.10.2001",
+          "nama": "Laiya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labuaja",
+          "kode": "73.09.10.2002",
+          "nama": "Labuaja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limampoccoe",
+          "kode": "73.09.10.2003",
+          "nama": "Limampoccoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lebbo_tengae",
+          "kode": "73.09.10.2004",
+          "nama": "Lebbo Tengae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rompegading",
+          "kode": "73.09.10.2005",
+          "nama": "Rompegading",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baji_pa_mai",
+          "kode": "73.09.10.2006",
+          "nama": "Baji pa'mai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cenrana_baru",
+          "kode": "73.09.10.2007",
+          "nama": "Cenrana Baru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tompobulu",
+      "kode": "73.09.11",
+      "nama": "Tompobulu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tompobulu",
+          "kode": "73.09.11.2001",
+          "nama": "Tompobulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_benteng_gajah",
+          "kode": "73.09.11.2002",
+          "nama": "Benteng Gajah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto_manai",
+          "kode": "73.09.11.2003",
+          "nama": "Bonto Manai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto_somba",
+          "kode": "73.09.11.2004",
+          "nama": "Bonto Somba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toddolimae",
+          "kode": "73.09.11.2005",
+          "nama": "Toddolimae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pucak",
+          "kode": "73.09.11.2006",
+          "nama": "Pucak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto_matinggi",
+          "kode": "73.09.11.2007",
+          "nama": "Bonto Matinggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto_manurung",
+          "kode": "73.09.11.2008",
+          "nama": "Bonto Manurung",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lau",
+      "kode": "73.09.12",
+      "nama": "Lau",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_allepolea",
+          "kode": "73.09.12.1001",
+          "nama": "Allepolea",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_maccini_baji",
+          "kode": "73.09.12.1002",
+          "nama": "Maccini Baji",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_soreang",
+          "kode": "73.09.12.1003",
+          "nama": "Soreang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mattirodeceng",
+          "kode": "73.09.12.1004",
+          "nama": "Mattirodeceng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_marannu",
+          "kode": "73.09.12.2005",
+          "nama": "Marannu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tengkuru",
+          "kode": "73.09.12.2006",
+          "nama": "Tengkuru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_moncongloe",
+      "kode": "73.09.13",
+      "nama": "Moncongloe",
+      "desa_kelurahan": [
+        {
+          "key": "desa_moncongloe",
+          "kode": "73.09.13.2001",
+          "nama": "Moncongloe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_moncongloe_bulu",
+          "kode": "73.09.13.2002",
+          "nama": "Moncongloe Bulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_moncongloe_lappara",
+          "kode": "73.09.13.2003",
+          "nama": "Moncongloe Lappara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto_bunga",
+          "kode": "73.09.13.2004",
+          "nama": "Bonto Bunga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonto_marannu",
+          "kode": "73.09.13.2005",
+          "nama": "Bonto Marannu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_turikale",
+      "kode": "73.09.14",
+      "nama": "Turikale",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pettuadae",
+          "kode": "73.09.14.1001",
+          "nama": "Pettuadae",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_boribellayya",
+          "kode": "73.09.14.1002",
+          "nama": "Boribellayya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_alliritengae",
+          "kode": "73.09.14.1003",
+          "nama": "Alliritengae",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_turikale",
+          "kode": "73.09.14.1004",
+          "nama": "Turikale",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_taroada",
+          "kode": "73.09.14.1005",
+          "nama": "Taroada",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_raya",
+          "kode": "73.09.14.1006",
+          "nama": "Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_adatongeng",
+          "kode": "73.09.14.1007",
+          "nama": "Adatongeng",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

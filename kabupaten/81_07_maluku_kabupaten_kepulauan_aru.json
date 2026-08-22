@@ -1,0 +1,805 @@
+{
+  "provinsi": {
+    "key": "maluku",
+    "kode": "81",
+    "nama": "Maluku"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_kepulauan_aru",
+    "kode": "81.07",
+    "nama": "Kabupaten Kepulauan Aru",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 10,
+    "jumlah_desa": 117,
+    "jumlah_kelurahan": 2,
+    "jumlah_desa_kelurahan": 119
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_pulau_pulau_aru",
+      "kode": "81.07.01",
+      "nama": "Pulau-Pulau Aru",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_galai_dubu",
+          "kode": "81.07.01.1012",
+          "nama": "Galai Dubu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_siwa_lima",
+          "kode": "81.07.01.1013",
+          "nama": "Siwa Lima",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_ujir",
+          "kode": "81.07.01.2001",
+          "nama": "Ujir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nafar",
+          "kode": "81.07.01.2002",
+          "nama": "Nafar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kobraur",
+          "kode": "81.07.01.2003",
+          "nama": "Kobraur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lau_lau",
+          "kode": "81.07.01.2004",
+          "nama": "Lau-Lau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gorar",
+          "kode": "81.07.01.2005",
+          "nama": "Gorar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tungu",
+          "kode": "81.07.01.2006",
+          "nama": "Tungu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tunguwatu",
+          "kode": "81.07.01.2007",
+          "nama": "Tunguwatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jabulenga",
+          "kode": "81.07.01.2008",
+          "nama": "Jabulenga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wokam",
+          "kode": "81.07.01.2009",
+          "nama": "Wokam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karangguli",
+          "kode": "81.07.01.2010",
+          "nama": "Karangguli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_durjela",
+          "kode": "81.07.01.2011",
+          "nama": "Durjela",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wangel",
+          "kode": "81.07.01.2014",
+          "nama": "Wangel",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_samang",
+          "kode": "81.07.01.2015",
+          "nama": "Samang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_aru_selatan",
+      "kode": "81.07.02",
+      "nama": "Aru Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_jerol",
+          "kode": "81.07.02.2001",
+          "nama": "Jerol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marfenfen",
+          "kode": "81.07.02.2002",
+          "nama": "Marfenfen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kabalukin",
+          "kode": "81.07.02.2003",
+          "nama": "Kabalukin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalar_kalar",
+          "kode": "81.07.02.2004",
+          "nama": "Kalar-Kalar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_feruni",
+          "kode": "81.07.02.2005",
+          "nama": "Feruni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngaiguli",
+          "kode": "81.07.02.2006",
+          "nama": "Ngaiguli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fatural",
+          "kode": "81.07.02.2007",
+          "nama": "Fatural",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngaibor",
+          "kode": "81.07.02.2008",
+          "nama": "Ngaibor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_popjetur",
+          "kode": "81.07.02.2010",
+          "nama": "Popjetur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lor_lor",
+          "kode": "81.07.02.2026",
+          "nama": "Lor-lor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gaimar",
+          "kode": "81.07.02.2027",
+          "nama": "Gaimar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laininir",
+          "kode": "81.07.02.2028",
+          "nama": "Laininir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doka_barat",
+          "kode": "81.07.02.2029",
+          "nama": "Doka Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doka_timur",
+          "kode": "81.07.02.2030",
+          "nama": "Doka Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jelia",
+          "kode": "81.07.02.2031",
+          "nama": "Jelia",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_aru_tengah",
+      "kode": "81.07.03",
+      "nama": "Aru Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_benjina",
+          "kode": "81.07.03.2001",
+          "nama": "Benjina",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gardakau",
+          "kode": "81.07.03.2003",
+          "nama": "Gardakau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_irloy",
+          "kode": "81.07.03.2004",
+          "nama": "Irloy",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_algadang",
+          "kode": "81.07.03.2005",
+          "nama": "Algadang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lorang",
+          "kode": "81.07.03.2006",
+          "nama": "Lorang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_murai",
+          "kode": "81.07.03.2007",
+          "nama": "Murai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manjau",
+          "kode": "81.07.03.2008",
+          "nama": "Manjau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kwarbola",
+          "kode": "81.07.03.2009",
+          "nama": "Kwarbola",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kobadangar",
+          "kode": "81.07.03.2028",
+          "nama": "Kobadangar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kobasel_fara",
+          "kode": "81.07.03.2029",
+          "nama": "Kobasel Fara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kobasel_timur",
+          "kode": "81.07.03.2030",
+          "nama": "Kobasel Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fatlabata",
+          "kode": "81.07.03.2031",
+          "nama": "Fatlabata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakua",
+          "kode": "81.07.03.2033",
+          "nama": "Wakua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jirlay",
+          "kode": "81.07.03.2034",
+          "nama": "Jirlay",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maririmar",
+          "kode": "81.07.03.2035",
+          "nama": "Maririmar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_papakula",
+          "kode": "81.07.03.2036",
+          "nama": "Papakula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanah_miring",
+          "kode": "81.07.03.2037",
+          "nama": "Tanah Miring",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gulili",
+          "kode": "81.07.03.2038",
+          "nama": "Gulili",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_namara",
+          "kode": "81.07.03.2039",
+          "nama": "Namara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selilau",
+          "kode": "81.07.03.2040",
+          "nama": "Selilau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maijuring",
+          "kode": "81.07.03.2043",
+          "nama": "Maijuring",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selibata_bata",
+          "kode": "81.07.03.2045",
+          "nama": "Selibata-bata",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_aru_utara",
+      "kode": "81.07.04",
+      "nama": "Aru Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_marlasi",
+          "kode": "81.07.04.2001",
+          "nama": "Marlasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kolamar",
+          "kode": "81.07.04.2002",
+          "nama": "Kolamar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kabufin",
+          "kode": "81.07.04.2003",
+          "nama": "Kabufin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tasinwaha",
+          "kode": "81.07.04.2004",
+          "nama": "Tasinwaha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_foket",
+          "kode": "81.07.04.2005",
+          "nama": "Foket",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaibolafin",
+          "kode": "81.07.04.2006",
+          "nama": "Kaibolafin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wahangula_ngula",
+          "kode": "81.07.04.2007",
+          "nama": "Wahangula-Ngula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wahayum",
+          "kode": "81.07.04.2008",
+          "nama": "Wahayum",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warialau",
+          "kode": "81.07.04.2009",
+          "nama": "Warialau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jerwatu",
+          "kode": "81.07.04.2010",
+          "nama": "Jerwatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selmona",
+          "kode": "81.07.04.2013",
+          "nama": "Selmona",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesidang",
+          "kode": "81.07.04.2014",
+          "nama": "Mesidang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_aru_utara_timur_batuley",
+      "kode": "81.07.05",
+      "nama": "Aru Utara Timur Batuley",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kabalsiang",
+          "kode": "81.07.05.2001",
+          "nama": "Kabalsiang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_benjuring",
+          "kode": "81.07.05.2002",
+          "nama": "Benjuring",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batuley",
+          "kode": "81.07.05.2003",
+          "nama": "Batuley",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumul",
+          "kode": "81.07.05.2004",
+          "nama": "Kumul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waria",
+          "kode": "81.07.05.2005",
+          "nama": "Waria",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sewer",
+          "kode": "81.07.05.2006",
+          "nama": "Sewer",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jursiang",
+          "kode": "81.07.05.2007",
+          "nama": "Jursiang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kompane",
+          "kode": "81.07.05.2008",
+          "nama": "Kompane",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kobamar",
+          "kode": "81.07.05.2009",
+          "nama": "Kobamar",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sir_sir",
+      "kode": "81.07.06",
+      "nama": "Sir-Sir",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waifual",
+          "kode": "81.07.06.2002",
+          "nama": "Waifual",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wafan",
+          "kode": "81.07.06.2003",
+          "nama": "Wafan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langhalau",
+          "kode": "81.07.06.2004",
+          "nama": "Langhalau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gomsey",
+          "kode": "81.07.06.2005",
+          "nama": "Gomsey",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leiting",
+          "kode": "81.07.06.2006",
+          "nama": "Leiting",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bardefan",
+          "kode": "81.07.06.2007",
+          "nama": "Bardefan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mohongsel",
+          "kode": "81.07.06.2008",
+          "nama": "Mohongsel",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kolaha",
+          "kode": "81.07.06.2009",
+          "nama": "Kolaha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_goda_goda",
+          "kode": "81.07.06.2010",
+          "nama": "Goda-Goda",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_aru_tengah_timur",
+      "kode": "81.07.07",
+      "nama": "Aru Tengah Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_koijabi",
+          "kode": "81.07.07.2001",
+          "nama": "Koijabi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balatan",
+          "kode": "81.07.07.2002",
+          "nama": "Balatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warloy",
+          "kode": "81.07.07.2003",
+          "nama": "Warloy",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warjukur",
+          "kode": "81.07.07.2004",
+          "nama": "Warjukur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kobror",
+          "kode": "81.07.07.2005",
+          "nama": "Kobror",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_basada",
+          "kode": "81.07.07.2006",
+          "nama": "Basada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wailay",
+          "kode": "81.07.07.2007",
+          "nama": "Wailay",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaiwabar",
+          "kode": "81.07.07.2008",
+          "nama": "Kaiwabar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ponom",
+          "kode": "81.07.07.2009",
+          "nama": "Ponom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lola",
+          "kode": "81.07.07.2010",
+          "nama": "Lola",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mariri",
+          "kode": "81.07.07.2011",
+          "nama": "Mariri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dosinamalau",
+          "kode": "81.07.07.2012",
+          "nama": "Dosinamalau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karawai",
+          "kode": "81.07.07.2013",
+          "nama": "Karawai",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_aru_tengah_selatan",
+      "kode": "81.07.08",
+      "nama": "Aru Tengah Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_longgar",
+          "kode": "81.07.08.2001",
+          "nama": "Longgar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_apara",
+          "kode": "81.07.08.2002",
+          "nama": "Apara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bemun",
+          "kode": "81.07.08.2003",
+          "nama": "Bemun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesiang",
+          "kode": "81.07.08.2004",
+          "nama": "Mesiang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gomo_gomo",
+          "kode": "81.07.08.2005",
+          "nama": "Gomo-Gomo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jambu_air",
+          "kode": "81.07.08.2006",
+          "nama": "Jambu Air",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warabal",
+          "kode": "81.07.08.2007",
+          "nama": "Warabal",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_aru_selatan_timur",
+      "kode": "81.07.09",
+      "nama": "Aru Selatan Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_meror",
+          "kode": "81.07.09.2001",
+          "nama": "Meror",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dosimar",
+          "kode": "81.07.09.2002",
+          "nama": "Dosimar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batugoyang",
+          "kode": "81.07.09.2003",
+          "nama": "Batugoyang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salarem",
+          "kode": "81.07.09.2004",
+          "nama": "Salarem",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siya",
+          "kode": "81.07.09.2005",
+          "nama": "Siya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beltubur",
+          "kode": "81.07.09.2006",
+          "nama": "Beltubur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karey",
+          "kode": "81.07.09.2007",
+          "nama": "Karey",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jorang",
+          "kode": "81.07.09.2008",
+          "nama": "Jorang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gomar_sungai",
+          "kode": "81.07.09.2009",
+          "nama": "Gomar Sungai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gomar_meti",
+          "kode": "81.07.09.2010",
+          "nama": "Gomar Meti",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_aru_selatan_utara",
+      "kode": "81.07.10",
+      "nama": "Aru Selatan Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tabarfane",
+          "kode": "81.07.10.2001",
+          "nama": "Tabarfane",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rebi",
+          "kode": "81.07.10.2002",
+          "nama": "Rebi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lutur",
+          "kode": "81.07.10.2003",
+          "nama": "Lutur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hokmar",
+          "kode": "81.07.10.2004",
+          "nama": "Hokmar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_juring",
+          "kode": "81.07.10.2005",
+          "nama": "Juring",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_erersin",
+          "kode": "81.07.10.2006",
+          "nama": "Erersin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maekor",
+          "kode": "81.07.10.2007",
+          "nama": "Maekor",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

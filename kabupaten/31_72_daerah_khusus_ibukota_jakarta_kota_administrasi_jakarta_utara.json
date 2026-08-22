@@ -1,0 +1,249 @@
+{
+  "provinsi": {
+    "key": "dki_jakarta",
+    "kode": "31",
+    "nama": "Daerah Khusus Ibukota Jakarta"
+  },
+  "kabupaten_kota": {
+    "key": "kota_administrasi_jakarta_utara",
+    "kode": "31.72",
+    "nama": "Kota Administrasi Jakarta Utara ",
+    "tipe": "kota_administrasi"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 6,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 31,
+    "jumlah_desa_kelurahan": 31
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_penjaringan",
+      "kode": "31.72.01",
+      "nama": "Penjaringan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_penjaringan",
+          "kode": "31.72.01.1001",
+          "nama": "Penjaringan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kamal_muara",
+          "kode": "31.72.01.1002",
+          "nama": "Kamal Muara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kapuk_muara",
+          "kode": "31.72.01.1003",
+          "nama": "Kapuk Muara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pejagalan",
+          "kode": "31.72.01.1004",
+          "nama": "Pejagalan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pluit",
+          "kode": "31.72.01.1005",
+          "nama": "Pluit",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjung_priok",
+      "kode": "31.72.02",
+      "nama": "Tanjung Priok",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_priok",
+          "kode": "31.72.02.1001",
+          "nama": "Tanjung Priok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sunter_jaya",
+          "kode": "31.72.02.1002",
+          "nama": "Sunter Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_papanggo",
+          "kode": "31.72.02.1003",
+          "nama": "Papanggo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_bambu",
+          "kode": "31.72.02.1004",
+          "nama": "Sungai Bambu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebon_bawang",
+          "kode": "31.72.02.1005",
+          "nama": "Kebon Bawang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sunter_agung",
+          "kode": "31.72.02.1006",
+          "nama": "Sunter Agung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_warakas",
+          "kode": "31.72.02.1007",
+          "nama": "Warakas",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_koja",
+      "kode": "31.72.03",
+      "nama": "Koja",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_koja",
+          "kode": "31.72.03.1001",
+          "nama": "Koja",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tugu_utara",
+          "kode": "31.72.03.1002",
+          "nama": "Tugu Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lagoa",
+          "kode": "31.72.03.1003",
+          "nama": "Lagoa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rawa_badak_utara",
+          "kode": "31.72.03.1004",
+          "nama": "Rawa Badak Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tugu_selatan",
+          "kode": "31.72.03.1005",
+          "nama": "Tugu Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rawa_badak_selatan",
+          "kode": "31.72.03.1006",
+          "nama": "Rawa Badak Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cilincing",
+      "kode": "31.72.04",
+      "nama": "Cilincing",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cilincing",
+          "kode": "31.72.04.1001",
+          "nama": "Cilincing",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukapura",
+          "kode": "31.72.04.1002",
+          "nama": "Sukapura",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_marunda",
+          "kode": "31.72.04.1003",
+          "nama": "Marunda",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalibaru",
+          "kode": "31.72.04.1004",
+          "nama": "Kalibaru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_semper_timur",
+          "kode": "31.72.04.1005",
+          "nama": "Semper Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rorotan",
+          "kode": "31.72.04.1006",
+          "nama": "Rorotan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_semper_barat",
+          "kode": "31.72.04.1007",
+          "nama": "Semper Barat",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pademangan",
+      "kode": "31.72.05",
+      "nama": "Pademangan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pademangan_timur",
+          "kode": "31.72.05.1001",
+          "nama": "Pademangan Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pademangan_barat",
+          "kode": "31.72.05.1002",
+          "nama": "Pademangan Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ancol",
+          "kode": "31.72.05.1003",
+          "nama": "Ancol",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kelapa_gading",
+      "kode": "31.72.06",
+      "nama": "Kelapa Gading",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kelapa_gading_timur",
+          "kode": "31.72.06.1001",
+          "nama": "Kelapa Gading Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pegangsaan_dua",
+          "kode": "31.72.06.1002",
+          "nama": "Pegangsaan Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kelapa_gading_barat",
+          "kode": "31.72.06.1003",
+          "nama": "Kelapa Gading Barat",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

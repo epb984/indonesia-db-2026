@@ -1,0 +1,877 @@
+{
+  "provinsi": {
+    "key": "sulawesi_utara",
+    "kode": "71",
+    "nama": "Sulawesi Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_minahasa_utara",
+    "kode": "71.06",
+    "nama": "Kabupaten Minahasa Utara",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 10,
+    "jumlah_desa": 125,
+    "jumlah_kelurahan": 6,
+    "jumlah_desa_kelurahan": 131
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_kema",
+      "kode": "71.06.01",
+      "nama": "Kema",
+      "desa_kelurahan": [
+        {
+          "key": "desa_makalisung",
+          "kode": "71.06.01.2001",
+          "nama": "Makalisung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waleo",
+          "kode": "71.06.01.2002",
+          "nama": "Waleo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lilang",
+          "kode": "71.06.01.2003",
+          "nama": "Lilang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lansot",
+          "kode": "71.06.01.2004",
+          "nama": "Lansot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kema_iii",
+          "kode": "71.06.01.2005",
+          "nama": "Kema III",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kema_ii",
+          "kode": "71.06.01.2006",
+          "nama": "Kema II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kema_i",
+          "kode": "71.06.01.2007",
+          "nama": "Kema I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tontalete",
+          "kode": "71.06.01.2008",
+          "nama": "Tontalete",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tontaalete_rok_rok",
+          "kode": "71.06.01.2009",
+          "nama": "Tontaalete Rok-rok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waleo_dua",
+          "kode": "71.06.01.2010",
+          "nama": "Waleo Dua",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kauditan",
+      "kode": "71.06.02",
+      "nama": "Kauditan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kauditan_ii",
+          "kode": "71.06.02.2001",
+          "nama": "Kauditan II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kauditan_i",
+          "kode": "71.06.02.2002",
+          "nama": "Kauditan I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kawiley",
+          "kode": "71.06.02.2003",
+          "nama": "Kawiley",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_treman",
+          "kode": "71.06.02.2004",
+          "nama": "Treman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaima",
+          "kode": "71.06.02.2005",
+          "nama": "Kaima",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karegesan",
+          "kode": "71.06.02.2006",
+          "nama": "Karegesan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaasar",
+          "kode": "71.06.02.2007",
+          "nama": "Kaasar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lembean",
+          "kode": "71.06.02.2008",
+          "nama": "Lembean",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paslaten",
+          "kode": "71.06.02.2009",
+          "nama": "Paslaten",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumaluntung",
+          "kode": "71.06.02.2010",
+          "nama": "Tumaluntung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watudambo",
+          "kode": "71.06.02.2011",
+          "nama": "Watudambo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watudambo_dua",
+          "kode": "71.06.02.2012",
+          "nama": "Watudambo Dua",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_airmadidi",
+      "kode": "71.06.03",
+      "nama": "Airmadidi",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_airmadidi_bawah",
+          "kode": "71.06.03.1005",
+          "nama": "Airmadidi Bawah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rap_rap",
+          "kode": "71.06.03.1006",
+          "nama": "Rap-Rap",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_saronsong_i",
+          "kode": "71.06.03.1007",
+          "nama": "Saronsong I",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_airmadidi_atas",
+          "kode": "71.06.03.1008",
+          "nama": "Airmadidi Atas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukur",
+          "kode": "71.06.03.1009",
+          "nama": "Sukur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sarongsong_ii",
+          "kode": "71.06.03.1011",
+          "nama": "Sarongsong II",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_tanggari",
+          "kode": "71.06.03.2002",
+          "nama": "Tanggari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sampiri",
+          "kode": "71.06.03.2003",
+          "nama": "Sampiri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawangan",
+          "kode": "71.06.03.2004",
+          "nama": "Sawangan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wori",
+      "kode": "71.06.04",
+      "nama": "Wori",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tiwoho",
+          "kode": "71.06.04.2001",
+          "nama": "Tiwoho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wori",
+          "kode": "71.06.04.2002",
+          "nama": "Wori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kima_bajo",
+          "kode": "71.06.04.2003",
+          "nama": "Kima Bajo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talawaan_bantik",
+          "kode": "71.06.04.2004",
+          "nama": "Talawaan Bantik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talawaan_atas",
+          "kode": "71.06.04.2005",
+          "nama": "Talawaan Atas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_budo",
+          "kode": "71.06.04.2006",
+          "nama": "Budo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_darunu",
+          "kode": "71.06.04.2007",
+          "nama": "Darunu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mantehage_iii_tinongko",
+          "kode": "71.06.04.2008",
+          "nama": "Mantehage III Tinongko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nain",
+          "kode": "71.06.04.2009",
+          "nama": "Nain",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mantehage_buhias",
+          "kode": "71.06.04.2010",
+          "nama": "Mantehage/Buhias",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mantehage_bango",
+          "kode": "71.06.04.2011",
+          "nama": "Mantehage/Bango",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mantehage_ii_tangkasi",
+          "kode": "71.06.04.2012",
+          "nama": "Mantehage II Tangkasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kulu",
+          "kode": "71.06.04.2013",
+          "nama": "Kulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulo",
+          "kode": "71.06.04.2014",
+          "nama": "Bulo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lansa",
+          "kode": "71.06.04.2015",
+          "nama": "Lansa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lantung",
+          "kode": "71.06.04.2016",
+          "nama": "Lantung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pontoh",
+          "kode": "71.06.04.2017",
+          "nama": "Pontoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_minaesa",
+          "kode": "71.06.04.2018",
+          "nama": "Minaesa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nain_tatampi",
+          "kode": "71.06.04.2019",
+          "nama": "Nain Tatampi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nain_satu",
+          "kode": "71.06.04.2020",
+          "nama": "Nain Satu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dimembe",
+      "kode": "71.06.05",
+      "nama": "Dimembe",
+      "desa_kelurahan": [
+        {
+          "key": "desa_matungkas",
+          "kode": "71.06.05.2003",
+          "nama": "Matungkas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laikit",
+          "kode": "71.06.05.2004",
+          "nama": "Laikit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_klabat",
+          "kode": "71.06.05.2005",
+          "nama": "Klabat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pinilih",
+          "kode": "71.06.05.2006",
+          "nama": "Pinilih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tatelu",
+          "kode": "71.06.05.2007",
+          "nama": "Tatelu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warukapas",
+          "kode": "71.06.05.2008",
+          "nama": "Warukapas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tetey",
+          "kode": "71.06.05.2009",
+          "nama": "Tetey",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wasian",
+          "kode": "71.06.05.2013",
+          "nama": "Wasian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumpias",
+          "kode": "71.06.05.2014",
+          "nama": "Lumpias",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dimembe",
+          "kode": "71.06.05.2016",
+          "nama": "Dimembe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tatelu_rondor",
+          "kode": "71.06.05.2020",
+          "nama": "Tatelu Rondor",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_likupang_barat",
+      "kode": "71.06.06",
+      "nama": "Likupang Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_gangga_i",
+          "kode": "71.06.06.2001",
+          "nama": "Gangga I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gangga_ii",
+          "kode": "71.06.06.2002",
+          "nama": "Gangga II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talise",
+          "kode": "71.06.06.2003",
+          "nama": "Talise",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_airbanua",
+          "kode": "71.06.06.2004",
+          "nama": "Airbanua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_palaes",
+          "kode": "71.06.06.2005",
+          "nama": "Palaes",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maliambao",
+          "kode": "71.06.06.2006",
+          "nama": "Maliambao",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_termaal",
+          "kode": "71.06.06.2007",
+          "nama": "Termaal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paputungan",
+          "kode": "71.06.06.2008",
+          "nama": "Paputungan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jayakarsa",
+          "kode": "71.06.06.2009",
+          "nama": "Jayakarsa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanah_putih",
+          "kode": "71.06.06.2010",
+          "nama": "Tanah Putih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bahoi",
+          "kode": "71.06.06.2011",
+          "nama": "Bahoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tarabitan",
+          "kode": "71.06.06.2012",
+          "nama": "Tarabitan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_serei",
+          "kode": "71.06.06.2013",
+          "nama": "Serei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sonsilo",
+          "kode": "71.06.06.2014",
+          "nama": "Sonsilo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mubune",
+          "kode": "71.06.06.2015",
+          "nama": "Mubune",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_munte",
+          "kode": "71.06.06.2016",
+          "nama": "Munte",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulutui",
+          "kode": "71.06.06.2017",
+          "nama": "Bulutui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wawunian",
+          "kode": "71.06.06.2018",
+          "nama": "Wawunian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kinabuhutan",
+          "kode": "71.06.06.2019",
+          "nama": "Kinabuhutan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tambun",
+          "kode": "71.06.06.2020",
+          "nama": "Tambun",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_likupang_timur",
+      "kode": "71.06.07",
+      "nama": "Likupang Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_likupang_i",
+          "kode": "71.06.07.2008",
+          "nama": "Likupang I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_likupang_ii",
+          "kode": "71.06.07.2009",
+          "nama": "Likupang II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_serawet",
+          "kode": "71.06.07.2010",
+          "nama": "Serawet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wineru",
+          "kode": "71.06.07.2011",
+          "nama": "Wineru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maen",
+          "kode": "71.06.07.2012",
+          "nama": "Maen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_winuri",
+          "kode": "71.06.07.2013",
+          "nama": "Winuri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marinsow",
+          "kode": "71.06.07.2014",
+          "nama": "Marinsow",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulisan",
+          "kode": "71.06.07.2015",
+          "nama": "Pulisan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalinaun",
+          "kode": "71.06.07.2016",
+          "nama": "Kalinaun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rinondoran",
+          "kode": "71.06.07.2017",
+          "nama": "Rinondoran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pinenek",
+          "kode": "71.06.07.2018",
+          "nama": "Pinenek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lihunu",
+          "kode": "71.06.07.2019",
+          "nama": "Lihunu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kahuhu",
+          "kode": "71.06.07.2020",
+          "nama": "Kahuhu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_libas",
+          "kode": "71.06.07.2021",
+          "nama": "Libas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_likupang_kampung_ambong",
+          "kode": "71.06.07.2022",
+          "nama": "Likupang Kampung Ambong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kinunang",
+          "kode": "71.06.07.2023",
+          "nama": "Kinunang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_resetlemen",
+          "kode": "71.06.07.2024",
+          "nama": "Resetlemen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ehe",
+          "kode": "71.06.07.2025",
+          "nama": "Ehe",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kalawat",
+      "kode": "71.06.08",
+      "nama": "Kalawat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_suwaan",
+          "kode": "71.06.08.2001",
+          "nama": "Suwaan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuwil",
+          "kode": "71.06.08.2002",
+          "nama": "Kuwil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kawangkoan",
+          "kode": "71.06.08.2003",
+          "nama": "Kawangkoan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kolongan",
+          "kode": "71.06.08.2004",
+          "nama": "Kolongan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maumbi",
+          "kode": "71.06.08.2005",
+          "nama": "Maumbi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaleosan",
+          "kode": "71.06.08.2006",
+          "nama": "Kaleosan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watutumou",
+          "kode": "71.06.08.2007",
+          "nama": "Watutumou",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kolongan_tetempangan",
+          "kode": "71.06.08.2008",
+          "nama": "Kolongan Tetempangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kawangkoan_baru",
+          "kode": "71.06.08.2009",
+          "nama": "Kawangkoan Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalawat",
+          "kode": "71.06.08.2010",
+          "nama": "Kalawat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watutumou_dua",
+          "kode": "71.06.08.2011",
+          "nama": "Watutumou Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watutumou_tiga",
+          "kode": "71.06.08.2012",
+          "nama": "Watutumou Tiga",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_talawaan",
+      "kode": "71.06.09",
+      "nama": "Talawaan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_paniki_atas",
+          "kode": "71.06.09.2001",
+          "nama": "Paniki Atas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kolongan",
+          "kode": "71.06.09.2002",
+          "nama": "Kolongan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talawaan",
+          "kode": "71.06.09.2003",
+          "nama": "Talawaan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mapanget",
+          "kode": "71.06.09.2004",
+          "nama": "Mapanget",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wusa",
+          "kode": "71.06.09.2005",
+          "nama": "Wusa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warisa",
+          "kode": "71.06.09.2006",
+          "nama": "Warisa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbohon",
+          "kode": "71.06.09.2007",
+          "nama": "Tumbohon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_winetin",
+          "kode": "71.06.09.2008",
+          "nama": "Winetin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_patokaan",
+          "kode": "71.06.09.2009",
+          "nama": "Patokaan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teepwarisa",
+          "kode": "71.06.09.2010",
+          "nama": "Teepwarisa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warisa_kampung_baru",
+          "kode": "71.06.09.2011",
+          "nama": "Warisa Kampung Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paniki_baru",
+          "kode": "71.06.09.2012",
+          "nama": "Paniki Baru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_likupang_selatan",
+      "kode": "71.06.10",
+      "nama": "Likupang Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kokoleh_satu",
+          "kode": "71.06.10.2001",
+          "nama": "Kokoleh Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kokoleh_dua",
+          "kode": "71.06.10.2002",
+          "nama": "Kokoleh Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paslaten",
+          "kode": "71.06.10.2003",
+          "nama": "Paslaten",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaweruan",
+          "kode": "71.06.10.2004",
+          "nama": "Kaweruan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wangurer",
+          "kode": "71.06.10.2005",
+          "nama": "Wangurer",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu",
+          "kode": "71.06.10.2006",
+          "nama": "Batu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_werot",
+          "kode": "71.06.10.2007",
+          "nama": "Werot",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

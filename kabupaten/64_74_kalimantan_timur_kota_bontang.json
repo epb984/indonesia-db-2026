@@ -1,0 +1,132 @@
+{
+  "provinsi": {
+    "key": "kalimantan_timur",
+    "kode": "64",
+    "nama": "Kalimantan Timur"
+  },
+  "kabupaten_kota": {
+    "key": "kota_bontang",
+    "kode": "64.74",
+    "nama": "Kota Bontang",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 3,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 15,
+    "jumlah_desa_kelurahan": 15
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_bontang_utara",
+      "kode": "64.74.01",
+      "nama": "Bontang Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bontang_kuala",
+          "kode": "64.74.01.1001",
+          "nama": "Bontang Kuala",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bontang_baru",
+          "kode": "64.74.01.1002",
+          "nama": "Bontang Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lok_tuan",
+          "kode": "64.74.01.1003",
+          "nama": "Lok Tuan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_guntung",
+          "kode": "64.74.01.1004",
+          "nama": "Guntung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_elai",
+          "kode": "64.74.01.1005",
+          "nama": "Gunung Elai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_api_api",
+          "kode": "64.74.01.1006",
+          "nama": "Api-api",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bontang_selatan",
+      "kode": "64.74.02",
+      "nama": "Bontang Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_laut",
+          "kode": "64.74.02.1001",
+          "nama": "Tanjung Laut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_berbas_tengah",
+          "kode": "64.74.02.1002",
+          "nama": "Berbas Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_berbas_pantai",
+          "kode": "64.74.02.1003",
+          "nama": "Berbas Pantai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_satimpo",
+          "kode": "64.74.02.1004",
+          "nama": "Satimpo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bontang_lestari",
+          "kode": "64.74.02.1005",
+          "nama": "Bontang Lestari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_laut_indah",
+          "kode": "64.74.02.1006",
+          "nama": "Tanjung Laut Indah",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bontang_barat",
+      "kode": "64.74.03",
+      "nama": "Bontang Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_belimbing",
+          "kode": "64.74.03.1001",
+          "nama": "Belimbing",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_telihan",
+          "kode": "64.74.03.1002",
+          "nama": "Gunung Telihan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kanaan",
+          "kode": "64.74.03.1003",
+          "nama": "Kanaan",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1716 @@
+{
+  "provinsi": {
+    "key": "jawa_tengah",
+    "kode": "33",
+    "nama": "Jawa Tengah"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_wonosobo",
+    "kode": "33.07",
+    "nama": "Kabupaten Wonosobo",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 15,
+    "jumlah_desa": 236,
+    "jumlah_kelurahan": 29,
+    "jumlah_desa_kelurahan": 265
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_wadaslintang",
+      "kode": "33.07.01",
+      "nama": "Wadaslintang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_wadaslintang",
+          "kode": "33.07.01.1007",
+          "nama": "Wadaslintang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_kaligowong",
+          "kode": "33.07.01.2001",
+          "nama": "Kaligowong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumbersari",
+          "kode": "33.07.01.2002",
+          "nama": "Sumbersari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumberejo",
+          "kode": "33.07.01.2003",
+          "nama": "Sumberejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_erorejo",
+          "kode": "33.07.01.2004",
+          "nama": "Erorejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karanganyar",
+          "kode": "33.07.01.2005",
+          "nama": "Karanganyar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panerusan",
+          "kode": "33.07.01.2006",
+          "nama": "Panerusan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_plunjaran",
+          "kode": "33.07.01.2008",
+          "nama": "Plunjaran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumejing",
+          "kode": "33.07.01.2009",
+          "nama": "Kumejing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lancar",
+          "kode": "33.07.01.2010",
+          "nama": "Lancar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_somogede",
+          "kode": "33.07.01.2011",
+          "nama": "Somogede",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_trimulyo",
+          "kode": "33.07.01.2012",
+          "nama": "Trimulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tirip",
+          "kode": "33.07.01.2013",
+          "nama": "Tirip",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_besuki",
+          "kode": "33.07.01.2014",
+          "nama": "Besuki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gumelar",
+          "kode": "33.07.01.2015",
+          "nama": "Gumelar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngalian",
+          "kode": "33.07.01.2016",
+          "nama": "Ngalian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalidadap",
+          "kode": "33.07.01.2017",
+          "nama": "Kalidadap",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kepil",
+      "kode": "33.07.02",
+      "nama": "Kepil",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kepil",
+          "kode": "33.07.02.1008",
+          "nama": "Kepil",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_gondowulan",
+          "kode": "33.07.02.2001",
+          "nama": "Gondowulan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jangkrikan",
+          "kode": "33.07.02.2002",
+          "nama": "Jangkrikan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tegeswetan",
+          "kode": "33.07.02.2003",
+          "nama": "Tegeswetan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gadingsukuh",
+          "kode": "33.07.02.2004",
+          "nama": "Gadingsukuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_burat",
+          "kode": "33.07.02.2005",
+          "nama": "Burat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bener",
+          "kode": "33.07.02.2006",
+          "nama": "Bener",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gadingrejo",
+          "kode": "33.07.02.2007",
+          "nama": "Gadingrejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beran",
+          "kode": "33.07.02.2009",
+          "nama": "Beran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapulogo",
+          "kode": "33.07.02.2010",
+          "nama": "Kapulogo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kagungan",
+          "kode": "33.07.02.2011",
+          "nama": "Kagungan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_randusari",
+          "kode": "33.07.02.2012",
+          "nama": "Randusari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rejosari",
+          "kode": "33.07.02.2013",
+          "nama": "Rejosari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngalian",
+          "kode": "33.07.02.2014",
+          "nama": "Ngalian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalipuru",
+          "kode": "33.07.02.2015",
+          "nama": "Kalipuru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjunganom",
+          "kode": "33.07.02.2016",
+          "nama": "Tanjunganom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaliwuluh",
+          "kode": "33.07.02.2017",
+          "nama": "Kaliwuluh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tegalgot",
+          "kode": "33.07.02.2018",
+          "nama": "Tegalgot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warangan",
+          "kode": "33.07.02.2019",
+          "nama": "Warangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ropoh",
+          "kode": "33.07.02.2020",
+          "nama": "Ropoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulosaren",
+          "kode": "33.07.02.2021",
+          "nama": "Pulosaren",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sapuran",
+      "kode": "33.07.03",
+      "nama": "Sapuran",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sapuran",
+          "kode": "33.07.03.1008",
+          "nama": "Sapuran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_bogoran",
+          "kode": "33.07.03.2001",
+          "nama": "Bogoran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karangsari",
+          "kode": "33.07.03.2002",
+          "nama": "Karangsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pecekelan",
+          "kode": "33.07.03.2003",
+          "nama": "Pecekelan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_glagah",
+          "kode": "33.07.03.2004",
+          "nama": "Glagah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_surojoyo",
+          "kode": "33.07.03.2005",
+          "nama": "Surojoyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talunombo",
+          "kode": "33.07.03.2006",
+          "nama": "Talunombo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tempursari",
+          "kode": "33.07.03.2007",
+          "nama": "Tempursari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jolontoro",
+          "kode": "33.07.03.2009",
+          "nama": "Jolontoro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sedayu",
+          "kode": "33.07.03.2010",
+          "nama": "Sedayu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngadisalam",
+          "kode": "33.07.03.2011",
+          "nama": "Ngadisalam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tempuranduwur",
+          "kode": "33.07.03.2012",
+          "nama": "Tempuranduwur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marongsari",
+          "kode": "33.07.03.2013",
+          "nama": "Marongsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batursari",
+          "kode": "33.07.03.2014",
+          "nama": "Batursari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banyumudal",
+          "kode": "33.07.03.2015",
+          "nama": "Banyumudal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngadikerso",
+          "kode": "33.07.03.2016",
+          "nama": "Ngadikerso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rimpak",
+          "kode": "33.07.03.2017",
+          "nama": "Rimpak",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kaliwiro",
+      "kode": "33.07.04",
+      "nama": "Kaliwiro",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kaliwiro",
+          "kode": "33.07.04.1015",
+          "nama": "Kaliwiro",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_selomanik",
+          "kode": "33.07.04.2001",
+          "nama": "Selomanik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bendungan",
+          "kode": "33.07.04.2002",
+          "nama": "Bendungan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_medono",
+          "kode": "33.07.04.2003",
+          "nama": "Medono",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngadisono",
+          "kode": "33.07.04.2004",
+          "nama": "Ngadisono",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lebak",
+          "kode": "33.07.04.2005",
+          "nama": "Lebak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngasinan",
+          "kode": "33.07.04.2006",
+          "nama": "Ngasinan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaliguwo",
+          "kode": "33.07.04.2007",
+          "nama": "Kaliguwo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pesodongan",
+          "kode": "33.07.04.2008",
+          "nama": "Pesodongan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamuk",
+          "kode": "33.07.04.2009",
+          "nama": "Lamuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pucungkerep",
+          "kode": "33.07.04.2010",
+          "nama": "Pucungkerep",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gambaran",
+          "kode": "33.07.04.2011",
+          "nama": "Gambaran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purwosari",
+          "kode": "33.07.04.2012",
+          "nama": "Purwosari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_grugu",
+          "kode": "33.07.04.2013",
+          "nama": "Grugu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tracap",
+          "kode": "33.07.04.2014",
+          "nama": "Tracap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kauman",
+          "kode": "33.07.04.2016",
+          "nama": "Kauman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cledok",
+          "kode": "33.07.04.2017",
+          "nama": "Cledok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_winongsari",
+          "kode": "33.07.04.2018",
+          "nama": "Winongsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukoreno",
+          "kode": "33.07.04.2019",
+          "nama": "Sukoreno",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kemiriombo",
+          "kode": "33.07.04.2020",
+          "nama": "Kemiriombo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjunganom",
+          "kode": "33.07.04.2021",
+          "nama": "Tanjunganom",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_leksono",
+      "kode": "33.07.05",
+      "nama": "Leksono",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_leksono",
+          "kode": "33.07.05.1006",
+          "nama": "Leksono",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sawangan",
+          "kode": "33.07.05.2001",
+          "nama": "Sawangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lipursari",
+          "kode": "33.07.05.2002",
+          "nama": "Lipursari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selokromo",
+          "kode": "33.07.05.2003",
+          "nama": "Selokromo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sojokerto",
+          "kode": "33.07.05.2004",
+          "nama": "Sojokerto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_besani",
+          "kode": "33.07.05.2005",
+          "nama": "Besani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jlamprang",
+          "kode": "33.07.05.2007",
+          "nama": "Jlamprang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wonokerto",
+          "kode": "33.07.05.2008",
+          "nama": "Wonokerto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jonggolsari",
+          "kode": "33.07.05.2009",
+          "nama": "Jonggolsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalimendong",
+          "kode": "33.07.05.2010",
+          "nama": "Kalimendong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_timbang",
+          "kode": "33.07.05.2011",
+          "nama": "Timbang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pacarmulyo",
+          "kode": "33.07.05.2012",
+          "nama": "Pacarmulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_durensawit",
+          "kode": "33.07.05.2013",
+          "nama": "Durensawit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manggis",
+          "kode": "33.07.05.2014",
+          "nama": "Manggis",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_selomerto",
+      "kode": "33.07.06",
+      "nama": "Selomerto",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_selomerto",
+          "kode": "33.07.06.1008",
+          "nama": "Selomerto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wonorejo",
+          "kode": "33.07.06.1011",
+          "nama": "Wonorejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_kecis",
+          "kode": "33.07.06.2001",
+          "nama": "Kecis",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaliputih",
+          "kode": "33.07.06.2002",
+          "nama": "Kaliputih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_candi",
+          "kode": "33.07.06.2003",
+          "nama": "Candi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balekambang",
+          "kode": "33.07.06.2004",
+          "nama": "Balekambang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karangrejo",
+          "kode": "33.07.06.2005",
+          "nama": "Karangrejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krasak",
+          "kode": "33.07.06.2006",
+          "nama": "Krasak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunungtawang",
+          "kode": "33.07.06.2007",
+          "nama": "Gunungtawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pakuncen",
+          "kode": "33.07.06.2009",
+          "nama": "Pakuncen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalierang",
+          "kode": "33.07.06.2010",
+          "nama": "Kalierang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wilayu",
+          "kode": "33.07.06.2012",
+          "nama": "Wilayu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinduagung",
+          "kode": "33.07.06.2013",
+          "nama": "Sinduagung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumberwulan",
+          "kode": "33.07.06.2014",
+          "nama": "Sumberwulan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_plobangan",
+          "kode": "33.07.06.2015",
+          "nama": "Plobangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simbarejo",
+          "kode": "33.07.06.2016",
+          "nama": "Simbarejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wulungsari",
+          "kode": "33.07.06.2017",
+          "nama": "Wulungsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bumitirto",
+          "kode": "33.07.06.2018",
+          "nama": "Bumitirto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_semayu",
+          "kode": "33.07.06.2019",
+          "nama": "Semayu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_adiwarno",
+          "kode": "33.07.06.2020",
+          "nama": "Adiwarno",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kadipaten",
+          "kode": "33.07.06.2021",
+          "nama": "Kadipaten",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidorejo",
+          "kode": "33.07.06.2022",
+          "nama": "Sidorejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumenggungan",
+          "kode": "33.07.06.2023",
+          "nama": "Tumenggungan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngadimulyo",
+          "kode": "33.07.06.2024",
+          "nama": "Ngadimulyo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kalikajar",
+      "kode": "33.07.07",
+      "nama": "Kalikajar",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kalikajar",
+          "kode": "33.07.07.1006",
+          "nama": "Kalikajar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_mangunrejo",
+          "kode": "33.07.07.2001",
+          "nama": "Mangunrejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mungkung",
+          "kode": "33.07.07.2002",
+          "nama": "Mungkung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_perboto",
+          "kode": "33.07.07.2003",
+          "nama": "Perboto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kedalon",
+          "kode": "33.07.07.2004",
+          "nama": "Kedalon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rejosari",
+          "kode": "33.07.07.2005",
+          "nama": "Rejosari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simbang",
+          "kode": "33.07.07.2007",
+          "nama": "Simbang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karangduwur",
+          "kode": "33.07.07.2008",
+          "nama": "Karangduwur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kwadungan",
+          "kode": "33.07.07.2009",
+          "nama": "Kwadungan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purwojiwo",
+          "kode": "33.07.07.2010",
+          "nama": "Purwojiwo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wonosari",
+          "kode": "33.07.07.2011",
+          "nama": "Wonosari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalikuning",
+          "kode": "33.07.07.2012",
+          "nama": "Kalikuning",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maduretno",
+          "kode": "33.07.07.2013",
+          "nama": "Maduretno",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tegalombo",
+          "kode": "33.07.07.2014",
+          "nama": "Tegalombo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kembaran",
+          "kode": "33.07.07.2015",
+          "nama": "Kembaran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamuk",
+          "kode": "33.07.07.2016",
+          "nama": "lamuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bowongso",
+          "kode": "33.07.07.2017",
+          "nama": "Bowongso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_butuh",
+          "kode": "33.07.07.2018",
+          "nama": "Butuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_butuh_kidul",
+          "kode": "33.07.07.2019",
+          "nama": "Butuh Kidul",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kertek",
+      "kode": "33.07.08",
+      "nama": "Kertek",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_wringinanom",
+          "kode": "33.07.08.1001",
+          "nama": "Wringinanom",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kertek",
+          "kode": "33.07.08.1008",
+          "nama": "Kertek",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sudungdewo",
+          "kode": "33.07.08.2002",
+          "nama": "Sudungdewo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bejiarum",
+          "kode": "33.07.08.2003",
+          "nama": "Bejiarum",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngadikusuman",
+          "kode": "33.07.08.2004",
+          "nama": "Ngadikusuman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojasari",
+          "kode": "33.07.08.2005",
+          "nama": "Bojasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_surengede",
+          "kode": "33.07.08.2006",
+          "nama": "Surengede",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sindupaten",
+          "kode": "33.07.08.2007",
+          "nama": "Sindupaten",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumberdalem",
+          "kode": "33.07.08.2009",
+          "nama": "Sumberdalem",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purwojati",
+          "kode": "33.07.08.2010",
+          "nama": "Purwojati",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karangluhur",
+          "kode": "33.07.08.2011",
+          "nama": "Karangluhur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tlogodalem",
+          "kode": "33.07.08.2012",
+          "nama": "Tlogodalem",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banjar",
+          "kode": "33.07.08.2013",
+          "nama": "Banjar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_damarkasiyan",
+          "kode": "33.07.08.2014",
+          "nama": "Damarkasiyan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tlogomulyo",
+          "kode": "33.07.08.2015",
+          "nama": "Tlogomulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pagerejo",
+          "kode": "33.07.08.2016",
+          "nama": "Pagerejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_candimulyo",
+          "kode": "33.07.08.2017",
+          "nama": "Candimulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purbosono",
+          "kode": "33.07.08.2018",
+          "nama": "Purbosono",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_candiyasan",
+          "kode": "33.07.08.2019",
+          "nama": "Candiyasan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapencar",
+          "kode": "33.07.08.2020",
+          "nama": "Kapencar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_reco",
+          "kode": "33.07.08.2021",
+          "nama": "Reco",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wonosobo",
+      "kode": "33.07.09",
+      "nama": "Wonosobo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tawangsari",
+          "kode": "33.07.09.1002",
+          "nama": "Tawangsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mlipak",
+          "kode": "33.07.09.1003",
+          "nama": "Mlipak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jaraksari",
+          "kode": "33.07.09.1004",
+          "nama": "Jaraksari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kramatan",
+          "kode": "33.07.09.1006",
+          "nama": "Kramatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bumireso",
+          "kode": "33.07.09.1008",
+          "nama": "Bumireso",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rojoimo",
+          "kode": "33.07.09.1009",
+          "nama": "Rojoimo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pagerkukuh",
+          "kode": "33.07.09.1010",
+          "nama": "Pagerkukuh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sambek",
+          "kode": "33.07.09.1011",
+          "nama": "Sambek",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kejiwan",
+          "kode": "33.07.09.1013",
+          "nama": "Kejiwan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalianget",
+          "kode": "33.07.09.1014",
+          "nama": "Kalianget",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jlamprang",
+          "kode": "33.07.09.1015",
+          "nama": "Jlamprang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wonosobo_barat",
+          "kode": "33.07.09.1020",
+          "nama": "Wonosobo Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wonosobo_timur",
+          "kode": "33.07.09.1021",
+          "nama": "Wonosobo Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_wonolelo",
+          "kode": "33.07.09.2001",
+          "nama": "Wonolelo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jogoyitnan",
+          "kode": "33.07.09.2005",
+          "nama": "Jogoyitnan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pancurwening",
+          "kode": "33.07.09.2007",
+          "nama": "Pancurwening",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wonosari",
+          "kode": "33.07.09.2016",
+          "nama": "Wonosari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bomerto",
+          "kode": "33.07.09.2017",
+          "nama": "Bomerto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sariyoso",
+          "kode": "33.07.09.2018",
+          "nama": "Sariyoso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tlogojati",
+          "kode": "33.07.09.2019",
+          "nama": "Tlogojati",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_watumalang",
+      "kode": "33.07.10",
+      "nama": "Watumalang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_wonoroto",
+          "kode": "33.07.10.1010",
+          "nama": "Wonoroto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_bumiroso",
+          "kode": "33.07.10.2001",
+          "nama": "Bumiroso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gondang",
+          "kode": "33.07.10.2002",
+          "nama": "Gondang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limbangan",
+          "kode": "33.07.10.2003",
+          "nama": "Limbangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuripan",
+          "kode": "33.07.10.2004",
+          "nama": "Kuripan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banyukembar",
+          "kode": "33.07.10.2005",
+          "nama": "Banyukembar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gumawangkidul",
+          "kode": "33.07.10.2006",
+          "nama": "Gumawangkidul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wonosroyo",
+          "kode": "33.07.10.2007",
+          "nama": "Wonosroyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watumalang",
+          "kode": "33.07.10.2008",
+          "nama": "Watumalang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasuruhan",
+          "kode": "33.07.10.2009",
+          "nama": "Pasuruhan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumajang",
+          "kode": "33.07.10.2011",
+          "nama": "Lumajang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_binangun",
+          "kode": "33.07.10.2012",
+          "nama": "Binangun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wonokampir",
+          "kode": "33.07.10.2013",
+          "nama": "Wonokampir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krinjing",
+          "kode": "33.07.10.2014",
+          "nama": "Krinjing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mutisari",
+          "kode": "33.07.10.2015",
+          "nama": "Mutisari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalidesel",
+          "kode": "33.07.10.2016",
+          "nama": "Kalidesel",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mojotengah",
+      "kode": "33.07.11",
+      "nama": "Mojotengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mudal",
+          "kode": "33.07.11.1004",
+          "nama": "Mudal",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_andongsili",
+          "kode": "33.07.11.1005",
+          "nama": "Andongsili",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalibeber",
+          "kode": "33.07.11.1009",
+          "nama": "Kalibeber",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sojopuro",
+          "kode": "33.07.11.2001",
+          "nama": "Sojopuro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_candirejo",
+          "kode": "33.07.11.2002",
+          "nama": "candirejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keseneng",
+          "kode": "33.07.11.2003",
+          "nama": "Keseneng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krasak",
+          "kode": "33.07.11.2006",
+          "nama": "Krasak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bumirejo",
+          "kode": "33.07.11.2007",
+          "nama": "Bumirejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blederan",
+          "kode": "33.07.11.2008",
+          "nama": "Blederan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukorejo",
+          "kode": "33.07.11.2010",
+          "nama": "Sukorejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_larangankulon",
+          "kode": "33.07.11.2011",
+          "nama": "Larangankulon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pungangan",
+          "kode": "33.07.11.2012",
+          "nama": "Pungangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunturmadu",
+          "kode": "33.07.11.2013",
+          "nama": "Gunturmadu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mojosari",
+          "kode": "33.07.11.2014",
+          "nama": "Mojosari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wonokromo",
+          "kode": "33.07.11.2015",
+          "nama": "wonokromo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_derongisor",
+          "kode": "33.07.11.2016",
+          "nama": "Derongisor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_deroduwur",
+          "kode": "33.07.11.2017",
+          "nama": "Deroduwur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_slukatan",
+          "kode": "33.07.11.2018",
+          "nama": "Slukatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kebrengan",
+          "kode": "33.07.11.2019",
+          "nama": "Kebrengan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_garung",
+      "kode": "33.07.12",
+      "nama": "Garung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_garung",
+          "kode": "33.07.12.1005",
+          "nama": "Garung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lengkong",
+          "kode": "33.07.12.2001",
+          "nama": "Lengkong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gemblengan",
+          "kode": "33.07.12.2002",
+          "nama": "Gemblengan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sendangsari",
+          "kode": "33.07.12.2003",
+          "nama": "Sendangsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kayugiyang",
+          "kode": "33.07.12.2004",
+          "nama": "Kayugiyang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siwuran",
+          "kode": "33.07.12.2006",
+          "nama": "Siwuran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuripan",
+          "kode": "33.07.12.2007",
+          "nama": "Kuripan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jengkol",
+          "kode": "33.07.12.2008",
+          "nama": "Jengkol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tlogo",
+          "kode": "33.07.12.2009",
+          "nama": "Tlogo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maron",
+          "kode": "33.07.12.2010",
+          "nama": "Maron",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_menjer",
+          "kode": "33.07.12.2011",
+          "nama": "Menjer",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mlandi",
+          "kode": "33.07.12.2012",
+          "nama": "Mlandi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laranganlor",
+          "kode": "33.07.12.2013",
+          "nama": "Laranganlor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitiharjo",
+          "kode": "33.07.12.2014",
+          "nama": "Sitiharjo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tegalsari",
+          "kode": "33.07.12.2015",
+          "nama": "Tegalsari",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kejajar",
+      "kode": "33.07.13",
+      "nama": "Kejajar",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kejajar",
+          "kode": "33.07.13.1008",
+          "nama": "Kejajar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_campursari",
+          "kode": "33.07.13.2001",
+          "nama": "Campursari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sikunang",
+          "kode": "33.07.13.2002",
+          "nama": "Sikunang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sembungan",
+          "kode": "33.07.13.2003",
+          "nama": "Sembungan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kreo",
+          "kode": "33.07.13.2004",
+          "nama": "Kreo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tambi",
+          "kode": "33.07.13.2005",
+          "nama": "Tambi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buntu",
+          "kode": "33.07.13.2006",
+          "nama": "Buntu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sigedang",
+          "kode": "33.07.13.2007",
+          "nama": "Sigedang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_serang",
+          "kode": "33.07.13.2009",
+          "nama": "Serang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tieng",
+          "kode": "33.07.13.2010",
+          "nama": "Tieng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parikesit",
+          "kode": "33.07.13.2011",
+          "nama": "Parikesit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jojogan",
+          "kode": "33.07.13.2012",
+          "nama": "Jojogan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dieng",
+          "kode": "33.07.13.2013",
+          "nama": "Dieng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_patakbanteng",
+          "kode": "33.07.13.2014",
+          "nama": "Patakbanteng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_surengede",
+          "kode": "33.07.13.2015",
+          "nama": "Surengede",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_igirmranak",
+          "kode": "33.07.13.2016",
+          "nama": "Igirmranak",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sukoharjo",
+      "kode": "33.07.14",
+      "nama": "Sukoharjo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kupangan",
+          "kode": "33.07.14.2001",
+          "nama": "Kupangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mergosari",
+          "kode": "33.07.14.2002",
+          "nama": "Mergosari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukoharjo",
+          "kode": "33.07.14.2003",
+          "nama": "Sukoharjo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rogojati",
+          "kode": "33.07.14.2004",
+          "nama": "Rogojati",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karanganyar",
+          "kode": "33.07.14.2005",
+          "nama": "Karanganyar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sempol",
+          "kode": "33.07.14.2006",
+          "nama": "Sempol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_plodongan",
+          "kode": "33.07.14.2007",
+          "nama": "Plodongan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suroyudan",
+          "kode": "33.07.14.2008",
+          "nama": "Suroyudan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gumiwang",
+          "kode": "33.07.14.2009",
+          "nama": "Gumiwang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunungtugel",
+          "kode": "33.07.14.2010",
+          "nama": "Gunungtugel",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulus",
+          "kode": "33.07.14.2011",
+          "nama": "Pulus",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pucungwetan",
+          "kode": "33.07.14.2012",
+          "nama": "Pucungwetan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kajeksan",
+          "kode": "33.07.14.2013",
+          "nama": "Kajeksan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tlogo",
+          "kode": "33.07.14.2014",
+          "nama": "Tlogo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalibening",
+          "kode": "33.07.14.2015",
+          "nama": "Kalibening",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_garunglor",
+          "kode": "33.07.14.2016",
+          "nama": "Garunglor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jebengplampitan",
+          "kode": "33.07.14.2017",
+          "nama": "Jebengplampitan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kalibawang",
+      "kode": "33.07.15",
+      "nama": "Kalibawang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pengarengan",
+          "kode": "33.07.15.2001",
+          "nama": "Pengarengan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalikarung",
+          "kode": "33.07.15.2002",
+          "nama": "Kalikarung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dempel",
+          "kode": "33.07.15.2003",
+          "nama": "Dempel",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karangsambung",
+          "kode": "33.07.15.2004",
+          "nama": "Karangsambung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tempurejo",
+          "kode": "33.07.15.2005",
+          "nama": "Tempurejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mergolangu",
+          "kode": "33.07.15.2006",
+          "nama": "Mergolangu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_depok",
+          "kode": "33.07.15.2007",
+          "nama": "Depok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalialang",
+          "kode": "33.07.15.2008",
+          "nama": "Kalialang",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

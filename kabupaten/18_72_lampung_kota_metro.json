@@ -1,0 +1,188 @@
+{
+  "provinsi": {
+    "key": "lampung",
+    "kode": "18",
+    "nama": "Lampung"
+  },
+  "kabupaten_kota": {
+    "key": "kota_metro",
+    "kode": "18.72",
+    "nama": "Kota Metro",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 22,
+    "jumlah_desa_kelurahan": 22
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_metro_pusat",
+      "kode": "18.72.01",
+      "nama": "Metro Pusat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_metro",
+          "kode": "18.72.01.1001",
+          "nama": "Metro",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_hadimulyo_timur",
+          "kode": "18.72.01.1002",
+          "nama": "Hadimulyo Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_imopuro",
+          "kode": "18.72.01.1003",
+          "nama": "Imopuro",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_hadimulyo_barat",
+          "kode": "18.72.01.1004",
+          "nama": "Hadimulyo Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_yosomulyo",
+          "kode": "18.72.01.1005",
+          "nama": "Yosomulyo",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_metro_utara",
+      "kode": "18.72.02",
+      "nama": "Metro Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_banjarsari",
+          "kode": "18.72.02.1001",
+          "nama": "Banjarsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_purwosari",
+          "kode": "18.72.02.1002",
+          "nama": "Purwosari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karangrejo",
+          "kode": "18.72.02.1003",
+          "nama": "Karangrejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_purwoasri",
+          "kode": "18.72.02.1004",
+          "nama": "Purwoasri",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_metro_barat",
+      "kode": "18.72.03",
+      "nama": "Metro Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mulyojati",
+          "kode": "18.72.03.1001",
+          "nama": "Mulyojati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ganjar_agung",
+          "kode": "18.72.03.1002",
+          "nama": "Ganjar Agung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mulyosari",
+          "kode": "18.72.03.1003",
+          "nama": "Mulyosari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ganjar_asri",
+          "kode": "18.72.03.1004",
+          "nama": "Ganjar Asri",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_metro_timur",
+      "kode": "18.72.04",
+      "nama": "Metro Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_yosodadi",
+          "kode": "18.72.04.1001",
+          "nama": "Yosodadi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tejosari",
+          "kode": "18.72.04.1002",
+          "nama": "Tejosari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_iring_mulyo",
+          "kode": "18.72.04.1003",
+          "nama": "Iring Mulyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_yosorejo",
+          "kode": "18.72.04.1004",
+          "nama": "Yosorejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tejo_agung",
+          "kode": "18.72.04.1005",
+          "nama": "Tejo Agung",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_metro_selatan",
+      "kode": "18.72.05",
+      "nama": "Metro Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_rejomulyo",
+          "kode": "18.72.05.1001",
+          "nama": "Rejomulyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_margorejo",
+          "kode": "18.72.05.1002",
+          "nama": "Margorejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumbersari_bantul",
+          "kode": "18.72.05.1003",
+          "nama": "Sumbersari Bantul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_margodadi",
+          "kode": "18.72.05.1004",
+          "nama": "Margodadi",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

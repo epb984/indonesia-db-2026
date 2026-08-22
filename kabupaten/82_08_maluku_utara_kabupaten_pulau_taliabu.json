@@ -1,0 +1,503 @@
+{
+  "provinsi": {
+    "key": "maluku_utara",
+    "kode": "82",
+    "nama": "Maluku Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_pulau_taliabu",
+    "kode": "82.08",
+    "nama": "Kabupaten Pulau Taliabu",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 71,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 71
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_taliabu_barat",
+      "kode": "82.08.01",
+      "nama": "Taliabu Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bobong",
+          "kode": "82.08.01.2001",
+          "nama": "Bobong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talo",
+          "kode": "82.08.01.2002",
+          "nama": "Talo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kawalo",
+          "kode": "82.08.01.2003",
+          "nama": "Kawalo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limbo",
+          "kode": "82.08.01.2004",
+          "nama": "Limbo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meranti_jaya",
+          "kode": "82.08.01.2005",
+          "nama": "Meranti Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kramat",
+          "kode": "82.08.01.2006",
+          "nama": "Kramat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_holbota",
+          "kode": "82.08.01.2007",
+          "nama": "Holbota",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pancoran",
+          "kode": "82.08.01.2008",
+          "nama": "Pancoran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wayo",
+          "kode": "82.08.01.2009",
+          "nama": "Wayo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_loho_bubba",
+          "kode": "82.08.01.2010",
+          "nama": "Loho Bubba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kilong",
+          "kode": "82.08.01.2011",
+          "nama": "Kilong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ratahaya",
+          "kode": "82.08.01.2012",
+          "nama": "Ratahaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_woyo",
+          "kode": "82.08.01.2013",
+          "nama": "Woyo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_taliabu_barat_laut",
+      "kode": "82.08.02",
+      "nama": "Taliabu Barat Laut",
+      "desa_kelurahan": [
+        {
+          "key": "desa_nggele",
+          "kode": "82.08.02.2001",
+          "nama": "Nggele",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salati",
+          "kode": "82.08.02.2002",
+          "nama": "Salati",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beringin_jaya",
+          "kode": "82.08.02.2003",
+          "nama": "Beringin Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kasango",
+          "kode": "82.08.02.2004",
+          "nama": "Kasango",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onemay",
+          "kode": "82.08.02.2005",
+          "nama": "Onemay",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lede",
+      "kode": "82.08.03",
+      "nama": "Lede",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lede",
+          "kode": "82.08.03.2001",
+          "nama": "Lede",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_todoli",
+          "kode": "82.08.03.2002",
+          "nama": "Todoli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tolong",
+          "kode": "82.08.03.2003",
+          "nama": "Tolong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langganu",
+          "kode": "82.08.03.2004",
+          "nama": "Langganu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balohang",
+          "kode": "82.08.03.2005",
+          "nama": "Balohang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_taliabu_utara",
+      "kode": "82.08.04",
+      "nama": "Taliabu Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mananga",
+          "kode": "82.08.04.2001",
+          "nama": "Mananga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_una",
+          "kode": "82.08.04.2002",
+          "nama": "Tanjung Una",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jorjoga",
+          "kode": "82.08.04.2003",
+          "nama": "Jorjoga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gela",
+          "kode": "82.08.04.2004",
+          "nama": "Gela",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_minton",
+          "kode": "82.08.04.2005",
+          "nama": "Minton",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nunca",
+          "kode": "82.08.04.2006",
+          "nama": "Nunca",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sahu",
+          "kode": "82.08.04.2007",
+          "nama": "Sahu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bua_mbono",
+          "kode": "82.08.04.2008",
+          "nama": "Bua Mbono",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hai",
+          "kode": "82.08.04.2009",
+          "nama": "Hai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tikong",
+          "kode": "82.08.04.2010",
+          "nama": "Tikong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dege",
+          "kode": "82.08.04.2011",
+          "nama": "Dege",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_bulan",
+          "kode": "82.08.04.2012",
+          "nama": "Air Bulan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_kalimat",
+          "kode": "82.08.04.2013",
+          "nama": "Air Kalimat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ufung",
+          "kode": "82.08.04.2014",
+          "nama": "Ufung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang",
+          "kode": "82.08.04.2015",
+          "nama": "Padang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_natang_kuning",
+          "kode": "82.08.04.2016",
+          "nama": "Natang Kuning",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nunu",
+          "kode": "82.08.04.2017",
+          "nama": "Nunu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_london",
+          "kode": "82.08.04.2018",
+          "nama": "London",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wahe",
+          "kode": "82.08.04.2019",
+          "nama": "Wahe",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_taliabu_timur",
+      "kode": "82.08.05",
+      "nama": "Taliabu Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_penu",
+          "kode": "82.08.05.2001",
+          "nama": "Penu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parigi",
+          "kode": "82.08.05.2002",
+          "nama": "Parigi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_samuya",
+          "kode": "82.08.05.2003",
+          "nama": "Samuya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tubang",
+          "kode": "82.08.05.2004",
+          "nama": "Tubang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_taliabu_timur_selatan",
+      "kode": "82.08.06",
+      "nama": "Taliabu Timur Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waikadai",
+          "kode": "82.08.06.2001",
+          "nama": "Waikadai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_losseng",
+          "kode": "82.08.06.2002",
+          "nama": "Losseng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kawadang",
+          "kode": "82.08.06.2003",
+          "nama": "Kawadang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sofan",
+          "kode": "82.08.06.2004",
+          "nama": "Sofan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mantarara",
+          "kode": "82.08.06.2005",
+          "nama": "Mantarara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_belo",
+          "kode": "82.08.06.2006",
+          "nama": "Belo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kamaya",
+          "kode": "82.08.06.2007",
+          "nama": "Kamaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waikoka",
+          "kode": "82.08.06.2008",
+          "nama": "Waikoka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waikadai_sula",
+          "kode": "82.08.06.2009",
+          "nama": "Waikadai Sula",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_taliabu_selatan",
+      "kode": "82.08.07",
+      "nama": "Taliabu Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bahu",
+          "kode": "82.08.07.2001",
+          "nama": "Bahu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bapenu",
+          "kode": "82.08.07.2002",
+          "nama": "Bapenu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kilo",
+          "kode": "82.08.07.2003",
+          "nama": "Kilo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pancado",
+          "kode": "82.08.07.2004",
+          "nama": "Pancado",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nggaki",
+          "kode": "82.08.07.2005",
+          "nama": "Nggaki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumbong",
+          "kode": "82.08.07.2006",
+          "nama": "Sumbong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maluli",
+          "kode": "82.08.07.2007",
+          "nama": "Maluli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_galebo",
+          "kode": "82.08.07.2008",
+          "nama": "Galebo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nggoli",
+          "kode": "82.08.07.2009",
+          "nama": "Nggoli",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tabona",
+      "kode": "82.08.08",
+      "nama": "Tabona",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tabona",
+          "kode": "82.08.08.2001",
+          "nama": "Tabona",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kabunu",
+          "kode": "82.08.08.2002",
+          "nama": "Kabunu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peleng",
+          "kode": "82.08.08.2003",
+          "nama": "Peleng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fayaunana",
+          "kode": "82.08.08.2004",
+          "nama": "Fayaunana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_habunuha",
+          "kode": "82.08.08.2005",
+          "nama": "Habunuha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kataga",
+          "kode": "82.08.08.2006",
+          "nama": "Kataga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wolio",
+          "kode": "82.08.08.2007",
+          "nama": "Wolio",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

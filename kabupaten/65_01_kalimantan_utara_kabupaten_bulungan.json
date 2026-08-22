@@ -1,0 +1,577 @@
+{
+  "provinsi": {
+    "key": "kalimantan_utara",
+    "kode": "65",
+    "nama": "Kalimantan Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_bulungan",
+    "kode": "65.01",
+    "nama": "Kabupaten Bulungan",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 10,
+    "jumlah_desa": 74,
+    "jumlah_kelurahan": 7,
+    "jumlah_desa_kelurahan": 81
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_tanjung_palas",
+      "kode": "65.01.01",
+      "nama": "Tanjung Palas",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_palas_hulu",
+          "kode": "65.01.01.1001",
+          "nama": "Tanjung Palas Hulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_palas_tengah",
+          "kode": "65.01.01.1002",
+          "nama": "Tanjung Palas Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_palas_hilir",
+          "kode": "65.01.01.1003",
+          "nama": "Tanjung Palas Hilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_anyar",
+          "kode": "65.01.01.1004",
+          "nama": "Karang Anyar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_gunung_putih",
+          "kode": "65.01.01.2005",
+          "nama": "Gunung Putih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pejalin",
+          "kode": "65.01.01.2006",
+          "nama": "Pejalin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_antutan",
+          "kode": "65.01.01.2007",
+          "nama": "Antutan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teras_baru",
+          "kode": "65.01.01.2008",
+          "nama": "Teras Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teras_nawang",
+          "kode": "65.01.01.2009",
+          "nama": "Teras Nawang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjung_palas_barat",
+      "kode": "65.01.02",
+      "nama": "Tanjung Palas Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_long_beluah",
+          "kode": "65.01.02.2001",
+          "nama": "Long Beluah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_sam",
+          "kode": "65.01.02.2002",
+          "nama": "Long Sam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mara_i",
+          "kode": "65.01.02.2003",
+          "nama": "Mara I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mara_hilir",
+          "kode": "65.01.02.2004",
+          "nama": "Mara Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_pari",
+          "kode": "65.01.02.2005",
+          "nama": "Long Pari",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjung_palas_utara",
+      "kode": "65.01.03",
+      "nama": "Tanjung Palas Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_karang_agung",
+          "kode": "65.01.03.2001",
+          "nama": "Karang Agung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pimping",
+          "kode": "65.01.03.2002",
+          "nama": "Pimping",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panca_agung",
+          "kode": "65.01.03.2003",
+          "nama": "Panca Agung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ruhui_rahayu",
+          "kode": "65.01.03.2004",
+          "nama": "Ruhui Rahayu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ardi_mulyo",
+          "kode": "65.01.03.2005",
+          "nama": "Ardi Mulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kelubir",
+          "kode": "65.01.03.2006",
+          "nama": "Kelubir",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjung_palas_timur",
+      "kode": "65.01.04",
+      "nama": "Tanjung Palas Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tanah_kuning",
+          "kode": "65.01.04.2001",
+          "nama": "Tanah Kuning",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mangkupadi",
+          "kode": "65.01.04.2002",
+          "nama": "Mangkupadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sajau",
+          "kode": "65.01.04.2003",
+          "nama": "Sajau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wonomulyo",
+          "kode": "65.01.04.2004",
+          "nama": "Wonomulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_agung",
+          "kode": "65.01.04.2005",
+          "nama": "Tanjung Agung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_binai",
+          "kode": "65.01.04.2006",
+          "nama": "Binai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sajau_hilir",
+          "kode": "65.01.04.2007",
+          "nama": "Sajau Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pura_sajau",
+          "kode": "65.01.04.2008",
+          "nama": "Pura Sajau",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjung_selor",
+      "kode": "65.01.05",
+      "nama": "Tanjung Selor",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_selor_hulu",
+          "kode": "65.01.05.1001",
+          "nama": "Tanjung Selor Hulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_selor_hilir",
+          "kode": "65.01.05.1002",
+          "nama": "Tanjung Selor Hilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_selor_timur",
+          "kode": "65.01.05.1008",
+          "nama": "Tanjung Selor Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_jelarai_selor",
+          "kode": "65.01.05.2003",
+          "nama": "Jelarai Selor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunung_seriang",
+          "kode": "65.01.05.2004",
+          "nama": "Gunung Seriang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bumi_rahayu",
+          "kode": "65.01.05.2005",
+          "nama": "Bumi Rahayu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunung_sari",
+          "kode": "65.01.05.2006",
+          "nama": "Gunung Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_apung",
+          "kode": "65.01.05.2007",
+          "nama": "Apung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tengkapak",
+          "kode": "65.01.05.2009",
+          "nama": "Tengkapak",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjung_palas_tengah",
+      "kode": "65.01.06",
+      "nama": "Tanjung Palas Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_salimbatu",
+          "kode": "65.01.06.2001",
+          "nama": "Salimbatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_silva_rahayu",
+          "kode": "65.01.06.2002",
+          "nama": "Silva Rahayu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_buka",
+          "kode": "65.01.06.2003",
+          "nama": "Tanjung Buka",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_peso",
+      "kode": "65.01.07",
+      "nama": "Peso",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lepak_aru",
+          "kode": "65.01.07.2001",
+          "nama": "Lepak Aru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_lasan",
+          "kode": "65.01.07.2002",
+          "nama": "Long Lasan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_peso",
+          "kode": "65.01.07.2003",
+          "nama": "Long Peso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_bia",
+          "kode": "65.01.07.2004",
+          "nama": "Long Bia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muara_pangean",
+          "kode": "65.01.07.2005",
+          "nama": "Muara Pangean",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_lian",
+          "kode": "65.01.07.2006",
+          "nama": "Long Lian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_pelaah",
+          "kode": "65.01.07.2007",
+          "nama": "Long Pelaah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_lejuh",
+          "kode": "65.01.07.2008",
+          "nama": "Long Lejuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_pelban",
+          "kode": "65.01.07.2009",
+          "nama": "Long Pelban",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_buang",
+          "kode": "65.01.07.2010",
+          "nama": "Long Buang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_peso_hilir",
+      "kode": "65.01.08",
+      "nama": "Peso Hilir",
+      "desa_kelurahan": [
+        {
+          "key": "desa_long_tungu",
+          "kode": "65.01.08.2001",
+          "nama": "Long Tungu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_bang",
+          "kode": "65.01.08.2002",
+          "nama": "Long Bang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_telenjau",
+          "kode": "65.01.08.2003",
+          "nama": "Long Telenjau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_naha_aya",
+          "kode": "65.01.08.2004",
+          "nama": "Naha Aya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_lembu",
+          "kode": "65.01.08.2005",
+          "nama": "Long Lembu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_bang_hulu",
+          "kode": "65.01.08.2006",
+          "nama": "Long Bang Hulu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sekatak",
+      "kode": "65.01.09",
+      "nama": "Sekatak",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sekatak_buji",
+          "kode": "65.01.09.2001",
+          "nama": "Sekatak Buji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paru_abang",
+          "kode": "65.01.09.2002",
+          "nama": "Paru Abang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bunau",
+          "kode": "65.01.09.2003",
+          "nama": "Bunau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ujang",
+          "kode": "65.01.09.2004",
+          "nama": "Ujang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tenggiling",
+          "kode": "65.01.09.2005",
+          "nama": "Tenggiling",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kelembunan",
+          "kode": "65.01.09.2006",
+          "nama": "Kelembunan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_turung",
+          "kode": "65.01.09.2007",
+          "nama": "Turung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_terindak",
+          "kode": "65.01.09.2008",
+          "nama": "Terindak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kelising",
+          "kode": "65.01.09.2009",
+          "nama": "Kelising",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ambalat",
+          "kode": "65.01.09.2010",
+          "nama": "Ambalat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keriting",
+          "kode": "65.01.09.2011",
+          "nama": "Keriting",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kendari",
+          "kode": "65.01.09.2012",
+          "nama": "Kendari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bambang",
+          "kode": "65.01.09.2013",
+          "nama": "Bambang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maritam",
+          "kode": "65.01.09.2014",
+          "nama": "Maritam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pentian",
+          "kode": "65.01.09.2015",
+          "nama": "Pentian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_punan_dulau",
+          "kode": "65.01.09.2016",
+          "nama": "Punan Dulau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kelincauan",
+          "kode": "65.01.09.2017",
+          "nama": "Kelincauan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bekiliu",
+          "kode": "65.01.09.2018",
+          "nama": "Bekiliu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sekatak_bengara",
+          "kode": "65.01.09.2019",
+          "nama": "Sekatak Bengara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pungit",
+          "kode": "65.01.09.2020",
+          "nama": "Pungit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_anjar_arip",
+          "kode": "65.01.09.2021",
+          "nama": "Anjar Arip",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liagu",
+          "kode": "65.01.09.2022",
+          "nama": "Liagu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bunyu",
+      "kode": "65.01.10",
+      "nama": "Bunyu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bunyu_barat",
+          "kode": "65.01.10.2001",
+          "nama": "Bunyu Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bunyu_selatan",
+          "kode": "65.01.10.2002",
+          "nama": "Bunyu Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bunyu_timur",
+          "kode": "65.01.10.2003",
+          "nama": "Bunyu Timur",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

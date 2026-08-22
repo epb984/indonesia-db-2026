@@ -1,0 +1,211 @@
+{
+  "provinsi": {
+    "key": "jawa_tengah",
+    "kode": "33",
+    "nama": "Jawa Tengah"
+  },
+  "kabupaten_kota": {
+    "key": "kota_pekalongan",
+    "kode": "33.75",
+    "nama": "Kota Pekalongan",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 4,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 27,
+    "jumlah_desa_kelurahan": 27
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_pekalongan_barat",
+      "kode": "33.75.01",
+      "nama": "Pekalongan Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_medono",
+          "kode": "33.75.01.1002",
+          "nama": "Medono",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_podosugih",
+          "kode": "33.75.01.1003",
+          "nama": "Podosugih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sapuro_kebulen",
+          "kode": "33.75.01.1004",
+          "nama": "Sapuro Kebulen",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bendan_kergon",
+          "kode": "33.75.01.1006",
+          "nama": "Bendan Kergon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasirkratonkramat",
+          "kode": "33.75.01.1008",
+          "nama": "Pasirkratonkramat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tirto",
+          "kode": "33.75.01.1009",
+          "nama": "Tirto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pringrejo",
+          "kode": "33.75.01.1012",
+          "nama": "Pringrejo",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pekalongan_timur",
+      "kode": "33.75.02",
+      "nama": "Pekalongan Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_noyontaansari",
+          "kode": "33.75.02.1002",
+          "nama": "Noyontaansari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kauman",
+          "kode": "33.75.02.1004",
+          "nama": "Kauman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_poncol",
+          "kode": "33.75.02.1007",
+          "nama": "Poncol",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klego",
+          "kode": "33.75.02.1008",
+          "nama": "Klego",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gamer",
+          "kode": "33.75.02.1009",
+          "nama": "Gamer",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_setono",
+          "kode": "33.75.02.1010",
+          "nama": "Setono",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kali_baros",
+          "kode": "33.75.02.1012",
+          "nama": "Kali Baros",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pekalongan_utara",
+      "kode": "33.75.03",
+      "nama": "Pekalongan Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_krapyak",
+          "kode": "33.75.03.1002",
+          "nama": "Krapyak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kandang_panjang",
+          "kode": "33.75.03.1003",
+          "nama": "Kandang Panjang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panjang_wetan",
+          "kode": "33.75.03.1004",
+          "nama": "Panjang Wetan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padukuhan_kraton",
+          "kode": "33.75.03.1006",
+          "nama": "Padukuhan Kraton",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_degayu",
+          "kode": "33.75.03.1007",
+          "nama": "Degayu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bandengan",
+          "kode": "33.75.03.1009",
+          "nama": "Bandengan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panjang_baru",
+          "kode": "33.75.03.1010",
+          "nama": "Panjang Baru",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pekalongan_selatan",
+      "kode": "33.75.04",
+      "nama": "Pekalongan Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_banyurip",
+          "kode": "33.75.04.1002",
+          "nama": "Banyurip",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_buaran_kradenan",
+          "kode": "33.75.04.1003",
+          "nama": "Buaran Kradenan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jenggot",
+          "kode": "33.75.04.1004",
+          "nama": "Jenggot",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kuripan_kertoharjo",
+          "kode": "33.75.04.1006",
+          "nama": "Kuripan Kertoharjo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kuripan_yosorejo",
+          "kode": "33.75.04.1008",
+          "nama": "Kuripan Yosorejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sokoduwet",
+          "kode": "33.75.04.1010",
+          "nama": "Sokoduwet",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

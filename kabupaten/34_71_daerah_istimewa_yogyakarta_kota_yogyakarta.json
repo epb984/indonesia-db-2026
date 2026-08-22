@@ -1,0 +1,389 @@
+{
+  "provinsi": {
+    "key": "di_yogyakarta",
+    "kode": "34",
+    "nama": "Daerah Istimewa Yogyakarta"
+  },
+  "kabupaten_kota": {
+    "key": "kota_yogyakarta",
+    "kode": "34.71",
+    "nama": "Kota Yogyakarta",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 14,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 45,
+    "jumlah_desa_kelurahan": 45
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_tegalrejo",
+      "kode": "34.71.01",
+      "nama": "Tegalrejo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kricak",
+          "kode": "34.71.01.1001",
+          "nama": "Kricak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karangwaru",
+          "kode": "34.71.01.1002",
+          "nama": "Karangwaru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tegalrejo",
+          "kode": "34.71.01.1003",
+          "nama": "Tegalrejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bener",
+          "kode": "34.71.01.1004",
+          "nama": "Bener",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jetis",
+      "kode": "34.71.02",
+      "nama": "Jetis",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bumijo",
+          "kode": "34.71.02.1001",
+          "nama": "Bumijo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cokrodiningratan",
+          "kode": "34.71.02.1002",
+          "nama": "Cokrodiningratan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gowongan",
+          "kode": "34.71.02.1003",
+          "nama": "Gowongan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gondokusuman",
+      "kode": "34.71.03",
+      "nama": "Gondokusuman",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_demangan",
+          "kode": "34.71.03.1001",
+          "nama": "Demangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kotabaru",
+          "kode": "34.71.03.1002",
+          "nama": "Kotabaru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klitren",
+          "kode": "34.71.03.1003",
+          "nama": "Klitren",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baciro",
+          "kode": "34.71.03.1004",
+          "nama": "Baciro",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_terban",
+          "kode": "34.71.03.1005",
+          "nama": "Terban",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_danurejan",
+      "kode": "34.71.04",
+      "nama": "Danurejan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_suryatmajan",
+          "kode": "34.71.04.1001",
+          "nama": "Suryatmajan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tegalpanggung",
+          "kode": "34.71.04.1002",
+          "nama": "Tegalpanggung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bausasran",
+          "kode": "34.71.04.1003",
+          "nama": "Bausasran",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gedongtengen",
+      "kode": "34.71.05",
+      "nama": "Gedongtengen",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sosromenduran",
+          "kode": "34.71.05.1001",
+          "nama": "Sosromenduran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pringgokusuman",
+          "kode": "34.71.05.1002",
+          "nama": "Pringgokusuman",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ngampilan",
+      "kode": "34.71.06",
+      "nama": "Ngampilan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_ngampilan",
+          "kode": "34.71.06.1001",
+          "nama": "Ngampilan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_notoprajan",
+          "kode": "34.71.06.1002",
+          "nama": "Notoprajan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wirobrajan",
+      "kode": "34.71.07",
+      "nama": "Wirobrajan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pakuncen",
+          "kode": "34.71.07.1001",
+          "nama": "Pakuncen",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wirobrajan",
+          "kode": "34.71.07.1002",
+          "nama": "Wirobrajan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_patangpuluhan",
+          "kode": "34.71.07.1003",
+          "nama": "Patangpuluhan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mantrijeron",
+      "kode": "34.71.08",
+      "nama": "Mantrijeron",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_gedongkiwo",
+          "kode": "34.71.08.1001",
+          "nama": "Gedongkiwo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_suryodiningratan",
+          "kode": "34.71.08.1002",
+          "nama": "Suryodiningratan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mantrijeron",
+          "kode": "34.71.08.1003",
+          "nama": "Mantrijeron",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kraton",
+      "kode": "34.71.09",
+      "nama": "Kraton",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_patehan",
+          "kode": "34.71.09.1001",
+          "nama": "Patehan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panembahan",
+          "kode": "34.71.09.1002",
+          "nama": "Panembahan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kadipaten",
+          "kode": "34.71.09.1003",
+          "nama": "Kadipaten",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gondomanan",
+      "kode": "34.71.10",
+      "nama": "Gondomanan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_ngupasan",
+          "kode": "34.71.10.1001",
+          "nama": "Ngupasan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_prawirodirjan",
+          "kode": "34.71.10.1002",
+          "nama": "Prawirodirjan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pakualaman",
+      "kode": "34.71.11",
+      "nama": "Pakualaman",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_purwokinanti",
+          "kode": "34.71.11.1001",
+          "nama": "Purwokinanti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunungketur",
+          "kode": "34.71.11.1002",
+          "nama": "Gunungketur",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mergangsan",
+      "kode": "34.71.12",
+      "nama": "Mergangsan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_keparakan",
+          "kode": "34.71.12.1001",
+          "nama": "Keparakan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wirogunan",
+          "kode": "34.71.12.1002",
+          "nama": "Wirogunan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_brontokusuman",
+          "kode": "34.71.12.1003",
+          "nama": "Brontokusuman",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_umbulharjo",
+      "kode": "34.71.13",
+      "nama": "Umbulharjo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_semaki",
+          "kode": "34.71.13.1001",
+          "nama": "Semaki",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_muja_muju",
+          "kode": "34.71.13.1002",
+          "nama": "Muja Muju",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tahunan",
+          "kode": "34.71.13.1003",
+          "nama": "Tahunan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_warungboto",
+          "kode": "34.71.13.1004",
+          "nama": "Warungboto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pandeyan",
+          "kode": "34.71.13.1005",
+          "nama": "Pandeyan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sorosutan",
+          "kode": "34.71.13.1006",
+          "nama": "Sorosutan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_giwangan",
+          "kode": "34.71.13.1007",
+          "nama": "Giwangan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kotagede",
+      "kode": "34.71.14",
+      "nama": "Kotagede",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_rejowinangun",
+          "kode": "34.71.14.1001",
+          "nama": "Rejowinangun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_prenggan",
+          "kode": "34.71.14.1002",
+          "nama": "Prenggan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_purbayan",
+          "kode": "34.71.14.1003",
+          "nama": "Purbayan",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

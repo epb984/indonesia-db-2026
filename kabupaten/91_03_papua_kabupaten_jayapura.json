@@ -1,0 +1,1018 @@
+{
+  "provinsi": {
+    "key": "papua",
+    "kode": "91",
+    "nama": "Papua"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_jayapura",
+    "kode": "91.03",
+    "nama": "Kabupaten Jayapura",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 19,
+    "jumlah_desa": 125,
+    "jumlah_kelurahan": 5,
+    "jumlah_desa_kelurahan": 144
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sentani",
+      "kode": "91.03.01",
+      "nama": "Sentani",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sentani_kota",
+          "kode": "91.03.01.1001",
+          "nama": "Sentani Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dobonsolo",
+          "kode": "91.03.01.1002",
+          "nama": "Dobonsolo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_hinekombe",
+          "kode": "91.03.01.1003",
+          "nama": "Hinekombe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sereh",
+          "kode": "91.03.01.2004",
+          "nama": "Sereh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yobeh",
+          "kode": "91.03.01.2005",
+          "nama": "Yobeh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ilfele",
+          "kode": "91.03.01.2006",
+          "nama": "Ilfele",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hobong",
+          "kode": "91.03.01.2011",
+          "nama": "Hobong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yahim",
+          "kode": "91.03.01.2017",
+          "nama": "Yahim",
+          "tipe": "desa"
+        },
+        {
+          "key": "wilayah_desa_adat_yoboi",
+          "kode": "91.03.01.3007",
+          "nama": "Desa Adat Yoboi",
+          "tipe": "desa_kelurahan"
+        },
+        {
+          "key": "wilayah_desa_adat_heaiseai_yomo_heai",
+          "kode": "91.03.01.3010",
+          "nama": "Desa Adat Heaiseai Yomo Heai",
+          "tipe": "desa_kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sentani_timur",
+      "kode": "91.03.02",
+      "nama": "Sentani Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_nolokla",
+          "kode": "91.03.02.2001",
+          "nama": "Nolokla",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puai",
+          "kode": "91.03.02.2002",
+          "nama": "Puai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_asei_besar",
+          "kode": "91.03.02.2004",
+          "nama": "Asei Besar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nendali",
+          "kode": "91.03.02.2006",
+          "nama": "Nendali",
+          "tipe": "desa"
+        },
+        {
+          "key": "wilayah_desa_adat_ayapo",
+          "kode": "91.03.02.3003",
+          "nama": "Desa Adat Ayapo",
+          "tipe": "desa_kelurahan"
+        },
+        {
+          "key": "wilayah_desa_adat_kleuwblou",
+          "kode": "91.03.02.3005",
+          "nama": "Desa Adat Kleuwblou",
+          "tipe": "desa_kelurahan"
+        },
+        {
+          "key": "wilayah_desa_adat_yokiwa",
+          "kode": "91.03.02.3007",
+          "nama": "Desa Adat Yokiwa",
+          "tipe": "desa_kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_depapre",
+      "kode": "91.03.03",
+      "nama": "Depapre",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waiya",
+          "kode": "91.03.03.2001",
+          "nama": "Waiya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_entiyebo",
+          "kode": "91.03.03.2002",
+          "nama": "Entiyebo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kendate",
+          "kode": "91.03.03.2003",
+          "nama": "Kendate",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tablasupa",
+          "kode": "91.03.03.2004",
+          "nama": "Tablasupa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yepase",
+          "kode": "91.03.03.2005",
+          "nama": "Yepase",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wambena",
+          "kode": "91.03.03.2006",
+          "nama": "Wambena",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yewena",
+          "kode": "91.03.03.2007",
+          "nama": "Yewena",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doromena",
+          "kode": "91.03.03.2012",
+          "nama": "Doromena",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sentani_barat",
+      "kode": "91.03.04",
+      "nama": "Sentani Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_dosay",
+          "kode": "91.03.04.2001",
+          "nama": "Dosay",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maribu",
+          "kode": "91.03.04.2005",
+          "nama": "Maribu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sabron_sari",
+          "kode": "91.03.04.2008",
+          "nama": "Sabron Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sabro_yaru",
+          "kode": "91.03.04.2011",
+          "nama": "Sabro Yaru",
+          "tipe": "desa"
+        },
+        {
+          "key": "wilayah_desa_adat_waibron_bano",
+          "kode": "91.03.04.3006",
+          "nama": "Desa Adat Waibron Bano",
+          "tipe": "desa_kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kemtuk",
+      "kode": "91.03.05",
+      "nama": "Kemtuk",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sama",
+          "kode": "91.03.05.2001",
+          "nama": "Sama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manda_yawan",
+          "kode": "91.03.05.2002",
+          "nama": "Manda Yawan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mamda",
+          "kode": "91.03.05.2003",
+          "nama": "Mamda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mamei",
+          "kode": "91.03.05.2004",
+          "nama": "Mamei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nambom",
+          "kode": "91.03.05.2005",
+          "nama": "Nambom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kwansu",
+          "kode": "91.03.05.2006",
+          "nama": "Kwansu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_soaib",
+          "kode": "91.03.05.2007",
+          "nama": "Soaib",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sabeab_kecil",
+          "kode": "91.03.05.2008",
+          "nama": "Sabeab Kecil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sekori",
+          "kode": "91.03.05.2009",
+          "nama": "Sekori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_skoaim",
+          "kode": "91.03.05.2010",
+          "nama": "Skoaim",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_benggwin_progo",
+          "kode": "91.03.05.2011",
+          "nama": "Benggwin Progo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aib",
+          "kode": "91.03.05.2012",
+          "nama": "Aib",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kemtuk_gresi",
+      "kode": "91.03.06",
+      "nama": "Kemtuk Gresi",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_hatib",
+          "kode": "91.03.06.1015",
+          "nama": "Hatib",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_domoikati",
+          "kode": "91.03.06.2001",
+          "nama": "Domoikati",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dementin",
+          "kode": "91.03.06.2002",
+          "nama": "Dementin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yanbra",
+          "kode": "91.03.06.2003",
+          "nama": "Yanbra",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_braso",
+          "kode": "91.03.06.2004",
+          "nama": "Braso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pupehabu",
+          "kode": "91.03.06.2005",
+          "nama": "Pupehabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bring",
+          "kode": "91.03.06.2006",
+          "nama": "Bring",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nembu_gresi",
+          "kode": "91.03.06.2007",
+          "nama": "Nembu Gresi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ibub",
+          "kode": "91.03.06.2009",
+          "nama": "Ibub",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_swentab",
+          "kode": "91.03.06.2013",
+          "nama": "Swentab",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jagrang",
+          "kode": "91.03.06.2014",
+          "nama": "Jagrang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hyansip",
+          "kode": "91.03.06.2016",
+          "nama": "Hyansip",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_nimboran",
+      "kode": "91.03.07",
+      "nama": "Nimboran",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tabri",
+          "kode": "91.03.07.1021",
+          "nama": "Tabri",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_gemebs",
+          "kode": "91.03.07.2001",
+          "nama": "Gemebs",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_singgri",
+          "kode": "91.03.07.2002",
+          "nama": "Singgri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meyu",
+          "kode": "91.03.07.2003",
+          "nama": "Meyu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_benyom",
+          "kode": "91.03.07.2004",
+          "nama": "Benyom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oyengsi",
+          "kode": "91.03.07.2005",
+          "nama": "Oyengsi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_singgriway",
+          "kode": "91.03.07.2006",
+          "nama": "Singgriway",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_imsar",
+          "kode": "91.03.07.2009",
+          "nama": "Imsar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuipons",
+          "kode": "91.03.07.2010",
+          "nama": "Kuipons",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yenggu_baru",
+          "kode": "91.03.07.2014",
+          "nama": "Yenggu Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yenggu_lama",
+          "kode": "91.03.07.2015",
+          "nama": "Yenggu Lama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuwase",
+          "kode": "91.03.07.2017",
+          "nama": "Kuwase",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pobaim",
+          "kode": "91.03.07.2019",
+          "nama": "Pobaim",
+          "tipe": "desa"
+        },
+        {
+          "key": "wilayah_desa_adat_ketemung",
+          "kode": "91.03.07.3018",
+          "nama": "Desa Adat Ketemung",
+          "tipe": "desa_kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_nimbokrang",
+      "kode": "91.03.08",
+      "nama": "Nimbokrang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_nimbokrang",
+          "kode": "91.03.08.2001",
+          "nama": "Nimbokrang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_benyom_jaya_i",
+          "kode": "91.03.08.2002",
+          "nama": "Benyom Jaya I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_benyom_jaya_ii",
+          "kode": "91.03.08.2003",
+          "nama": "Benyom Jaya II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_berab",
+          "kode": "91.03.08.2004",
+          "nama": "Berab",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hamonggrang",
+          "kode": "91.03.08.2005",
+          "nama": "Hamonggrang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wahab",
+          "kode": "91.03.08.2006",
+          "nama": "Wahab",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nombukrang_sari",
+          "kode": "91.03.08.2007",
+          "nama": "Nombukrang Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rhepang_muaf",
+          "kode": "91.03.08.2008",
+          "nama": "Rhepang Muaf",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bunyom",
+          "kode": "91.03.08.2009",
+          "nama": "Bunyom",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_unurum_guay",
+      "kode": "91.03.09",
+      "nama": "Unurum Guay",
+      "desa_kelurahan": [
+        {
+          "key": "desa_beneik",
+          "kode": "91.03.09.2001",
+          "nama": "Beneik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ganusa",
+          "kode": "91.03.09.2002",
+          "nama": "Ganusa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_guryard",
+          "kode": "91.03.09.2003",
+          "nama": "Guryard",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_santosa",
+          "kode": "91.03.09.2004",
+          "nama": "Santosa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawa_suma",
+          "kode": "91.03.09.2005",
+          "nama": "Sawa Suma",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nandaizi",
+          "kode": "91.03.09.2006",
+          "nama": "Nandaizi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_demta",
+      "kode": "91.03.10",
+      "nama": "Demta",
+      "desa_kelurahan": [
+        {
+          "key": "desa_demta",
+          "kode": "91.03.10.2001",
+          "nama": "Demta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ambora",
+          "kode": "91.03.10.2002",
+          "nama": "Ambora",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yougapsa",
+          "kode": "91.03.10.2003",
+          "nama": "Yougapsa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muris_kecil",
+          "kode": "91.03.10.2004",
+          "nama": "Muris Kecil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yakore",
+          "kode": "91.03.10.2005",
+          "nama": "Yakore",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kamdera",
+          "kode": "91.03.10.2006",
+          "nama": "Kamdera",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muaif",
+          "kode": "91.03.10.2007",
+          "nama": "Muaif",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kaureh",
+      "kode": "91.03.11",
+      "nama": "Kaureh",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lapua",
+          "kode": "91.03.11.2001",
+          "nama": "Lapua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sebum",
+          "kode": "91.03.11.2002",
+          "nama": "Sebum",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_soskotek",
+          "kode": "91.03.11.2003",
+          "nama": "Soskotek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yadauw",
+          "kode": "91.03.11.2004",
+          "nama": "Yadauw",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_umbron",
+          "kode": "91.03.11.2006",
+          "nama": "Umbron",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ebungfao",
+      "kode": "91.03.12",
+      "nama": "Ebungfao",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ebungfa",
+          "kode": "91.03.12.2001",
+          "nama": "Ebungfa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_atabar",
+          "kode": "91.03.12.2002",
+          "nama": "Atabar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_khameyoka",
+          "kode": "91.03.12.2004",
+          "nama": "Khameyoka",
+          "tipe": "desa"
+        },
+        {
+          "key": "wilayah_desa_adat_bobrongko",
+          "kode": "91.03.12.3003",
+          "nama": "Desa Adat Bobrongko",
+          "tipe": "desa_kelurahan"
+        },
+        {
+          "key": "wilayah_desa_adat_homfolo",
+          "kode": "91.03.12.3005",
+          "nama": "Desa Adat Homfolo",
+          "tipe": "desa_kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_waibu",
+      "kode": "91.03.13",
+      "nama": "Waibu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_doyo_lama",
+          "kode": "91.03.13.2002",
+          "nama": "Doyo Lama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kwadeware",
+          "kode": "91.03.13.2003",
+          "nama": "Kwadeware",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yakonde",
+          "kode": "91.03.13.2004",
+          "nama": "Yakonde",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sosiri",
+          "kode": "91.03.13.2005",
+          "nama": "Sosiri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doyo_baru",
+          "kode": "91.03.13.2006",
+          "nama": "Doyo Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "wilayah_desa_adat_dondai",
+          "kode": "91.03.13.3001",
+          "nama": "Desa Adat Dondai",
+          "tipe": "desa_kelurahan"
+        },
+        {
+          "key": "wilayah_desa_adat_bambar",
+          "kode": "91.03.13.3007",
+          "nama": "Desa Adat Bambar",
+          "tipe": "desa_kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_nambluong",
+      "kode": "91.03.14",
+      "nama": "Nambluong",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sarmai_atas",
+          "kode": "91.03.14.2001",
+          "nama": "Sarmai Atas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sarmai_bawah",
+          "kode": "91.03.14.2002",
+          "nama": "Sarmai Bawah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sanggai",
+          "kode": "91.03.14.2003",
+          "nama": "Sanggai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yakasib",
+          "kode": "91.03.14.2004",
+          "nama": "Yakasib",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_besum",
+          "kode": "91.03.14.2005",
+          "nama": "Besum",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_imestum",
+          "kode": "91.03.14.2007",
+          "nama": "Imestum",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karya_bumi",
+          "kode": "91.03.14.2008",
+          "nama": "Karya Bumi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hanggaiy_hamong",
+          "kode": "91.03.14.2009",
+          "nama": "Hanggaiy Hamong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumbe",
+          "kode": "91.03.14.2010",
+          "nama": "Sumbe",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_yapsi",
+      "kode": "91.03.15",
+      "nama": "Yapsi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tabbeyan",
+          "kode": "91.03.15.2001",
+          "nama": "Tabbeyan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kwarja",
+          "kode": "91.03.15.2002",
+          "nama": "Kwarja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ongan_jaya",
+          "kode": "91.03.15.2003",
+          "nama": "Ongan Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bumi_sahaja",
+          "kode": "91.03.15.2004",
+          "nama": "Bumi Sahaja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nawa_mulya",
+          "kode": "91.03.15.2005",
+          "nama": "Nawa Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nawa_mukti",
+          "kode": "91.03.15.2006",
+          "nama": "Nawa Mukti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taqwa_bangun",
+          "kode": "91.03.15.2007",
+          "nama": "Taqwa Bangun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purnama_jati",
+          "kode": "91.03.15.2008",
+          "nama": "Purnama Jati",
+          "tipe": "desa"
+        },
+        {
+          "key": "wilayah_desa_adat_bundru",
+          "kode": "91.03.15.3009",
+          "nama": "Desa Adat Bundru",
+          "tipe": "desa_kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_airu",
+      "kode": "91.03.16",
+      "nama": "Airu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_hulu_atas",
+          "kode": "91.03.16.2001",
+          "nama": "Hulu Atas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pagai",
+          "kode": "91.03.16.2002",
+          "nama": "Pagai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aurina",
+          "kode": "91.03.16.2003",
+          "nama": "Aurina",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muara_nawa",
+          "kode": "91.03.16.2004",
+          "nama": "Muara Nawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kamikaru",
+          "kode": "91.03.16.2005",
+          "nama": "Kamikaru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_naira",
+          "kode": "91.03.16.2006",
+          "nama": "Naira",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_raveni_rara",
+      "kode": "91.03.17",
+      "nama": "Raveni Rara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_yongsu_sapari",
+          "kode": "91.03.17.2001",
+          "nama": "Yongsu Sapari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yongsu_dosoyo",
+          "kode": "91.03.17.2002",
+          "nama": "Yongsu Dosoyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_newa",
+          "kode": "91.03.17.2003",
+          "nama": "Newa",
+          "tipe": "desa"
+        },
+        {
+          "key": "wilayah_desa_adat_nechive",
+          "kode": "91.03.17.3004",
+          "nama": "Desa Adat Nechive",
+          "tipe": "desa_kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gresi_selatan",
+      "kode": "91.03.18",
+      "nama": "Gresi Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_omon",
+          "kode": "91.03.18.2001",
+          "nama": "Omon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_klaisu",
+          "kode": "91.03.18.2003",
+          "nama": "Klaisu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bangai",
+          "kode": "91.03.18.2004",
+          "nama": "Bangai",
+          "tipe": "desa"
+        },
+        {
+          "key": "wilayah_desa_adat_iwon",
+          "kode": "91.03.18.3002",
+          "nama": "Desa Adat Iwon",
+          "tipe": "desa_kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_yokari",
+      "kode": "91.03.19",
+      "nama": "Yokari",
+      "desa_kelurahan": [
+        {
+          "key": "desa_maruwai",
+          "kode": "91.03.19.2001",
+          "nama": "Maruwai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meukisi",
+          "kode": "91.03.19.2002",
+          "nama": "Meukisi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_endokisi",
+          "kode": "91.03.19.2003",
+          "nama": "Endokisi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buseryo",
+          "kode": "91.03.19.2005",
+          "nama": "Buseryo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_senamay",
+          "kode": "91.03.19.2006",
+          "nama": "Senamay",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

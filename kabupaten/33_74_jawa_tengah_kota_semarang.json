@@ -1,0 +1,1195 @@
+{
+  "provinsi": {
+    "key": "jawa_tengah",
+    "kode": "33",
+    "nama": "Jawa Tengah"
+  },
+  "kabupaten_kota": {
+    "key": "kota_semarang",
+    "kode": "33.74",
+    "nama": "Kota Semarang",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 16,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 177,
+    "jumlah_desa_kelurahan": 177
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_semarang_tengah",
+      "kode": "33.74.01",
+      "nama": "Semarang Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_miroto",
+          "kode": "33.74.01.1001",
+          "nama": "Miroto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_brumbungan",
+          "kode": "33.74.01.1002",
+          "nama": "Brumbungan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jagalan",
+          "kode": "33.74.01.1003",
+          "nama": "Jagalan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kranggan",
+          "kode": "33.74.01.1004",
+          "nama": "Kranggan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gabahan",
+          "kode": "33.74.01.1005",
+          "nama": "Gabahan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kembangsari",
+          "kode": "33.74.01.1006",
+          "nama": "Kembangsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sekayu",
+          "kode": "33.74.01.1007",
+          "nama": "Sekayu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pandansari",
+          "kode": "33.74.01.1008",
+          "nama": "Pandansari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bangunharjo",
+          "kode": "33.74.01.1009",
+          "nama": "Bangunharjo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kauman",
+          "kode": "33.74.01.1010",
+          "nama": "Kauman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_purwodinatan",
+          "kode": "33.74.01.1011",
+          "nama": "Purwodinatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_kidul",
+          "kode": "33.74.01.1012",
+          "nama": "Karang Kidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pekunden",
+          "kode": "33.74.01.1013",
+          "nama": "Pekunden",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pindrikan_kidul",
+          "kode": "33.74.01.1014",
+          "nama": "Pindrikan Kidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pindrikan_lor",
+          "kode": "33.74.01.1015",
+          "nama": "Pindrikan Lor",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_semarang_utara",
+      "kode": "33.74.02",
+      "nama": "Semarang Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bandarharjo",
+          "kode": "33.74.02.1001",
+          "nama": "Bandarharjo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bulu_lor",
+          "kode": "33.74.02.1002",
+          "nama": "Bulu Lor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_plombokan",
+          "kode": "33.74.02.1003",
+          "nama": "Plombokan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_purwosari",
+          "kode": "33.74.02.1004",
+          "nama": "Purwosari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kuningan",
+          "kode": "33.74.02.1005",
+          "nama": "Kuningan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panggung_lor",
+          "kode": "33.74.02.1006",
+          "nama": "Panggung Lor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panggung_kidul",
+          "kode": "33.74.02.1007",
+          "nama": "Panggung Kidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_mas",
+          "kode": "33.74.02.1008",
+          "nama": "Tanjung Mas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dadapsari",
+          "kode": "33.74.02.1009",
+          "nama": "Dadapsari",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_semarang_timur",
+      "kode": "33.74.03",
+      "nama": "Semarang Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kemijen",
+          "kode": "33.74.03.1001",
+          "nama": "Kemijen",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rejomulyo",
+          "kode": "33.74.03.1002",
+          "nama": "Rejomulyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mlatibaru",
+          "kode": "33.74.03.1003",
+          "nama": "Mlatibaru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebonagung",
+          "kode": "33.74.03.1004",
+          "nama": "Kebonagung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mlatiharjo",
+          "kode": "33.74.03.1005",
+          "nama": "Mlatiharjo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bugangan",
+          "kode": "33.74.03.1006",
+          "nama": "Bugangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sarirejo",
+          "kode": "33.74.03.1007",
+          "nama": "Sarirejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rejosari",
+          "kode": "33.74.03.1008",
+          "nama": "Rejosari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karangturi",
+          "kode": "33.74.03.1009",
+          "nama": "Karangturi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karangtempel",
+          "kode": "33.74.03.1010",
+          "nama": "Karangtempel",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gayamsari",
+      "kode": "33.74.04",
+      "nama": "Gayamsari",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tambakrejo",
+          "kode": "33.74.04.1001",
+          "nama": "Tambakrejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kaligawe",
+          "kode": "33.74.04.1002",
+          "nama": "Kaligawe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sawah_besar",
+          "kode": "33.74.04.1003",
+          "nama": "Sawah Besar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sambirejo",
+          "kode": "33.74.04.1004",
+          "nama": "Sambirejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_siwalan",
+          "kode": "33.74.04.1005",
+          "nama": "Siwalan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pandean_lamper",
+          "kode": "33.74.04.1006",
+          "nama": "Pandean Lamper",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gayamsari",
+          "kode": "33.74.04.1007",
+          "nama": "Gayamsari",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_genuk",
+      "kode": "33.74.05",
+      "nama": "Genuk",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sembungharjo",
+          "kode": "33.74.05.1001",
+          "nama": "Sembungharjo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kudu",
+          "kode": "33.74.05.1002",
+          "nama": "Kudu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karangroto",
+          "kode": "33.74.05.1003",
+          "nama": "Karangroto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_genuksari",
+          "kode": "33.74.05.1004",
+          "nama": "Genuksari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_banjardowo",
+          "kode": "33.74.05.1005",
+          "nama": "Banjardowo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gebangsari",
+          "kode": "33.74.05.1006",
+          "nama": "Gebangsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_trimulyo",
+          "kode": "33.74.05.1007",
+          "nama": "Trimulyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_penggaron_lor",
+          "kode": "33.74.05.1008",
+          "nama": "Penggaron Lor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_muktiharjo_lor",
+          "kode": "33.74.05.1009",
+          "nama": "Muktiharjo Lor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bangetayu_kulon",
+          "kode": "33.74.05.1010",
+          "nama": "Bangetayu Kulon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bangetayu_wetan",
+          "kode": "33.74.05.1011",
+          "nama": "Bangetayu Wetan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_terboyo_kulon",
+          "kode": "33.74.05.1012",
+          "nama": "Terboyo Kulon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_terboyo_wetan",
+          "kode": "33.74.05.1013",
+          "nama": "Terboyo Wetan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pedurungan",
+      "kode": "33.74.06",
+      "nama": "Pedurungan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_penggaron_kidul",
+          "kode": "33.74.06.1001",
+          "nama": "Penggaron Kidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tlogomulyo",
+          "kode": "33.74.06.1002",
+          "nama": "Tlogomulyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tlogosari_wetan",
+          "kode": "33.74.06.1003",
+          "nama": "Tlogosari Wetan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tlogosari_kulon",
+          "kode": "33.74.06.1004",
+          "nama": "Tlogosari Kulon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_muktiharjo_kidul",
+          "kode": "33.74.06.1005",
+          "nama": "Muktiharjo Kidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_plamongansari",
+          "kode": "33.74.06.1006",
+          "nama": "Plamongansari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gemah",
+          "kode": "33.74.06.1007",
+          "nama": "Gemah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pedurungan_kidul",
+          "kode": "33.74.06.1008",
+          "nama": "Pedurungan Kidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pedurungan_lor",
+          "kode": "33.74.06.1009",
+          "nama": "Pedurungan Lor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pedurungan_tengah",
+          "kode": "33.74.06.1010",
+          "nama": "Pedurungan Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_palebon",
+          "kode": "33.74.06.1011",
+          "nama": "Palebon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalicari",
+          "kode": "33.74.06.1012",
+          "nama": "Kalicari",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_semarang_selatan",
+      "kode": "33.74.07",
+      "nama": "Semarang Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_randusari",
+          "kode": "33.74.07.1001",
+          "nama": "Randusari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bulustalan",
+          "kode": "33.74.07.1002",
+          "nama": "Bulustalan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_barusari",
+          "kode": "33.74.07.1003",
+          "nama": "Barusari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mugasari",
+          "kode": "33.74.07.1004",
+          "nama": "Mugasari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pleburan",
+          "kode": "33.74.07.1005",
+          "nama": "Pleburan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wonodri",
+          "kode": "33.74.07.1006",
+          "nama": "Wonodri",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_peterongan",
+          "kode": "33.74.07.1007",
+          "nama": "Peterongan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lamper_lor",
+          "kode": "33.74.07.1008",
+          "nama": "Lamper Lor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lamper_kidul",
+          "kode": "33.74.07.1009",
+          "nama": "Lamper Kidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lamper_tengah",
+          "kode": "33.74.07.1010",
+          "nama": "Lamper Tengah",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_candisari",
+      "kode": "33.74.08",
+      "nama": "Candisari",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_candi",
+          "kode": "33.74.08.1001",
+          "nama": "Candi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatingaleh",
+          "kode": "33.74.08.1002",
+          "nama": "Jatingaleh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kaliwiru",
+          "kode": "33.74.08.1003",
+          "nama": "Kaliwiru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jomblang",
+          "kode": "33.74.08.1004",
+          "nama": "Jomblang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karanganyar_gunung",
+          "kode": "33.74.08.1005",
+          "nama": "Karanganyar Gunung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tegalsari",
+          "kode": "33.74.08.1006",
+          "nama": "Tegalsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wonotingal",
+          "kode": "33.74.08.1007",
+          "nama": "Wonotingal",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gajahmungkur",
+      "kode": "33.74.09",
+      "nama": "Gajahmungkur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_karangrejo",
+          "kode": "33.74.09.1001",
+          "nama": "Karangrejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bendan_dhuwur",
+          "kode": "33.74.09.1002",
+          "nama": "Bendan Dhuwur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bendan_ngisor",
+          "kode": "33.74.09.1003",
+          "nama": "Bendan Ngisor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sampangan",
+          "kode": "33.74.09.1004",
+          "nama": "Sampangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gajahmungkur",
+          "kode": "33.74.09.1005",
+          "nama": "Gajahmungkur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lempongsari",
+          "kode": "33.74.09.1006",
+          "nama": "Lempongsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_petompon",
+          "kode": "33.74.09.1007",
+          "nama": "Petompon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bendungan",
+          "kode": "33.74.09.1008",
+          "nama": "Bendungan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tembalang",
+      "kode": "33.74.10",
+      "nama": "Tembalang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_meteseh",
+          "kode": "33.74.10.1001",
+          "nama": "Meteseh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rowosari",
+          "kode": "33.74.10.1002",
+          "nama": "Rowosari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mangunharjo",
+          "kode": "33.74.10.1003",
+          "nama": "Mangunharjo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bulusan",
+          "kode": "33.74.10.1004",
+          "nama": "Bulusan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kramas",
+          "kode": "33.74.10.1005",
+          "nama": "Kramas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tembalang",
+          "kode": "33.74.10.1006",
+          "nama": "Tembalang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jangli",
+          "kode": "33.74.10.1007",
+          "nama": "Jangli",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tandang",
+          "kode": "33.74.10.1008",
+          "nama": "Tandang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedungmundu",
+          "kode": "33.74.10.1009",
+          "nama": "Kedungmundu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sendangguwo",
+          "kode": "33.74.10.1010",
+          "nama": "Sendangguwo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sendangmulyo",
+          "kode": "33.74.10.1011",
+          "nama": "Sendangmulyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sambiroto",
+          "kode": "33.74.10.1012",
+          "nama": "Sambiroto",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_banyumanik",
+      "kode": "33.74.11",
+      "nama": "Banyumanik",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pudakpayung",
+          "kode": "33.74.11.1001",
+          "nama": "Pudakpayung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gedawang",
+          "kode": "33.74.11.1002",
+          "nama": "Gedawang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jabungan",
+          "kode": "33.74.11.1003",
+          "nama": "Jabungan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pedalangan",
+          "kode": "33.74.11.1004",
+          "nama": "Pedalangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_banyumanik",
+          "kode": "33.74.11.1005",
+          "nama": "Banyumanik",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_srondol_kulon",
+          "kode": "33.74.11.1006",
+          "nama": "Srondol Kulon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_srondol_wetan",
+          "kode": "33.74.11.1007",
+          "nama": "Srondol Wetan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ngesrep",
+          "kode": "33.74.11.1008",
+          "nama": "Ngesrep",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tinjomoyo",
+          "kode": "33.74.11.1009",
+          "nama": "Tinjomoyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padangsari",
+          "kode": "33.74.11.1010",
+          "nama": "Padangsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumurboto",
+          "kode": "33.74.11.1011",
+          "nama": "Sumurboto",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gunungpati",
+      "kode": "33.74.12",
+      "nama": "Gunungpati",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pakintelan",
+          "kode": "33.74.12.1001",
+          "nama": "Pakintelan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mangunsari",
+          "kode": "33.74.12.1002",
+          "nama": "Mangunsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_plalangan",
+          "kode": "33.74.12.1003",
+          "nama": "Plalangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunungpati",
+          "kode": "33.74.12.1004",
+          "nama": "Gunungpati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nongkosawit",
+          "kode": "33.74.12.1005",
+          "nama": "Nongkosawit",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pongangan",
+          "kode": "33.74.12.1006",
+          "nama": "Pongangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ngijo",
+          "kode": "33.74.12.1007",
+          "nama": "Ngijo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_patemon",
+          "kode": "33.74.12.1008",
+          "nama": "Patemon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sekaran",
+          "kode": "33.74.12.1009",
+          "nama": "Sekaran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukorejo",
+          "kode": "33.74.12.1010",
+          "nama": "Sukorejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sadeng",
+          "kode": "33.74.12.1011",
+          "nama": "Sadeng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cepoko",
+          "kode": "33.74.12.1012",
+          "nama": "Cepoko",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatirejo",
+          "kode": "33.74.12.1013",
+          "nama": "Jatirejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumurrejo",
+          "kode": "33.74.12.1014",
+          "nama": "Sumurrejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalisegoro",
+          "kode": "33.74.12.1015",
+          "nama": "Kalisegoro",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kandri",
+          "kode": "33.74.12.1016",
+          "nama": "Kandri",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_semarang_barat",
+      "kode": "33.74.13",
+      "nama": "Semarang Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_ngemplak_simongan",
+          "kode": "33.74.13.1001",
+          "nama": "Ngemplak Simongan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_manyaran",
+          "kode": "33.74.13.1002",
+          "nama": "Manyaran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_krapyak",
+          "kode": "33.74.13.1003",
+          "nama": "Krapyak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tambakharjo",
+          "kode": "33.74.13.1004",
+          "nama": "Tambakharjo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalibanteng_kulon",
+          "kode": "33.74.13.1005",
+          "nama": "Kalibanteng Kulon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalibanteng_kidul",
+          "kode": "33.74.13.1006",
+          "nama": "Kalibanteng Kidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gisikdrono",
+          "kode": "33.74.13.1007",
+          "nama": "Gisikdrono",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bongsari",
+          "kode": "33.74.13.1008",
+          "nama": "Bongsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bojongsalaman",
+          "kode": "33.74.13.1009",
+          "nama": "Bojongsalaman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_salamanmloyo",
+          "kode": "33.74.13.1010",
+          "nama": "Salamanmloyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cabean",
+          "kode": "33.74.13.1011",
+          "nama": "Cabean",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karangayu",
+          "kode": "33.74.13.1012",
+          "nama": "Karangayu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_krobokan",
+          "kode": "33.74.13.1013",
+          "nama": "Krobokan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tawangsari",
+          "kode": "33.74.13.1014",
+          "nama": "Tawangsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tawangmas",
+          "kode": "33.74.13.1015",
+          "nama": "Tawangmas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kembangarum",
+          "kode": "33.74.13.1016",
+          "nama": "Kembangarum",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mijen",
+      "kode": "33.74.14",
+      "nama": "Mijen",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cangkiran",
+          "kode": "33.74.14.1001",
+          "nama": "Cangkiran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bubakan",
+          "kode": "33.74.14.1002",
+          "nama": "Bubakan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karangmalang",
+          "kode": "33.74.14.1003",
+          "nama": "Karangmalang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_polaman",
+          "kode": "33.74.14.1004",
+          "nama": "Polaman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_purwosari",
+          "kode": "33.74.14.1005",
+          "nama": "Purwosari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tambangan",
+          "kode": "33.74.14.1006",
+          "nama": "Tambangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wonolopo",
+          "kode": "33.74.14.1007",
+          "nama": "Wonolopo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mijen",
+          "kode": "33.74.14.1008",
+          "nama": "Mijen",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatibarang",
+          "kode": "33.74.14.1009",
+          "nama": "Jatibarang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedungpane",
+          "kode": "33.74.14.1010",
+          "nama": "Kedungpane",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ngadirgo",
+          "kode": "33.74.14.1011",
+          "nama": "Ngadirgo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wonoplumbon",
+          "kode": "33.74.14.1012",
+          "nama": "Wonoplumbon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatisari",
+          "kode": "33.74.14.1013",
+          "nama": "Jatisari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pesantren",
+          "kode": "33.74.14.1014",
+          "nama": "Pesantren",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ngaliyan",
+      "kode": "33.74.15",
+      "nama": "Ngaliyan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_gondoriyo",
+          "kode": "33.74.15.1001",
+          "nama": "Gondoriyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_podorejo",
+          "kode": "33.74.15.1002",
+          "nama": "Podorejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bringin",
+          "kode": "33.74.15.1003",
+          "nama": "Bringin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_purwoyoso",
+          "kode": "33.74.15.1004",
+          "nama": "Purwoyoso",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalipancur",
+          "kode": "33.74.15.1005",
+          "nama": "Kalipancur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bambankerep",
+          "kode": "33.74.15.1006",
+          "nama": "Bambankerep",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ngaliyan",
+          "kode": "33.74.15.1007",
+          "nama": "Ngaliyan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tambakaji",
+          "kode": "33.74.15.1008",
+          "nama": "Tambakaji",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wonosari",
+          "kode": "33.74.15.1009",
+          "nama": "Wonosari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wates",
+          "kode": "33.74.15.1010",
+          "nama": "Wates",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tugu",
+      "kode": "33.74.16",
+      "nama": "Tugu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_jerakah",
+          "kode": "33.74.16.1001",
+          "nama": "Jerakah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tugurejo",
+          "kode": "33.74.16.1002",
+          "nama": "Tugurejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karanganyar",
+          "kode": "33.74.16.1003",
+          "nama": "Karanganyar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_randugarut",
+          "kode": "33.74.16.1004",
+          "nama": "Randugarut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mangkang_wetan",
+          "kode": "33.74.16.1005",
+          "nama": "Mangkang Wetan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mangkang_kulon",
+          "kode": "33.74.16.1006",
+          "nama": "Mangkang Kulon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mangunharjo",
+          "kode": "33.74.16.1007",
+          "nama": "Mangunharjo",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

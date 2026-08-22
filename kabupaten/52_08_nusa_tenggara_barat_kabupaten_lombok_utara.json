@@ -1,0 +1,314 @@
+{
+  "provinsi": {
+    "key": "nusa_tenggara_barat",
+    "kode": "52",
+    "nama": "Nusa Tenggara Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_lombok_utara",
+    "kode": "52.08",
+    "nama": "Kabupaten Lombok Utara",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 43,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 43
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_tanjung",
+      "kode": "52.08.01",
+      "nama": "Tanjung",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tanjung",
+          "kode": "52.08.01.2001",
+          "nama": "Tanjung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sokong",
+          "kode": "52.08.01.2002",
+          "nama": "Sokong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jenggala",
+          "kode": "52.08.01.2003",
+          "nama": "Jenggala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tegal_maja",
+          "kode": "52.08.01.2004",
+          "nama": "Tegal Maja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sigar_penjalin",
+          "kode": "52.08.01.2005",
+          "nama": "Sigar Penjalin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_medana",
+          "kode": "52.08.01.2006",
+          "nama": "Medana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teniga",
+          "kode": "52.08.01.2007",
+          "nama": "Teniga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sama_guna",
+          "kode": "52.08.01.2008",
+          "nama": "Sama Guna",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gangga",
+      "kode": "52.08.02",
+      "nama": "Gangga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_gondang",
+          "kode": "52.08.02.2001",
+          "nama": "Gondang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bentek",
+          "kode": "52.08.02.2002",
+          "nama": "Bentek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_genggelang",
+          "kode": "52.08.02.2003",
+          "nama": "Genggelang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rempek",
+          "kode": "52.08.02.2004",
+          "nama": "Rempek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sambik_bangkol",
+          "kode": "52.08.02.2005",
+          "nama": "Sambik Bangkol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selelos",
+          "kode": "52.08.02.2006",
+          "nama": "Selelos",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rempek_darussalam",
+          "kode": "52.08.02.2007",
+          "nama": "Rempek Darussalam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_segara_katon",
+          "kode": "52.08.02.2008",
+          "nama": "Segara Katon",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kayangan",
+      "kode": "52.08.03",
+      "nama": "Kayangan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kayangan",
+          "kode": "52.08.03.2001",
+          "nama": "Kayangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_santong",
+          "kode": "52.08.03.2002",
+          "nama": "Santong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selengen",
+          "kode": "52.08.03.2003",
+          "nama": "Selengen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sesait",
+          "kode": "52.08.03.2004",
+          "nama": "Sesait",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gumantar",
+          "kode": "52.08.03.2005",
+          "nama": "Gumantar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salut",
+          "kode": "52.08.03.2006",
+          "nama": "Salut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dangiang",
+          "kode": "52.08.03.2007",
+          "nama": "Dangiang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pendua",
+          "kode": "52.08.03.2008",
+          "nama": "Pendua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pansor",
+          "kode": "52.08.03.2009",
+          "nama": "Pansor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_santong_mulia",
+          "kode": "52.08.03.2010",
+          "nama": "Santong Mulia",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bayan",
+      "kode": "52.08.04",
+      "nama": "Bayan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bayan",
+          "kode": "52.08.04.2001",
+          "nama": "Bayan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_loloan",
+          "kode": "52.08.04.2002",
+          "nama": "Loloan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_anyar",
+          "kode": "52.08.04.2003",
+          "nama": "Anyar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukadana",
+          "kode": "52.08.04.2004",
+          "nama": "Sukadana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_akar_akar",
+          "kode": "52.08.04.2005",
+          "nama": "Akar Akar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_senaru",
+          "kode": "52.08.04.2006",
+          "nama": "Senaru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mumbul_sari",
+          "kode": "52.08.04.2007",
+          "nama": "Mumbul Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sambik_elen",
+          "kode": "52.08.04.2008",
+          "nama": "Sambik Elen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karang_bajo",
+          "kode": "52.08.04.2009",
+          "nama": "Karang Bajo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunjan_asri",
+          "kode": "52.08.04.2010",
+          "nama": "Gunjan Asri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_andalan",
+          "kode": "52.08.04.2011",
+          "nama": "Andalan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_rakit",
+          "kode": "52.08.04.2012",
+          "nama": "Batu Rakit",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pemenang",
+      "kode": "52.08.05",
+      "nama": "Pemenang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pemenang_timur",
+          "kode": "52.08.05.2001",
+          "nama": "Pemenang Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pemenang_barat",
+          "kode": "52.08.05.2002",
+          "nama": "Pemenang Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gili_indah",
+          "kode": "52.08.05.2003",
+          "nama": "Gili Indah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_malaka",
+          "kode": "52.08.05.2004",
+          "nama": "Malaka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_menggala",
+          "kode": "52.08.05.2005",
+          "nama": "Menggala",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

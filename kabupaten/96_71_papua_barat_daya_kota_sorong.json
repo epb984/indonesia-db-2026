@@ -1,0 +1,337 @@
+{
+  "provinsi": {
+    "key": "papua_barat_daya",
+    "kode": "96",
+    "nama": "Papua Barat Daya"
+  },
+  "kabupaten_kota": {
+    "key": "kota_sorong",
+    "kode": "96.71",
+    "nama": "Kota Sorong",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 10,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 41,
+    "jumlah_desa_kelurahan": 41
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sorong",
+      "kode": "96.71.01",
+      "nama": "Sorong",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_remu_utara",
+          "kode": "96.71.01.1001",
+          "nama": "Remu Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klademak",
+          "kode": "96.71.01.1002",
+          "nama": "Klademak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kofkerbu",
+          "kode": "96.71.01.1003",
+          "nama": "Kofkerbu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_remu",
+          "kode": "96.71.01.1004",
+          "nama": "Remu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sorong_timur",
+      "kode": "96.71.02",
+      "nama": "Sorong Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_klawalu",
+          "kode": "96.71.02.1001",
+          "nama": "Klawalu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klamana",
+          "kode": "96.71.02.1002",
+          "nama": "Klamana",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klawuyuk",
+          "kode": "96.71.02.1003",
+          "nama": "Klawuyuk",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kladufu",
+          "kode": "96.71.02.1004",
+          "nama": "Kladufu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sorong_barat",
+      "kode": "96.71.03",
+      "nama": "Sorong Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_rufei",
+          "kode": "96.71.03.1001",
+          "nama": "Rufei",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klawasi",
+          "kode": "96.71.03.1002",
+          "nama": "Klawasi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_puncak_cendrawasih",
+          "kode": "96.71.03.1003",
+          "nama": "Puncak Cendrawasih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pal_putih",
+          "kode": "96.71.03.1004",
+          "nama": "Pal Putih",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sorong_kepulauan",
+      "kode": "96.71.04",
+      "nama": "Sorong Kepulauan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_dum_barat",
+          "kode": "96.71.04.1001",
+          "nama": "Dum Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dum_timur",
+          "kode": "96.71.04.1002",
+          "nama": "Dum Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_soop",
+          "kode": "96.71.04.1003",
+          "nama": "Soop",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_raam",
+          "kode": "96.71.04.1004",
+          "nama": "Raam",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sorong_utara",
+      "kode": "96.71.05",
+      "nama": "Sorong Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_malanu",
+          "kode": "96.71.05.1001",
+          "nama": "Malanu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_malasilen",
+          "kode": "96.71.05.1002",
+          "nama": "Malasilen",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_matalamagi",
+          "kode": "96.71.05.1003",
+          "nama": "Matalamagi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sawagumu",
+          "kode": "96.71.05.1004",
+          "nama": "Sawagumu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sorong_manoi",
+      "kode": "96.71.06",
+      "nama": "Sorong Manoi",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_klaligi",
+          "kode": "96.71.06.1001",
+          "nama": "Klaligi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_malawei",
+          "kode": "96.71.06.1002",
+          "nama": "Malawei",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_malabutor",
+          "kode": "96.71.06.1003",
+          "nama": "Malabutor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_remu_selatan",
+          "kode": "96.71.06.1004",
+          "nama": "Remu Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klasabi",
+          "kode": "96.71.06.1005",
+          "nama": "Klasabi",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sorong_kota",
+      "kode": "96.71.07",
+      "nama": "Sorong Kota",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kampung_baru",
+          "kode": "96.71.07.1001",
+          "nama": "Kampung Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klabala",
+          "kode": "96.71.07.1002",
+          "nama": "Klabala",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klasuur",
+          "kode": "96.71.07.1003",
+          "nama": "Klasuur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klakublik",
+          "kode": "96.71.07.1004",
+          "nama": "Klakublik",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_klaurung",
+      "kode": "96.71.08",
+      "nama": "Klaurung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_klasuat",
+          "kode": "96.71.08.1001",
+          "nama": "Klasuat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klablim",
+          "kode": "96.71.08.1002",
+          "nama": "Klablim",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klasaman",
+          "kode": "96.71.08.1003",
+          "nama": "Klasaman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_giwu",
+          "kode": "96.71.08.1004",
+          "nama": "Giwu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_malaimsimsa",
+      "kode": "96.71.09",
+      "nama": "Malaimsimsa",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_klagete",
+          "kode": "96.71.09.1001",
+          "nama": "Klagete",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_malaingkedi",
+          "kode": "96.71.09.1002",
+          "nama": "Malaingkedi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_malamso",
+          "kode": "96.71.09.1003",
+          "nama": "Malamso",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klabulu",
+          "kode": "96.71.09.1004",
+          "nama": "Klabulu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_maladum_mes",
+      "kode": "96.71.10",
+      "nama": "Maladum Mes",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_suprau",
+          "kode": "96.71.10.1001",
+          "nama": "Suprau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tampa_garam",
+          "kode": "96.71.10.1002",
+          "nama": "Tampa Garam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_saoka",
+          "kode": "96.71.10.1003",
+          "nama": "Saoka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_kasuari",
+          "kode": "96.71.10.1004",
+          "nama": "Tanjung Kasuari",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

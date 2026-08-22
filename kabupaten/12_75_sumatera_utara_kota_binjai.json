@@ -1,0 +1,278 @@
+{
+  "provinsi": {
+    "key": "sumatera_utara",
+    "kode": "12",
+    "nama": "Sumatera Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kota_binjai",
+    "kode": "12.75",
+    "nama": "Kota Binjai",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 37,
+    "jumlah_desa_kelurahan": 37
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_binjai_utara",
+      "kode": "12.75.01",
+      "nama": "Binjai Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pahlawan",
+          "kode": "12.75.01.1001",
+          "nama": "Pahlawan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jati_negara",
+          "kode": "12.75.01.1002",
+          "nama": "Jati Negara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nangka",
+          "kode": "12.75.01.1003",
+          "nama": "Nangka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_damai",
+          "kode": "12.75.01.1004",
+          "nama": "Damai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebun_lada",
+          "kode": "12.75.01.1005",
+          "nama": "Kebun Lada",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cengkeh_turi",
+          "kode": "12.75.01.1006",
+          "nama": "Cengkeh Turi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jati_utomo",
+          "kode": "12.75.01.1007",
+          "nama": "Jati Utomo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jati_makmur",
+          "kode": "12.75.01.1008",
+          "nama": "Jati Makmur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jati_karya",
+          "kode": "12.75.01.1009",
+          "nama": "Jati Karya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_binjai_kota",
+      "kode": "12.75.02",
+      "nama": "Binjai Kota",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_berngam",
+          "kode": "12.75.02.1001",
+          "nama": "Berngam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_satria",
+          "kode": "12.75.02.1002",
+          "nama": "Satria",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_setia",
+          "kode": "12.75.02.1003",
+          "nama": "Setia",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kartini",
+          "kode": "12.75.02.1004",
+          "nama": "Kartini",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tangsi",
+          "kode": "12.75.02.1005",
+          "nama": "Tangsi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_binjai",
+          "kode": "12.75.02.1006",
+          "nama": "Binjai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pekan_binjai",
+          "kode": "12.75.02.1007",
+          "nama": "Pekan Binjai",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_binjai_barat",
+      "kode": "12.75.03",
+      "nama": "Binjai Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bandar_senembah",
+          "kode": "12.75.03.1001",
+          "nama": "Bandar Senembah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_limau_mungkur",
+          "kode": "12.75.03.1002",
+          "nama": "Limau Mungkur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_limau_sundai",
+          "kode": "12.75.03.1003",
+          "nama": "Limau Sundai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_paya_roba",
+          "kode": "12.75.03.1004",
+          "nama": "Paya Roba",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_suka_maju",
+          "kode": "12.75.03.1005",
+          "nama": "Suka Maju",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukaramai",
+          "kode": "12.75.03.1006",
+          "nama": "Sukaramai",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_binjai_timur",
+      "kode": "12.75.04",
+      "nama": "Binjai Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanah_tinggi",
+          "kode": "12.75.04.1001",
+          "nama": "Tanah Tinggi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dataran_tinggi",
+          "kode": "12.75.04.1002",
+          "nama": "Dataran Tinggi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_timbang_langkat",
+          "kode": "12.75.04.1003",
+          "nama": "Timbang Langkat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mencirim",
+          "kode": "12.75.04.1004",
+          "nama": "Mencirim",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tunggurono",
+          "kode": "12.75.04.1005",
+          "nama": "Tunggurono",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumber_mulyorejo",
+          "kode": "12.75.04.1006",
+          "nama": "Sumber Mulyorejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumber_karya",
+          "kode": "12.75.04.1007",
+          "nama": "Sumber Karya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_binjai_selatan",
+      "kode": "12.75.05",
+      "nama": "Binjai Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanah_merah",
+          "kode": "12.75.05.1001",
+          "nama": "Tanah Merah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_binjai_estate",
+          "kode": "12.75.05.1002",
+          "nama": "Binjai Estate",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bhakti_karya",
+          "kode": "12.75.05.1003",
+          "nama": "Bhakti Karya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rambung_dalam",
+          "kode": "12.75.05.1004",
+          "nama": "Rambung Dalam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pujidadi",
+          "kode": "12.75.05.1005",
+          "nama": "Pujidadi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanah_seribu",
+          "kode": "12.75.05.1006",
+          "nama": "Tanah Seribu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rambung_barat",
+          "kode": "12.75.05.1007",
+          "nama": "Rambung Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rambung_timur",
+          "kode": "12.75.05.1008",
+          "nama": "Rambung Timur",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2666 @@
+{
+  "provinsi": {
+    "key": "jawa_barat",
+    "kode": "32",
+    "nama": "Jawa Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_sukabumi",
+    "kode": "32.02",
+    "nama": "Kabupaten Sukabumi",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 47,
+    "jumlah_desa": 381,
+    "jumlah_kelurahan": 5,
+    "jumlah_desa_kelurahan": 386
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_palabuhanratu",
+      "kode": "32.02.01",
+      "nama": "Palabuhanratu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_palabuhanratu",
+          "kode": "32.02.01.1001",
+          "nama": "Palabuhanratu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_tonjong",
+          "kode": "32.02.01.2002",
+          "nama": "Tonjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_citepus",
+          "kode": "32.02.01.2003",
+          "nama": "Citepus",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buniwangi",
+          "kode": "32.02.01.2004",
+          "nama": "Buniwangi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibodas",
+          "kode": "32.02.01.2005",
+          "nama": "Cibodas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasirsuren",
+          "kode": "32.02.01.2006",
+          "nama": "Pasirsuren",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cikadu",
+          "kode": "32.02.01.2007",
+          "nama": "Cikadu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_citarik",
+          "kode": "32.02.01.2008",
+          "nama": "Citarik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cimanggu",
+          "kode": "32.02.01.2009",
+          "nama": "Cimanggu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jayanti",
+          "kode": "32.02.01.2010",
+          "nama": "Jayanti",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_simpenan",
+      "kode": "32.02.02",
+      "nama": "Simpenan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_cidadap",
+          "kode": "32.02.02.2001",
+          "nama": "Cidadap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_loji",
+          "kode": "32.02.02.2002",
+          "nama": "Loji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kertajaya",
+          "kode": "32.02.02.2003",
+          "nama": "Kertajaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cihaur",
+          "kode": "32.02.02.2004",
+          "nama": "Cihaur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibuntu",
+          "kode": "32.02.02.2005",
+          "nama": "Cibuntu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarasih",
+          "kode": "32.02.02.2006",
+          "nama": "Mekarasih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sangrawayang",
+          "kode": "32.02.02.2007",
+          "nama": "Sangrawayang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cikakak",
+      "kode": "32.02.03",
+      "nama": "Cikakak",
+      "desa_kelurahan": [
+        {
+          "key": "desa_cikakak",
+          "kode": "32.02.03.2001",
+          "nama": "Cikakak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cimaja",
+          "kode": "32.02.03.2002",
+          "nama": "Cimaja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ridogalih",
+          "kode": "32.02.03.2003",
+          "nama": "Ridogalih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamaju",
+          "kode": "32.02.03.2004",
+          "nama": "Sukamaju",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cileungsing",
+          "kode": "32.02.03.2005",
+          "nama": "Cileungsing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_margalaksana",
+          "kode": "32.02.03.2006",
+          "nama": "Margalaksana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sirnarasa",
+          "kode": "32.02.03.2007",
+          "nama": "Sirnarasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gandasoli",
+          "kode": "32.02.03.2008",
+          "nama": "Gandasoli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cirendang",
+          "kode": "32.02.03.2009",
+          "nama": "Cirendang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bantargadung",
+      "kode": "32.02.04",
+      "nama": "Bantargadung",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bantargadung",
+          "kode": "32.02.04.2001",
+          "nama": "Bantargadung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mangunjaya",
+          "kode": "32.02.04.2002",
+          "nama": "Mangunjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojonggaling",
+          "kode": "32.02.04.2003",
+          "nama": "Bojonggaling",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limusnunggal",
+          "kode": "32.02.04.2004",
+          "nama": "Limusnunggal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bantargebang",
+          "kode": "32.02.04.2005",
+          "nama": "Bantargebang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buanajaya",
+          "kode": "32.02.04.2006",
+          "nama": "Buanajaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_boyongsari",
+          "kode": "32.02.04.2007",
+          "nama": "Boyongsari",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cisolok",
+      "kode": "32.02.05",
+      "nama": "Cisolok",
+      "desa_kelurahan": [
+        {
+          "key": "desa_cisolok",
+          "kode": "32.02.05.2001",
+          "nama": "Cisolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasirbaru",
+          "kode": "32.02.05.2002",
+          "nama": "Pasirbaru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cikahuripan",
+          "kode": "32.02.05.2003",
+          "nama": "Cikahuripan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cikelat",
+          "kode": "32.02.05.2004",
+          "nama": "Cikelat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_caringin",
+          "kode": "32.02.05.2005",
+          "nama": "Caringin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunungkaramat",
+          "kode": "32.02.05.2006",
+          "nama": "Gunungkaramat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunungtanjung",
+          "kode": "32.02.05.2007",
+          "nama": "Gunungtanjung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karangpapak",
+          "kode": "32.02.05.2008",
+          "nama": "Karangpapak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sirnaresmi",
+          "kode": "32.02.05.2009",
+          "nama": "Sirnaresmi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cicadas",
+          "kode": "32.02.05.2010",
+          "nama": "Cicadas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wanajaya",
+          "kode": "32.02.05.2011",
+          "nama": "Wanajaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wangunsari",
+          "kode": "32.02.05.2012",
+          "nama": "Wangunsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukarame",
+          "kode": "32.02.05.2013",
+          "nama": "Sukarame",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cikidang",
+      "kode": "32.02.06",
+      "nama": "Cikidang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_cikidang",
+          "kode": "32.02.06.2001",
+          "nama": "Cikidang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cikiray",
+          "kode": "32.02.06.2002",
+          "nama": "Cikiray",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunungmalang",
+          "kode": "32.02.06.2003",
+          "nama": "Gunungmalang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangkalan",
+          "kode": "32.02.06.2004",
+          "nama": "Pangkalan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cicareuh",
+          "kode": "32.02.06.2005",
+          "nama": "Cicareuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tamansari",
+          "kode": "32.02.06.2006",
+          "nama": "Tamansari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bumisari",
+          "kode": "32.02.06.2007",
+          "nama": "Bumisari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sampora",
+          "kode": "32.02.06.2008",
+          "nama": "Sampora",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nangkakoneng",
+          "kode": "32.02.06.2009",
+          "nama": "Nangkakoneng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarnangka",
+          "kode": "32.02.06.2010",
+          "nama": "Mekarnangka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cijambe",
+          "kode": "32.02.06.2011",
+          "nama": "Cijambe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cikarae_thoyyibah",
+          "kode": "32.02.06.2012",
+          "nama": "Cikarae Thoyyibah",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lengkong",
+      "kode": "32.02.07",
+      "nama": "Lengkong",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lengkong",
+          "kode": "32.02.07.2001",
+          "nama": "Lengkong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cilangkap",
+          "kode": "32.02.07.2002",
+          "nama": "Cilangkap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tegallega",
+          "kode": "32.02.07.2003",
+          "nama": "Tegallega",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_neglasari",
+          "kode": "32.02.07.2004",
+          "nama": "Neglasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langkapjaya",
+          "kode": "32.02.07.2005",
+          "nama": "Langkapjaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jampangtengah",
+      "kode": "32.02.08",
+      "nama": "Jampangtengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_jampangtengah",
+          "kode": "32.02.08.2001",
+          "nama": "Jampangtengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padabeunghar",
+          "kode": "32.02.08.2002",
+          "nama": "Padabeunghar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bantarpanjang",
+          "kode": "32.02.08.2003",
+          "nama": "Bantarpanjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojongjengkol",
+          "kode": "32.02.08.2004",
+          "nama": "Bojongjengkol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nangerang",
+          "kode": "32.02.08.2005",
+          "nama": "Nangerang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjungsari",
+          "kode": "32.02.08.2006",
+          "nama": "Tanjungsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sindangresmi",
+          "kode": "32.02.08.2007",
+          "nama": "Sindangresmi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panumbangan",
+          "kode": "32.02.08.2008",
+          "nama": "Panumbangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cijulang",
+          "kode": "32.02.08.2009",
+          "nama": "Cijulang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bantaragung",
+          "kode": "32.02.08.2010",
+          "nama": "Bantaragung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojongtipar",
+          "kode": "32.02.08.2011",
+          "nama": "Bojongtipar",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_warungkiara",
+      "kode": "32.02.09",
+      "nama": "Warungkiara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_warungkiara",
+          "kode": "32.02.09.2001",
+          "nama": "Warungkiara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojongkerta",
+          "kode": "32.02.09.2002",
+          "nama": "Bojongkerta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_girijaya",
+          "kode": "32.02.09.2003",
+          "nama": "Girijaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bantarkalong",
+          "kode": "32.02.09.2004",
+          "nama": "Bantarkalong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hegarmanah",
+          "kode": "32.02.09.2005",
+          "nama": "Hegarmanah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ubrug",
+          "kode": "32.02.09.2006",
+          "nama": "Ubrug",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sirnajaya",
+          "kode": "32.02.09.2007",
+          "nama": "Sirnajaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukaharja",
+          "kode": "32.02.09.2008",
+          "nama": "Sukaharja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kertamukti",
+          "kode": "32.02.09.2009",
+          "nama": "Kertamukti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarjaya",
+          "kode": "32.02.09.2010",
+          "nama": "Mekarjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_damarraja",
+          "kode": "32.02.09.2011",
+          "nama": "Damarraja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tarisi",
+          "kode": "32.02.09.2012",
+          "nama": "Tarisi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cikembar",
+      "kode": "32.02.10",
+      "nama": "Cikembar",
+      "desa_kelurahan": [
+        {
+          "key": "desa_cikembar",
+          "kode": "32.02.10.2001",
+          "nama": "Cikembar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parakanlima",
+          "kode": "32.02.10.2002",
+          "nama": "Parakanlima",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojong",
+          "kode": "32.02.10.2003",
+          "nama": "Bojong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cimanggu",
+          "kode": "32.02.10.2004",
+          "nama": "Cimanggu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojongkembar",
+          "kode": "32.02.10.2005",
+          "nama": "Bojongkembar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamaju",
+          "kode": "32.02.10.2006",
+          "nama": "Sukamaju",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibatu",
+          "kode": "32.02.10.2007",
+          "nama": "Cibatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kertaraharja",
+          "kode": "32.02.10.2008",
+          "nama": "Kertaraharja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamulya",
+          "kode": "32.02.10.2009",
+          "nama": "Sukamulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojongraharja",
+          "kode": "32.02.10.2010",
+          "nama": "Bojongraharja",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cibadak",
+      "kode": "32.02.11",
+      "nama": "Cibadak",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cibadak",
+          "kode": "32.02.11.1001",
+          "nama": "Cibadak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sekarwangi",
+          "kode": "32.02.11.2002",
+          "nama": "Sekarwangi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pamuruyan",
+          "kode": "32.02.11.2003",
+          "nama": "Pamuruyan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karangtengah",
+          "kode": "32.02.11.2004",
+          "nama": "Karangtengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_neglasari",
+          "kode": "32.02.11.2005",
+          "nama": "Neglasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warnajati",
+          "kode": "32.02.11.2006",
+          "nama": "Warnajati",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tenjojaya",
+          "kode": "32.02.11.2007",
+          "nama": "Tenjojaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ciheulang_tonggoh",
+          "kode": "32.02.11.2008",
+          "nama": "Ciheulang Tonggoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukasirna",
+          "kode": "32.02.11.2009",
+          "nama": "Sukasirna",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batununggal",
+          "kode": "32.02.11.2010",
+          "nama": "Batununggal",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_nagrak",
+      "kode": "32.02.12",
+      "nama": "Nagrak",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kalaparea",
+          "kode": "32.02.12.2001",
+          "nama": "Kalaparea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pawenang",
+          "kode": "32.02.12.2002",
+          "nama": "Pawenang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nagrak_utara",
+          "kode": "32.02.12.2003",
+          "nama": "Nagrak Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cisarua",
+          "kode": "32.02.12.2004",
+          "nama": "Cisarua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balekambang",
+          "kode": "32.02.12.2009",
+          "nama": "Balekambang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_babakan_panjang",
+          "kode": "32.02.12.2010",
+          "nama": "Babakan Panjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_darmareja",
+          "kode": "32.02.12.2011",
+          "nama": "Darmareja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cihanyawar",
+          "kode": "32.02.12.2012",
+          "nama": "Cihanyawar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nagrak_selatan",
+          "kode": "32.02.12.2013",
+          "nama": "Nagrak Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_girijaya",
+          "kode": "32.02.12.2014",
+          "nama": "Girijaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_parungkuda",
+      "kode": "32.02.13",
+      "nama": "Parungkuda",
+      "desa_kelurahan": [
+        {
+          "key": "desa_parungkuda",
+          "kode": "32.02.13.2001",
+          "nama": "Parungkuda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_palasari_hilir",
+          "kode": "32.02.13.2002",
+          "nama": "Palasari Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kompa",
+          "kode": "32.02.13.2003",
+          "nama": "Kompa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pondokkaso_landeuh",
+          "kode": "32.02.13.2004",
+          "nama": "Pondokkaso Landeuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sundawenang",
+          "kode": "32.02.13.2005",
+          "nama": "Sundawenang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojongkokosan",
+          "kode": "32.02.13.2006",
+          "nama": "Bojongkokosan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langesari",
+          "kode": "32.02.13.2007",
+          "nama": "Langesari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_babakanjaya",
+          "kode": "32.02.13.2008",
+          "nama": "Babakanjaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bojonggenteng",
+      "kode": "32.02.14",
+      "nama": "Bojonggenteng",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bojonggenteng",
+          "kode": "32.02.14.2001",
+          "nama": "Bojonggenteng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibodas",
+          "kode": "32.02.14.2002",
+          "nama": "Cibodas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_berekah",
+          "kode": "32.02.14.2003",
+          "nama": "Berekah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cipanengah",
+          "kode": "32.02.14.2004",
+          "nama": "Cipanengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojonggaling",
+          "kode": "32.02.14.2005",
+          "nama": "Bojonggaling",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_parakansalak",
+      "kode": "32.02.15",
+      "nama": "Parakansalak",
+      "desa_kelurahan": [
+        {
+          "key": "desa_parakansalak",
+          "kode": "32.02.15.2001",
+          "nama": "Parakansalak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojonglongok",
+          "kode": "32.02.15.2002",
+          "nama": "Bojonglongok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukakersa",
+          "kode": "32.02.15.2003",
+          "nama": "Sukakersa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukatani",
+          "kode": "32.02.15.2004",
+          "nama": "Sukatani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojongasih",
+          "kode": "32.02.15.2005",
+          "nama": "Bojongasih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lebaksari",
+          "kode": "32.02.15.2006",
+          "nama": "Lebaksari",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cicurug",
+      "kode": "32.02.16",
+      "nama": "Cicurug",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cicurug",
+          "kode": "32.02.16.1001",
+          "nama": "Cicurug",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_nyangkowek",
+          "kode": "32.02.16.2002",
+          "nama": "Nyangkowek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tenjolaya",
+          "kode": "32.02.16.2003",
+          "nama": "Tenjolaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_benda",
+          "kode": "32.02.16.2004",
+          "nama": "Benda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasawahan",
+          "kode": "32.02.16.2005",
+          "nama": "Pasawahan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cisaat",
+          "kode": "32.02.16.2006",
+          "nama": "Cisaat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purwasari",
+          "kode": "32.02.16.2007",
+          "nama": "Purwasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_caringin",
+          "kode": "32.02.16.2008",
+          "nama": "Caringin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tenjoayu",
+          "kode": "32.02.16.2009",
+          "nama": "Tenjoayu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kutajaya",
+          "kode": "32.02.16.2010",
+          "nama": "Kutajaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarsari",
+          "kode": "32.02.16.2011",
+          "nama": "Mekarsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bangbayang",
+          "kode": "32.02.16.2012",
+          "nama": "Bangbayang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nanggerang",
+          "kode": "32.02.16.2013",
+          "nama": "Nanggerang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cidahu",
+      "kode": "32.02.17",
+      "nama": "Cidahu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pondokkaso_tonggoh",
+          "kode": "32.02.17.2001",
+          "nama": "Pondokkaso Tonggoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_babakanpari",
+          "kode": "32.02.17.2002",
+          "nama": "Babakanpari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pondokkaso_tengah",
+          "kode": "32.02.17.2003",
+          "nama": "Pondokkaso Tengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cidahu",
+          "kode": "32.02.17.2004",
+          "nama": "Cidahu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tangkil",
+          "kode": "32.02.17.2005",
+          "nama": "Tangkil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jayabakti",
+          "kode": "32.02.17.2006",
+          "nama": "Jayabakti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_girijaya",
+          "kode": "32.02.17.2007",
+          "nama": "Girijaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasirdoton",
+          "kode": "32.02.17.2008",
+          "nama": "Pasirdoton",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kalapanunggal",
+      "kode": "32.02.18",
+      "nama": "Kalapanunggal",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kalapanunggal",
+          "kode": "32.02.18.2001",
+          "nama": "Kalapanunggal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_palasari_girang",
+          "kode": "32.02.18.2002",
+          "nama": "Palasari Girang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulosari",
+          "kode": "32.02.18.2003",
+          "nama": "Pulosari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_makasari",
+          "kode": "32.02.18.2004",
+          "nama": "Makasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kadununggal",
+          "kode": "32.02.18.2005",
+          "nama": "Kadununggal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_walangsari",
+          "kode": "32.02.18.2006",
+          "nama": "Walangsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunungendut",
+          "kode": "32.02.18.2007",
+          "nama": "Gunungendut",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kabandungan",
+      "kode": "32.02.19",
+      "nama": "Kabandungan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kabandungan",
+          "kode": "32.02.19.2001",
+          "nama": "Kabandungan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cipeuteuy",
+          "kode": "32.02.19.2002",
+          "nama": "Cipeuteuy",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cihamerang",
+          "kode": "32.02.19.2003",
+          "nama": "Cihamerang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tugubandung",
+          "kode": "32.02.19.2004",
+          "nama": "Tugubandung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarjaya",
+          "kode": "32.02.19.2005",
+          "nama": "Mekarjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cianaga",
+          "kode": "32.02.19.2006",
+          "nama": "Cianaga",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_waluran",
+      "kode": "32.02.20",
+      "nama": "Waluran",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waluran",
+          "kode": "32.02.20.2001",
+          "nama": "Waluran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamukti",
+          "kode": "32.02.20.2002",
+          "nama": "Sukamukti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_caringinnunggal",
+          "kode": "32.02.20.2003",
+          "nama": "Caringinnunggal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarmukti",
+          "kode": "32.02.20.2004",
+          "nama": "Mekarmukti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mangunjaya",
+          "kode": "32.02.20.2005",
+          "nama": "Mangunjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waluran_mandiri",
+          "kode": "32.02.20.2006",
+          "nama": "Waluran Mandiri",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jampangkulon",
+      "kode": "32.02.21",
+      "nama": "Jampangkulon",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_jampangkulon",
+          "kode": "32.02.21.1001",
+          "nama": "Jampangkulon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_bojonggenteng",
+          "kode": "32.02.21.2002",
+          "nama": "Bojonggenteng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cikarang",
+          "kode": "32.02.21.2003",
+          "nama": "Cikarang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojongsari",
+          "kode": "32.02.21.2005",
+          "nama": "Bojongsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nagraksari",
+          "kode": "32.02.21.2007",
+          "nama": "Nagraksari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarjaya",
+          "kode": "32.02.21.2008",
+          "nama": "Mekarjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung",
+          "kode": "32.02.21.2009",
+          "nama": "Tanjung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ciparay",
+          "kode": "32.02.21.2011",
+          "nama": "Ciparay",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padajaya",
+          "kode": "32.02.21.2013",
+          "nama": "Padajaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karanganyar",
+          "kode": "32.02.21.2014",
+          "nama": "Karanganyar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cikaranggeusan",
+          "kode": "32.02.21.2016",
+          "nama": "Cikaranggeusan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ciemas",
+      "kode": "32.02.22",
+      "nama": "Ciemas",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ciemas",
+          "kode": "32.02.22.2001",
+          "nama": "Ciemas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibenda",
+          "kode": "32.02.22.2002",
+          "nama": "Cibenda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ciwaru",
+          "kode": "32.02.22.2003",
+          "nama": "Ciwaru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarjaya",
+          "kode": "32.02.22.2004",
+          "nama": "Mekarjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_girimukti",
+          "kode": "32.02.22.2005",
+          "nama": "Girimukti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tamanjaya",
+          "kode": "32.02.22.2006",
+          "nama": "Tamanjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mandrajaya",
+          "kode": "32.02.22.2007",
+          "nama": "Mandrajaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidamulya",
+          "kode": "32.02.22.2008",
+          "nama": "Sidamulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarsakti",
+          "kode": "32.02.22.2009",
+          "nama": "Mekarsakti",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kalibunder",
+      "kode": "32.02.23",
+      "nama": "Kalibunder",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kalibunder",
+          "kode": "32.02.23.2001",
+          "nama": "Kalibunder",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojong",
+          "kode": "32.02.23.2002",
+          "nama": "Bojong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cimahpar",
+          "kode": "32.02.23.2003",
+          "nama": "Cimahpar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sekarsari",
+          "kode": "32.02.23.2004",
+          "nama": "Sekarsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukaluyu",
+          "kode": "32.02.23.2005",
+          "nama": "Sukaluyu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balekambang",
+          "kode": "32.02.23.2006",
+          "nama": "Balekambang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarwangi",
+          "kode": "32.02.23.2007",
+          "nama": "Mekarwangi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_surade",
+      "kode": "32.02.24",
+      "nama": "Surade",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_surade",
+          "kode": "32.02.24.1013",
+          "nama": "Surade",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_jagamukti",
+          "kode": "32.02.24.2001",
+          "nama": "Jagamukti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_citanglar",
+          "kode": "32.02.24.2002",
+          "nama": "Citanglar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wanasari",
+          "kode": "32.02.24.2003",
+          "nama": "Wanasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sirnasari",
+          "kode": "32.02.24.2005",
+          "nama": "Sirnasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kadaleman",
+          "kode": "32.02.24.2006",
+          "nama": "Kadaleman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunungsungging",
+          "kode": "32.02.24.2007",
+          "nama": "Gunungsungging",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cipeundeuy",
+          "kode": "32.02.24.2008",
+          "nama": "Cipeundeuy",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasiripis",
+          "kode": "32.02.24.2009",
+          "nama": "Pasiripis",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buniwangi",
+          "kode": "32.02.24.2010",
+          "nama": "Buniwangi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukatani",
+          "kode": "32.02.24.2011",
+          "nama": "Sukatani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kademangan",
+          "kode": "32.02.24.2012",
+          "nama": "Kademangan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cibitung",
+      "kode": "32.02.25",
+      "nama": "Cibitung",
+      "desa_kelurahan": [
+        {
+          "key": "desa_talagamurni",
+          "kode": "32.02.25.2001",
+          "nama": "Talagamurni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banyumurni",
+          "kode": "32.02.25.2002",
+          "nama": "Banyumurni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibitung",
+          "kode": "32.02.25.2003",
+          "nama": "Cibitung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cidahu",
+          "kode": "32.02.25.2004",
+          "nama": "Cidahu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibodas",
+          "kode": "32.02.25.2005",
+          "nama": "Cibodas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banyuwangi",
+          "kode": "32.02.25.2006",
+          "nama": "Banyuwangi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ciracap",
+      "kode": "32.02.26",
+      "nama": "Ciracap",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ciracap",
+          "kode": "32.02.26.2001",
+          "nama": "Ciracap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cikangkung",
+          "kode": "32.02.26.2002",
+          "nama": "Cikangkung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunungbatu",
+          "kode": "32.02.26.2003",
+          "nama": "Gunungbatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purwasedar",
+          "kode": "32.02.26.2004",
+          "nama": "Purwasedar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasirpanjang",
+          "kode": "32.02.26.2005",
+          "nama": "Pasirpanjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarsari",
+          "kode": "32.02.26.2006",
+          "nama": "Mekarsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ujunggenteng",
+          "kode": "32.02.26.2007",
+          "nama": "Ujunggenteng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangumbahan",
+          "kode": "32.02.26.2008",
+          "nama": "Pangumbahan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gunungguruh",
+      "kode": "32.02.27",
+      "nama": "Gunungguruh",
+      "desa_kelurahan": [
+        {
+          "key": "desa_cikujang",
+          "kode": "32.02.27.2001",
+          "nama": "Cikujang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunungguruh",
+          "kode": "32.02.27.2002",
+          "nama": "Gunungguruh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibentang",
+          "kode": "32.02.27.2003",
+          "nama": "Cibentang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sirnaresmi",
+          "kode": "32.02.27.2004",
+          "nama": "Sirnaresmi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kebonmanggu",
+          "kode": "32.02.27.2005",
+          "nama": "Kebonmanggu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibolang",
+          "kode": "32.02.27.2006",
+          "nama": "Cibolang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mangkalaya",
+          "kode": "32.02.27.2007",
+          "nama": "Mangkalaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cicantayan",
+      "kode": "32.02.28",
+      "nama": "Cicantayan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_cicantayan",
+          "kode": "32.02.28.2001",
+          "nama": "Cicantayan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lembursawah",
+          "kode": "32.02.28.2002",
+          "nama": "Lembursawah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cijalingan",
+          "kode": "32.02.28.2003",
+          "nama": "Cijalingan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cisande",
+          "kode": "32.02.28.2004",
+          "nama": "Cisande",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cimahi",
+          "kode": "32.02.28.2005",
+          "nama": "Cimahi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hegarmanah",
+          "kode": "32.02.28.2006",
+          "nama": "Hegarmanah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukadamai",
+          "kode": "32.02.28.2007",
+          "nama": "Sukadamai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cimanggis",
+          "kode": "32.02.28.2008",
+          "nama": "Cimanggis",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cisaat",
+      "kode": "32.02.29",
+      "nama": "Cisaat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_gunungjaya",
+          "kode": "32.02.29.2001",
+          "nama": "Gunungjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukasari",
+          "kode": "32.02.29.2002",
+          "nama": "Sukasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamanah",
+          "kode": "32.02.29.2003",
+          "nama": "Sukamanah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cisaat",
+          "kode": "32.02.29.2004",
+          "nama": "Cisaat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nagrak",
+          "kode": "32.02.29.2005",
+          "nama": "Nagrak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_babakan",
+          "kode": "32.02.29.2006",
+          "nama": "Babakan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamantri",
+          "kode": "32.02.29.2007",
+          "nama": "Sukamantri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibatu",
+          "kode": "32.02.29.2008",
+          "nama": "Cibatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selajambe",
+          "kode": "32.02.29.2009",
+          "nama": "Selajambe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padaasih",
+          "kode": "32.02.29.2010",
+          "nama": "Padaasih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibolang_kaler",
+          "kode": "32.02.29.2011",
+          "nama": "Cibolang Kaler",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kutasirna",
+          "kode": "32.02.29.2012",
+          "nama": "Kutasirna",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukaresmi",
+          "kode": "32.02.29.2013",
+          "nama": "Sukaresmi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kadudampit",
+      "kode": "32.02.30",
+      "nama": "Kadudampit",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kadudampit",
+          "kode": "32.02.30.2001",
+          "nama": "Kadudampit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_citamiang",
+          "kode": "32.02.30.2002",
+          "nama": "Citamiang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muaradua",
+          "kode": "32.02.30.2003",
+          "nama": "Muaradua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gedepangrango",
+          "kode": "32.02.30.2004",
+          "nama": "Gedepangrango",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamanis",
+          "kode": "32.02.30.2005",
+          "nama": "Sukamanis",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_undrusbinangun",
+          "kode": "32.02.30.2006",
+          "nama": "Undrusbinangun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cipetir",
+          "kode": "32.02.30.2007",
+          "nama": "Cipetir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamaju",
+          "kode": "32.02.30.2008",
+          "nama": "Sukamaju",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cikahuripan",
+          "kode": "32.02.30.2009",
+          "nama": "Cikahuripan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_caringin",
+      "kode": "32.02.31",
+      "nama": "Caringin",
+      "desa_kelurahan": [
+        {
+          "key": "desa_caringin_wetan",
+          "kode": "32.02.31.2001",
+          "nama": "Caringin Wetan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamulya",
+          "kode": "32.02.31.2002",
+          "nama": "Sukamulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_caringin_kulon",
+          "kode": "32.02.31.2003",
+          "nama": "Caringin Kulon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seuseupan",
+          "kode": "32.02.31.2004",
+          "nama": "Seuseupan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cijengkol",
+          "kode": "32.02.31.2005",
+          "nama": "Cijengkol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarjaya",
+          "kode": "32.02.31.2006",
+          "nama": "Mekarjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talaga",
+          "kode": "32.02.31.2007",
+          "nama": "Talaga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cikembang",
+          "kode": "32.02.31.2008",
+          "nama": "Cikembang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasir_datar_indah",
+          "kode": "32.02.31.2009",
+          "nama": "Pasir Datar Indah",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sukabumi",
+      "kode": "32.02.32",
+      "nama": "Sukabumi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_parungseah",
+          "kode": "32.02.32.2001",
+          "nama": "Parungseah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sudajayagirang",
+          "kode": "32.02.32.2002",
+          "nama": "Sudajayagirang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karawang",
+          "kode": "32.02.32.2003",
+          "nama": "Karawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warnasari",
+          "kode": "32.02.32.2004",
+          "nama": "Warnasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukajaya",
+          "kode": "32.02.32.2005",
+          "nama": "Sukajaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_perbawati",
+          "kode": "32.02.32.2006",
+          "nama": "Perbawati",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sukaraja",
+      "kode": "32.02.33",
+      "nama": "Sukaraja",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pasirhalang",
+          "kode": "32.02.33.2001",
+          "nama": "Pasirhalang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selaawi",
+          "kode": "32.02.33.2002",
+          "nama": "Selaawi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langensari",
+          "kode": "32.02.33.2003",
+          "nama": "Langensari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukaraja",
+          "kode": "32.02.33.2004",
+          "nama": "Sukaraja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limbangan",
+          "kode": "32.02.33.2005",
+          "nama": "Limbangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cisarua",
+          "kode": "32.02.33.2006",
+          "nama": "Cisarua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamekar",
+          "kode": "32.02.33.2007",
+          "nama": "Sukamekar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selawangi",
+          "kode": "32.02.33.2008",
+          "nama": "Selawangi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_margaluyu",
+          "kode": "32.02.33.2009",
+          "nama": "Margaluyu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kebonpedes",
+      "kode": "32.02.34",
+      "nama": "Kebonpedes",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kebonpedes",
+          "kode": "32.02.34.2001",
+          "nama": "Kebonpedes",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cikaret",
+          "kode": "32.02.34.2002",
+          "nama": "Cikaret",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojongsawah",
+          "kode": "32.02.34.2003",
+          "nama": "Bojongsawah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sasagaran",
+          "kode": "32.02.34.2004",
+          "nama": "Sasagaran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jambenenggang",
+          "kode": "32.02.34.2005",
+          "nama": "Jambenenggang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cireunghas",
+      "kode": "32.02.35",
+      "nama": "Cireunghas",
+      "desa_kelurahan": [
+        {
+          "key": "desa_cireunghas",
+          "kode": "32.02.35.2001",
+          "nama": "Cireunghas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cipurut",
+          "kode": "32.02.35.2002",
+          "nama": "Cipurut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bencoy",
+          "kode": "32.02.35.2003",
+          "nama": "Bencoy",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cikurutug",
+          "kode": "32.02.35.2004",
+          "nama": "Cikurutug",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tegalpanjang",
+          "kode": "32.02.35.2005",
+          "nama": "Tegalpanjang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sukalarang",
+      "kode": "32.02.36",
+      "nama": "Sukalarang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sukalarang",
+          "kode": "32.02.36.2001",
+          "nama": "Sukalarang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamaju",
+          "kode": "32.02.36.2002",
+          "nama": "Sukamaju",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cimangkok",
+          "kode": "32.02.36.2003",
+          "nama": "Cimangkok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_titisan",
+          "kode": "32.02.36.2004",
+          "nama": "Titisan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_semplak",
+          "kode": "32.02.36.2005",
+          "nama": "Semplak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_prianganjaya",
+          "kode": "32.02.36.2006",
+          "nama": "Prianganjaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pabuaran",
+      "kode": "32.02.37",
+      "nama": "Pabuaran",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pabuaran",
+          "kode": "32.02.37.2001",
+          "nama": "Pabuaran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ciwalat",
+          "kode": "32.02.37.2002",
+          "nama": "Ciwalat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sirnasari",
+          "kode": "32.02.37.2003",
+          "nama": "Sirnasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bantarsari",
+          "kode": "32.02.37.2004",
+          "nama": "Bantarsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukajaya",
+          "kode": "32.02.37.2005",
+          "nama": "Sukajaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibadak",
+          "kode": "32.02.37.2006",
+          "nama": "Cibadak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lembur_sawah",
+          "kode": "32.02.37.2007",
+          "nama": "Lembur Sawah",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_purabaya",
+      "kode": "32.02.38",
+      "nama": "Purabaya",
+      "desa_kelurahan": [
+        {
+          "key": "desa_purabaya",
+          "kode": "32.02.38.2001",
+          "nama": "Purabaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_neglasari",
+          "kode": "32.02.38.2002",
+          "nama": "Neglasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pagelaran",
+          "kode": "32.02.38.2003",
+          "nama": "Pagelaran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cimerang",
+          "kode": "32.02.38.2004",
+          "nama": "Cimerang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_citamiang",
+          "kode": "32.02.38.2005",
+          "nama": "Citamiang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_margaluyu",
+          "kode": "32.02.38.2006",
+          "nama": "Margaluyu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cicukang",
+          "kode": "32.02.38.2007",
+          "nama": "Cicukang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_nyalindung",
+      "kode": "32.02.39",
+      "nama": "Nyalindung",
+      "desa_kelurahan": [
+        {
+          "key": "desa_nyalindung",
+          "kode": "32.02.39.2001",
+          "nama": "Nyalindung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_neglasari",
+          "kode": "32.02.39.2002",
+          "nama": "Neglasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamaju",
+          "kode": "32.02.39.2003",
+          "nama": "Sukamaju",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojongkalong",
+          "kode": "32.02.39.2004",
+          "nama": "Bojongkalong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cijangkar",
+          "kode": "32.02.39.2005",
+          "nama": "Cijangkar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarsari",
+          "kode": "32.02.39.2006",
+          "nama": "Mekarsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wangunreja",
+          "kode": "32.02.39.2007",
+          "nama": "Wangunreja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cisitu",
+          "kode": "32.02.39.2008",
+          "nama": "Cisitu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojongsari",
+          "kode": "32.02.39.2009",
+          "nama": "Bojongsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kertaangsana",
+          "kode": "32.02.39.2010",
+          "nama": "Kertaangsana",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gegerbitung",
+      "kode": "32.02.40",
+      "nama": "Gegerbitung",
+      "desa_kelurahan": [
+        {
+          "key": "desa_gegerbitung",
+          "kode": "32.02.40.2001",
+          "nama": "Gegerbitung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cijurey",
+          "kode": "32.02.40.2002",
+          "nama": "Cijurey",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ciengang",
+          "kode": "32.02.40.2003",
+          "nama": "Ciengang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karangjaya",
+          "kode": "32.02.40.2004",
+          "nama": "Karangjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_caringin",
+          "kode": "32.02.40.2005",
+          "nama": "Caringin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamanah",
+          "kode": "32.02.40.2006",
+          "nama": "Sukamanah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buniwangi",
+          "kode": "32.02.40.2007",
+          "nama": "Buniwangi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sagaranten",
+      "kode": "32.02.41",
+      "nama": "Sagaranten",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sagaranten",
+          "kode": "32.02.41.2001",
+          "nama": "Sagaranten",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_curugluhur",
+          "kode": "32.02.41.2002",
+          "nama": "Curugluhur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibaregbeg",
+          "kode": "32.02.41.2003",
+          "nama": "Cibaregbeg",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasanggrahan",
+          "kode": "32.02.41.2004",
+          "nama": "Pasanggrahan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_datarnangka",
+          "kode": "32.02.41.2005",
+          "nama": "Datarnangka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puncakmanggis",
+          "kode": "32.02.41.2006",
+          "nama": "Puncakmanggis",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hegarmanah",
+          "kode": "32.02.41.2007",
+          "nama": "Hegarmanah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunungbentang",
+          "kode": "32.02.41.2008",
+          "nama": "Gunungbentang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinarbentang",
+          "kode": "32.02.41.2009",
+          "nama": "Sinarbentang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibitung",
+          "kode": "32.02.41.2010",
+          "nama": "Cibitung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_margaluyu",
+          "kode": "32.02.41.2011",
+          "nama": "Margaluyu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarsari",
+          "kode": "32.02.41.2012",
+          "nama": "Mekarsari",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_curugkembar",
+      "kode": "32.02.42",
+      "nama": "Curugkembar",
+      "desa_kelurahan": [
+        {
+          "key": "desa_curugkembar",
+          "kode": "32.02.42.2001",
+          "nama": "Curugkembar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cimenteng",
+          "kode": "32.02.42.2002",
+          "nama": "Cimenteng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjungsari",
+          "kode": "32.02.42.2003",
+          "nama": "Tanjungsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sindangraja",
+          "kode": "32.02.42.2004",
+          "nama": "Sindangraja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekartanjung",
+          "kode": "32.02.42.2005",
+          "nama": "Mekartanjung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nagrakjaya",
+          "kode": "32.02.42.2006",
+          "nama": "Nagrakjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bojongtugu",
+          "kode": "32.02.42.2007",
+          "nama": "Bojongtugu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cidolog",
+      "kode": "32.02.43",
+      "nama": "Cidolog",
+      "desa_kelurahan": [
+        {
+          "key": "desa_cidolog",
+          "kode": "32.02.43.2001",
+          "nama": "Cidolog",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cipamingkis",
+          "kode": "32.02.43.2002",
+          "nama": "Cipamingkis",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cikarang",
+          "kode": "32.02.43.2003",
+          "nama": "Cikarang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tegallega",
+          "kode": "32.02.43.2004",
+          "nama": "Tegallega",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarjaya",
+          "kode": "32.02.43.2005",
+          "nama": "Mekarjaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cidadap",
+      "kode": "32.02.44",
+      "nama": "Cidadap",
+      "desa_kelurahan": [
+        {
+          "key": "desa_padasenang",
+          "kode": "32.02.44.2001",
+          "nama": "Padasenang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cidadap",
+          "kode": "32.02.44.2002",
+          "nama": "Cidadap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banjarsari",
+          "kode": "32.02.44.2003",
+          "nama": "Banjarsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hegarmulya",
+          "kode": "32.02.44.2004",
+          "nama": "Hegarmulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tenjolaut",
+          "kode": "32.02.44.2005",
+          "nama": "Tenjolaut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekartani",
+          "kode": "32.02.44.2006",
+          "nama": "Mekartani",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tegalbuleud",
+      "kode": "32.02.45",
+      "nama": "Tegalbuleud",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tegalbuleud",
+          "kode": "32.02.45.2001",
+          "nama": "Tegalbuleud",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bangbayang",
+          "kode": "32.02.45.2002",
+          "nama": "Bangbayang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumberjaya",
+          "kode": "32.02.45.2003",
+          "nama": "Sumberjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_calingcing",
+          "kode": "32.02.45.2004",
+          "nama": "Calingcing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nangela",
+          "kode": "32.02.45.2005",
+          "nama": "Nangela",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rambay",
+          "kode": "32.02.45.2006",
+          "nama": "Rambay",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buniasih",
+          "kode": "32.02.45.2007",
+          "nama": "Buniasih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sirnamekar",
+          "kode": "32.02.45.2008",
+          "nama": "Sirnamekar",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cimanggu",
+      "kode": "32.02.46",
+      "nama": "Cimanggu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_cimanggu",
+          "kode": "32.02.46.2001",
+          "nama": "Cimanggu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamaju",
+          "kode": "32.02.46.2002",
+          "nama": "Sukamaju",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukajadi",
+          "kode": "32.02.46.2003",
+          "nama": "Sukajadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karangmekar",
+          "kode": "32.02.46.2004",
+          "nama": "Karangmekar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_boregahindah",
+          "kode": "32.02.46.2005",
+          "nama": "Boregahindah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamanah",
+          "kode": "32.02.46.2006",
+          "nama": "Sukamanah",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ciambar",
+      "kode": "32.02.47",
+      "nama": "Ciambar",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ciambar",
+          "kode": "32.02.47.2001",
+          "nama": "Ciambar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ginanjar",
+          "kode": "32.02.47.2002",
+          "nama": "Ginanjar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wangunjaya",
+          "kode": "32.02.47.2003",
+          "nama": "Wangunjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_munjul",
+          "kode": "32.02.47.2004",
+          "nama": "Munjul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ambarjaya",
+          "kode": "32.02.47.2005",
+          "nama": "Ambarjaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibunarjaya",
+          "kode": "32.02.47.2006",
+          "nama": "Cibunarjaya",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

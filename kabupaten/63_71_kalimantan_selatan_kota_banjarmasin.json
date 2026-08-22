@@ -1,0 +1,368 @@
+{
+  "provinsi": {
+    "key": "kalimantan_selatan",
+    "kode": "63",
+    "nama": "Kalimantan Selatan"
+  },
+  "kabupaten_kota": {
+    "key": "kota_banjarmasin",
+    "kode": "63.71",
+    "nama": "Kota Banjarmasin",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 52,
+    "jumlah_desa_kelurahan": 52
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_banjarmasin_selatan",
+      "kode": "63.71.01",
+      "nama": "Banjarmasin Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mantuil",
+          "kode": "63.71.01.1001",
+          "nama": "Mantuil",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kelayan_selatan",
+          "kode": "63.71.01.1002",
+          "nama": "Kelayan Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pekauman",
+          "kode": "63.71.01.1003",
+          "nama": "Pekauman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kelayan_barat",
+          "kode": "63.71.01.1004",
+          "nama": "Kelayan Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kelayan_tengah",
+          "kode": "63.71.01.1005",
+          "nama": "Kelayan Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kelayan_dalam",
+          "kode": "63.71.01.1006",
+          "nama": "Kelayan Dalam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_murung_raya",
+          "kode": "63.71.01.1007",
+          "nama": "Murung Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kelayan_timur",
+          "kode": "63.71.01.1008",
+          "nama": "Kelayan Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_pagar",
+          "kode": "63.71.01.1009",
+          "nama": "Tanjung Pagar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pemurus_dalam",
+          "kode": "63.71.01.1010",
+          "nama": "Pemurus Dalam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pemurus_baru",
+          "kode": "63.71.01.1011",
+          "nama": "Pemurus Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_basirih_selatan",
+          "kode": "63.71.01.1012",
+          "nama": "Basirih Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_banjarmasin_timur",
+      "kode": "63.71.02",
+      "nama": "Banjarmasin Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kuripan",
+          "kode": "63.71.02.1001",
+          "nama": "Kuripan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebun_bunga",
+          "kode": "63.71.02.1002",
+          "nama": "Kebun Bunga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_mekar",
+          "kode": "63.71.02.1003",
+          "nama": "Karang Mekar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_bilu",
+          "kode": "63.71.02.1004",
+          "nama": "Sungai Bilu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_lulut",
+          "kode": "63.71.02.1005",
+          "nama": "Sungai Lulut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_banua_anyar",
+          "kode": "63.71.02.1006",
+          "nama": "Banua Anyar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pengambangan",
+          "kode": "63.71.02.1007",
+          "nama": "Pengambangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pekapuran_raya",
+          "kode": "63.71.02.1008",
+          "nama": "Pekapuran Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pemurus_luar",
+          "kode": "63.71.02.1009",
+          "nama": "Pemurus Luar",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_banjarmasin_barat",
+      "kode": "63.71.03",
+      "nama": "Banjarmasin Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_belitung_utara",
+          "kode": "63.71.03.1001",
+          "nama": "Belitung Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_belitung_selatan",
+          "kode": "63.71.03.1002",
+          "nama": "Belitung Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pelambuan",
+          "kode": "63.71.03.1003",
+          "nama": "Pelambuan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_telaga_biru",
+          "kode": "63.71.03.1004",
+          "nama": "Telaga Biru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_telawang",
+          "kode": "63.71.03.1005",
+          "nama": "Telawang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teluk_tiram",
+          "kode": "63.71.03.1006",
+          "nama": "Teluk Tiram",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kuin_selatan",
+          "kode": "63.71.03.1007",
+          "nama": "Kuin Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kuin_cerucuk",
+          "kode": "63.71.03.1008",
+          "nama": "Kuin Cerucuk",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_basirih",
+          "kode": "63.71.03.1009",
+          "nama": "Basirih",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_banjarmasin_utara",
+      "kode": "63.71.04",
+      "nama": "Banjarmasin Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_alalak_tengah",
+          "kode": "63.71.04.1001",
+          "nama": "Alalak Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_alalak_utara",
+          "kode": "63.71.04.1002",
+          "nama": "Alalak Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_alalak_selatan",
+          "kode": "63.71.04.1003",
+          "nama": "Alalak Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_jingah",
+          "kode": "63.71.04.1004",
+          "nama": "Sungai Jingah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_miai",
+          "kode": "63.71.04.1005",
+          "nama": "Sungai Miai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_surgi_mufti",
+          "kode": "63.71.04.1006",
+          "nama": "Surgi Mufti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pangeran",
+          "kode": "63.71.04.1007",
+          "nama": "Pangeran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_antasan_kecil_timur",
+          "kode": "63.71.04.1008",
+          "nama": "Antasan Kecil Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kuin_utara",
+          "kode": "63.71.04.1009",
+          "nama": "Kuin Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_andai",
+          "kode": "63.71.04.1010",
+          "nama": "Sungai Andai",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_banjarmasin_tengah",
+      "kode": "63.71.05",
+      "nama": "Banjarmasin Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kertak_baru_ilir",
+          "kode": "63.71.05.1001",
+          "nama": "Kertak Baru Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kertak_baru_ulu",
+          "kode": "63.71.05.1002",
+          "nama": "Kertak Baru Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mawar",
+          "kode": "63.71.05.1003",
+          "nama": "Mawar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teluk_dalam",
+          "kode": "63.71.05.1004",
+          "nama": "Teluk Dalam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_antasan_besar",
+          "kode": "63.71.05.1005",
+          "nama": "Antasan Besar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_lama",
+          "kode": "63.71.05.1006",
+          "nama": "Pasar Lama",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_seberang_mesjid",
+          "kode": "63.71.05.1007",
+          "nama": "Seberang Mesjid",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gadang",
+          "kode": "63.71.05.1008",
+          "nama": "Gadang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_melayu",
+          "kode": "63.71.05.1009",
+          "nama": "Melayu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_baru",
+          "kode": "63.71.05.1010",
+          "nama": "Sungai Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pekapuran_laut",
+          "kode": "63.71.05.1011",
+          "nama": "Pekapuran Laut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kelayan_luar",
+          "kode": "63.71.05.1012",
+          "nama": "Kelayan Luar",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

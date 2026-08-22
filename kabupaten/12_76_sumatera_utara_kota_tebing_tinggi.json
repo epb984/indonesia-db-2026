@@ -1,0 +1,266 @@
+{
+  "provinsi": {
+    "key": "sumatera_utara",
+    "kode": "12",
+    "nama": "Sumatera Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kota_tebing_tinggi",
+    "kode": "12.76",
+    "nama": "Kota Tebing Tinggi",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 35,
+    "jumlah_desa_kelurahan": 35
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_padang_hulu",
+      "kode": "12.76.01",
+      "nama": "Padang Hulu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pabatu",
+          "kode": "12.76.01.1001",
+          "nama": "Pabatu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lubuk_baru",
+          "kode": "12.76.01.1002",
+          "nama": "Lubuk Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_persiakan",
+          "kode": "12.76.01.1006",
+          "nama": "Persiakan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bandar_sono",
+          "kode": "12.76.01.1007",
+          "nama": "Bandar Sono",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tualang",
+          "kode": "12.76.01.1010",
+          "nama": "Tualang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padang_merbau",
+          "kode": "12.76.01.1011",
+          "nama": "Padang Merbau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lubuk_raya",
+          "kode": "12.76.01.1012",
+          "nama": "Lubuk Raya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rambutan",
+      "kode": "12.76.02",
+      "nama": "Rambutan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_rantau_laban",
+          "kode": "12.76.02.1004",
+          "nama": "Rantau Laban",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karya_jaya",
+          "kode": "12.76.02.1007",
+          "nama": "Karya Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lalang",
+          "kode": "12.76.02.1009",
+          "nama": "Lalang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_marulak",
+          "kode": "12.76.02.1010",
+          "nama": "Tanjung Marulak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sri_padang",
+          "kode": "12.76.02.1011",
+          "nama": "Sri Padang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_marulak_hilir",
+          "kode": "12.76.02.1012",
+          "nama": "Tanjung Marulak Hilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mekar_sentosa",
+          "kode": "12.76.02.1013",
+          "nama": "Mekar Sentosa",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_padang_hilir",
+      "kode": "12.76.03",
+      "nama": "Padang Hilir",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bagelen",
+          "kode": "12.76.03.1001",
+          "nama": "Bagelen",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tambangan",
+          "kode": "12.76.03.1002",
+          "nama": "Tambangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tebing_tinggi",
+          "kode": "12.76.03.1004",
+          "nama": "Tebing Tinggi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_satria",
+          "kode": "12.76.03.1006",
+          "nama": "Satria",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_damar_sari",
+          "kode": "12.76.03.1007",
+          "nama": "Damar Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tambangan_hulu",
+          "kode": "12.76.03.1008",
+          "nama": "Tambangan Hulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_deblod_sundoro",
+          "kode": "12.76.03.1009",
+          "nama": "Deblod Sundoro",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bajenis",
+      "kode": "12.76.04",
+      "nama": "Bajenis",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_durian",
+          "kode": "12.76.04.1001",
+          "nama": "Durian",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pelita",
+          "kode": "12.76.04.1002",
+          "nama": "Pelita",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bulian",
+          "kode": "12.76.04.1003",
+          "nama": "Bulian",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_berohol",
+          "kode": "12.76.04.1004",
+          "nama": "Berohol",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bandar_sakti",
+          "kode": "12.76.04.1005",
+          "nama": "Bandar Sakti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pinang_mancung",
+          "kode": "12.76.04.1006",
+          "nama": "Pinang Mancung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teluk_karang",
+          "kode": "12.76.04.1007",
+          "nama": "Teluk Karang",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tebing_tinggi_kota",
+      "kode": "12.76.05",
+      "nama": "Tebing Tinggi Kota",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mandailing",
+          "kode": "12.76.05.1001",
+          "nama": "Mandailing",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_baru",
+          "kode": "12.76.05.1002",
+          "nama": "Pasar Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_gambir",
+          "kode": "12.76.05.1003",
+          "nama": "Pasar Gambir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_badak_bejuang",
+          "kode": "12.76.05.1004",
+          "nama": "Badak Bejuang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bandar_utama",
+          "kode": "12.76.05.1005",
+          "nama": "Bandar Utama",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rambung",
+          "kode": "12.76.05.1006",
+          "nama": "Rambung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tebing_tinggi_lama",
+          "kode": "12.76.05.1007",
+          "nama": "Tebing Tinggi Lama",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

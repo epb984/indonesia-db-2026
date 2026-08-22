@@ -1,0 +1,563 @@
+{
+  "provinsi": {
+    "key": "nusa_tenggara_barat",
+    "kode": "52",
+    "nama": "Nusa Tenggara Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_dompu",
+    "kode": "52.05",
+    "nama": "Kabupaten Dompu",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 72,
+    "jumlah_kelurahan": 9,
+    "jumlah_desa_kelurahan": 81
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_dompu",
+      "kode": "52.05.01",
+      "nama": "Dompu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bada",
+          "kode": "52.05.01.1001",
+          "nama": "Bada",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bali",
+          "kode": "52.05.01.1002",
+          "nama": "Bali",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_potu",
+          "kode": "52.05.01.1003",
+          "nama": "Potu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karijawa",
+          "kode": "52.05.01.1004",
+          "nama": "Karijawa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dora_tangga",
+          "kode": "52.05.01.1005",
+          "nama": "Dora Tangga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kandai_i",
+          "kode": "52.05.01.1006",
+          "nama": "Kandai I",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_o_o",
+          "kode": "52.05.01.2007",
+          "nama": "O'o",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_katua",
+          "kode": "52.05.01.2008",
+          "nama": "Katua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karamabura",
+          "kode": "52.05.01.2009",
+          "nama": "Karamabura",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mbawi",
+          "kode": "52.05.01.2010",
+          "nama": "Mbawi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dore_bara",
+          "kode": "52.05.01.2011",
+          "nama": "Dore Bara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kareke",
+          "kode": "52.05.01.2012",
+          "nama": "Kareke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mangge_nae",
+          "kode": "52.05.01.2013",
+          "nama": "Mangge Nae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manggeasi",
+          "kode": "52.05.01.2014",
+          "nama": "Manggeasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sori_sakolo",
+          "kode": "52.05.01.2015",
+          "nama": "Sori Sakolo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kempo",
+      "kode": "52.05.02",
+      "nama": "Kempo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kempo",
+          "kode": "52.05.02.2001",
+          "nama": "Kempo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ta_a",
+          "kode": "52.05.02.2002",
+          "nama": "Ta'a",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_soro",
+          "kode": "52.05.02.2003",
+          "nama": "Soro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_konte",
+          "kode": "52.05.02.2004",
+          "nama": "Konte",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tolo_kalo",
+          "kode": "52.05.02.2005",
+          "nama": "Tolo Kalo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_songgaja",
+          "kode": "52.05.02.2006",
+          "nama": "Songgaja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doro_kobo",
+          "kode": "52.05.02.2007",
+          "nama": "Doro Kobo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_soro_barat",
+          "kode": "52.05.02.2008",
+          "nama": "Soro Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_hu_u",
+      "kode": "52.05.03",
+      "nama": "Hu'u",
+      "desa_kelurahan": [
+        {
+          "key": "desa_rasa_bou",
+          "kode": "52.05.03.2001",
+          "nama": "Rasa Bou",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daha",
+          "kode": "52.05.03.2002",
+          "nama": "Daha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hu_u",
+          "kode": "52.05.03.2003",
+          "nama": "Hu'u",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_adu",
+          "kode": "52.05.03.2004",
+          "nama": "Adu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cempi_jaya",
+          "kode": "52.05.03.2005",
+          "nama": "Cempi Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_merada",
+          "kode": "52.05.03.2006",
+          "nama": "Merada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jala",
+          "kode": "52.05.03.2007",
+          "nama": "Jala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawe",
+          "kode": "52.05.03.2008",
+          "nama": "Sawe",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kilo",
+      "kode": "52.05.04",
+      "nama": "Kilo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_malaju",
+          "kode": "52.05.04.2001",
+          "nama": "Malaju",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lasi",
+          "kode": "52.05.04.2002",
+          "nama": "Lasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mbuju",
+          "kode": "52.05.04.2003",
+          "nama": "Mbuju",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kiwu",
+          "kode": "52.05.04.2004",
+          "nama": "Kiwu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taropo",
+          "kode": "52.05.04.2005",
+          "nama": "Taropo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karama",
+          "kode": "52.05.04.2006",
+          "nama": "Karama",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_woja",
+      "kode": "52.05.05",
+      "nama": "Woja",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_monta_baru",
+          "kode": "52.05.05.1001",
+          "nama": "Monta Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kandai_ii",
+          "kode": "52.05.05.1002",
+          "nama": "Kandai II",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_simpasai",
+          "kode": "52.05.05.1003",
+          "nama": "Simpasai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_saneo",
+          "kode": "52.05.05.2004",
+          "nama": "Saneo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wawonduru",
+          "kode": "52.05.05.2005",
+          "nama": "Wawonduru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matua",
+          "kode": "52.05.05.2006",
+          "nama": "Matua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nowa",
+          "kode": "52.05.05.2007",
+          "nama": "Nowa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bara",
+          "kode": "52.05.05.2008",
+          "nama": "Bara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mada_prama",
+          "kode": "52.05.05.2009",
+          "nama": "Mada Prama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_riwo",
+          "kode": "52.05.05.2010",
+          "nama": "Riwo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mumbu",
+          "kode": "52.05.05.2011",
+          "nama": "Mumbu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sera_kapi",
+          "kode": "52.05.05.2012",
+          "nama": "Sera Kapi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_raba_baka",
+          "kode": "52.05.05.2013",
+          "nama": "Raba Baka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baka_jaya",
+          "kode": "52.05.05.2014",
+          "nama": "Baka Jaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pekat",
+      "kode": "52.05.06",
+      "nama": "Pekat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pekat",
+          "kode": "52.05.06.2001",
+          "nama": "Pekat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nangamiro",
+          "kode": "52.05.06.2002",
+          "nama": "Nangamiro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kadindi",
+          "kode": "52.05.06.2003",
+          "nama": "Kadindi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beringin_jaya",
+          "kode": "52.05.06.2004",
+          "nama": "Beringin Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sori_nomo",
+          "kode": "52.05.06.2005",
+          "nama": "Sori Nomo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tambora",
+          "kode": "52.05.06.2006",
+          "nama": "Tambora",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doro_peti",
+          "kode": "52.05.06.2007",
+          "nama": "Doro Peti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karombo",
+          "kode": "52.05.06.2008",
+          "nama": "Karombo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kadindi_barat",
+          "kode": "52.05.06.2009",
+          "nama": "Kadindi Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nangakara",
+          "kode": "52.05.06.2010",
+          "nama": "Nangakara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sori_tatanga",
+          "kode": "52.05.06.2011",
+          "nama": "Sori Tatanga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_calabai",
+          "kode": "52.05.06.2012",
+          "nama": "Calabai",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_manggalewa",
+      "kode": "52.05.07",
+      "nama": "Manggalewa",
+      "desa_kelurahan": [
+        {
+          "key": "desa_soriutu",
+          "kode": "52.05.07.2001",
+          "nama": "Soriutu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banggo",
+          "kode": "52.05.07.2002",
+          "nama": "Banggo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kwangko",
+          "kode": "52.05.07.2003",
+          "nama": "Kwangko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lanci_jaya",
+          "kode": "52.05.07.2004",
+          "nama": "Lanci Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_damai",
+          "kode": "52.05.07.2005",
+          "nama": "Suka Damai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nusa_jaya",
+          "kode": "52.05.07.2006",
+          "nama": "Nusa Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doromelo",
+          "kode": "52.05.07.2007",
+          "nama": "Doromelo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nangatumpu",
+          "kode": "52.05.07.2008",
+          "nama": "Nangatumpu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampasi_meci",
+          "kode": "52.05.07.2009",
+          "nama": "Kampasi Meci",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teka_sire",
+          "kode": "52.05.07.2010",
+          "nama": "Teka Sire",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_anamina",
+          "kode": "52.05.07.2011",
+          "nama": "Anamina",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanju",
+          "kode": "52.05.07.2012",
+          "nama": "Tanju",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pajo",
+      "kode": "52.05.08",
+      "nama": "Pajo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ranggo",
+          "kode": "52.05.08.2001",
+          "nama": "Ranggo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jambu",
+          "kode": "52.05.08.2002",
+          "nama": "Jambu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lepadi",
+          "kode": "52.05.08.2003",
+          "nama": "Lepadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lune",
+          "kode": "52.05.08.2004",
+          "nama": "Lune",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_woko",
+          "kode": "52.05.08.2005",
+          "nama": "Woko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tembal_lae",
+          "kode": "52.05.08.2006",
+          "nama": "Tembal Lae",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "provinsi": {
+    "key": "riau",
+    "kode": "14",
+    "nama": "Riau"
+  },
+  "kabupaten_kota": {
+    "key": "kota_dumai",
+    "kode": "14.72",
+    "nama": "Kota Dumai",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 7,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 36,
+    "jumlah_desa_kelurahan": 36
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_dumai_barat",
+      "kode": "14.72.01",
+      "nama": "Dumai Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pangkalan_sesai",
+          "kode": "14.72.01.1003",
+          "nama": "Pangkalan Sesai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_purnama",
+          "kode": "14.72.01.1006",
+          "nama": "Purnama",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bagan_keladi",
+          "kode": "14.72.01.1008",
+          "nama": "Bagan Keladi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_simpang_tetap_darul_ichsan",
+          "kode": "14.72.01.1009",
+          "nama": "Simpang Tetap Darul Ichsan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dumai_timur",
+      "kode": "14.72.02",
+      "nama": "Dumai Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_teluk_binjai",
+          "kode": "14.72.02.1002",
+          "nama": "Teluk Binjai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_palas",
+          "kode": "14.72.02.1003",
+          "nama": "Tanjung Palas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jaya_mukti",
+          "kode": "14.72.02.1004",
+          "nama": "Jaya Mukti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_buluh_kasap",
+          "kode": "14.72.02.1006",
+          "nama": "Buluh Kasap",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukit_batrem",
+          "kode": "14.72.02.1009",
+          "nama": "Bukit Batrem",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bukit_kapur",
+      "kode": "14.72.03",
+      "nama": "Bukit Kapur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bukit_nenas",
+          "kode": "14.72.03.1001",
+          "nama": "Bukit Nenas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukit_kayu_kapur",
+          "kode": "14.72.03.1002",
+          "nama": "Bukit Kayu Kapur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gurun_panjang",
+          "kode": "14.72.03.1003",
+          "nama": "Gurun Panjang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bagan_besar",
+          "kode": "14.72.03.1004",
+          "nama": "Bagan Besar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_baru",
+          "kode": "14.72.03.1005",
+          "nama": "Kampung Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bagan_besar_timur",
+          "kode": "14.72.03.1006",
+          "nama": "Bagan Besar Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukit_kapur",
+          "kode": "14.72.03.1007",
+          "nama": "Bukit Kapur",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sungai_sembilan",
+      "kode": "14.72.04",
+      "nama": "Sungai Sembilan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_lubuk_gaung",
+          "kode": "14.72.04.1001",
+          "nama": "Lubuk Gaung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_penyembal",
+          "kode": "14.72.04.1002",
+          "nama": "Tanjung Penyembal",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bangsal_aceh",
+          "kode": "14.72.04.1003",
+          "nama": "Bangsal Aceh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_basilam_baru",
+          "kode": "14.72.04.1004",
+          "nama": "Basilam Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_teritip",
+          "kode": "14.72.04.1005",
+          "nama": "Batu Teritip",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_geniot",
+          "kode": "14.72.04.1006",
+          "nama": "Sungai Geniot",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_medang_kampai",
+      "kode": "14.72.05",
+      "nama": "Medang Kampai",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_teluk_makmur",
+          "kode": "14.72.05.1001",
+          "nama": "Teluk Makmur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mundam",
+          "kode": "14.72.05.1002",
+          "nama": "Mundam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_guntung",
+          "kode": "14.72.05.1003",
+          "nama": "Guntung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pelintung",
+          "kode": "14.72.05.1004",
+          "nama": "Pelintung",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dumai_kota",
+      "kode": "14.72.06",
+      "nama": "Dumai Kota",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_laksamana",
+          "kode": "14.72.06.1001",
+          "nama": "Laksamana",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rimba_sekampung",
+          "kode": "14.72.06.1002",
+          "nama": "Rimba Sekampung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dumai_kota",
+          "kode": "14.72.06.1003",
+          "nama": "Dumai Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bintan",
+          "kode": "14.72.06.1004",
+          "nama": "Bintan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukajadi",
+          "kode": "14.72.06.1005",
+          "nama": "Sukajadi",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dumai_selatan",
+      "kode": "14.72.07",
+      "nama": "Dumai Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_ratu_sima",
+          "kode": "14.72.07.1001",
+          "nama": "Ratu Sima",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukit_timah",
+          "kode": "14.72.07.1002",
+          "nama": "Bukit Timah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mekar_sari",
+          "kode": "14.72.07.1003",
+          "nama": "Mekar Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukit_datuk",
+          "kode": "14.72.07.1004",
+          "nama": "Bukit Datuk",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bumi_ayu",
+          "kode": "14.72.07.1005",
+          "nama": "Bumi Ayu",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

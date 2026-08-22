@@ -1,0 +1,486 @@
+{
+  "provinsi": {
+    "key": "kalimantan_barat",
+    "kode": "61",
+    "nama": "Kalimantan Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_mempawah",
+    "kode": "61.02",
+    "nama": "Kabupaten Mempawah",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 9,
+    "jumlah_desa": 60,
+    "jumlah_kelurahan": 7,
+    "jumlah_desa_kelurahan": 67
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_mempawah_hilir",
+      "kode": "61.02.01",
+      "nama": "Mempawah Hilir",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung",
+          "kode": "61.02.01.1006",
+          "nama": "Tanjung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tengah",
+          "kode": "61.02.01.1007",
+          "nama": "Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_terusan",
+          "kode": "61.02.01.1009",
+          "nama": "Terusan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sengkubang",
+          "kode": "61.02.01.2001",
+          "nama": "Sengkubang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_penibung",
+          "kode": "61.02.01.2002",
+          "nama": "Penibung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasir",
+          "kode": "61.02.01.2003",
+          "nama": "Pasir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuala_secapah",
+          "kode": "61.02.01.2013",
+          "nama": "Kuala Secapah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_malikian",
+          "kode": "61.02.01.2015",
+          "nama": "Malikian",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_toho",
+      "kode": "61.02.06",
+      "nama": "Toho",
+      "desa_kelurahan": [
+        {
+          "key": "desa_toho_ilir",
+          "kode": "61.02.06.2001",
+          "nama": "Toho Ilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pak_laheng",
+          "kode": "61.02.06.2002",
+          "nama": "Pak Laheng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kecurit",
+          "kode": "61.02.06.2003",
+          "nama": "Kecurit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_terap",
+          "kode": "61.02.06.2004",
+          "nama": "Terap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sepang",
+          "kode": "61.02.06.2005",
+          "nama": "Sepang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pak_utan",
+          "kode": "61.02.06.2006",
+          "nama": "Pak Utan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_benuang",
+          "kode": "61.02.06.2007",
+          "nama": "Benuang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sambora",
+          "kode": "61.02.06.2008",
+          "nama": "Sambora",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sungai_pinyuh",
+      "kode": "61.02.07",
+      "nama": "Sungai Pinyuh",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sungai_pinyuh",
+          "kode": "61.02.07.1011",
+          "nama": "Sungai Pinyuh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sungai_rasau",
+          "kode": "61.02.07.2001",
+          "nama": "Sungai Rasau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_bakau_besar_darat",
+          "kode": "61.02.07.2002",
+          "nama": "Sungai Bakau Besar Darat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_purun_kecil",
+          "kode": "61.02.07.2003",
+          "nama": "Sungai Purun Kecil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_bakau_besar_laut",
+          "kode": "61.02.07.2004",
+          "nama": "Sungai Bakau Besar Laut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_batang",
+          "kode": "61.02.07.2005",
+          "nama": "Sungai Batang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peniraman",
+          "kode": "61.02.07.2006",
+          "nama": "Peniraman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nusapati",
+          "kode": "61.02.07.2007",
+          "nama": "Nusapati",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_galang",
+          "kode": "61.02.07.2008",
+          "nama": "Galang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jongkat",
+      "kode": "61.02.08",
+      "nama": "Jongkat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wajok_hilir",
+          "kode": "61.02.08.2001",
+          "nama": "Wajok Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_nipah",
+          "kode": "61.02.08.2002",
+          "nama": "Sungai Nipah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peniti_luar",
+          "kode": "61.02.08.2006",
+          "nama": "Peniti Luar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wajok_hulu",
+          "kode": "61.02.08.2009",
+          "nama": "Wajok Hulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jungkat",
+          "kode": "61.02.08.2010",
+          "nama": "Jungkat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sungai_kunyit",
+      "kode": "61.02.12",
+      "nama": "Sungai Kunyit",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sungai_duri_i",
+          "kode": "61.02.12.2001",
+          "nama": "Sungai Duri I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_duri_ii",
+          "kode": "61.02.12.2002",
+          "nama": "Sungai Duri II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_batu",
+          "kode": "61.02.12.2003",
+          "nama": "Bukit Batu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_bundung_laut",
+          "kode": "61.02.12.2004",
+          "nama": "Sungai Bundung Laut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_kunyit_laut",
+          "kode": "61.02.12.2005",
+          "nama": "Sungai Kunyit Laut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_kunyit_dalam",
+          "kode": "61.02.12.2006",
+          "nama": "Sungai Kunyit Dalam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_kunyit_hulu",
+          "kode": "61.02.12.2007",
+          "nama": "Sungai Kunyit Hulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_limau",
+          "kode": "61.02.12.2008",
+          "nama": "Sungai Limau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_dungun",
+          "kode": "61.02.12.2009",
+          "nama": "Sungai Dungun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mendalok",
+          "kode": "61.02.12.2010",
+          "nama": "Mendalok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_semparong_parit_raden",
+          "kode": "61.02.12.2011",
+          "nama": "Semparong Parit Raden",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_semudun",
+          "kode": "61.02.12.2012",
+          "nama": "Semudun",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_segedong",
+      "kode": "61.02.15",
+      "nama": "Segedong",
+      "desa_kelurahan": [
+        {
+          "key": "desa_peniti_besar",
+          "kode": "61.02.15.2001",
+          "nama": "Peniti Besar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_purun_besar",
+          "kode": "61.02.15.2002",
+          "nama": "Sungai Purun Besar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parit_bugis",
+          "kode": "61.02.15.2003",
+          "nama": "Parit Bugis",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peniti_dalam_i",
+          "kode": "61.02.15.2004",
+          "nama": "Peniti Dalam I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peniti_dalam_ii",
+          "kode": "61.02.15.2005",
+          "nama": "Peniti Dalam II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_burung",
+          "kode": "61.02.15.2006",
+          "nama": "Sungai Burung",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_anjongan",
+      "kode": "61.02.16",
+      "nama": "Anjongan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_anjungan_melancar",
+          "kode": "61.02.16.1001",
+          "nama": "Anjungan Melancar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_anjungan_dalam",
+          "kode": "61.02.16.2002",
+          "nama": "Anjungan Dalam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kepayang",
+          "kode": "61.02.16.2003",
+          "nama": "Kepayang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pak_bulu",
+          "kode": "61.02.16.2004",
+          "nama": "Pak Bulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dema",
+          "kode": "61.02.16.2005",
+          "nama": "Dema",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sadaniang",
+      "kode": "61.02.17",
+      "nama": "Sadaniang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sekabuk",
+          "kode": "61.02.17.2001",
+          "nama": "Sekabuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pentek",
+          "kode": "61.02.17.2002",
+          "nama": "Pentek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bum_bun",
+          "kode": "61.02.17.2003",
+          "nama": "Bum-bun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_amawang",
+          "kode": "61.02.17.2004",
+          "nama": "Amawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ansiap",
+          "kode": "61.02.17.2005",
+          "nama": "Ansiap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suak_barangan",
+          "kode": "61.02.17.2006",
+          "nama": "Suak Barangan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mempawah_timur",
+      "kode": "61.02.18",
+      "nama": "Mempawah Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pulau_pedalaman",
+          "kode": "61.02.18.1001",
+          "nama": "Pulau Pedalaman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasir_wan_salim",
+          "kode": "61.02.18.1002",
+          "nama": "Pasir Wan Salim",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_antibar",
+          "kode": "61.02.18.2003",
+          "nama": "Antibar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sejegi",
+          "kode": "61.02.18.2004",
+          "nama": "Sejegi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasir_palembang",
+          "kode": "61.02.18.2005",
+          "nama": "Pasir Palembang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasir_panjang",
+          "kode": "61.02.18.2006",
+          "nama": "Pasir Panjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_bakau_kecil",
+          "kode": "61.02.18.2007",
+          "nama": "Sungai Bakau Kecil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parit_banjar",
+          "kode": "61.02.18.2008",
+          "nama": "Parit Banjar",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

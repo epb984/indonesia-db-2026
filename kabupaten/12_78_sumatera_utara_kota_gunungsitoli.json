@@ -1,0 +1,669 @@
+{
+  "provinsi": {
+    "key": "sumatera_utara",
+    "kode": "12",
+    "nama": "Sumatera Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kota_gunungsitoli",
+    "kode": "12.78",
+    "nama": "Kota Gunungsitoli",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 6,
+    "jumlah_desa": 98,
+    "jumlah_kelurahan": 3,
+    "jumlah_desa_kelurahan": 101
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_gunungsitoli",
+      "kode": "12.78.01",
+      "nama": "Gunungsitoli",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pasar_gunungsitoli",
+          "kode": "12.78.01.1030",
+          "nama": "Pasar Gunungsitoli",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_saombo",
+          "kode": "12.78.01.1031",
+          "nama": "Saombo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ilir",
+          "kode": "12.78.01.1032",
+          "nama": "Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_bawodesolo",
+          "kode": "12.78.01.2001",
+          "nama": "Bawodesolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_boyo",
+          "kode": "12.78.01.2002",
+          "nama": "Boyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dahadano_gawu_gawu",
+          "kode": "12.78.01.2003",
+          "nama": "Dahadano Gawu-Gawu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dahana_tabaloho",
+          "kode": "12.78.01.2004",
+          "nama": "Dahana Tabaloho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fadoro_lasara",
+          "kode": "12.78.01.2005",
+          "nama": "Fadoro Lasara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilihao",
+          "kode": "12.78.01.2006",
+          "nama": "Hilihao",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilimbaruzo",
+          "kode": "12.78.01.2007",
+          "nama": "Hilimbaruzo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilina_a",
+          "kode": "12.78.01.2008",
+          "nama": "Hilina'a",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_iraonogeba",
+          "kode": "12.78.01.2009",
+          "nama": "Iraonogeba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lasara_bahili",
+          "kode": "12.78.01.2010",
+          "nama": "Lasara Bahili",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolowonu_niko_otano",
+          "kode": "12.78.01.2011",
+          "nama": "Lolowonu Niko'otano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_madula",
+          "kode": "12.78.01.2012",
+          "nama": "Madula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_madolaoli",
+          "kode": "12.78.01.2013",
+          "nama": "Madolaoli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mudik",
+          "kode": "12.78.01.2014",
+          "nama": "Mudik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_miga",
+          "kode": "12.78.01.2015",
+          "nama": "Miga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mo_awo",
+          "kode": "12.78.01.2016",
+          "nama": "Mo'awo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ombolata_ulu",
+          "kode": "12.78.01.2017",
+          "nama": "Ombolata Ulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onowaembo",
+          "kode": "12.78.01.2018",
+          "nama": "Onowaembo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onozitoli_olora",
+          "kode": "12.78.01.2019",
+          "nama": "Onozitoli Olora",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onozitoli_sifaoroasi",
+          "kode": "12.78.01.2020",
+          "nama": "Onozitoli Sifaoroasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saewe",
+          "kode": "12.78.01.2021",
+          "nama": "Saewe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sifalaete_tabaloho",
+          "kode": "12.78.01.2022",
+          "nama": "Sifalaete Tabaloho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sifalaete_ulu",
+          "kode": "12.78.01.2023",
+          "nama": "Sifalaete Ulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sihare_o_ii_tabaloho",
+          "kode": "12.78.01.2024",
+          "nama": "Sihare'o II Tabaloho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simandraolo",
+          "kode": "12.78.01.2025",
+          "nama": "Simandraolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sisarahiligamo",
+          "kode": "12.78.01.2026",
+          "nama": "Sisarahiligamo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sisarahili_sisambualahe",
+          "kode": "12.78.01.2027",
+          "nama": "Sisarahili Sisambualahe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sisobahili_tabaloho",
+          "kode": "12.78.01.2028",
+          "nama": "Sisobahili Tabaloho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuhemberua_ulu",
+          "kode": "12.78.01.2029",
+          "nama": "Tuhemberua Ulu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gunungsitoli_selatan",
+      "kode": "12.78.02",
+      "nama": "Gunungsitoli Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ononamolo_i_lot",
+          "kode": "12.78.02.2001",
+          "nama": "Ononamolo I Lot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fodo",
+          "kode": "12.78.02.2002",
+          "nama": "Fodo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_faekhu",
+          "kode": "12.78.02.2003",
+          "nama": "Faekhu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolofaoso_tabaloho",
+          "kode": "12.78.02.2004",
+          "nama": "Lolofaoso Tabaloho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolomboli",
+          "kode": "12.78.02.2005",
+          "nama": "Lolomboli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mazingo_tabaloho",
+          "kode": "12.78.02.2006",
+          "nama": "Mazingo Tabaloho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onozitoli_tabaloho",
+          "kode": "12.78.02.2007",
+          "nama": "Onozitoli Tabaloho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lololakha",
+          "kode": "12.78.02.2008",
+          "nama": "Lololakha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sihare_o_i_tabaloho",
+          "kode": "12.78.02.2009",
+          "nama": "Sihare'o I Tabaloho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ombolata_simenari",
+          "kode": "12.78.02.2010",
+          "nama": "Ombolata Simenari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hiligara",
+          "kode": "12.78.02.2011",
+          "nama": "Hiligara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_luahalaraga",
+          "kode": "12.78.02.2012",
+          "nama": "Luahalaraga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sisobahili_ii_tanose_o",
+          "kode": "12.78.02.2013",
+          "nama": "Sisobahili II Tanose'o",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hiligodu_ombolata",
+          "kode": "12.78.02.2014",
+          "nama": "Hiligodu Ombolata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tetehosi_ombolata",
+          "kode": "12.78.02.2015",
+          "nama": "Tetehosi Ombolata",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gunungsitoli_utara",
+      "kode": "12.78.03",
+      "nama": "Gunungsitoli Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_afia",
+          "kode": "12.78.03.2001",
+          "nama": "Afia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolo_ana_a_lolomoyo",
+          "kode": "12.78.03.2002",
+          "nama": "Lolo'ana'a Lolomoyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lasara_sowu",
+          "kode": "12.78.03.2003",
+          "nama": "Lasara Sowu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_telukbelukar",
+          "kode": "12.78.03.2004",
+          "nama": "Telukbelukar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tetehosi_afia",
+          "kode": "12.78.03.2005",
+          "nama": "Tetehosi Afia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hambawa",
+          "kode": "12.78.03.2006",
+          "nama": "Hambawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gawu_gawu_bo_uso",
+          "kode": "12.78.03.2007",
+          "nama": "Gawu-Gawu Bo'uso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_olora",
+          "kode": "12.78.03.2008",
+          "nama": "Olora",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilimbowo_olora",
+          "kode": "12.78.03.2009",
+          "nama": "Hilimbowo Olora",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hiligodu_ulu",
+          "kode": "12.78.03.2010",
+          "nama": "Hiligodu Ulu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gunungsitoli_idanoi",
+      "kode": "12.78.04",
+      "nama": "Gunungsitoli Idanoi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sifalaete",
+          "kode": "12.78.04.2001",
+          "nama": "Sifalaete",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilimbawodesolo",
+          "kode": "12.78.04.2002",
+          "nama": "Hilimbawodesolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dahana",
+          "kode": "12.78.04.2003",
+          "nama": "Dahana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bawodesolo",
+          "kode": "12.78.04.2004",
+          "nama": "Bawodesolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuhegeo_i",
+          "kode": "12.78.04.2005",
+          "nama": "Tuhegeo I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simanaere",
+          "kode": "12.78.04.2006",
+          "nama": "Simanaere",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_humene",
+          "kode": "12.78.04.2007",
+          "nama": "Humene",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siwalubanua_ii",
+          "kode": "12.78.04.2008",
+          "nama": "Siwalubanua II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_helefanikha",
+          "kode": "12.78.04.2009",
+          "nama": "Helefanikha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tetehosi_i",
+          "kode": "12.78.04.2010",
+          "nama": "Tetehosi I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fowa",
+          "kode": "12.78.04.2011",
+          "nama": "Fowa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_binaka",
+          "kode": "12.78.04.2012",
+          "nama": "Binaka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_idanotae",
+          "kode": "12.78.04.2013",
+          "nama": "Idanotae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tetehosi_ii",
+          "kode": "12.78.04.2014",
+          "nama": "Tetehosi II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolo_ana_a_idanoi",
+          "kode": "12.78.04.2015",
+          "nama": "Lolo'ana'a Idanoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siwalubanua_i",
+          "kode": "12.78.04.2016",
+          "nama": "Siwalubanua I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilihambawa",
+          "kode": "12.78.04.2017",
+          "nama": "Hilihambawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_awa_ai",
+          "kode": "12.78.04.2018",
+          "nama": "Awa'ai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lewuoguru_idanoi",
+          "kode": "12.78.04.2019",
+          "nama": "Lewuoguru Idanoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fadoro",
+          "kode": "12.78.04.2020",
+          "nama": "Fadoro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hiliweto_idanoi",
+          "kode": "12.78.04.2021",
+          "nama": "Hiliweto Idanoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilimbowo_idanoi",
+          "kode": "12.78.04.2022",
+          "nama": "Hilimbowo Idanoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onowaembo",
+          "kode": "12.78.04.2023",
+          "nama": "Onowaembo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ombolata",
+          "kode": "12.78.04.2024",
+          "nama": "Ombolata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_samasi",
+          "kode": "12.78.04.2025",
+          "nama": "Samasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuhegeo_ii",
+          "kode": "12.78.04.2026",
+          "nama": "Tuhegeo II",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gunungsitoli_alo_oa",
+      "kode": "12.78.05",
+      "nama": "Gunungsitoli Alo'oa",
+      "desa_kelurahan": [
+        {
+          "key": "desa_nazalou_alo_oa",
+          "kode": "12.78.05.2001",
+          "nama": "Nazalou Alo'oa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_niko_otano_dao",
+          "kode": "12.78.05.2002",
+          "nama": "Niko'otano Dao",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_iraonolase",
+          "kode": "12.78.05.2003",
+          "nama": "Iraonolase",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_orahili_tanose_o",
+          "kode": "12.78.05.2004",
+          "nama": "Orahili Tanose'o",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tarakhaini",
+          "kode": "12.78.05.2005",
+          "nama": "Tarakhaini",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fadoro_hilimbowo",
+          "kode": "12.78.05.2006",
+          "nama": "Fadoro Hilimbowo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fadoro_you",
+          "kode": "12.78.05.2007",
+          "nama": "Fadoro You",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lololawa",
+          "kode": "12.78.05.2008",
+          "nama": "Lololawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nazalou_lolowua",
+          "kode": "12.78.05.2009",
+          "nama": "Nazalou Lolowua",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gunungsitoli_barat",
+      "kode": "12.78.06",
+      "nama": "Gunungsitoli Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tumori",
+          "kode": "12.78.06.2001",
+          "nama": "Tumori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumori_balohili",
+          "kode": "12.78.06.2002",
+          "nama": "Tumori Balohili",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_orahili_tumori",
+          "kode": "12.78.06.2003",
+          "nama": "Orahili Tumori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gada",
+          "kode": "12.78.06.2004",
+          "nama": "Gada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolomoyo_tuhemberua",
+          "kode": "12.78.06.2005",
+          "nama": "Lolomoyo Tuhemberua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sihare_o_siwahili",
+          "kode": "12.78.06.2006",
+          "nama": "Sihare'o Siwahili",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hilinakhe",
+          "kode": "12.78.06.2007",
+          "nama": "Hilinakhe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onozikho",
+          "kode": "12.78.06.2008",
+          "nama": "Onozikho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ononamolo_ii_lot",
+          "kode": "12.78.06.2009",
+          "nama": "Ononamolo II Lot",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,626 @@
+{
+  "provinsi": {
+    "key": "sulawesi_selatan",
+    "kode": "73",
+    "nama": "Sulawesi Selatan"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_kepulauan_selayar",
+    "kode": "73.01",
+    "nama": "Kabupaten Kepulauan Selayar",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 11,
+    "jumlah_desa": 81,
+    "jumlah_kelurahan": 7,
+    "jumlah_desa_kelurahan": 88
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_benteng",
+      "kode": "73.01.01",
+      "nama": "Benteng",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_benteng_utara",
+          "kode": "73.01.01.1001",
+          "nama": "Benteng Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_benteng",
+          "kode": "73.01.01.1002",
+          "nama": "Benteng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_benteng_selatan",
+          "kode": "73.01.01.1003",
+          "nama": "Benteng Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bontoharu",
+      "kode": "73.01.02",
+      "nama": "Bontoharu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_putabangun",
+          "kode": "73.01.02.1001",
+          "nama": "Putabangun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bontobangun",
+          "kode": "73.01.02.1002",
+          "nama": "Bontobangun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_bontosunggu",
+          "kode": "73.01.02.2003",
+          "nama": "Bontosunggu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bontoborusu",
+          "kode": "73.01.02.2004",
+          "nama": "Bontoborusu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bontolebang",
+          "kode": "73.01.02.2005",
+          "nama": "Bontolebang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bontotangnga",
+          "kode": "73.01.02.2006",
+          "nama": "Bontotangnga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kahu_kahu",
+          "kode": "73.01.02.2007",
+          "nama": "Kahu-Kahu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalepadang",
+          "kode": "73.01.02.2008",
+          "nama": "Kalepadang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bontomatene",
+      "kode": "73.01.03",
+      "nama": "Bontomatene",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_batangmata",
+          "kode": "73.01.03.1001",
+          "nama": "Batangmata",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batangmata_sapo",
+          "kode": "73.01.03.1002",
+          "nama": "Batangmata Sapo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_pamatata",
+          "kode": "73.01.03.2003",
+          "nama": "Pamatata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanete",
+          "kode": "73.01.03.2004",
+          "nama": "Tanete",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bungaiya",
+          "kode": "73.01.03.2005",
+          "nama": "Bungaiya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kayu_bauk",
+          "kode": "73.01.03.2006",
+          "nama": "Kayu Bauk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barat_lambongan",
+          "kode": "73.01.03.2007",
+          "nama": "Barat Lambongan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bontona_saluk",
+          "kode": "73.01.03.2008",
+          "nama": "Bontona Saluk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onto",
+          "kode": "73.01.03.2009",
+          "nama": "Onto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maharayya",
+          "kode": "73.01.03.2010",
+          "nama": "Maharayya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_menara_indah",
+          "kode": "73.01.03.2011",
+          "nama": "Menara Indah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tamalanrea",
+          "kode": "73.01.03.2015",
+          "nama": "Tamalanrea",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bontomanai",
+      "kode": "73.01.04",
+      "nama": "Bontomanai",
+      "desa_kelurahan": [
+        {
+          "key": "desa_parak",
+          "kode": "73.01.04.2001",
+          "nama": "Parak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barugaiya",
+          "kode": "73.01.04.2002",
+          "nama": "Barugaiya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jambuiya",
+          "kode": "73.01.04.2003",
+          "nama": "Jambuiya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mare_mare",
+          "kode": "73.01.04.2004",
+          "nama": "Mare-Mare",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_polebunging",
+          "kode": "73.01.04.2005",
+          "nama": "Polebunging",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonea_makmur",
+          "kode": "73.01.04.2006",
+          "nama": "Bonea Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bontomarannu",
+          "kode": "73.01.04.2008",
+          "nama": "Bontomarannu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonea_timur",
+          "kode": "73.01.04.2010",
+          "nama": "Bonea Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bontokoraang",
+          "kode": "73.01.04.2011",
+          "nama": "Bontokoraang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaburu",
+          "kode": "73.01.04.2012",
+          "nama": "Kaburu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bontosikuyu",
+      "kode": "73.01.05",
+      "nama": "Bontosikuyu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_harapan",
+          "kode": "73.01.05.2001",
+          "nama": "Harapan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_patikarya",
+          "kode": "73.01.05.2002",
+          "nama": "Patikarya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_patilereng",
+          "kode": "73.01.05.2003",
+          "nama": "Patilereng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laiyolo_baru",
+          "kode": "73.01.05.2004",
+          "nama": "Laiyolo Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laiyolo",
+          "kode": "73.01.05.2005",
+          "nama": "Laiyolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lantibongan",
+          "kode": "73.01.05.2006",
+          "nama": "Lantibongan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_binanga_sombaiya",
+          "kode": "73.01.05.2007",
+          "nama": "Binanga Sombaiya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lowa",
+          "kode": "73.01.05.2008",
+          "nama": "Lowa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_appatanah",
+          "kode": "73.01.05.2009",
+          "nama": "Appatanah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tambolongan",
+          "kode": "73.01.05.2010",
+          "nama": "Tambolongan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_polassi",
+          "kode": "73.01.05.2011",
+          "nama": "Polassi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_khusus_bahuluang",
+          "kode": "73.01.05.2012",
+          "nama": "Khusus Bahuluang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pasimasunggu",
+      "kode": "73.01.06",
+      "nama": "Pasimasunggu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kembang_ragi",
+          "kode": "73.01.06.2001",
+          "nama": "Kembang Ragi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ma_minasa",
+          "kode": "73.01.06.2003",
+          "nama": "Ma'minasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanamalala",
+          "kode": "73.01.06.2005",
+          "nama": "Tanamalala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labuang_pamajang",
+          "kode": "73.01.06.2006",
+          "nama": "Labuang Pamajang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_massungke",
+          "kode": "73.01.06.2007",
+          "nama": "Massungke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bontosaile",
+          "kode": "73.01.06.2009",
+          "nama": "Bontosaile",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teluk_kampe",
+          "kode": "73.01.06.2011",
+          "nama": "Teluk Kampe",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pasimarannu",
+      "kode": "73.01.07",
+      "nama": "Pasimarannu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bonerate",
+          "kode": "73.01.07.2001",
+          "nama": "Bonerate",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_majapahit",
+          "kode": "73.01.07.2002",
+          "nama": "Majapahit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_bingkung",
+          "kode": "73.01.07.2003",
+          "nama": "Batu Bingkung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonea",
+          "kode": "73.01.07.2004",
+          "nama": "Bonea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lambego",
+          "kode": "73.01.07.2005",
+          "nama": "Lambego",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_komba_komba",
+          "kode": "73.01.07.2006",
+          "nama": "Komba-Komba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sambali",
+          "kode": "73.01.07.2007",
+          "nama": "Sambali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamantu",
+          "kode": "73.01.07.2008",
+          "nama": "Lamantu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_taka_bonerate",
+      "kode": "73.01.08",
+      "nama": "Taka Bonerate",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kayuadi",
+          "kode": "73.01.08.2001",
+          "nama": "Kayuadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batang",
+          "kode": "73.01.08.2002",
+          "nama": "Batang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nyiur_indah",
+          "kode": "73.01.08.2003",
+          "nama": "Nyiur Indah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tambuna",
+          "kode": "73.01.08.2004",
+          "nama": "Tambuna",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jinato",
+          "kode": "73.01.08.2005",
+          "nama": "Jinato",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rajuni",
+          "kode": "73.01.08.2006",
+          "nama": "Rajuni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_latondu",
+          "kode": "73.01.08.2007",
+          "nama": "Latondu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tarupa",
+          "kode": "73.01.08.2008",
+          "nama": "Tarupa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_khusus_pasitallu",
+          "kode": "73.01.08.2009",
+          "nama": "Khusus Pasitallu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pasilambena",
+      "kode": "73.01.09",
+      "nama": "Pasilambena",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kalaotoa",
+          "kode": "73.01.09.2001",
+          "nama": "Kalaotoa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_garaupa",
+          "kode": "73.01.09.2002",
+          "nama": "Garaupa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lembang_matene",
+          "kode": "73.01.09.2003",
+          "nama": "Lembang Matene",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_madu",
+          "kode": "73.01.09.2004",
+          "nama": "Pulo Madu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karumpa",
+          "kode": "73.01.09.2005",
+          "nama": "Karumpa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_garaupa_raya",
+          "kode": "73.01.09.2006",
+          "nama": "Garaupa Raya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pasimasunggu_timur",
+      "kode": "73.01.10",
+      "nama": "Pasimasunggu Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bontobulaeng",
+          "kode": "73.01.10.2001",
+          "nama": "Bontobulaeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bontobaru",
+          "kode": "73.01.10.2002",
+          "nama": "Bontobaru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bontomalling",
+          "kode": "73.01.10.2003",
+          "nama": "Bontomalling",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lembang_baji",
+          "kode": "73.01.10.2004",
+          "nama": "Lembang Baji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bontojati",
+          "kode": "73.01.10.2005",
+          "nama": "Bontojati",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ujung",
+          "kode": "73.01.10.2006",
+          "nama": "Ujung",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_buki",
+      "kode": "73.01.11",
+      "nama": "Buki",
+      "desa_kelurahan": [
+        {
+          "key": "desa_buki",
+          "kode": "73.01.11.2001",
+          "nama": "Buki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lalang_bata",
+          "kode": "73.01.11.2002",
+          "nama": "Lalang Bata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balang_butung",
+          "kode": "73.01.11.2003",
+          "nama": "Balang Butung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kohala",
+          "kode": "73.01.11.2004",
+          "nama": "Kohala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bontolempangan",
+          "kode": "73.01.11.2005",
+          "nama": "Bontolempangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekar_indah",
+          "kode": "73.01.11.2006",
+          "nama": "Mekar Indah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buki_timur",
+          "kode": "73.01.11.2007",
+          "nama": "Buki Timur",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

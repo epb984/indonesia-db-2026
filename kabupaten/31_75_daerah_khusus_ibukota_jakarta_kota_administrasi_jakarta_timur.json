@@ -1,0 +1,481 @@
+{
+  "provinsi": {
+    "key": "dki_jakarta",
+    "kode": "31",
+    "nama": "Daerah Khusus Ibukota Jakarta"
+  },
+  "kabupaten_kota": {
+    "key": "kota_administrasi_jakarta_timur",
+    "kode": "31.75",
+    "nama": "Kota Administrasi Jakarta Timur",
+    "tipe": "kota_administrasi"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 10,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 65,
+    "jumlah_desa_kelurahan": 65
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_matraman",
+      "kode": "31.75.01",
+      "nama": "Matraman",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pisangan_baru",
+          "kode": "31.75.01.1001",
+          "nama": "Pisangan Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_utan_kayu_utara",
+          "kode": "31.75.01.1002",
+          "nama": "Utan Kayu Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kayu_manis",
+          "kode": "31.75.01.1003",
+          "nama": "Kayu Manis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_palmeriam",
+          "kode": "31.75.01.1004",
+          "nama": "Palmeriam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebon_manggis",
+          "kode": "31.75.01.1005",
+          "nama": "Kebon Manggis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_utan_kayu_selatan",
+          "kode": "31.75.01.1006",
+          "nama": "Utan Kayu Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pulogadung",
+      "kode": "31.75.02",
+      "nama": "Pulogadung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pulo_gadung",
+          "kode": "31.75.02.1001",
+          "nama": "Pulo Gadung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pisangan_timur",
+          "kode": "31.75.02.1002",
+          "nama": "Pisangan Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipinang",
+          "kode": "31.75.02.1003",
+          "nama": "Cipinang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jatinegara_kaum",
+          "kode": "31.75.02.1004",
+          "nama": "Jatinegara Kaum",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rawamangun",
+          "kode": "31.75.02.1005",
+          "nama": "Rawamangun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kayu_putih",
+          "kode": "31.75.02.1006",
+          "nama": "Kayu Putih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jati",
+          "kode": "31.75.02.1007",
+          "nama": "Jati",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jatinegara",
+      "kode": "31.75.03",
+      "nama": "Jatinegara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kampung_melayu",
+          "kode": "31.75.03.1001",
+          "nama": "Kampung Melayu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bidara_cina",
+          "kode": "31.75.03.1002",
+          "nama": "Bidara Cina",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bali_mester",
+          "kode": "31.75.03.1003",
+          "nama": "Bali Mester",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rawa_bunga",
+          "kode": "31.75.03.1004",
+          "nama": "Rawa Bunga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipinang_cempedak",
+          "kode": "31.75.03.1005",
+          "nama": "Cipinang Cempedak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipinang_muara",
+          "kode": "31.75.03.1006",
+          "nama": "Cipinang Muara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipinang_besar_selatan",
+          "kode": "31.75.03.1007",
+          "nama": "Cipinang Besar Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipinang_besar_utara",
+          "kode": "31.75.03.1008",
+          "nama": "Cipinang Besar Utara",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kramatjati",
+      "kode": "31.75.04",
+      "nama": "Kramatjati",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kramatjati",
+          "kode": "31.75.04.1001",
+          "nama": "Kramatjati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tengah",
+          "kode": "31.75.04.1002",
+          "nama": "Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dukuh",
+          "kode": "31.75.04.1003",
+          "nama": "Dukuh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_ampar",
+          "kode": "31.75.04.1004",
+          "nama": "Batu Ampar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_balekambang",
+          "kode": "31.75.04.1005",
+          "nama": "Balekambang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cililitan",
+          "kode": "31.75.04.1006",
+          "nama": "Cililitan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cawang",
+          "kode": "31.75.04.1007",
+          "nama": "Cawang",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pasar_rebo",
+      "kode": "31.75.05",
+      "nama": "Pasar Rebo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_gedong",
+          "kode": "31.75.05.1001",
+          "nama": "Gedong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baru",
+          "kode": "31.75.05.1002",
+          "nama": "Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cijantung",
+          "kode": "31.75.05.1003",
+          "nama": "Cijantung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalisari",
+          "kode": "31.75.05.1004",
+          "nama": "Kalisari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pekayon",
+          "kode": "31.75.05.1005",
+          "nama": "Pekayon",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cakung",
+      "kode": "31.75.06",
+      "nama": "Cakung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_jatinegara",
+          "kode": "31.75.06.1001",
+          "nama": "Jatinegara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rawa_terate",
+          "kode": "31.75.06.1002",
+          "nama": "Rawa Terate",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_penggilingan",
+          "kode": "31.75.06.1003",
+          "nama": "Penggilingan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cakung_timur",
+          "kode": "31.75.06.1004",
+          "nama": "Cakung Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pulo_gebang",
+          "kode": "31.75.06.1005",
+          "nama": "Pulo Gebang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ujung_menteng",
+          "kode": "31.75.06.1006",
+          "nama": "Ujung Menteng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cakung_barat",
+          "kode": "31.75.06.1007",
+          "nama": "Cakung Barat",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_duren_sawit",
+      "kode": "31.75.07",
+      "nama": "Duren Sawit",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_duren_sawit",
+          "kode": "31.75.07.1001",
+          "nama": "Duren Sawit",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_bambu",
+          "kode": "31.75.07.1002",
+          "nama": "Pondok Bambu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_klender",
+          "kode": "31.75.07.1003",
+          "nama": "Klender",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_kelapa",
+          "kode": "31.75.07.1004",
+          "nama": "Pondok Kelapa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_malaka_sari",
+          "kode": "31.75.07.1005",
+          "nama": "Malaka Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_malaka_jaya",
+          "kode": "31.75.07.1006",
+          "nama": "Malaka Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_kopi",
+          "kode": "31.75.07.1007",
+          "nama": "Pondok Kopi",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_makasar",
+      "kode": "31.75.08",
+      "nama": "Makasar",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_makasar",
+          "kode": "31.75.08.1001",
+          "nama": "Makasar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pinangranti",
+          "kode": "31.75.08.1002",
+          "nama": "Pinangranti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebon_pala",
+          "kode": "31.75.08.1003",
+          "nama": "Kebon Pala",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_halim_perdana_kusuma",
+          "kode": "31.75.08.1004",
+          "nama": "Halim Perdana Kusuma",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipinang_melayu",
+          "kode": "31.75.08.1005",
+          "nama": "Cipinang Melayu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ciracas",
+      "kode": "31.75.09",
+      "nama": "Ciracas",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_ciracas",
+          "kode": "31.75.09.1001",
+          "nama": "Ciracas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cibubur",
+          "kode": "31.75.09.1002",
+          "nama": "Cibubur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kelapa_dua_wetan",
+          "kode": "31.75.09.1003",
+          "nama": "Kelapa Dua Wetan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_susukan",
+          "kode": "31.75.09.1004",
+          "nama": "Susukan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rambutan",
+          "kode": "31.75.09.1005",
+          "nama": "Rambutan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cipayung",
+      "kode": "31.75.10",
+      "nama": "Cipayung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cipayung",
+          "kode": "31.75.10.1001",
+          "nama": "Cipayung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cilangkap",
+          "kode": "31.75.10.1002",
+          "nama": "Cilangkap",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_ranggon",
+          "kode": "31.75.10.1003",
+          "nama": "Pondok Ranggon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_munjul",
+          "kode": "31.75.10.1004",
+          "nama": "Munjul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_setu",
+          "kode": "31.75.10.1005",
+          "nama": "Setu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bambu_apus",
+          "kode": "31.75.10.1006",
+          "nama": "Bambu Apus",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lubang_buaya",
+          "kode": "31.75.10.1007",
+          "nama": "Lubang Buaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ceger",
+          "kode": "31.75.10.1008",
+          "nama": "Ceger",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

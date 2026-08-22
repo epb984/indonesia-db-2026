@@ -1,0 +1,349 @@
+{
+  "provinsi": {
+    "key": "sumatera_barat",
+    "kode": "13",
+    "nama": "Sumatera Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_kepulauan_mentawai",
+    "kode": "13.09",
+    "nama": "Kabupaten Kepulauan Mentawai",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 10,
+    "jumlah_desa": 43,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 43
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_pagai_utara",
+      "kode": "13.09.01",
+      "nama": "Pagai Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_betumonga",
+          "kode": "13.09.01.2007",
+          "nama": "Betumonga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_silabu",
+          "kode": "13.09.01.2008",
+          "nama": "Silabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saumanganya",
+          "kode": "13.09.01.2009",
+          "nama": "Saumanganya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sipora_selatan",
+      "kode": "13.09.02",
+      "nama": "Sipora Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bosua",
+          "kode": "13.09.02.2001",
+          "nama": "Bosua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beriulou",
+          "kode": "13.09.02.2002",
+          "nama": "Beriulou",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nemnemleleu",
+          "kode": "13.09.02.2003",
+          "nama": "Nemnemleleu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mara",
+          "kode": "13.09.02.2004",
+          "nama": "Mara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sioban",
+          "kode": "13.09.02.2006",
+          "nama": "Sioban",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matobe",
+          "kode": "13.09.02.2007",
+          "nama": "Matobe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saureinu",
+          "kode": "13.09.02.2008",
+          "nama": "Saureinu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siberut_selatan",
+      "kode": "13.09.03",
+      "nama": "Siberut Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_muara_siberut",
+          "kode": "13.09.03.2002",
+          "nama": "Muara Siberut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maileppet",
+          "kode": "13.09.03.2003",
+          "nama": "Maileppet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muntei",
+          "kode": "13.09.03.2004",
+          "nama": "Muntei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matotonan",
+          "kode": "13.09.03.2005",
+          "nama": "Matotonan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_madobag",
+          "kode": "13.09.03.2007",
+          "nama": "Madobag",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siberut_utara",
+      "kode": "13.09.04",
+      "nama": "Siberut Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bojakan",
+          "kode": "13.09.04.2003",
+          "nama": "Bojakan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sotboyak",
+          "kode": "13.09.04.2004",
+          "nama": "Sotboyak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mongan_poula",
+          "kode": "13.09.04.2005",
+          "nama": "Mongan Poula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muara_sikabaluan",
+          "kode": "13.09.04.2006",
+          "nama": "Muara Sikabaluan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sirilogui",
+          "kode": "13.09.04.2007",
+          "nama": "Sirilogui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_malancan",
+          "kode": "13.09.04.2008",
+          "nama": "Malancan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siberut_barat",
+      "kode": "13.09.05",
+      "nama": "Siberut Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_simatalu",
+          "kode": "13.09.05.2001",
+          "nama": "Simatalu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simalegi",
+          "kode": "13.09.05.2002",
+          "nama": "Simalegi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sigapokna",
+          "kode": "13.09.05.2003",
+          "nama": "Sigapokna",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siberut_barat_daya",
+      "kode": "13.09.06",
+      "nama": "Siberut Barat Daya",
+      "desa_kelurahan": [
+        {
+          "key": "desa_katurei",
+          "kode": "13.09.06.2001",
+          "nama": "Katurei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sagulubbeg",
+          "kode": "13.09.06.2002",
+          "nama": "Sagulubbeg",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasakiat_taileleu",
+          "kode": "13.09.06.2003",
+          "nama": "Pasakiat Taileleu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siberut_tengah",
+      "kode": "13.09.07",
+      "nama": "Siberut Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_saibi_samukop",
+          "kode": "13.09.07.2001",
+          "nama": "Saibi Samukop",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cimpungan",
+          "kode": "13.09.07.2002",
+          "nama": "Cimpungan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saliguma",
+          "kode": "13.09.07.2003",
+          "nama": "Saliguma",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sipora_utara",
+      "kode": "13.09.08",
+      "nama": "Sipora Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_betumonga",
+          "kode": "13.09.08.2001",
+          "nama": "Betumonga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_goisooinan",
+          "kode": "13.09.08.2002",
+          "nama": "Goisooinan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuapejat",
+          "kode": "13.09.08.2003",
+          "nama": "Tuapejat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sido_makmur",
+          "kode": "13.09.08.2004",
+          "nama": "Sido Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_pamewa",
+          "kode": "13.09.08.2005",
+          "nama": "Bukit Pamewa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sipora_jaya",
+          "kode": "13.09.08.2006",
+          "nama": "Sipora Jaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sikakap",
+      "kode": "13.09.09",
+      "nama": "Sikakap",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sikakap",
+          "kode": "13.09.09.2001",
+          "nama": "Sikakap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taikako",
+          "kode": "13.09.09.2002",
+          "nama": "Taikako",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matobe",
+          "kode": "13.09.09.2003",
+          "nama": "Matobe",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pagai_selatan",
+      "kode": "13.09.10",
+      "nama": "Pagai Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sinaka",
+          "kode": "13.09.10.2001",
+          "nama": "Sinaka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulasat",
+          "kode": "13.09.10.2002",
+          "nama": "Bulasat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_malakopa",
+          "kode": "13.09.10.2003",
+          "nama": "Malakopa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_makalo",
+          "kode": "13.09.10.2004",
+          "nama": "Makalo",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

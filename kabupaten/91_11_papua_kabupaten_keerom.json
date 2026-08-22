@@ -1,0 +1,644 @@
+{
+  "provinsi": {
+    "key": "papua",
+    "kode": "91",
+    "nama": "Papua"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_keerom",
+    "kode": "91.11",
+    "nama": "Kabupaten Keerom",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 11,
+    "jumlah_desa": 91,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 91
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_waris",
+      "kode": "91.11.01",
+      "nama": "Waris",
+      "desa_kelurahan": [
+        {
+          "key": "desa_banda",
+          "kode": "91.11.01.2001",
+          "nama": "Banda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pund",
+          "kode": "91.11.01.2002",
+          "nama": "Pund",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalifam",
+          "kode": "91.11.01.2003",
+          "nama": "Kalifam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yuwainda",
+          "kode": "91.11.01.2004",
+          "nama": "Yuwainda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalimala",
+          "kode": "91.11.01.2005",
+          "nama": "Kalimala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ampas",
+          "kode": "91.11.01.2006",
+          "nama": "Ampas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bompai",
+          "kode": "91.11.01.2007",
+          "nama": "Bompai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sack",
+          "kode": "91.11.01.2008",
+          "nama": "Sack",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_arso",
+      "kode": "91.11.02",
+      "nama": "Arso",
+      "desa_kelurahan": [
+        {
+          "key": "desa_arso_kota",
+          "kode": "91.11.02.2001",
+          "nama": "Arso Kota",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_workwana",
+          "kode": "91.11.02.2002",
+          "nama": "Workwana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kwimi",
+          "kode": "91.11.02.2003",
+          "nama": "Kwimi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ubiyau",
+          "kode": "91.11.02.2004",
+          "nama": "Ubiyau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawanawa",
+          "kode": "91.11.02.2006",
+          "nama": "Sawanawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yuwanain",
+          "kode": "91.11.02.2009",
+          "nama": "Yuwanain",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yanamaa",
+          "kode": "91.11.02.2010",
+          "nama": "Yanamaa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_asyaman",
+          "kode": "91.11.02.2011",
+          "nama": "Asyaman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yamta",
+          "kode": "91.11.02.2012",
+          "nama": "Yamta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bagia",
+          "kode": "91.11.02.2016",
+          "nama": "Bagia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawabuun",
+          "kode": "91.11.02.2030",
+          "nama": "Sawabuun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bibiosi",
+          "kode": "91.11.02.2031",
+          "nama": "Bibiosi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_senggi",
+      "kode": "91.11.03",
+      "nama": "Senggi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_molof",
+          "kode": "91.11.03.2001",
+          "nama": "Molof",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_senggi",
+          "kode": "91.11.03.2002",
+          "nama": "Senggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warlef",
+          "kode": "91.11.03.2003",
+          "nama": "Warlef",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_usku",
+          "kode": "91.11.03.2005",
+          "nama": "Usku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_woslay",
+          "kode": "91.11.03.2006",
+          "nama": "Woslay",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_namla",
+          "kode": "91.11.03.2010",
+          "nama": "Namla",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waley",
+          "kode": "91.11.03.2011",
+          "nama": "Waley",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_web",
+      "kode": "91.11.04",
+      "nama": "Web",
+      "desa_kelurahan": [
+        {
+          "key": "desa_dubu",
+          "kode": "91.11.04.2001",
+          "nama": "Dubu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_umuraf",
+          "kode": "91.11.04.2002",
+          "nama": "Umuraf",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_semografi",
+          "kode": "91.11.04.2003",
+          "nama": "Semografi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_embi",
+          "kode": "91.11.04.2005",
+          "nama": "Embi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yamraf_dua",
+          "kode": "91.11.04.2015",
+          "nama": "Yamraf Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tatakra",
+          "kode": "91.11.04.2017",
+          "nama": "Tatakra",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_skanto",
+      "kode": "91.11.05",
+      "nama": "Skanto",
+      "desa_kelurahan": [
+        {
+          "key": "desa_skanto",
+          "kode": "91.11.05.2001",
+          "nama": "Skanto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jaifuri",
+          "kode": "91.11.05.2002",
+          "nama": "Jaifuri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_arsopura",
+          "kode": "91.11.05.2003",
+          "nama": "Arsopura",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wiantre",
+          "kode": "91.11.05.2004",
+          "nama": "Wiantre",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_naramben",
+          "kode": "91.11.05.2005",
+          "nama": "Naramben",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_intaimelyan",
+          "kode": "91.11.05.2006",
+          "nama": "Intaimelyan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_traimelyan",
+          "kode": "91.11.05.2007",
+          "nama": "Traimelyan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wulukubun",
+          "kode": "91.11.05.2008",
+          "nama": "Wulukubun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gudang_garam",
+          "kode": "91.11.05.2009",
+          "nama": "Gudang Garam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saefen_empat_dua",
+          "kode": "91.11.05.2010",
+          "nama": "Saefen Empat Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_walma",
+          "kode": "91.11.05.2011",
+          "nama": "Walma",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alang_alang_raya",
+          "kode": "91.11.05.2012",
+          "nama": "Alang-alang Raya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_arso_timur",
+      "kode": "91.11.06",
+      "nama": "Arso Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_yetti",
+          "kode": "91.11.06.2005",
+          "nama": "Yetti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kriku",
+          "kode": "91.11.06.2006",
+          "nama": "Kriku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_skofro",
+          "kode": "91.11.06.2007",
+          "nama": "Skofro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kibay",
+          "kode": "91.11.06.2008",
+          "nama": "Kibay",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sangke",
+          "kode": "91.11.06.2009",
+          "nama": "Sangke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suskun",
+          "kode": "91.11.06.2011",
+          "nama": "Suskun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_amyu",
+          "kode": "91.11.06.2013",
+          "nama": "Amyu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kikere",
+          "kode": "91.11.06.2014",
+          "nama": "Kikere",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_petewi",
+          "kode": "91.11.06.2015",
+          "nama": "Petewi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_towe",
+      "kode": "91.11.07",
+      "nama": "Towe",
+      "desa_kelurahan": [
+        {
+          "key": "desa_towe_hitam",
+          "kode": "91.11.07.2001",
+          "nama": "Towe Hitam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_towe_atas",
+          "kode": "91.11.07.2002",
+          "nama": "Towe Atas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_terfones",
+          "kode": "91.11.07.2003",
+          "nama": "Terfones",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tefalma",
+          "kode": "91.11.07.2004",
+          "nama": "Tefalma",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bias",
+          "kode": "91.11.07.2005",
+          "nama": "Bias",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_milki",
+          "kode": "91.11.07.2006",
+          "nama": "Milki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lules",
+          "kode": "91.11.07.2007",
+          "nama": "Lules",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jember",
+          "kode": "91.11.07.2009",
+          "nama": "Jember",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_niliti",
+          "kode": "91.11.07.2010",
+          "nama": "Niliti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pris",
+          "kode": "91.11.07.2011",
+          "nama": "Pris",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_arso_barat",
+      "kode": "91.11.08",
+      "nama": "Arso Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_dukwia",
+          "kode": "91.11.08.2001",
+          "nama": "Dukwia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sanggaria",
+          "kode": "91.11.08.2002",
+          "nama": "Sanggaria",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yatu_raharja",
+          "kode": "91.11.08.2003",
+          "nama": "Yatu Raharja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warbo",
+          "kode": "91.11.08.2004",
+          "nama": "Warbo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yammua",
+          "kode": "91.11.08.2005",
+          "nama": "Yammua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ifia_fia",
+          "kode": "91.11.08.2006",
+          "nama": "Ifia-fia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baburia",
+          "kode": "91.11.08.2007",
+          "nama": "Baburia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yowong",
+          "kode": "91.11.08.2008",
+          "nama": "Yowong",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mannem",
+      "kode": "91.11.09",
+      "nama": "Mannem",
+      "desa_kelurahan": [
+        {
+          "key": "desa_yamara",
+          "kode": "91.11.09.2001",
+          "nama": "Yamara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wembi",
+          "kode": "91.11.09.2002",
+          "nama": "Wembi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wonorejo",
+          "kode": "91.11.09.2003",
+          "nama": "Wonorejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pyawi",
+          "kode": "91.11.09.2004",
+          "nama": "Pyawi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawyatami",
+          "kode": "91.11.09.2005",
+          "nama": "Sawyatami",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wambes",
+          "kode": "91.11.09.2006",
+          "nama": "Wambes",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_uskwar",
+          "kode": "91.11.09.2007",
+          "nama": "Uskwar",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_yaffi",
+      "kode": "91.11.10",
+      "nama": "Yaffi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_yabanda",
+          "kode": "91.11.10.2001",
+          "nama": "Yabanda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yuruf",
+          "kode": "91.11.10.2002",
+          "nama": "Yuruf",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_amgotro",
+          "kode": "91.11.10.2003",
+          "nama": "Amgotro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jifanggry",
+          "kode": "91.11.10.2004",
+          "nama": "Jifanggry",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_monggoafi",
+          "kode": "91.11.10.2005",
+          "nama": "Monggoafi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fafenumbu",
+          "kode": "91.11.10.2006",
+          "nama": "Fafenumbu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_akarinda",
+          "kode": "91.11.10.2007",
+          "nama": "Akarinda",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kaisenar",
+      "kode": "91.11.11",
+      "nama": "Kaisenar",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kaisenar",
+          "kode": "91.11.11.2001",
+          "nama": "Kaisenar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kiambra",
+          "kode": "91.11.11.2002",
+          "nama": "Kiambra",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liket",
+          "kode": "91.11.11.2003",
+          "nama": "Liket",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onam",
+          "kode": "91.11.11.2004",
+          "nama": "Onam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tefanma_satu",
+          "kode": "91.11.11.2005",
+          "nama": "Tefanma Satu",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

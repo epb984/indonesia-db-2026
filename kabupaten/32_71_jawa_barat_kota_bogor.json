@@ -1,0 +1,471 @@
+{
+  "provinsi": {
+    "key": "jawa_barat",
+    "kode": "32",
+    "nama": "Jawa Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kota_bogor",
+    "kode": "32.71",
+    "nama": "Kota Bogor",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 6,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 68,
+    "jumlah_desa_kelurahan": 68
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_bogor_selatan",
+      "kode": "32.71.01",
+      "nama": "Bogor Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_batu_tulis",
+          "kode": "32.71.01.1001",
+          "nama": "Batu Tulis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bondongan",
+          "kode": "32.71.01.1002",
+          "nama": "Bondongan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_empang",
+          "kode": "32.71.01.1003",
+          "nama": "Empang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lawanggintung",
+          "kode": "32.71.01.1004",
+          "nama": "Lawanggintung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pamoyanan",
+          "kode": "32.71.01.1005",
+          "nama": "Pamoyanan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rangga_mekar",
+          "kode": "32.71.01.1006",
+          "nama": "Rangga Mekar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mulya_harja",
+          "kode": "32.71.01.1007",
+          "nama": "Mulya Harja",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cikaret",
+          "kode": "32.71.01.1008",
+          "nama": "Cikaret",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bojong_kerta",
+          "kode": "32.71.01.1009",
+          "nama": "Bojong Kerta",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rancamaya",
+          "kode": "32.71.01.1010",
+          "nama": "Rancamaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kertamaya",
+          "kode": "32.71.01.1011",
+          "nama": "Kertamaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_harjasari",
+          "kode": "32.71.01.1012",
+          "nama": "Harjasari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_muara_sari",
+          "kode": "32.71.01.1013",
+          "nama": "Muara Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_genteng",
+          "kode": "32.71.01.1014",
+          "nama": "Genteng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pakuan",
+          "kode": "32.71.01.1015",
+          "nama": "Pakuan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipaku",
+          "kode": "32.71.01.1016",
+          "nama": "Cipaku",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bogor_timur",
+      "kode": "32.71.02",
+      "nama": "Bogor Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sukasari",
+          "kode": "32.71.02.1001",
+          "nama": "Sukasari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baranangsiang",
+          "kode": "32.71.02.1002",
+          "nama": "Baranangsiang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_katulampa",
+          "kode": "32.71.02.1003",
+          "nama": "Katulampa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sindangsari",
+          "kode": "32.71.02.1004",
+          "nama": "Sindangsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sindangrasa",
+          "kode": "32.71.02.1005",
+          "nama": "Sindangrasa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tajur",
+          "kode": "32.71.02.1006",
+          "nama": "Tajur",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bogor_tengah",
+      "kode": "32.71.03",
+      "nama": "Bogor Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_gudang",
+          "kode": "32.71.03.1001",
+          "nama": "Gudang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_paledang",
+          "kode": "32.71.03.1002",
+          "nama": "Paledang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pabaton",
+          "kode": "32.71.03.1003",
+          "nama": "Pabaton",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cibogor",
+          "kode": "32.71.03.1004",
+          "nama": "Cibogor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_babakan",
+          "kode": "32.71.03.1005",
+          "nama": "Babakan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sempur",
+          "kode": "32.71.03.1006",
+          "nama": "Sempur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tegallega",
+          "kode": "32.71.03.1007",
+          "nama": "Tegallega",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_babakan_pasar",
+          "kode": "32.71.03.1008",
+          "nama": "Babakan Pasar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panaragan",
+          "kode": "32.71.03.1009",
+          "nama": "Panaragan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ciwaringin",
+          "kode": "32.71.03.1010",
+          "nama": "Ciwaringin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebon_kalapa",
+          "kode": "32.71.03.1011",
+          "nama": "Kebon Kalapa",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bogor_barat",
+      "kode": "32.71.04",
+      "nama": "Bogor Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_menteng",
+          "kode": "32.71.04.1001",
+          "nama": "Menteng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sindang_barang",
+          "kode": "32.71.04.1002",
+          "nama": "Sindang Barang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bubulak",
+          "kode": "32.71.04.1003",
+          "nama": "Bubulak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_marga_jaya",
+          "kode": "32.71.04.1004",
+          "nama": "Marga jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_balumbang_jaya",
+          "kode": "32.71.04.1005",
+          "nama": "Balumbang Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_situ_gede",
+          "kode": "32.71.04.1006",
+          "nama": "Situ Gede",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_semplak",
+          "kode": "32.71.04.1007",
+          "nama": "Semplak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cilendek_barat",
+          "kode": "32.71.04.1008",
+          "nama": "Cilendek Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cilendek_timur",
+          "kode": "32.71.04.1009",
+          "nama": "Cilendek Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_curug_mekar",
+          "kode": "32.71.04.1010",
+          "nama": "Curug Mekar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_curug",
+          "kode": "32.71.04.1011",
+          "nama": "Curug",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasir_jaya",
+          "kode": "32.71.04.1012",
+          "nama": "Pasir Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasir_kuda",
+          "kode": "32.71.04.1013",
+          "nama": "Pasir Kuda",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasir_mulya",
+          "kode": "32.71.04.1014",
+          "nama": "Pasir Mulya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_batu",
+          "kode": "32.71.04.1015",
+          "nama": "Gunung Batu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_loji",
+          "kode": "32.71.04.1016",
+          "nama": "Loji",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bogor_utara",
+      "kode": "32.71.05",
+      "nama": "Bogor Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bantarjati",
+          "kode": "32.71.05.1001",
+          "nama": "Bantarjati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tegal_gundil",
+          "kode": "32.71.05.1002",
+          "nama": "Tegal Gundil",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedung_halang",
+          "kode": "32.71.05.1003",
+          "nama": "Kedung Halang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ciparigi",
+          "kode": "32.71.05.1004",
+          "nama": "Ciparigi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cibuluh",
+          "kode": "32.71.05.1005",
+          "nama": "Cibuluh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ciluar",
+          "kode": "32.71.05.1006",
+          "nama": "Ciluar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanah_baru",
+          "kode": "32.71.05.1007",
+          "nama": "Tanah Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cimahpar",
+          "kode": "32.71.05.1008",
+          "nama": "Cimahpar",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanah_sareal",
+      "kode": "32.71.06",
+      "nama": "Tanah Sareal",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanah_sareal",
+          "kode": "32.71.06.1001",
+          "nama": "Tanah Sareal",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebon_pedes",
+          "kode": "32.71.06.1002",
+          "nama": "Kebon Pedes",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedung_badak",
+          "kode": "32.71.06.1003",
+          "nama": "Kedung Badak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukaresmi",
+          "kode": "32.71.06.1004",
+          "nama": "Sukaresmi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedung_waringin",
+          "kode": "32.71.06.1005",
+          "nama": "Kedung Waringin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedung_jaya",
+          "kode": "32.71.06.1006",
+          "nama": "Kedung Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukadamai",
+          "kode": "32.71.06.1007",
+          "nama": "Sukadamai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mekar_wangi",
+          "kode": "32.71.06.1008",
+          "nama": "Mekar Wangi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kencana",
+          "kode": "32.71.06.1009",
+          "nama": "Kencana",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kayu_manis",
+          "kode": "32.71.06.1010",
+          "nama": "Kayu Manis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cibadak",
+          "kode": "32.71.06.1011",
+          "nama": "Cibadak",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

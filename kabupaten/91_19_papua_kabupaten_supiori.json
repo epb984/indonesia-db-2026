@@ -1,0 +1,284 @@
+{
+  "provinsi": {
+    "key": "papua",
+    "kode": "91",
+    "nama": "Papua"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_supiori",
+    "kode": "91.19",
+    "nama": "Kabupaten Supiori",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 38,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 38
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_supiori_selatan",
+      "kode": "91.19.01",
+      "nama": "Supiori Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_fanindi",
+          "kode": "91.19.01.2003",
+          "nama": "Fanindi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_odori",
+          "kode": "91.19.01.2004",
+          "nama": "Odori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_biniki",
+          "kode": "91.19.01.2010",
+          "nama": "Biniki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_didiabolo",
+          "kode": "91.19.01.2011",
+          "nama": "Didiabolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warbefondi",
+          "kode": "91.19.01.2015",
+          "nama": "Warbefondi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_awaki",
+          "kode": "91.19.01.2016",
+          "nama": "Awaki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maryaidori",
+          "kode": "91.19.01.2019",
+          "nama": "Maryaidori",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_supiori_utara",
+      "kode": "91.19.02",
+      "nama": "Supiori Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_warsa",
+          "kode": "91.19.02.2003",
+          "nama": "Warsa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warbor",
+          "kode": "91.19.02.2008",
+          "nama": "Warbor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kobari_jaya",
+          "kode": "91.19.02.2009",
+          "nama": "Kobari Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fanjur",
+          "kode": "91.19.02.2010",
+          "nama": "Fanjur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puweri",
+          "kode": "91.19.02.2015",
+          "nama": "Puweri",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_supiori_timur",
+      "kode": "91.19.03",
+      "nama": "Supiori Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_yawerma",
+          "kode": "91.19.03.2001",
+          "nama": "Yawerma",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wombonda",
+          "kode": "91.19.03.2002",
+          "nama": "Wombonda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marsram",
+          "kode": "91.19.03.2003",
+          "nama": "Marsram",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_duber",
+          "kode": "91.19.03.2004",
+          "nama": "Duber",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sauyas",
+          "kode": "91.19.03.2005",
+          "nama": "Sauyas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wafor",
+          "kode": "91.19.03.2006",
+          "nama": "Wafor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sorendidori",
+          "kode": "91.19.03.2007",
+          "nama": "Sorendidori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waryesi",
+          "kode": "91.19.03.2008",
+          "nama": "Waryesi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_syurdori",
+          "kode": "91.19.03.2009",
+          "nama": "Syurdori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_douwbo",
+          "kode": "91.19.03.2010",
+          "nama": "Douwbo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kepulauan_aruri",
+      "kode": "91.19.04",
+      "nama": "Kepulauan Aruri",
+      "desa_kelurahan": [
+        {
+          "key": "desa_rayori",
+          "kode": "91.19.04.2001",
+          "nama": "Rayori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mbrurwandi",
+          "kode": "91.19.04.2002",
+          "nama": "Mbrurwandi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manggonswan",
+          "kode": "91.19.04.2003",
+          "nama": "Manggonswan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wongkeina",
+          "kode": "91.19.04.2004",
+          "nama": "Wongkeina",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yamnaisu",
+          "kode": "91.19.04.2005",
+          "nama": "Yamnaisu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aruri",
+          "kode": "91.19.04.2006",
+          "nama": "Aruri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_imbirsbari",
+          "kode": "91.19.04.2007",
+          "nama": "Imbirsbari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ineki",
+          "kode": "91.19.04.2008",
+          "nama": "Ineki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_insumbrei",
+          "kode": "91.19.04.2009",
+          "nama": "Insumbrei",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_supiori_barat",
+      "kode": "91.19.05",
+      "nama": "Supiori Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waryei",
+          "kode": "91.19.05.2001",
+          "nama": "Waryei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koiryakam",
+          "kode": "91.19.05.2002",
+          "nama": "Koiryakam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wayori",
+          "kode": "91.19.05.2003",
+          "nama": "Wayori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_amyas",
+          "kode": "91.19.05.2004",
+          "nama": "Amyas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_napisndi",
+          "kode": "91.19.05.2005",
+          "nama": "Napisndi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_masyai",
+          "kode": "91.19.05.2006",
+          "nama": "Masyai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mapia",
+          "kode": "91.19.05.2007",
+          "nama": "Mapia",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

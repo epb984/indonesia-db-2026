@@ -1,0 +1,459 @@
+{
+  "provinsi": {
+    "key": "kepulauan_bangka_belitung",
+    "kode": "19",
+    "nama": "Kepulauan Bangka Belitung"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_bangka_barat",
+    "kode": "19.05",
+    "nama": "Kabupaten Bangka Barat",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 6,
+    "jumlah_desa": 60,
+    "jumlah_kelurahan": 6,
+    "jumlah_desa_kelurahan": 66
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_mentok",
+      "kode": "19.05.01",
+      "nama": "Mentok",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung",
+          "kode": "19.05.01.1001",
+          "nama": "Tanjung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_daeng",
+          "kode": "19.05.01.1002",
+          "nama": "Sungai Daeng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_baru",
+          "kode": "19.05.01.1003",
+          "nama": "Sungai Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_keranggan",
+          "kode": "19.05.01.1008",
+          "nama": "Keranggan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_menjelang",
+          "kode": "19.05.01.1009",
+          "nama": "Menjelang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_air_putih",
+          "kode": "19.05.01.2004",
+          "nama": "Air Putih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_belo",
+          "kode": "19.05.01.2005",
+          "nama": "Air Belo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_belo_laut",
+          "kode": "19.05.01.2006",
+          "nama": "Belo Laut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_limau",
+          "kode": "19.05.01.2007",
+          "nama": "Air Limau",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_simpang_teritip",
+      "kode": "19.05.02",
+      "nama": "Simpang Teritip",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pelangas",
+          "kode": "19.05.02.2001",
+          "nama": "Pelangas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kundi",
+          "kode": "19.05.02.2002",
+          "nama": "Kundi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mayang",
+          "kode": "19.05.02.2003",
+          "nama": "Mayang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peradong",
+          "kode": "19.05.02.2004",
+          "nama": "Peradong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_nyatoh",
+          "kode": "19.05.02.2005",
+          "nama": "Air Nyatoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_berang",
+          "kode": "19.05.02.2006",
+          "nama": "Berang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rambat",
+          "kode": "19.05.02.2007",
+          "nama": "Rambat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang_gong",
+          "kode": "19.05.02.2008",
+          "nama": "Simpang Gong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang_tiga",
+          "kode": "19.05.02.2009",
+          "nama": "Simpang Tiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ibul",
+          "kode": "19.05.02.2010",
+          "nama": "Ibul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangek",
+          "kode": "19.05.02.2011",
+          "nama": "Pangek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_terak",
+          "kode": "19.05.02.2012",
+          "nama": "Bukit Terak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_menduyung",
+          "kode": "19.05.02.2013",
+          "nama": "Air Menduyung",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jebus",
+      "kode": "19.05.03",
+      "nama": "Jebus",
+      "desa_kelurahan": [
+        {
+          "key": "desa_jebus",
+          "kode": "19.05.03.2001",
+          "nama": "Jebus",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_buluh",
+          "kode": "19.05.03.2002",
+          "nama": "Sungai Buluh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbak_petar",
+          "kode": "19.05.03.2003",
+          "nama": "Tumbak Petar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limbung",
+          "kode": "19.05.03.2004",
+          "nama": "Limbung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rukam",
+          "kode": "19.05.03.2005",
+          "nama": "Rukam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ranggi_asam",
+          "kode": "19.05.03.2008",
+          "nama": "Ranggi Asam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ketap",
+          "kode": "19.05.03.2009",
+          "nama": "Ketap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mislak",
+          "kode": "19.05.03.2018",
+          "nama": "Mislak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pebuar",
+          "kode": "19.05.03.2019",
+          "nama": "Pebuar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinar_manik",
+          "kode": "19.05.03.2020",
+          "nama": "Sinar Manik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_kuang",
+          "kode": "19.05.03.2021",
+          "nama": "Air Kuang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kelapa",
+      "kode": "19.05.04",
+      "nama": "Kelapa",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kelapa",
+          "kode": "19.05.04.1001",
+          "nama": "Kelapa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_mancung",
+          "kode": "19.05.04.2002",
+          "nama": "Mancung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kayu_arang",
+          "kode": "19.05.04.2003",
+          "nama": "Kayu Arang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pusuk",
+          "kode": "19.05.04.2004",
+          "nama": "Pusuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dendang",
+          "kode": "19.05.04.2005",
+          "nama": "Dendang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kacung",
+          "kode": "19.05.04.2006",
+          "nama": "Kacung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinar_sari",
+          "kode": "19.05.04.2007",
+          "nama": "Sinar Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beruas",
+          "kode": "19.05.04.2008",
+          "nama": "Beruas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tebing",
+          "kode": "19.05.04.2009",
+          "nama": "Tebing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_terentang",
+          "kode": "19.05.04.2010",
+          "nama": "Terentang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuik",
+          "kode": "19.05.04.2011",
+          "nama": "Tuik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tugang",
+          "kode": "19.05.04.2012",
+          "nama": "Tugang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_bulin",
+          "kode": "19.05.04.2013",
+          "nama": "Air Bulin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangkal_beras",
+          "kode": "19.05.04.2014",
+          "nama": "Pangkal Beras",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tempilang",
+      "kode": "19.05.05",
+      "nama": "Tempilang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tempilang",
+          "kode": "19.05.05.2001",
+          "nama": "Tempilang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_niur",
+          "kode": "19.05.05.2002",
+          "nama": "Tanjung Niur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sangku",
+          "kode": "19.05.05.2003",
+          "nama": "Sangku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buyan_kelumbi",
+          "kode": "19.05.05.2004",
+          "nama": "Buyan Kelumbi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_penyampak",
+          "kode": "19.05.05.2005",
+          "nama": "Penyampak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_benteng_kota",
+          "kode": "19.05.05.2006",
+          "nama": "Benteng Kota",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_lintang",
+          "kode": "19.05.05.2007",
+          "nama": "Air Lintang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinar_surya",
+          "kode": "19.05.05.2008",
+          "nama": "Sinar Surya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang_yul",
+          "kode": "19.05.05.2009",
+          "nama": "Simpang Yul",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_parittiga",
+      "kode": "19.05.06",
+      "nama": "Parittiga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sekar_biru",
+          "kode": "19.05.06.2001",
+          "nama": "Sekar Biru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_telak",
+          "kode": "19.05.06.2002",
+          "nama": "Telak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cupat",
+          "kode": "19.05.06.2003",
+          "nama": "Cupat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bakit",
+          "kode": "19.05.06.2004",
+          "nama": "Bakit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puput",
+          "kode": "19.05.06.2005",
+          "nama": "Puput",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_gantang",
+          "kode": "19.05.06.2006",
+          "nama": "Air Gantang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kelabat",
+          "kode": "19.05.06.2007",
+          "nama": "Kelabat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapit",
+          "kode": "19.05.06.2008",
+          "nama": "Kapit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_semulut",
+          "kode": "19.05.06.2009",
+          "nama": "Semulut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teluk_limau",
+          "kode": "19.05.06.2010",
+          "nama": "Teluk Limau",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

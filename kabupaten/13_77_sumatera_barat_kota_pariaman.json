@@ -1,0 +1,475 @@
+{
+  "provinsi": {
+    "key": "sumatera_barat",
+    "kode": "13",
+    "nama": "Sumatera Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kota_pariaman",
+    "kode": "13.77",
+    "nama": "Kota Pariaman",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 4,
+    "jumlah_desa": 55,
+    "jumlah_kelurahan": 16,
+    "jumlah_desa_kelurahan": 71
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_pariaman_tengah",
+      "kode": "13.77.01",
+      "nama": "Pariaman Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_karan_aur",
+          "kode": "13.77.01.1001",
+          "nama": "Karan Aur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_perak",
+          "kode": "13.77.01.1002",
+          "nama": "Kampung Perak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lohong",
+          "kode": "13.77.01.1003",
+          "nama": "Lohong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasir",
+          "kode": "13.77.01.1004",
+          "nama": "Pasir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_pondok",
+          "kode": "13.77.01.1005",
+          "nama": "Kampung Pondok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_ii",
+          "kode": "13.77.01.1006",
+          "nama": "Pondok II",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_jawa_i",
+          "kode": "13.77.01.1007",
+          "nama": "Kampung Jawa I",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_jawa_ii",
+          "kode": "13.77.01.1008",
+          "nama": "Kampung Jawa II",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_alai_gelombang",
+          "kode": "13.77.01.1009",
+          "nama": "Alai Gelombang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jawi_jawi_i",
+          "kode": "13.77.01.1010",
+          "nama": "Jawi Jawi I",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jawi_jawi_ii",
+          "kode": "13.77.01.1011",
+          "nama": "Jawi Jawi II",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jalan_baru",
+          "kode": "13.77.01.1012",
+          "nama": "Jalan Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_taratak",
+          "kode": "13.77.01.1013",
+          "nama": "Taratak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jalan_kereta_api",
+          "kode": "13.77.01.1014",
+          "nama": "Jalan Kereta Api",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ujung_batung",
+          "kode": "13.77.01.1015",
+          "nama": "Ujung Batung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jati_hilir",
+          "kode": "13.77.01.1016",
+          "nama": "Jati Hilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_pauh_barat",
+          "kode": "13.77.01.2017",
+          "nama": "Pauh Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pauh_timur",
+          "kode": "13.77.01.2018",
+          "nama": "Pauh Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rawang",
+          "kode": "13.77.01.2019",
+          "nama": "Rawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampung_baru",
+          "kode": "13.77.01.2020",
+          "nama": "Kampung Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cimparuh",
+          "kode": "13.77.01.2021",
+          "nama": "Cimparuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jati_mudik",
+          "kode": "13.77.01.2025",
+          "nama": "Jati Mudik",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pariaman_utara",
+      "kode": "13.77.02",
+      "nama": "Pariaman Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ampalu",
+          "kode": "13.77.02.2005",
+          "nama": "Ampalu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_apar",
+          "kode": "13.77.02.2006",
+          "nama": "Apar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_sabar",
+          "kode": "13.77.02.2007",
+          "nama": "Tanjung Sabar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cubadak_air_selatan",
+          "kode": "13.77.02.2008",
+          "nama": "Cubadak Air Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sikapak_barat",
+          "kode": "13.77.02.2009",
+          "nama": "Sikapak Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sikapak_timur",
+          "kode": "13.77.02.2010",
+          "nama": "Sikapak Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manggung",
+          "kode": "13.77.02.2011",
+          "nama": "Manggung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cubadak_air_utara",
+          "kode": "13.77.02.2012",
+          "nama": "Cubadak Air Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tungkal_selatan",
+          "kode": "13.77.02.2013",
+          "nama": "Tungkal Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_naras_hilir",
+          "kode": "13.77.02.2014",
+          "nama": "Naras Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_naras_i",
+          "kode": "13.77.02.2015",
+          "nama": "Naras I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balai_naras",
+          "kode": "13.77.02.2016",
+          "nama": "Balai Naras",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang_birik_birik",
+          "kode": "13.77.02.2017",
+          "nama": "Padang Birik Birik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sintuk",
+          "kode": "13.77.02.2018",
+          "nama": "Sintuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_rambai",
+          "kode": "13.77.02.2019",
+          "nama": "Sungai Rambai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tungkal_utara",
+          "kode": "13.77.02.2020",
+          "nama": "Tungkal Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cubadak_air",
+          "kode": "13.77.02.2021",
+          "nama": "Cubadak Air",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pariaman_selatan",
+      "kode": "13.77.03",
+      "nama": "Pariaman Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pasir_sunur",
+          "kode": "13.77.03.2006",
+          "nama": "Pasir Sunur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balai_kurai_taji",
+          "kode": "13.77.03.2007",
+          "nama": "Balai Kurai Taji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pauh_kurai_taji",
+          "kode": "13.77.03.2008",
+          "nama": "Pauh Kurai Taji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang",
+          "kode": "13.77.03.2009",
+          "nama": "Simpang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toboh_palabah",
+          "kode": "13.77.03.2010",
+          "nama": "Toboh Palabah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marabau",
+          "kode": "13.77.03.2011",
+          "nama": "Marabau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batang_tajongkek",
+          "kode": "13.77.03.2012",
+          "nama": "Batang Tajongkek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sikabu",
+          "kode": "13.77.03.2013",
+          "nama": "Sikabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_kasai",
+          "kode": "13.77.03.2014",
+          "nama": "Sungai Kasai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_palak_aneh",
+          "kode": "13.77.03.2015",
+          "nama": "Palak Aneh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampung_apar",
+          "kode": "13.77.03.2016",
+          "nama": "Kampung Apar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marunggi",
+          "kode": "13.77.03.2017",
+          "nama": "Marunggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taluk",
+          "kode": "13.77.03.2018",
+          "nama": "Taluk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang_cakur",
+          "kode": "13.77.03.2019",
+          "nama": "Padang Cakur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_punggung_lading",
+          "kode": "13.77.03.2020",
+          "nama": "Punggung Lading",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rambai",
+          "kode": "13.77.03.2021",
+          "nama": "Rambai",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pariaman_timur",
+      "kode": "13.77.04",
+      "nama": "Pariaman Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_talago_sarik",
+          "kode": "13.77.04.2001",
+          "nama": "Talago Sarik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pakasai",
+          "kode": "13.77.04.2002",
+          "nama": "Pakasai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampung_baru_padusunan",
+          "kode": "13.77.04.2003",
+          "nama": "Kampung Baru Padusunan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampung_gadang",
+          "kode": "13.77.04.2004",
+          "nama": "Kampung Gadang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_marapak",
+          "kode": "13.77.04.2005",
+          "nama": "Koto Marapak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batang_kabung",
+          "kode": "13.77.04.2006",
+          "nama": "Batang Kabung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bato",
+          "kode": "13.77.04.2007",
+          "nama": "Bato",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_santok",
+          "kode": "13.77.04.2008",
+          "nama": "Air Santok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cubadak_mentawai",
+          "kode": "13.77.04.2009",
+          "nama": "Cubadak Mentawai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_sirah",
+          "kode": "13.77.04.2010",
+          "nama": "Sungai Sirah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_pasak",
+          "kode": "13.77.04.2011",
+          "nama": "Sungai Pasak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bungo_tanjung",
+          "kode": "13.77.04.2012",
+          "nama": "Bungo Tanjung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampung_tangah",
+          "kode": "13.77.04.2013",
+          "nama": "Kampung Tangah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampung_kandang",
+          "kode": "13.77.04.2014",
+          "nama": "Kampung Kandang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaluat",
+          "kode": "13.77.04.2015",
+          "nama": "Kaluat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kajai",
+          "kode": "13.77.04.2016",
+          "nama": "Kajai",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "provinsi": {
+    "key": "sulawesi_tenggara",
+    "kode": "74",
+    "nama": "Sulawesi Tenggara"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_buton_selatan",
+    "kode": "74.15",
+    "nama": "Kabupaten Buton Selatan",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 7,
+    "jumlah_desa": 60,
+    "jumlah_kelurahan": 10,
+    "jumlah_desa_kelurahan": 70
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_batauga",
+      "kode": "74.15.01",
+      "nama": "Batauga",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_busoa",
+          "kode": "74.15.01.1002",
+          "nama": "Busoa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_laompo",
+          "kode": "74.15.01.1003",
+          "nama": "Laompo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_masiri",
+          "kode": "74.15.01.1004",
+          "nama": "Masiri",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_majapahit",
+          "kode": "74.15.01.1005",
+          "nama": "Majapahit",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lakambau",
+          "kode": "74.15.01.1010",
+          "nama": "Lakambau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_molagina",
+          "kode": "74.15.01.1011",
+          "nama": "Molagina",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bandar_batauga",
+          "kode": "74.15.01.1012",
+          "nama": "Bandar Batauga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lawela",
+          "kode": "74.15.01.2001",
+          "nama": "Lawela",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bola",
+          "kode": "74.15.01.2006",
+          "nama": "Bola",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_poogalampa",
+          "kode": "74.15.01.2007",
+          "nama": "Poogalampa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lawela_selatan",
+          "kode": "74.15.01.2008",
+          "nama": "Lawela Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lampanairi",
+          "kode": "74.15.01.2009",
+          "nama": "Lampanairi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sampolawa",
+      "kode": "74.15.02",
+      "nama": "Sampolawa",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_katilombu",
+          "kode": "74.15.02.1003",
+          "nama": "Katilombu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jaya_bakti",
+          "kode": "74.15.02.1004",
+          "nama": "Jaya Bakti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_todombulu",
+          "kode": "74.15.02.1005",
+          "nama": "Todombulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_bangun",
+          "kode": "74.15.02.2001",
+          "nama": "Bangun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wawoangi",
+          "kode": "74.15.02.2002",
+          "nama": "Wawoangi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunung_sejuk",
+          "kode": "74.15.02.2006",
+          "nama": "Gunung Sejuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sandang_pangan",
+          "kode": "74.15.02.2007",
+          "nama": "Sandang Pangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hendea",
+          "kode": "74.15.02.2008",
+          "nama": "Hendea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tira",
+          "kode": "74.15.02.2009",
+          "nama": "Tira",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bahari",
+          "kode": "74.15.02.2010",
+          "nama": "Bahari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gerak_makmur",
+          "kode": "74.15.02.2011",
+          "nama": "Gerak Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lipu_mangau",
+          "kode": "74.15.02.2012",
+          "nama": "Lipu Mangau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bahari_dua",
+          "kode": "74.15.02.2013",
+          "nama": "Bahari Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bahari_tiga",
+          "kode": "74.15.02.2014",
+          "nama": "Bahari Tiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_windu_makmur",
+          "kode": "74.15.02.2015",
+          "nama": "Windu Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watiginanda",
+          "kode": "74.15.02.2016",
+          "nama": "Watiginanda",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lapandewa",
+      "kode": "74.15.03",
+      "nama": "Lapandewa",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lapandewa_makmur",
+          "kode": "74.15.03.2001",
+          "nama": "Lapandewa Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gaya_baru",
+          "kode": "74.15.03.2002",
+          "nama": "Gaya Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_burangasi_rumbia",
+          "kode": "74.15.03.2003",
+          "nama": "Burangasi Rumbia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_burangasi",
+          "kode": "74.15.03.2004",
+          "nama": "Burangasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lapandewa_kaindea",
+          "kode": "74.15.03.2005",
+          "nama": "Lapandewa Kaindea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lapandewa",
+          "kode": "74.15.03.2006",
+          "nama": "Lapandewa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lapandewa_jaya",
+          "kode": "74.15.03.2007",
+          "nama": "Lapandewa Jaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_batu_atas",
+      "kode": "74.15.04",
+      "nama": "Batu Atas",
+      "desa_kelurahan": [
+        {
+          "key": "desa_batuatas_liwu",
+          "kode": "74.15.04.2001",
+          "nama": "Batuatas Liwu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batuatas_barat",
+          "kode": "74.15.04.2002",
+          "nama": "Batuatas Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wacuala",
+          "kode": "74.15.04.2003",
+          "nama": "Wacuala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_atas_timur",
+          "kode": "74.15.04.2004",
+          "nama": "Batu Atas Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tolando_jaya",
+          "kode": "74.15.04.2005",
+          "nama": "Tolando Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taduasa",
+          "kode": "74.15.04.2006",
+          "nama": "Taduasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wambongi",
+          "kode": "74.15.04.2007",
+          "nama": "Wambongi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siompu_barat",
+      "kode": "74.15.05",
+      "nama": "Siompu Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_molona",
+          "kode": "74.15.05.2001",
+          "nama": "Molona",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mbanua",
+          "kode": "74.15.05.2002",
+          "nama": "Mbanua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lalole",
+          "kode": "74.15.05.2003",
+          "nama": "Lalole",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watuampara",
+          "kode": "74.15.05.2004",
+          "nama": "Watuampara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_katampe",
+          "kode": "74.15.05.2005",
+          "nama": "Katampe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamaninggara",
+          "kode": "74.15.05.2006",
+          "nama": "Lamaninggara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kamoali",
+          "kode": "74.15.05.2007",
+          "nama": "Kamoali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mokobeau",
+          "kode": "74.15.05.2008",
+          "nama": "Mokobeau",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siompu",
+      "kode": "74.15.06",
+      "nama": "Siompu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_biwinapada",
+          "kode": "74.15.06.2001",
+          "nama": "Biwinapada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaimbulawa",
+          "kode": "74.15.06.2002",
+          "nama": "Kaimbulawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakinamboro",
+          "kode": "74.15.06.2003",
+          "nama": "Wakinamboro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tongali",
+          "kode": "74.15.06.2004",
+          "nama": "Tongali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lontoi",
+          "kode": "74.15.06.2005",
+          "nama": "Lontoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karae",
+          "kode": "74.15.06.2006",
+          "nama": "Karae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batuawu",
+          "kode": "74.15.06.2007",
+          "nama": "Batuawu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nggulanggula",
+          "kode": "74.15.06.2008",
+          "nama": "Nggulanggula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waindawula",
+          "kode": "74.15.06.2009",
+          "nama": "Waindawula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lapara",
+          "kode": "74.15.06.2010",
+          "nama": "Lapara",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kadatua",
+      "kode": "74.15.07",
+      "nama": "Kadatua",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waonu",
+          "kode": "74.15.07.2001",
+          "nama": "Waonu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaofe",
+          "kode": "74.15.07.2002",
+          "nama": "Kaofe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_uwemaasi",
+          "kode": "74.15.07.2003",
+          "nama": "Uwemaasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lipu",
+          "kode": "74.15.07.2004",
+          "nama": "Lipu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapoa",
+          "kode": "74.15.07.2005",
+          "nama": "Kapoa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banabungi",
+          "kode": "74.15.07.2006",
+          "nama": "Banabungi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mawambunga",
+          "kode": "74.15.07.2007",
+          "nama": "Mawambunga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banabungi_selatan",
+          "kode": "74.15.07.2008",
+          "nama": "Banabungi Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marawali",
+          "kode": "74.15.07.2009",
+          "nama": "Marawali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapoa_barat",
+          "kode": "74.15.07.2010",
+          "nama": "Kapoa Barat",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "provinsi": {
+    "key": "sulawesi_selatan",
+    "kode": "73",
+    "nama": "Sulawesi Selatan"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_soppeng",
+    "kode": "73.12",
+    "nama": "Kabupaten Soppeng",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 49,
+    "jumlah_kelurahan": 21,
+    "jumlah_desa_kelurahan": 70
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_marioriwawo",
+      "kode": "73.12.01",
+      "nama": "Marioriwawo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_labessi",
+          "kode": "73.12.01.1001",
+          "nama": "Labessi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tettikenrarae",
+          "kode": "73.12.01.1002",
+          "nama": "Tettikenrarae",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_gattareng",
+          "kode": "73.12.01.2003",
+          "nama": "Gattareng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watu",
+          "kode": "73.12.01.2004",
+          "nama": "Watu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_goarie",
+          "kode": "73.12.01.2005",
+          "nama": "Goarie",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barae",
+          "kode": "73.12.01.2006",
+          "nama": "Barae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marioriaja",
+          "kode": "73.12.01.2007",
+          "nama": "Marioriaja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marioritengnga",
+          "kode": "73.12.01.2008",
+          "nama": "Marioritengnga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mariorilau",
+          "kode": "73.12.01.2009",
+          "nama": "Mariorilau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watu_toa",
+          "kode": "73.12.01.2010",
+          "nama": "Watu Toa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_congko",
+          "kode": "73.12.01.2011",
+          "nama": "Congko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gattareng_toa",
+          "kode": "73.12.01.2012",
+          "nama": "Gattareng Toa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_soga",
+          "kode": "73.12.01.2013",
+          "nama": "Soga",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_liliriaja",
+      "kode": "73.12.02",
+      "nama": "Liliriaja",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_appanang",
+          "kode": "73.12.02.1001",
+          "nama": "Appanang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jennae",
+          "kode": "73.12.02.1002",
+          "nama": "Jennae",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_galung",
+          "kode": "73.12.02.1003",
+          "nama": "Galung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_jampu",
+          "kode": "73.12.02.2005",
+          "nama": "Jampu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pattojo",
+          "kode": "73.12.02.2006",
+          "nama": "Pattojo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_timusu",
+          "kode": "73.12.02.2009",
+          "nama": "Timusu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rompegading",
+          "kode": "73.12.02.2010",
+          "nama": "Rompegading",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barang",
+          "kode": "73.12.02.2011",
+          "nama": "Barang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lilirilau",
+      "kode": "73.12.03",
+      "nama": "Lilirilau",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_ujung",
+          "kode": "73.12.03.1001",
+          "nama": "Ujung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cabenge",
+          "kode": "73.12.03.1002",
+          "nama": "Cabenge",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pajalesang",
+          "kode": "73.12.03.1003",
+          "nama": "Pajalesang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_macanre",
+          "kode": "73.12.03.1004",
+          "nama": "Macanre",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_abbanuange",
+          "kode": "73.12.03.2005",
+          "nama": "Abbanuange",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tetewatu",
+          "kode": "73.12.03.2006",
+          "nama": "Tetewatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baringeng",
+          "kode": "73.12.03.2007",
+          "nama": "Baringeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_masing",
+          "kode": "73.12.03.2009",
+          "nama": "Masing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kebo",
+          "kode": "73.12.03.2010",
+          "nama": "Kebo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parenring",
+          "kode": "73.12.03.2011",
+          "nama": "Parenring",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paroto",
+          "kode": "73.12.03.2012",
+          "nama": "Paroto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_palangiseng",
+          "kode": "73.12.03.2013",
+          "nama": "Palangiseng",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lalabata",
+      "kode": "73.12.04",
+      "nama": "Lalabata",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_lalabata_rilau",
+          "kode": "73.12.04.1001",
+          "nama": "Lalabata Rilau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ompo",
+          "kode": "73.12.04.1002",
+          "nama": "Ompo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_botto",
+          "kode": "73.12.04.1003",
+          "nama": "Botto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lemba",
+          "kode": "73.12.04.1004",
+          "nama": "Lemba",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bila",
+          "kode": "73.12.04.1005",
+          "nama": "Bila",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lapajung",
+          "kode": "73.12.04.1006",
+          "nama": "Lapajung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_salokaraja",
+          "kode": "73.12.04.1007",
+          "nama": "Salokaraja",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_maccile",
+          "kode": "73.12.04.2008",
+          "nama": "Maccile",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_umpungeng",
+          "kode": "73.12.04.2009",
+          "nama": "Umpungeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mattabulu",
+          "kode": "73.12.04.2010",
+          "nama": "Mattabulu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_marioriawa",
+      "kode": "73.12.05",
+      "nama": "Marioriawa",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_batu_batu",
+          "kode": "73.12.05.1001",
+          "nama": "Batu Batu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kaca",
+          "kode": "73.12.05.1002",
+          "nama": "Kaca",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_attang_salo",
+          "kode": "73.12.05.1003",
+          "nama": "Attang Salo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_manorang_salo",
+          "kode": "73.12.05.1004",
+          "nama": "Manorang Salo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_limpomajang",
+          "kode": "73.12.05.1005",
+          "nama": "Limpomajang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_bulue",
+          "kode": "73.12.05.2006",
+          "nama": "Bulue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panincong",
+          "kode": "73.12.05.2007",
+          "nama": "Panincong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_patampanua",
+          "kode": "73.12.05.2008",
+          "nama": "Patampanua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tellulimpoe",
+          "kode": "73.12.05.2009",
+          "nama": "Tellulimpoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laringgi",
+          "kode": "73.12.05.2010",
+          "nama": "Laringgi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_donri_donri",
+      "kode": "73.12.06",
+      "nama": "Donri-Donri",
+      "desa_kelurahan": [
+        {
+          "key": "desa_donri_donri",
+          "kode": "73.12.06.2002",
+          "nama": "Donri Donri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lalabatariaja",
+          "kode": "73.12.06.2003",
+          "nama": "Lalabatariaja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leworeng",
+          "kode": "73.12.06.2004",
+          "nama": "Leworeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labokong",
+          "kode": "73.12.06.2005",
+          "nama": "Labokong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sering",
+          "kode": "73.12.06.2006",
+          "nama": "Sering",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pesse",
+          "kode": "73.12.06.2007",
+          "nama": "Pesse",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tottong",
+          "kode": "73.12.06.2008",
+          "nama": "Tottong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kessing",
+          "kode": "73.12.06.2009",
+          "nama": "Kessing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pising",
+          "kode": "73.12.06.2010",
+          "nama": "Pising",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ganra",
+      "kode": "73.12.07",
+      "nama": "Ganra",
+      "desa_kelurahan": [
+        {
+          "key": "desa_belo",
+          "kode": "73.12.07.2001",
+          "nama": "Belo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ganra",
+          "kode": "73.12.07.2002",
+          "nama": "Ganra",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lompulle",
+          "kode": "73.12.07.2003",
+          "nama": "Lompulle",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_enrekeng",
+          "kode": "73.12.07.2004",
+          "nama": "Enrekeng",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_citta",
+      "kode": "73.12.08",
+      "nama": "Citta",
+      "desa_kelurahan": [
+        {
+          "key": "desa_citta",
+          "kode": "73.12.08.2001",
+          "nama": "Citta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampiri",
+          "kode": "73.12.08.2002",
+          "nama": "Kampiri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labae",
+          "kode": "73.12.08.2003",
+          "nama": "Labae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tinco",
+          "kode": "73.12.08.2004",
+          "nama": "Tinco",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

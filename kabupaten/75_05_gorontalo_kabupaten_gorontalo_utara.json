@@ -1,0 +1,836 @@
+{
+  "provinsi": {
+    "key": "gorontalo",
+    "kode": "75",
+    "nama": "Gorontalo"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_gorontalo_utara",
+    "kode": "75.05",
+    "nama": "Kabupaten Gorontalo Utara",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 11,
+    "jumlah_desa": 123,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 123
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_atinggola",
+      "kode": "75.05.01",
+      "nama": "Atinggola",
+      "desa_kelurahan": [
+        {
+          "key": "desa_imana",
+          "kode": "75.05.01.2003",
+          "nama": "Imana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bintana",
+          "kode": "75.05.01.2004",
+          "nama": "Bintana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buata",
+          "kode": "75.05.01.2005",
+          "nama": "Buata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pinontoyonga",
+          "kode": "75.05.01.2006",
+          "nama": "Pinontoyonga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_monggupo",
+          "kode": "75.05.01.2007",
+          "nama": "Monggupo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kotajin",
+          "kode": "75.05.01.2008",
+          "nama": "Kotajin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ilomata",
+          "kode": "75.05.01.2011",
+          "nama": "Ilomata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_iloheluma",
+          "kode": "75.05.01.2013",
+          "nama": "Iloheluma",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wapalo",
+          "kode": "75.05.01.2014",
+          "nama": "Wapalo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_posono",
+          "kode": "75.05.01.2015",
+          "nama": "Posono",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sigaso",
+          "kode": "75.05.01.2016",
+          "nama": "Sigaso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tombulilato",
+          "kode": "75.05.01.2017",
+          "nama": "Tombulilato",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kotajin_utara",
+          "kode": "75.05.01.2018",
+          "nama": "Kotajin Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oluhuta",
+          "kode": "75.05.01.2019",
+          "nama": "Oluhuta",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kwandang",
+      "kode": "75.05.02",
+      "nama": "Kwandang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pontolo",
+          "kode": "75.05.02.2001",
+          "nama": "Pontolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_molingkapoto",
+          "kode": "75.05.02.2002",
+          "nama": "Molingkapoto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leboto",
+          "kode": "75.05.02.2003",
+          "nama": "Leboto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_posso",
+          "kode": "75.05.02.2004",
+          "nama": "Posso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_titidu",
+          "kode": "75.05.02.2005",
+          "nama": "Titidu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_moluo",
+          "kode": "75.05.02.2006",
+          "nama": "Moluo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mootinelo",
+          "kode": "75.05.02.2010",
+          "nama": "Mootinelo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bualemo",
+          "kode": "75.05.02.2011",
+          "nama": "Bualemo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulalo",
+          "kode": "75.05.02.2013",
+          "nama": "Bulalo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_katialada",
+          "kode": "75.05.02.2017",
+          "nama": "Katialada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ombulodata",
+          "kode": "75.05.02.2019",
+          "nama": "Ombulodata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alata_karya",
+          "kode": "75.05.02.2021",
+          "nama": "Alata Karya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cisadane",
+          "kode": "75.05.02.2023",
+          "nama": "Cisadane",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_botuwombato",
+          "kode": "75.05.02.2024",
+          "nama": "Botuwombato",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_botungobungo",
+          "kode": "75.05.02.2025",
+          "nama": "Botungobungo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_molingkapoto_selatan",
+          "kode": "75.05.02.2026",
+          "nama": "Molingkapoto Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pontolo_atas",
+          "kode": "75.05.02.2030",
+          "nama": "Pontolo Atas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_masuru",
+          "kode": "75.05.02.2032",
+          "nama": "Masuru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_anggrek",
+      "kode": "75.05.03",
+      "nama": "Anggrek",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ilangata",
+          "kode": "75.05.03.2001",
+          "nama": "Ilangata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tolongio",
+          "kode": "75.05.03.2002",
+          "nama": "Tolongio",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tolango",
+          "kode": "75.05.03.2006",
+          "nama": "Tolango",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_popalo",
+          "kode": "75.05.03.2007",
+          "nama": "Popalo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dudepo",
+          "kode": "75.05.03.2008",
+          "nama": "Dudepo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mootilango",
+          "kode": "75.05.03.2009",
+          "nama": "Mootilango",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langge",
+          "kode": "75.05.03.2011",
+          "nama": "Langge",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tutuwoto",
+          "kode": "75.05.03.2012",
+          "nama": "Tutuwoto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hiyalooile",
+          "kode": "75.05.03.2013",
+          "nama": "Hiyalooile",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ibarat",
+          "kode": "75.05.03.2014",
+          "nama": "Ibarat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_iloheluma",
+          "kode": "75.05.03.2017",
+          "nama": "Iloheluma",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ilodulunga",
+          "kode": "75.05.03.2021",
+          "nama": "Ilodulunga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_putiana",
+          "kode": "75.05.03.2023",
+          "nama": "Putiana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_helumo",
+          "kode": "75.05.03.2024",
+          "nama": "Helumo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_datahu",
+          "kode": "75.05.03.2025",
+          "nama": "Datahu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sumalata",
+      "kode": "75.05.04",
+      "nama": "Sumalata",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bulontiyo_timur",
+          "kode": "75.05.04.2001",
+          "nama": "Bulontiyo Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulontiyo_barat",
+          "kode": "75.05.04.2002",
+          "nama": "Bulontiyo Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buloila",
+          "kode": "75.05.04.2007",
+          "nama": "Buloila",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kasia",
+          "kode": "75.05.04.2009",
+          "nama": "Kasia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kikia",
+          "kode": "75.05.04.2010",
+          "nama": "Kikia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumba",
+          "kode": "75.05.04.2012",
+          "nama": "Tumba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mebongo",
+          "kode": "75.05.04.2013",
+          "nama": "Mebongo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lelato",
+          "kode": "75.05.04.2014",
+          "nama": "Lelato",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulohenti",
+          "kode": "75.05.04.2016",
+          "nama": "Pulohenti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puncak_mandiri",
+          "kode": "75.05.04.2019",
+          "nama": "Puncak Mandiri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutakalo",
+          "kode": "75.05.04.2020",
+          "nama": "Hutakalo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tolinggula",
+      "kode": "75.05.05",
+      "nama": "Tolinggula",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tolinggula_tengah",
+          "kode": "75.05.05.2001",
+          "nama": "Tolinggula Tengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tolinggula_pantai",
+          "kode": "75.05.05.2002",
+          "nama": "Tolinggula Pantai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tolinggula_ulu",
+          "kode": "75.05.05.2003",
+          "nama": "Tolinggula Ulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limbato",
+          "kode": "75.05.05.2006",
+          "nama": "Limbato",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_papualangi",
+          "kode": "75.05.05.2007",
+          "nama": "Papualangi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_molangga",
+          "kode": "75.05.05.2008",
+          "nama": "Molangga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cempaka_putih",
+          "kode": "75.05.05.2011",
+          "nama": "Cempaka Putih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tolite_jaya",
+          "kode": "75.05.05.2014",
+          "nama": "Tolite Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ilomangga",
+          "kode": "75.05.05.2017",
+          "nama": "Ilomangga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ilotunggula",
+          "kode": "75.05.05.2018",
+          "nama": "Ilotunggula",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gentuma_raya",
+      "kode": "75.05.06",
+      "nama": "Gentuma Raya",
+      "desa_kelurahan": [
+        {
+          "key": "desa_gentuma",
+          "kode": "75.05.06.2001",
+          "nama": "Gentuma",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dumolodo",
+          "kode": "75.05.06.2002",
+          "nama": "Dumolodo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_molonggota",
+          "kode": "75.05.06.2003",
+          "nama": "Molonggota",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ipilo",
+          "kode": "75.05.06.2004",
+          "nama": "Ipilo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langke",
+          "kode": "75.05.06.2005",
+          "nama": "Langke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasalae",
+          "kode": "75.05.06.2006",
+          "nama": "Pasalae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nanati_jaya",
+          "kode": "75.05.06.2007",
+          "nama": "Nanati Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ketapang",
+          "kode": "75.05.06.2008",
+          "nama": "Ketapang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_motomingo",
+          "kode": "75.05.06.2009",
+          "nama": "Motomingo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_durian",
+          "kode": "75.05.06.2010",
+          "nama": "Durian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bohusami",
+          "kode": "75.05.06.2011",
+          "nama": "Bohusami",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tomilito",
+      "kode": "75.05.07",
+      "nama": "Tomilito",
+      "desa_kelurahan": [
+        {
+          "key": "desa_dambalo",
+          "kode": "75.05.07.2001",
+          "nama": "Dambalo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_milango",
+          "kode": "75.05.07.2002",
+          "nama": "Milango",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jembatan_merah",
+          "kode": "75.05.07.2003",
+          "nama": "Jembatan Merah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bubode",
+          "kode": "75.05.07.2004",
+          "nama": "Bubode",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leyao",
+          "kode": "75.05.07.2005",
+          "nama": "Leyao",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_molantadu",
+          "kode": "75.05.07.2006",
+          "nama": "Molantadu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_huidu_melito",
+          "kode": "75.05.07.2007",
+          "nama": "Huidu Melito",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulango_raya",
+          "kode": "75.05.07.2008",
+          "nama": "Bulango Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_karang",
+          "kode": "75.05.07.2009",
+          "nama": "Tanjung Karang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mutiara_laut",
+          "kode": "75.05.07.2010",
+          "nama": "Mutiara Laut",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ponelo_kepulauan",
+      "kode": "75.05.08",
+      "nama": "Ponelo Kepulauan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ponelo",
+          "kode": "75.05.08.2001",
+          "nama": "Ponelo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_malambe",
+          "kode": "75.05.08.2002",
+          "nama": "Malambe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_otiola",
+          "kode": "75.05.08.2003",
+          "nama": "Otiola",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tihengo",
+          "kode": "75.05.08.2004",
+          "nama": "Tihengo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_monano",
+      "kode": "75.05.09",
+      "nama": "Monano",
+      "desa_kelurahan": [
+        {
+          "key": "desa_monano",
+          "kode": "75.05.09.2001",
+          "nama": "Monano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tudi",
+          "kode": "75.05.09.2002",
+          "nama": "Tudi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_monas",
+          "kode": "75.05.09.2003",
+          "nama": "Monas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dunu",
+          "kode": "75.05.09.2004",
+          "nama": "Dunu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_garapia",
+          "kode": "75.05.09.2005",
+          "nama": "Garapia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sogu",
+          "kode": "75.05.09.2006",
+          "nama": "Sogu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pilohulata",
+          "kode": "75.05.09.2007",
+          "nama": "Pilohulata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mokonowu",
+          "kode": "75.05.09.2008",
+          "nama": "Mokonowu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tolitehuyu",
+          "kode": "75.05.09.2009",
+          "nama": "Tolitehuyu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_zuriyati",
+          "kode": "75.05.09.2010",
+          "nama": "Zuriyati",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_biau",
+      "kode": "75.05.10",
+      "nama": "Biau",
+      "desa_kelurahan": [
+        {
+          "key": "desa_biau",
+          "kode": "75.05.10.2001",
+          "nama": "Biau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_omuto",
+          "kode": "75.05.10.2002",
+          "nama": "Omuto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_luhuto",
+          "kode": "75.05.10.2003",
+          "nama": "Luhuto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_windu",
+          "kode": "75.05.10.2004",
+          "nama": "Windu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_topi",
+          "kode": "75.05.10.2005",
+          "nama": "Topi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sembihingan",
+          "kode": "75.05.10.2006",
+          "nama": "Sembihingan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_didingga",
+          "kode": "75.05.10.2007",
+          "nama": "Didingga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bualo",
+          "kode": "75.05.10.2008",
+          "nama": "Bualo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_potanga",
+          "kode": "75.05.10.2009",
+          "nama": "Potanga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bohulo",
+          "kode": "75.05.10.2010",
+          "nama": "Bohulo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sumalata_timur",
+      "kode": "75.05.11",
+      "nama": "Sumalata Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_deme_i",
+          "kode": "75.05.11.2001",
+          "nama": "Deme i",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buluwatu",
+          "kode": "75.05.11.2002",
+          "nama": "Buluwatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dulukapa",
+          "kode": "75.05.11.2003",
+          "nama": "Dulukapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_deme_ii",
+          "kode": "75.05.11.2004",
+          "nama": "Deme II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buladu",
+          "kode": "75.05.11.2005",
+          "nama": "Buladu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hulawa",
+          "kode": "75.05.11.2006",
+          "nama": "Hulawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wubudu",
+          "kode": "75.05.11.2007",
+          "nama": "Wubudu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bubalango",
+          "kode": "75.05.11.2008",
+          "nama": "Bubalango",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_motihelumo",
+          "kode": "75.05.11.2009",
+          "nama": "Motihelumo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koluwoka",
+          "kode": "75.05.11.2010",
+          "nama": "Koluwoka",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

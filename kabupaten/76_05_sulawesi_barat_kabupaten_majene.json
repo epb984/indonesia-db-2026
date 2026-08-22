@@ -1,0 +1,569 @@
+{
+  "provinsi": {
+    "key": "sulawesi_barat",
+    "kode": "76",
+    "nama": "Sulawesi Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_majene",
+    "kode": "76.05",
+    "nama": "Kabupaten Majene",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 62,
+    "jumlah_kelurahan": 20,
+    "jumlah_desa_kelurahan": 82
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_banggae",
+      "kode": "76.05.01",
+      "nama": "Banggae",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_banggae",
+          "kode": "76.05.01.1001",
+          "nama": "Banggae",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baru",
+          "kode": "76.05.01.1003",
+          "nama": "Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pangali_ali",
+          "kode": "76.05.01.1007",
+          "nama": "Pangali Ali",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_totoli",
+          "kode": "76.05.01.1009",
+          "nama": "Totoli",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rangas",
+          "kode": "76.05.01.1010",
+          "nama": "Rangas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_galung",
+          "kode": "76.05.01.1013",
+          "nama": "Galung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_palipi_soreang",
+          "kode": "76.05.01.2011",
+          "nama": "Palipi Soreang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pamboborang",
+          "kode": "76.05.01.2012",
+          "nama": "Pamboborang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pamboang",
+      "kode": "76.05.02",
+      "nama": "Pamboang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_lalampanua",
+          "kode": "76.05.02.1001",
+          "nama": "Lalampanua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sirindu",
+          "kode": "76.05.02.1002",
+          "nama": "Sirindu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_adolang",
+          "kode": "76.05.02.2003",
+          "nama": "Adolang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bababulo",
+          "kode": "76.05.02.2004",
+          "nama": "Bababulo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonde",
+          "kode": "76.05.02.2005",
+          "nama": "Bonde",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_betteng",
+          "kode": "76.05.02.2006",
+          "nama": "Betteng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simbang",
+          "kode": "76.05.02.2007",
+          "nama": "Simbang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonde_utara",
+          "kode": "76.05.02.2008",
+          "nama": "Bonde Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bababulo_utara",
+          "kode": "76.05.02.2009",
+          "nama": "Bababulo Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buttu_pamboang",
+          "kode": "76.05.02.2010",
+          "nama": "Buttu Pamboang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banua_adolang",
+          "kode": "76.05.02.2011",
+          "nama": "Banua Adolang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_adolang_dhua",
+          "kode": "76.05.02.2012",
+          "nama": "Adolang Dhua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tinambung",
+          "kode": "76.05.02.2013",
+          "nama": "Tinambung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pesuloang",
+          "kode": "76.05.02.2014",
+          "nama": "Pesuloang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balombong",
+          "kode": "76.05.02.2015",
+          "nama": "Balombong",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sendana",
+      "kode": "76.05.03",
+      "nama": "Sendana",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mosso",
+          "kode": "76.05.03.1001",
+          "nama": "Mosso",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mosso_dhua",
+          "kode": "76.05.03.1002",
+          "nama": "Mosso Dhua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_totolisi_sendana",
+          "kode": "76.05.03.2004",
+          "nama": "Totolisi Sendana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tallubanua",
+          "kode": "76.05.03.2007",
+          "nama": "Tallubanua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lalatedzong",
+          "kode": "76.05.03.2015",
+          "nama": "Lalatedzong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_binanga",
+          "kode": "76.05.03.2016",
+          "nama": "Binanga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puttada",
+          "kode": "76.05.03.2017",
+          "nama": "Puttada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paminggalan",
+          "kode": "76.05.03.2018",
+          "nama": "Paminggalan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leppangang",
+          "kode": "76.05.03.2019",
+          "nama": "Leppangang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pundau",
+          "kode": "76.05.03.2020",
+          "nama": "Pundau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sendana",
+          "kode": "76.05.03.2021",
+          "nama": "Sendana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banua_sendana",
+          "kode": "76.05.03.2022",
+          "nama": "Banua Sendana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tallubanua_utara",
+          "kode": "76.05.03.2023",
+          "nama": "Tallubanua Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limboro_rambu_rambu",
+          "kode": "76.05.03.2024",
+          "nama": "Limboro Rambu-Rambu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limbua",
+          "kode": "76.05.03.2025",
+          "nama": "Limbua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_samang",
+          "kode": "76.05.03.2026",
+          "nama": "Bukit Samang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_malunda",
+      "kode": "76.05.04",
+      "nama": "Malunda",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_malunda",
+          "kode": "76.05.04.1001",
+          "nama": "Malunda",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lamungang_batu",
+          "kode": "76.05.04.1015",
+          "nama": "Lamungang Batu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_bambangan",
+          "kode": "76.05.04.2002",
+          "nama": "Bambangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lombang",
+          "kode": "76.05.04.2004",
+          "nama": "Lombang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lombong",
+          "kode": "76.05.04.2005",
+          "nama": "Lombong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekkatta",
+          "kode": "76.05.04.2006",
+          "nama": "Mekkatta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maliaya",
+          "kode": "76.05.04.2010",
+          "nama": "Maliaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lombang_timur",
+          "kode": "76.05.04.2011",
+          "nama": "Lombang Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salutahongan",
+          "kode": "76.05.04.2012",
+          "nama": "Salutahongan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lombong_timur",
+          "kode": "76.05.04.2013",
+          "nama": "Lombong Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekkatta_selatan",
+          "kode": "76.05.04.2014",
+          "nama": "Mekkatta Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kayuangin",
+          "kode": "76.05.04.2016",
+          "nama": "Kayuangin",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ulumanda",
+      "kode": "76.05.05",
+      "nama": "Ulumanda",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kabiraan",
+          "kode": "76.05.05.2001",
+          "nama": "Kabiraan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sambabo",
+          "kode": "76.05.05.2002",
+          "nama": "Sambabo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tandeallo",
+          "kode": "76.05.05.2003",
+          "nama": "Tandeallo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulumanda",
+          "kode": "76.05.05.2004",
+          "nama": "Ulumanda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salutambung",
+          "kode": "76.05.05.2005",
+          "nama": "Salutambung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_popenga",
+          "kode": "76.05.05.2006",
+          "nama": "Popenga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sulai",
+          "kode": "76.05.05.2007",
+          "nama": "Sulai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panggalo",
+          "kode": "76.05.05.2008",
+          "nama": "Panggalo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tammerodo_sendana",
+      "kode": "76.05.06",
+      "nama": "Tammerodo Sendana",
+      "desa_kelurahan": [
+        {
+          "key": "desa_seppong",
+          "kode": "76.05.06.2001",
+          "nama": "Seppong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tammerodo",
+          "kode": "76.05.06.2002",
+          "nama": "Tammerodo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulidang",
+          "kode": "76.05.06.2003",
+          "nama": "Ulidang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tallambalao",
+          "kode": "76.05.06.2004",
+          "nama": "Tallambalao",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tammerodo_utara",
+          "kode": "76.05.06.2005",
+          "nama": "Tammerodo Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manyamba",
+          "kode": "76.05.06.2006",
+          "nama": "Manyamba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_awo",
+          "kode": "76.05.06.2007",
+          "nama": "Awo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tubo_sendana",
+      "kode": "76.05.07",
+      "nama": "Tubo Sendana",
+      "desa_kelurahan": [
+        {
+          "key": "desa_onang",
+          "kode": "76.05.07.2001",
+          "nama": "Onang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tubo",
+          "kode": "76.05.07.2002",
+          "nama": "Tubo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onang_utara",
+          "kode": "76.05.07.2003",
+          "nama": "Onang Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tubo_selatan",
+          "kode": "76.05.07.2004",
+          "nama": "Tubo Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonde_bonde",
+          "kode": "76.05.07.2005",
+          "nama": "Bonde bonde",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tubo_tengah",
+          "kode": "76.05.07.2006",
+          "nama": "Tubo Tengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tubo_poang",
+          "kode": "76.05.07.2007",
+          "nama": "Tubo Poang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_banggae_timur",
+      "kode": "76.05.08",
+      "nama": "Banggae Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_baurung",
+          "kode": "76.05.08.1001",
+          "nama": "Baurung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baruga",
+          "kode": "76.05.08.1002",
+          "nama": "Baruga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baruga_dhua",
+          "kode": "76.05.08.1003",
+          "nama": "Baruga Dhua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_labuang",
+          "kode": "76.05.08.1004",
+          "nama": "Labuang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tande",
+          "kode": "76.05.08.1005",
+          "nama": "Tande",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lembang",
+          "kode": "76.05.08.1006",
+          "nama": "Lembang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_labuang_utara",
+          "kode": "76.05.08.1007",
+          "nama": "Labuang Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tande_timur",
+          "kode": "76.05.08.1008",
+          "nama": "Tande Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_buttu_baruga",
+          "kode": "76.05.08.2009",
+          "nama": "Buttu Baruga",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

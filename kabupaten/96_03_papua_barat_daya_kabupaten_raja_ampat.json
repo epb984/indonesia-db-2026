@@ -1,0 +1,915 @@
+{
+  "provinsi": {
+    "key": "papua_barat_daya",
+    "kode": "96",
+    "nama": "Papua Barat Daya"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_raja_ampat",
+    "kode": "96.03",
+    "nama": "Kabupaten Raja Ampat",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 24,
+    "jumlah_desa": 117,
+    "jumlah_kelurahan": 4,
+    "jumlah_desa_kelurahan": 121
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_misool_misool_utara",
+      "kode": "96.03.01",
+      "nama": "Misool (Misool Utara)",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waigama",
+          "kode": "96.03.01.2001",
+          "nama": "Waigama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salafen",
+          "kode": "96.03.01.2002",
+          "nama": "Salafen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aduwei",
+          "kode": "96.03.01.2003",
+          "nama": "Aduwei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_atkari",
+          "kode": "96.03.01.2004",
+          "nama": "Atkari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_solal",
+          "kode": "96.03.01.2005",
+          "nama": "Solal",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_waigeo_utara",
+      "kode": "96.03.02",
+      "nama": "Waigeo Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kabare",
+          "kode": "96.03.02.2001",
+          "nama": "Kabare",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_andey",
+          "kode": "96.03.02.2002",
+          "nama": "Andey",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_asukweri",
+          "kode": "96.03.02.2003",
+          "nama": "Asukweri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonsayor",
+          "kode": "96.03.02.2004",
+          "nama": "Bonsayor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_darumbab",
+          "kode": "96.03.02.2005",
+          "nama": "Darumbab",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalisade",
+          "kode": "96.03.02.2006",
+          "nama": "Kalisade",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_waigeo_selatan",
+      "kode": "96.03.03",
+      "nama": "Waigeo Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_saonek",
+          "kode": "96.03.03.2001",
+          "nama": "Saonek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saporkren",
+          "kode": "96.03.03.2002",
+          "nama": "Saporkren",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yenbeser",
+          "kode": "96.03.03.2003",
+          "nama": "Yenbeser",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_friwen",
+          "kode": "96.03.03.2004",
+          "nama": "Friwen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wawiyai",
+          "kode": "96.03.03.2005",
+          "nama": "Wawiyai",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_salawati_utara",
+      "kode": "96.03.04",
+      "nama": "Salawati Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_samate",
+          "kode": "96.03.04.2001",
+          "nama": "Samate",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapatlap",
+          "kode": "96.03.04.2002",
+          "nama": "Kapatlap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jefman_barat",
+          "kode": "96.03.04.2003",
+          "nama": "Jefman Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wamega",
+          "kode": "96.03.04.2004",
+          "nama": "Wamega",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jefman_timur",
+          "kode": "96.03.04.2005",
+          "nama": "Jefman Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waidim",
+          "kode": "96.03.04.2006",
+          "nama": "Waidim",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ayau",
+      "kode": "96.03.05",
+      "nama": "Ayau",
+      "desa_kelurahan": [
+        {
+          "key": "desa_dorehkar",
+          "kode": "96.03.05.2001",
+          "nama": "Dorehkar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yenkawir",
+          "kode": "96.03.05.2002",
+          "nama": "Yenkawir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_boiseran",
+          "kode": "96.03.05.2003",
+          "nama": "Boiseran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_runi",
+          "kode": "96.03.05.2004",
+          "nama": "Runi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yenkanfan",
+          "kode": "96.03.05.2005",
+          "nama": "Yenkanfan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_misool_timur",
+      "kode": "96.03.06",
+      "nama": "Misool Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_foley",
+          "kode": "96.03.06.2001",
+          "nama": "Foley",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tomolol",
+          "kode": "96.03.06.2002",
+          "nama": "Tomolol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_usaha_jaya",
+          "kode": "96.03.06.2003",
+          "nama": "Usaha Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limalas_timur",
+          "kode": "96.03.06.2004",
+          "nama": "Limalas Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_audam",
+          "kode": "96.03.06.2005",
+          "nama": "Audam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limalas_barat",
+          "kode": "96.03.06.2006",
+          "nama": "Limalas Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_waigeo_barat",
+      "kode": "96.03.07",
+      "nama": "Waigeo Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_selpele",
+          "kode": "96.03.07.2001",
+          "nama": "Selpele",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mutus",
+          "kode": "96.03.07.2002",
+          "nama": "Mutus",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bianci",
+          "kode": "96.03.07.2003",
+          "nama": "Bianci",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saleo",
+          "kode": "96.03.07.2004",
+          "nama": "Saleo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waisilip",
+          "kode": "96.03.07.2005",
+          "nama": "Waisilip",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_waigeo_timur",
+      "kode": "96.03.08",
+      "nama": "Waigeo Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_puper",
+          "kode": "96.03.08.2001",
+          "nama": "Puper",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yenbekaki",
+          "kode": "96.03.08.2002",
+          "nama": "Yenbekaki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_urbinasopen",
+          "kode": "96.03.08.2003",
+          "nama": "Urbinasopen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yensner",
+          "kode": "96.03.08.2004",
+          "nama": "Yensner",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_teluk_mayalibit",
+      "kode": "96.03.09",
+      "nama": "Teluk Mayalibit",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lopintol",
+          "kode": "96.03.09.2001",
+          "nama": "Lopintol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warsamdin",
+          "kode": "96.03.09.2002",
+          "nama": "Warsamdin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mumes",
+          "kode": "96.03.09.2003",
+          "nama": "Mumes",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalitoko",
+          "kode": "96.03.09.2004",
+          "nama": "Kalitoko",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kofiau",
+      "kode": "96.03.10",
+      "nama": "Kofiau",
+      "desa_kelurahan": [
+        {
+          "key": "desa_dibalal",
+          "kode": "96.03.10.2001",
+          "nama": "Dibalal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tolobi",
+          "kode": "96.03.10.2002",
+          "nama": "Tolobi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_deer",
+          "kode": "96.03.10.2003",
+          "nama": "Deer",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mikiran",
+          "kode": "96.03.10.2004",
+          "nama": "Mikiran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_awat",
+          "kode": "96.03.10.2005",
+          "nama": "Awat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_meos_mansar",
+      "kode": "96.03.11",
+      "nama": "Meos Mansar",
+      "desa_kelurahan": [
+        {
+          "key": "desa_yenbekwan",
+          "kode": "96.03.11.2001",
+          "nama": "Yenbekwan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapisawar",
+          "kode": "96.03.11.2002",
+          "nama": "Kapisawar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawinggrai",
+          "kode": "96.03.11.2003",
+          "nama": "Sawinggrai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yenwaupnor",
+          "kode": "96.03.11.2004",
+          "nama": "Yenwaupnor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_arborek",
+          "kode": "96.03.11.2005",
+          "nama": "Arborek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yenbuba",
+          "kode": "96.03.11.2006",
+          "nama": "Yenbuba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kabuy",
+          "kode": "96.03.11.2007",
+          "nama": "Kabuy",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kurkapa",
+          "kode": "96.03.11.2008",
+          "nama": "Kurkapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sauandarek",
+          "kode": "96.03.11.2009",
+          "nama": "Sauandarek",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_misool_selatan",
+      "kode": "96.03.12",
+      "nama": "Misool Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_fafanlap",
+          "kode": "96.03.12.2001",
+          "nama": "Fafanlap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yellu",
+          "kode": "96.03.12.2002",
+          "nama": "Yellu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_harapan_jaya",
+          "kode": "96.03.12.2003",
+          "nama": "Harapan Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kareyepop",
+          "kode": "96.03.12.2004",
+          "nama": "Kareyepop",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dabatan",
+          "kode": "96.03.12.2005",
+          "nama": "Dabatan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_warwarbomi",
+      "kode": "96.03.13",
+      "nama": "Warwarbomi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_warwanai",
+          "kode": "96.03.13.2001",
+          "nama": "Warwanai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mnier",
+          "kode": "96.03.13.2002",
+          "nama": "Mnier",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_boni",
+          "kode": "96.03.13.2003",
+          "nama": "Boni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warkori",
+          "kode": "96.03.13.2004",
+          "nama": "Warkori",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_waigeo_barat_kepulauan",
+      "kode": "96.03.14",
+      "nama": "Waigeo Barat Kepulauan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_manyaifun",
+          "kode": "96.03.14.2001",
+          "nama": "Manyaifun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_miosmanggara",
+          "kode": "96.03.14.2002",
+          "nama": "Miosmanggara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pam",
+          "kode": "96.03.14.2003",
+          "nama": "Pam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saukabu",
+          "kode": "96.03.14.2004",
+          "nama": "Saukabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gag",
+          "kode": "96.03.14.2005",
+          "nama": "Gag",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saupapir",
+          "kode": "96.03.14.2006",
+          "nama": "Saupapir",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_misool_barat",
+      "kode": "96.03.15",
+      "nama": "Misool Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lilinta",
+          "kode": "96.03.15.2001",
+          "nama": "Lilinta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gamta",
+          "kode": "96.03.15.2002",
+          "nama": "Gamta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_biga",
+          "kode": "96.03.15.2003",
+          "nama": "Biga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapatcol",
+          "kode": "96.03.15.2004",
+          "nama": "Kapatcol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_magey",
+          "kode": "96.03.15.2005",
+          "nama": "Magey",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kepulauan_sembilan",
+      "kode": "96.03.16",
+      "nama": "Kepulauan Sembilan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_weijim_barat",
+          "kode": "96.03.16.2001",
+          "nama": "Weijim Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_weijim_timur",
+          "kode": "96.03.16.2002",
+          "nama": "Weijim Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_satokurano",
+          "kode": "96.03.16.2003",
+          "nama": "Satokurano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_tikus",
+          "kode": "96.03.16.2004",
+          "nama": "Pulau Tikus",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kota_waisai",
+      "kode": "96.03.17",
+      "nama": "Kota Waisai",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_waisai",
+          "kode": "96.03.17.1001",
+          "nama": "Waisai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sapordanco",
+          "kode": "96.03.17.1002",
+          "nama": "Sapordanco",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bonkawir",
+          "kode": "96.03.17.1003",
+          "nama": "Bonkawir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_warmasen",
+          "kode": "96.03.17.1004",
+          "nama": "Warmasen",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tiplol_mayalibit",
+      "kode": "96.03.18",
+      "nama": "Tiplol Mayalibit",
+      "desa_kelurahan": [
+        {
+          "key": "desa_go",
+          "kode": "96.03.18.2001",
+          "nama": "Go",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kabilol",
+          "kode": "96.03.18.2002",
+          "nama": "Kabilol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_arawai",
+          "kode": "96.03.18.2003",
+          "nama": "Arawai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beo",
+          "kode": "96.03.18.2004",
+          "nama": "Beo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waifoi",
+          "kode": "96.03.18.2005",
+          "nama": "Waifoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warimak",
+          "kode": "96.03.18.2006",
+          "nama": "Warimak",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_batanta_utara",
+      "kode": "96.03.19",
+      "nama": "Batanta Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_yensawai_timur",
+          "kode": "96.03.19.2001",
+          "nama": "Yensawai Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yensawai_barat",
+          "kode": "96.03.19.2002",
+          "nama": "Yensawai Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_arefi_timur",
+          "kode": "96.03.19.2003",
+          "nama": "Arefi Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_arefi_selatan",
+          "kode": "96.03.19.2004",
+          "nama": "Arefi Selatan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_salawati_barat",
+      "kode": "96.03.20",
+      "nama": "Salawati Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waibon",
+          "kode": "96.03.20.2001",
+          "nama": "Waibon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_solol",
+          "kode": "96.03.20.2002",
+          "nama": "Solol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaliam",
+          "kode": "96.03.20.2003",
+          "nama": "Kaliam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalwal",
+          "kode": "96.03.20.2004",
+          "nama": "Kalwal",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_salawati_tengah",
+      "kode": "96.03.21",
+      "nama": "Salawati Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kalobo",
+          "kode": "96.03.21.2001",
+          "nama": "Kalobo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sakabu",
+          "kode": "96.03.21.2002",
+          "nama": "Sakabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waibu",
+          "kode": "96.03.21.2003",
+          "nama": "Waibu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waijan",
+          "kode": "96.03.21.2004",
+          "nama": "Waijan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waimeci",
+          "kode": "96.03.21.2005",
+          "nama": "Waimeci",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wailabu",
+          "kode": "96.03.21.2006",
+          "nama": "Wailabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wailen",
+          "kode": "96.03.21.2007",
+          "nama": "Wailen",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_supnin",
+      "kode": "96.03.22",
+      "nama": "Supnin",
+      "desa_kelurahan": [
+        {
+          "key": "desa_rauki",
+          "kode": "96.03.22.2001",
+          "nama": "Rauki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_urai",
+          "kode": "96.03.22.2002",
+          "nama": "Urai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_duber",
+          "kode": "96.03.22.2003",
+          "nama": "Duber",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapadiri",
+          "kode": "96.03.22.2004",
+          "nama": "Kapadiri",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kepulauan_ayau",
+      "kode": "96.03.23",
+      "nama": "Kepulauan Ayau",
+      "desa_kelurahan": [
+        {
+          "key": "desa_abidon",
+          "kode": "96.03.23.2001",
+          "nama": "Abidon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rutum",
+          "kode": "96.03.23.2002",
+          "nama": "Rutum",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_reni",
+          "kode": "96.03.23.2003",
+          "nama": "Reni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meosbekwan",
+          "kode": "96.03.23.2004",
+          "nama": "Meosbekwan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_batanta_selatan",
+      "kode": "96.03.24",
+      "nama": "Batanta Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_yenanas",
+          "kode": "96.03.24.2001",
+          "nama": "Yenanas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_amdui",
+          "kode": "96.03.24.2002",
+          "nama": "Amdui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wailebet",
+          "kode": "96.03.24.2003",
+          "nama": "Wailebet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waiman",
+          "kode": "96.03.24.2004",
+          "nama": "Waiman",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

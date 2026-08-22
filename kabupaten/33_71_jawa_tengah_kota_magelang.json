@@ -1,0 +1,144 @@
+{
+  "provinsi": {
+    "key": "jawa_tengah",
+    "kode": "33",
+    "nama": "Jawa Tengah"
+  },
+  "kabupaten_kota": {
+    "key": "kota_magelang",
+    "kode": "33.71",
+    "nama": "Kota Magelang",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 3,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 17,
+    "jumlah_desa_kelurahan": 17
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_magelang_selatan",
+      "kode": "33.71.01",
+      "nama": "Magelang Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_rejowinangun_selatan",
+          "kode": "33.71.01.1003",
+          "nama": "Rejowinangun Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_magersari",
+          "kode": "33.71.01.1007",
+          "nama": "Magersari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jurangombo_utara",
+          "kode": "33.71.01.1008",
+          "nama": "Jurangombo Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jurangombo_selatan",
+          "kode": "33.71.01.1009",
+          "nama": "Jurangombo Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tidar_utara",
+          "kode": "33.71.01.1010",
+          "nama": "Tidar Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tidar_selatan",
+          "kode": "33.71.01.1011",
+          "nama": "Tidar Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_magelang_utara",
+      "kode": "33.71.02",
+      "nama": "Magelang Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_wates",
+          "kode": "33.71.02.1003",
+          "nama": "Wates",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_potrobangsan",
+          "kode": "33.71.02.1004",
+          "nama": "Potrobangsan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedungsari",
+          "kode": "33.71.02.1005",
+          "nama": "Kedungsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kramat_utara",
+          "kode": "33.71.02.1008",
+          "nama": "Kramat Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kramat_selatan",
+          "kode": "33.71.02.1009",
+          "nama": "Kramat Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_magelang_tengah",
+      "kode": "33.71.03",
+      "nama": "Magelang Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kemirirejo",
+          "kode": "33.71.03.1001",
+          "nama": "Kemirirejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cacaban",
+          "kode": "33.71.03.1002",
+          "nama": "Cacaban",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rejowinangun_utara",
+          "kode": "33.71.03.1003",
+          "nama": "Rejowinangun Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_magelang",
+          "kode": "33.71.03.1004",
+          "nama": "Magelang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panjang",
+          "kode": "33.71.03.1005",
+          "nama": "Panjang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gelangan",
+          "kode": "33.71.03.1006",
+          "nama": "Gelangan",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

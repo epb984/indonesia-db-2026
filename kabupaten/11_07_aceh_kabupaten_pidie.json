@@ -1,0 +1,4562 @@
+{
+  "provinsi": {
+    "key": "aceh",
+    "kode": "11",
+    "nama": "Aceh"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_pidie",
+    "kode": "11.07",
+    "nama": "Kabupaten Pidie",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 23,
+    "jumlah_desa": 730,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 730
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_batee",
+      "kode": "11.07.03",
+      "nama": "Batee",
+      "desa_kelurahan": [
+        {
+          "key": "desa_dayah_tuha",
+          "kode": "11.07.03.2001",
+          "nama": "Dayah Tuha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_baroh",
+          "kode": "11.07.03.2002",
+          "nama": "Dayah Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bintang_hu",
+          "kode": "11.07.03.2003",
+          "nama": "Bintang Hu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_tukok",
+          "kode": "11.07.03.2004",
+          "nama": "Pulo Tukok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_bungong",
+          "kode": "11.07.03.2005",
+          "nama": "Pulo Bungong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_geunteng_barat",
+          "kode": "11.07.03.2006",
+          "nama": "Geunteng Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_geunteng_timur",
+          "kode": "11.07.03.2007",
+          "nama": "Geunteng Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_calong_cut",
+          "kode": "11.07.03.2008",
+          "nama": "Calong Cut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_glumpang_lhee",
+          "kode": "11.07.03.2009",
+          "nama": "Glumpang Lhee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aron",
+          "kode": "11.07.03.2010",
+          "nama": "Aron",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuha",
+          "kode": "11.07.03.2011",
+          "nama": "Tuha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah",
+          "kode": "11.07.03.2012",
+          "nama": "Dayah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid",
+          "kode": "11.07.03.2013",
+          "nama": "Mesjid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meucat",
+          "kode": "11.07.03.2014",
+          "nama": "Meucat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teupin_raya",
+          "kode": "11.07.03.2015",
+          "nama": "Teupin Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rungkom",
+          "kode": "11.07.03.2016",
+          "nama": "Rungkom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mee",
+          "kode": "11.07.03.2017",
+          "nama": "Mee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_pande",
+          "kode": "11.07.03.2018",
+          "nama": "Pulo Pande",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seulatan",
+          "kode": "11.07.03.2019",
+          "nama": "Seulatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alue_lada",
+          "kode": "11.07.03.2020",
+          "nama": "Alue Lada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teupin_jeue",
+          "kode": "11.07.03.2021",
+          "nama": "Teupin Jeue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_neuheun",
+          "kode": "11.07.03.2022",
+          "nama": "Neuheun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_crueng",
+          "kode": "11.07.03.2023",
+          "nama": "Crueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kareung",
+          "kode": "11.07.03.2024",
+          "nama": "Kareung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kulee",
+          "kode": "11.07.03.2025",
+          "nama": "Kulee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kulam",
+          "kode": "11.07.03.2026",
+          "nama": "Kulam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_awe",
+          "kode": "11.07.03.2027",
+          "nama": "Awe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasi_beurandeh",
+          "kode": "11.07.03.2028",
+          "nama": "Pasi Beurandeh",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_delima",
+      "kode": "11.07.04",
+      "nama": "Delima",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tunong",
+          "kode": "11.07.04.2001",
+          "nama": "Tunong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_raya",
+          "kode": "11.07.04.2002",
+          "nama": "Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daboh",
+          "kode": "11.07.04.2003",
+          "nama": "Daboh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cut",
+          "kode": "11.07.04.2004",
+          "nama": "Cut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_reubee",
+          "kode": "11.07.04.2005",
+          "nama": "Mesjid Reubee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjong",
+          "kode": "11.07.04.2006",
+          "nama": "Tanjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_geudong",
+          "kode": "11.07.04.2007",
+          "nama": "Geudong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_reuntoh",
+          "kode": "11.07.04.2008",
+          "nama": "Reuntoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_reuba",
+          "kode": "11.07.04.2009",
+          "nama": "Reuba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krueng_reubee",
+          "kode": "11.07.04.2010",
+          "nama": "Krueng Reubee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_neulop",
+          "kode": "11.07.04.2011",
+          "nama": "Neulop",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_glee",
+          "kode": "11.07.04.2012",
+          "nama": "Glee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumbang",
+          "kode": "11.07.04.2013",
+          "nama": "Kumbang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buloh",
+          "kode": "11.07.04.2014",
+          "nama": "Buloh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bungo",
+          "kode": "11.07.04.2015",
+          "nama": "Bungo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_reubee",
+          "kode": "11.07.04.2016",
+          "nama": "Dayah Reubee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jambee",
+          "kode": "11.07.04.2017",
+          "nama": "Jambee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_baro",
+          "kode": "11.07.04.2018",
+          "nama": "Dayah Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puuk_aree",
+          "kode": "11.07.04.2019",
+          "nama": "Puuk Aree",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lhee_meunasah",
+          "kode": "11.07.04.2020",
+          "nama": "Lhee Meunasah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulee_tutue_raya",
+          "kode": "11.07.04.2021",
+          "nama": "Ulee Tutue Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_aree",
+          "kode": "11.07.04.2022",
+          "nama": "Mesjid Aree",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keutapang_aree",
+          "kode": "11.07.04.2023",
+          "nama": "Keutapang Aree",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pantee_aree",
+          "kode": "11.07.04.2024",
+          "nama": "Pantee Aree",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_tunong",
+          "kode": "11.07.04.2025",
+          "nama": "Pulo Tunong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_baroh_aree",
+          "kode": "11.07.04.2026",
+          "nama": "Pulo Baroh Aree",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keurumbok",
+          "kode": "11.07.04.2027",
+          "nama": "Keurumbok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ceurih_blang_mee",
+          "kode": "11.07.04.2028",
+          "nama": "Ceurih Blang Mee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ceurih_kupula",
+          "kode": "11.07.04.2029",
+          "nama": "Ceurih Kupula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ceurih_alue",
+          "kode": "11.07.04.2030",
+          "nama": "Ceurih Alue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ceurih_cot",
+          "kode": "11.07.04.2031",
+          "nama": "Ceurih Cot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seupeung",
+          "kode": "11.07.04.2032",
+          "nama": "Seupeung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukon_lhong",
+          "kode": "11.07.04.2033",
+          "nama": "Sukon Lhong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_beuah",
+          "kode": "11.07.04.2034",
+          "nama": "Dayah Beuah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krueng_cot",
+          "kode": "11.07.04.2035",
+          "nama": "Krueng Cot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_beuah",
+          "kode": "11.07.04.2036",
+          "nama": "Mesjid Beuah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lueng_dama",
+          "kode": "11.07.04.2037",
+          "nama": "Lueng Dama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_bambong",
+          "kode": "11.07.04.2038",
+          "nama": "Mesjid Bambong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ruseb",
+          "kode": "11.07.04.2039",
+          "nama": "Ruseb",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sagoe",
+          "kode": "11.07.04.2040",
+          "nama": "Sagoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seukeum",
+          "kode": "11.07.04.2041",
+          "nama": "Seukeum",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangoe",
+          "kode": "11.07.04.2042",
+          "nama": "Pangoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keutapang_bambong",
+          "kode": "11.07.04.2043",
+          "nama": "Keutapang Bambong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_metareum",
+          "kode": "11.07.04.2044",
+          "nama": "Metareum",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_geumpang",
+      "kode": "11.07.05",
+      "nama": "Geumpang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bangkeh",
+          "kode": "11.07.05.2001",
+          "nama": "Bangkeh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pucok",
+          "kode": "11.07.05.2002",
+          "nama": "Pucok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leupu",
+          "kode": "11.07.05.2004",
+          "nama": "Leupu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_lhoih",
+          "kode": "11.07.05.2005",
+          "nama": "Pulo Lhoih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keune",
+          "kode": "11.07.05.2006",
+          "nama": "Keune",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_glumpang_tiga",
+      "kode": "11.07.06",
+      "nama": "Glumpang Tiga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_simpang",
+          "kode": "11.07.06.2001",
+          "nama": "Simpang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krueng_jangko",
+          "kode": "11.07.06.2002",
+          "nama": "Krueng Jangko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krueng_nyong",
+          "kode": "11.07.06.2003",
+          "nama": "Krueng Nyong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_baroh",
+          "kode": "11.07.06.2004",
+          "nama": "Cot Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_tunong",
+          "kode": "11.07.06.2005",
+          "nama": "Cot Tunong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bili",
+          "kode": "11.07.06.2006",
+          "nama": "Bili",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panjoe",
+          "kode": "11.07.06.2007",
+          "nama": "Panjoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_amud_mesjid",
+          "kode": "11.07.06.2008",
+          "nama": "Amud Mesjid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_reudeup_meulayu",
+          "kode": "11.07.06.2009",
+          "nama": "Reudeup Meulayu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_tanoh",
+          "kode": "11.07.06.2010",
+          "nama": "Dayah Tanoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mamplam",
+          "kode": "11.07.06.2011",
+          "nama": "Mamplam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balee",
+          "kode": "11.07.06.2012",
+          "nama": "Balee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kupula",
+          "kode": "11.07.06.2013",
+          "nama": "Kupula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_lueng_teuga",
+          "kode": "11.07.06.2014",
+          "nama": "Pulo Lueng Teuga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukon_mesjid",
+          "kode": "11.07.06.2015",
+          "nama": "Sukon Mesjid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukon_baroh",
+          "kode": "11.07.06.2016",
+          "nama": "Sukon Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kruet_teumpeun",
+          "kode": "11.07.06.2017",
+          "nama": "Kruet Teumpeun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_drang",
+          "kode": "11.07.06.2018",
+          "nama": "Blang Drang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ude_gampong",
+          "kode": "11.07.06.2019",
+          "nama": "Ude Gampong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kayee_jatoe",
+          "kode": "11.07.06.2020",
+          "nama": "Kayee Jatoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampong_jeumpa",
+          "kode": "11.07.06.2021",
+          "nama": "Kampong Jeumpa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_lon_pulo_dayah",
+          "kode": "11.07.06.2022",
+          "nama": "Pulo Lon / Pulo Dayah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jurong_pande",
+          "kode": "11.07.06.2023",
+          "nama": "Jurong Pande",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_gajah_mate",
+          "kode": "11.07.06.2024",
+          "nama": "Pulo Gajah Mate",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tufah_jeulatang",
+          "kode": "11.07.06.2025",
+          "nama": "Tufah Jeulatang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumbang_keupula",
+          "kode": "11.07.06.2026",
+          "nama": "Kumbang Keupula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_batee",
+          "kode": "11.07.06.2027",
+          "nama": "Pulo Batee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunjee",
+          "kode": "11.07.06.2028",
+          "nama": "Meunjee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keutapang_mesjid",
+          "kode": "11.07.06.2029",
+          "nama": "Keutapang Mesjid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_kp_pisang",
+          "kode": "11.07.06.2030",
+          "nama": "Dayah Kp. Pisang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_tunong",
+          "kode": "11.07.06.2031",
+          "nama": "Blang Tunong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_pueb",
+          "kode": "11.07.06.2032",
+          "nama": "Blang Pueb",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lambaro",
+          "kode": "11.07.06.2033",
+          "nama": "Lambaro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_neurok",
+          "kode": "11.07.06.2034",
+          "nama": "Neurok",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_indrajaya",
+      "kode": "11.07.07",
+      "nama": "Indrajaya",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tampieng_tunong",
+          "kode": "11.07.07.2001",
+          "nama": "Tampieng Tunong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tampieng_baroh",
+          "kode": "11.07.07.2002",
+          "nama": "Tampieng Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_caleue",
+          "kode": "11.07.07.2003",
+          "nama": "Dayah Caleue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jurong",
+          "kode": "11.07.07.2004",
+          "nama": "Jurong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keutapang",
+          "kode": "11.07.07.2005",
+          "nama": "Keutapang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_keurako",
+          "kode": "11.07.07.2006",
+          "nama": "Dayah Keurako",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_lam_ujong",
+          "kode": "11.07.07.2007",
+          "nama": "Mesjid Lam Ujong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baro_jruek",
+          "kode": "11.07.07.2008",
+          "nama": "Baro Jruek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yub_mee",
+          "kode": "11.07.07.2009",
+          "nama": "Yub Mee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_raya_lhok_kaju",
+          "kode": "11.07.07.2010",
+          "nama": "Raya Lhok Kaju",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_gampong_u",
+          "kode": "11.07.07.2011",
+          "nama": "Pulo Gampong U",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pante_lhok_kaju",
+          "kode": "11.07.07.2012",
+          "nama": "Pante Lhok Kaju",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukon_tungkop",
+          "kode": "11.07.07.2014",
+          "nama": "Sukon Tungkop",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rawa_tungkop",
+          "kode": "11.07.07.2015",
+          "nama": "Rawa Tungkop",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_tungkop",
+          "kode": "11.07.07.2016",
+          "nama": "Mesjid Tungkop",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_muara_garot",
+          "kode": "11.07.07.2017",
+          "nama": "Dayah Muara Garot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pante_garot",
+          "kode": "11.07.07.2018",
+          "nama": "Pante Garot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_garot_cut",
+          "kode": "11.07.07.2019",
+          "nama": "Garot Cut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keubang",
+          "kode": "11.07.07.2020",
+          "nama": "Keubang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_garot",
+          "kode": "11.07.07.2021",
+          "nama": "Blang Garot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meulayu",
+          "kode": "11.07.07.2022",
+          "nama": "Meulayu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tungkop_cut",
+          "kode": "11.07.07.2023",
+          "nama": "Tungkop Cut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_guci",
+          "kode": "11.07.07.2024",
+          "nama": "Guci",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teungoh_blang",
+          "kode": "11.07.07.2025",
+          "nama": "Teungoh Blang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_dijiem",
+          "kode": "11.07.07.2026",
+          "nama": "Mesjid Dijiem",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukon_ulee_gampong",
+          "kode": "11.07.07.2027",
+          "nama": "Sukon Ulee Gampong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamkabu",
+          "kode": "11.07.07.2028",
+          "nama": "Lamkabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulee_birah",
+          "kode": "11.07.07.2029",
+          "nama": "Ulee Birah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_baro",
+          "kode": "11.07.07.2030",
+          "nama": "Mesjid Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamreuneung",
+          "kode": "11.07.07.2031",
+          "nama": "Lamreuneung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_seukee",
+          "kode": "11.07.07.2032",
+          "nama": "Cot Seukee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_drien",
+          "kode": "11.07.07.2033",
+          "nama": "Drien",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rumia",
+          "kode": "11.07.07.2034",
+          "nama": "Rumia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakheuh",
+          "kode": "11.07.07.2035",
+          "nama": "Wakheuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baro_bluek",
+          "kode": "11.07.07.2036",
+          "nama": "Baro Bluek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_ulee_gampong",
+          "kode": "11.07.07.2037",
+          "nama": "Mesjid Ulee Gampong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_bie",
+          "kode": "11.07.07.2038",
+          "nama": "Dayah Bie",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balee_baroh_bluek",
+          "kode": "11.07.07.2039",
+          "nama": "Balee Baroh Bluek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peutoe",
+          "kode": "11.07.07.2040",
+          "nama": "Peutoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_rapai",
+          "kode": "11.07.07.2041",
+          "nama": "Blang Rapai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_neulop_ii",
+          "kode": "11.07.07.2042",
+          "nama": "Neulop II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baro_gapui",
+          "kode": "11.07.07.2043",
+          "nama": "Baro Gapui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balee_baroh_gapui",
+          "kode": "11.07.07.2044",
+          "nama": "Balee Baroh Gapui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_glee_gapui",
+          "kode": "11.07.07.2045",
+          "nama": "Glee Gapui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teungoh_suwiek",
+          "kode": "11.07.07.2046",
+          "nama": "Teungoh Suwiek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_suwiek",
+          "kode": "11.07.07.2047",
+          "nama": "Mesjid Suwiek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuha_suwiek",
+          "kode": "11.07.07.2048",
+          "nama": "Tuha Suwiek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beureudep",
+          "kode": "11.07.07.2049",
+          "nama": "Beureudep",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_lhok_kaju",
+          "kode": "11.07.07.2050",
+          "nama": "Blang Lhok Kaju",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kembang_tanjong",
+      "kode": "11.07.08",
+      "nama": "Kembang Tanjong",
+      "desa_kelurahan": [
+        {
+          "key": "desa_jurong_balee",
+          "kode": "11.07.08.2001",
+          "nama": "Jurong Balee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aron_asan_kumbang",
+          "kode": "11.07.08.2002",
+          "nama": "Aron Asan Kumbang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cebrek",
+          "kode": "11.07.08.2003",
+          "nama": "Cebrek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jurong_mesjid",
+          "kode": "11.07.08.2004",
+          "nama": "Jurong Mesjid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_gantung",
+          "kode": "11.07.08.2005",
+          "nama": "Meunasah Gantung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_babah_jurong",
+          "kode": "11.07.08.2006",
+          "nama": "Babah Jurong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keupula",
+          "kode": "11.07.08.2007",
+          "nama": "Keupula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_jareng",
+          "kode": "11.07.08.2008",
+          "nama": "Meunasah Jareng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_arusan",
+          "kode": "11.07.08.2009",
+          "nama": "Arusan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjong_krueng",
+          "kode": "11.07.08.2010",
+          "nama": "Tanjong Krueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lancang",
+          "kode": "11.07.08.2011",
+          "nama": "Lancang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasi_lhok",
+          "kode": "11.07.08.2012",
+          "nama": "Pasi Lhok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jeumeurang",
+          "kode": "11.07.08.2013",
+          "nama": "Jeumeurang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pusong",
+          "kode": "11.07.08.2014",
+          "nama": "Pusong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meuraksa",
+          "kode": "11.07.08.2015",
+          "nama": "Meuraksa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kayee_panyang",
+          "kode": "11.07.08.2016",
+          "nama": "Kayee Panyang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panjoe",
+          "kode": "11.07.08.2017",
+          "nama": "Panjoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_asan",
+          "kode": "11.07.08.2018",
+          "nama": "Asan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_mesjid",
+          "kode": "11.07.08.2019",
+          "nama": "Meunasah Mesjid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_mee",
+          "kode": "11.07.08.2020",
+          "nama": "Meunasah Mee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_teungoh",
+          "kode": "11.07.08.2021",
+          "nama": "Meunasah Teungoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasi_ie_leubeue",
+          "kode": "11.07.08.2022",
+          "nama": "Pasi ie Leubeue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keude_ie_leubeue",
+          "kode": "11.07.08.2023",
+          "nama": "Keude ie Leubeue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_sukon",
+          "kode": "11.07.08.2024",
+          "nama": "Meunasah Sukon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_ara",
+          "kode": "11.07.08.2025",
+          "nama": "Meunasah Ara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_krueng",
+          "kode": "11.07.08.2026",
+          "nama": "Meunasah Krueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krueng_dhoe",
+          "kode": "11.07.08.2027",
+          "nama": "Krueng Dhoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_baro",
+          "kode": "11.07.08.2028",
+          "nama": "Meunasah Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bentayan",
+          "kode": "11.07.08.2029",
+          "nama": "Bentayan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_kandang",
+          "kode": "11.07.08.2030",
+          "nama": "Meunasah Kandang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamkawe",
+          "kode": "11.07.08.2031",
+          "nama": "Lamkawe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puuk",
+          "kode": "11.07.08.2032",
+          "nama": "Puuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjong",
+          "kode": "11.07.08.2033",
+          "nama": "Tanjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_blang",
+          "kode": "11.07.08.2034",
+          "nama": "Dayah Blang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_mon_ara",
+          "kode": "11.07.08.2035",
+          "nama": "Dayah Mon Ara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keureumbok",
+          "kode": "11.07.08.2036",
+          "nama": "Keureumbok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_manyang",
+          "kode": "11.07.08.2037",
+          "nama": "Meunasah Manyang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matang_kuli",
+          "kode": "11.07.08.2038",
+          "nama": "Matang Kuli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_reung_reung",
+          "kode": "11.07.08.2039",
+          "nama": "Reung-Reung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teumpeun",
+          "kode": "11.07.08.2040",
+          "nama": "Teumpeun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_cut",
+          "kode": "11.07.08.2041",
+          "nama": "Blang Cut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_geuleumpang",
+          "kode": "11.07.08.2042",
+          "nama": "Geuleumpang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aron_kuta_baro",
+          "kode": "11.07.08.2043",
+          "nama": "Aron Kuta Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barat",
+          "kode": "11.07.08.2044",
+          "nama": "Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_araih",
+          "kode": "11.07.08.2045",
+          "nama": "Araih",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kota_sigli",
+      "kode": "11.07.09",
+      "nama": "Kota Sigli",
+      "desa_kelurahan": [
+        {
+          "key": "desa_blang_paseh",
+          "kode": "11.07.09.2001",
+          "nama": "Blang Paseh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_benteng",
+          "kode": "11.07.09.2002",
+          "nama": "Benteng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blok_bengkel",
+          "kode": "11.07.09.2003",
+          "nama": "Blok Bengkel",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pante_teungoh",
+          "kode": "11.07.09.2004",
+          "nama": "Pante Teungoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuala_pidie",
+          "kode": "11.07.09.2005",
+          "nama": "Kuala Pidie",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kramat_luar",
+          "kode": "11.07.09.2006",
+          "nama": "Kramat Luar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kramat_dalam",
+          "kode": "11.07.09.2007",
+          "nama": "Kramat Dalam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blok_sawah",
+          "kode": "11.07.09.2008",
+          "nama": "Blok Sawah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_asan",
+          "kode": "11.07.09.2009",
+          "nama": "Blang Asan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lampoh_krueng",
+          "kode": "11.07.09.2010",
+          "nama": "Lampoh Krueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampong_asan",
+          "kode": "11.07.09.2011",
+          "nama": "Kampong Asan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_peukan",
+          "kode": "11.07.09.2012",
+          "nama": "Meunasah Peukan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasi_rawa",
+          "kode": "11.07.09.2013",
+          "nama": "Pasi Rawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasi_peukan_baro",
+          "kode": "11.07.09.2014",
+          "nama": "Pasi Peukan Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjong_krueng",
+          "kode": "11.07.09.2015",
+          "nama": "Tanjong Krueng",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mila",
+      "kode": "11.07.11",
+      "nama": "Mila",
+      "desa_kelurahan": [
+        {
+          "key": "desa_blang",
+          "kode": "11.07.11.2001",
+          "nama": "Blang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teumeucet",
+          "kode": "11.07.11.2002",
+          "nama": "Teumeucet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_cut",
+          "kode": "11.07.11.2003",
+          "nama": "Blang Cut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumbang",
+          "kode": "11.07.11.2004",
+          "nama": "Kumbang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_tanjong",
+          "kode": "11.07.11.2005",
+          "nama": "Pulo Tanjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ara_bungkok",
+          "kode": "11.07.11.2006",
+          "nama": "Ara Bungkok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lagang",
+          "kode": "11.07.11.2007",
+          "nama": "Lagang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_ilot",
+          "kode": "11.07.11.2008",
+          "nama": "Mesjid Ilot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baroh_ilot",
+          "kode": "11.07.11.2009",
+          "nama": "Baroh Ilot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tunong_ilot",
+          "kode": "11.07.11.2010",
+          "nama": "Tunong Ilot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teungoh_ilot",
+          "kode": "11.07.11.2011",
+          "nama": "Teungoh Ilot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_andeue",
+          "kode": "11.07.11.2012",
+          "nama": "Dayah Andeue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_sinthop",
+          "kode": "11.07.11.2013",
+          "nama": "Dayah Sinthop",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kulu",
+          "kode": "11.07.11.2014",
+          "nama": "Kulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_andeue",
+          "kode": "11.07.11.2015",
+          "nama": "Mesjid Andeue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meuyub_lala",
+          "kode": "11.07.11.2016",
+          "nama": "Meuyub Lala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuha_lala",
+          "kode": "11.07.11.2017",
+          "nama": "Tuha Lala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lhok_lubu",
+          "kode": "11.07.11.2018",
+          "nama": "Lhok Lubu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_babah_jurong",
+          "kode": "11.07.11.2019",
+          "nama": "Babah Jurong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krueng_lala",
+          "kode": "11.07.11.2020",
+          "nama": "Krueng Lala",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_muara_tiga",
+      "kode": "11.07.12",
+      "nama": "Muara Tiga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_cot",
+          "kode": "11.07.12.2001",
+          "nama": "Cot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tgk_dilaweueng",
+          "kode": "11.07.12.2002",
+          "nama": "Tgk Dilaweueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid",
+          "kode": "11.07.12.2003",
+          "nama": "Mesjid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keupula",
+          "kode": "11.07.12.2004",
+          "nama": "Keupula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_jaya",
+          "kode": "11.07.12.2005",
+          "nama": "Suka Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pawod",
+          "kode": "11.07.12.2006",
+          "nama": "Pawod",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_deyah",
+          "kode": "11.07.12.2007",
+          "nama": "Deyah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krueng",
+          "kode": "11.07.12.2008",
+          "nama": "Krueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gle_cut",
+          "kode": "11.07.12.2009",
+          "nama": "Gle Cut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ie_masen",
+          "kode": "11.07.12.2010",
+          "nama": "IE Masen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sagoe",
+          "kode": "11.07.12.2011",
+          "nama": "Sagoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ujong_pie",
+          "kode": "11.07.12.2012",
+          "nama": "Ujong Pie",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_raya",
+          "kode": "11.07.12.2013",
+          "nama": "Blang Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batee",
+          "kode": "11.07.12.2014",
+          "nama": "Batee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ingin_jaya",
+          "kode": "11.07.12.2015",
+          "nama": "Ingin Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_papeun",
+          "kode": "11.07.12.2016",
+          "nama": "Papeun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuha_biheue",
+          "kode": "11.07.12.2017",
+          "nama": "Tuha Biheue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang_beutong",
+          "kode": "11.07.12.2018",
+          "nama": "Simpang Beutong",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mutiara",
+      "kode": "11.07.13",
+      "nama": "Mutiara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mesjid_yaman",
+          "kode": "11.07.13.2001",
+          "nama": "Mesjid Yaman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baro_yaman",
+          "kode": "11.07.13.2002",
+          "nama": "Baro Yaman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mee_teungoh",
+          "kode": "11.07.13.2003",
+          "nama": "Mee Teungoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sentosa",
+          "kode": "11.07.13.2004",
+          "nama": "Sentosa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baroh_barat_yaman",
+          "kode": "11.07.13.2005",
+          "nama": "Baroh Barat Yaman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuha_gampong_gajah",
+          "kode": "11.07.13.2006",
+          "nama": "Tuha Gampong Gajah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jadan",
+          "kode": "11.07.13.2007",
+          "nama": "Jadan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bale_baro_keumangan",
+          "kode": "11.07.13.2008",
+          "nama": "Bale Baro Keumangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_tidiek",
+          "kode": "11.07.13.2009",
+          "nama": "Blang Tidiek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_lileue",
+          "kode": "11.07.13.2010",
+          "nama": "Blang Lileue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keumangan_cut",
+          "kode": "11.07.13.2011",
+          "nama": "Keumangan Cut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_keumangan",
+          "kode": "11.07.13.2012",
+          "nama": "Mesjid Keumangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_tidiek",
+          "kode": "11.07.13.2013",
+          "nama": "Dayah Tidiek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lueng_sagoe",
+          "kode": "11.07.13.2014",
+          "nama": "Lueng Sagoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_beureueh",
+          "kode": "11.07.13.2015",
+          "nama": "Blang Beureueh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_beureueh",
+          "kode": "11.07.13.2016",
+          "nama": "Dayah Beureueh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pante_beureueh",
+          "kode": "11.07.13.2017",
+          "nama": "Pante Beureueh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rapana",
+          "kode": "11.07.13.2018",
+          "nama": "Rapana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paya_tiba",
+          "kode": "11.07.13.2019",
+          "nama": "Paya Tiba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paloh_kambuek",
+          "kode": "11.07.13.2020",
+          "nama": "Paloh Kambuek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lampoh_sirong",
+          "kode": "11.07.13.2021",
+          "nama": "Lampoh Sirong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mee_panyang",
+          "kode": "11.07.13.2022",
+          "nama": "Mee Panyang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_reului",
+          "kode": "11.07.13.2023",
+          "nama": "Reului",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_syarif",
+          "kode": "11.07.13.2024",
+          "nama": "Dayah Syarif",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peureulak",
+          "kode": "11.07.13.2025",
+          "nama": "Peureulak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ribeun",
+          "kode": "11.07.13.2026",
+          "nama": "Ribeun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balee_busu",
+          "kode": "11.07.13.2027",
+          "nama": "Balee Busu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lingkok",
+          "kode": "11.07.13.2028",
+          "nama": "Lingkok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumbang",
+          "kode": "11.07.13.2029",
+          "nama": "Kumbang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_padang_tiji",
+      "kode": "11.07.14",
+      "nama": "Padang Tiji",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mesjid_kunyet",
+          "kode": "11.07.14.2001",
+          "nama": "Mesjid Kunyet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_piala_kunyet",
+          "kode": "11.07.14.2002",
+          "nama": "Piala Kunyet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hagu_kunyet",
+          "kode": "11.07.14.2003",
+          "nama": "Hagu Kunyet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baro_kunyet",
+          "kode": "11.07.14.2004",
+          "nama": "Baro Kunyet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_tanoh_kunyet",
+          "kode": "11.07.14.2005",
+          "nama": "Dayah Tanoh Kunyet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kambuek_nicah_kunyet",
+          "kode": "11.07.14.2006",
+          "nama": "Kambuek Nicah Kunyet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kambuek_payapi_kunyet",
+          "kode": "11.07.14.2007",
+          "nama": "Kambuek Payapi Kunyet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seunadeu_kunyet",
+          "kode": "11.07.14.2008",
+          "nama": "Seunadeu Kunyet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_gunci_kunyet",
+          "kode": "11.07.14.2009",
+          "nama": "Blang Gunci Kunyet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_baroh_kunyet",
+          "kode": "11.07.14.2010",
+          "nama": "Dayah Baroh Kunyet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_geuleudieng",
+          "kode": "11.07.14.2011",
+          "nama": "Blang Geuleudieng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_geulumpang_geuleudieng",
+          "kode": "11.07.14.2012",
+          "nama": "Geulumpang Geuleudieng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_geuleudieng",
+          "kode": "11.07.14.2013",
+          "nama": "Mesjid Geuleudieng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukon_peudaya",
+          "kode": "11.07.14.2014",
+          "nama": "Sukon Peudaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_peudaya",
+          "kode": "11.07.14.2015",
+          "nama": "Mesjid Peudaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cut_peudaya",
+          "kode": "11.07.14.2016",
+          "nama": "Cut Peudaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buloh_peudaya",
+          "kode": "11.07.14.2017",
+          "nama": "Buloh Peudaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_perlak_peudaya",
+          "kode": "11.07.14.2018",
+          "nama": "Perlak Peudaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_peudaya",
+          "kode": "11.07.14.2019",
+          "nama": "Dayah Peudaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teungoh_peudaya",
+          "kode": "11.07.14.2020",
+          "nama": "Teungoh Peudaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuha_peudaya",
+          "kode": "11.07.14.2021",
+          "nama": "Tuha Peudaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tunong_peudaya",
+          "kode": "11.07.14.2022",
+          "nama": "Tunong Peudaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buni_reulieng_peudaya",
+          "kode": "11.07.14.2023",
+          "nama": "Buni Reulieng Peudaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_trieng_paloh",
+          "kode": "11.07.14.2024",
+          "nama": "Trieng Paloh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leuhob_paloh",
+          "kode": "11.07.14.2025",
+          "nama": "Leuhob Paloh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jurong_gampong_cot_paloh",
+          "kode": "11.07.14.2026",
+          "nama": "Jurong Gampong Cot Paloh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suyo_paloh",
+          "kode": "11.07.14.2027",
+          "nama": "Suyo Paloh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kreet_paloh",
+          "kode": "11.07.14.2028",
+          "nama": "Kreet Paloh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_capa_paloh",
+          "kode": "11.07.14.2029",
+          "nama": "Capa Paloh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jurong_anoe_paloh",
+          "kode": "11.07.14.2030",
+          "nama": "Jurong Anoe Paloh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balee_paloh",
+          "kode": "11.07.14.2031",
+          "nama": "Balee Paloh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siron_paloh",
+          "kode": "11.07.14.2032",
+          "nama": "Siron Paloh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gampong_cut_paloh",
+          "kode": "11.07.14.2033",
+          "nama": "Gampong Cut Paloh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pante_cermen_paloh",
+          "kode": "11.07.14.2034",
+          "nama": "Pante Cermen Paloh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasar_paloh",
+          "kode": "11.07.14.2035",
+          "nama": "Pasar Paloh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_kunyet",
+          "kode": "11.07.14.2036",
+          "nama": "Cot Kunyet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meuke_beurabo",
+          "kode": "11.07.14.2037",
+          "nama": "Meuke Beurabo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_beurabo",
+          "kode": "11.07.14.2038",
+          "nama": "Mesjid Beurabo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seukeumbrok_beurabo",
+          "kode": "11.07.14.2039",
+          "nama": "Seukeumbrok Beurabo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baro_beurabo",
+          "kode": "11.07.14.2040",
+          "nama": "Baro Beurabo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_adang_beurabo",
+          "kode": "11.07.14.2041",
+          "nama": "Adang Beurabo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paloh_jeurat_beurabo",
+          "kode": "11.07.14.2042",
+          "nama": "Paloh Jeurat Beurabo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seuleunggieng_beurabo",
+          "kode": "11.07.14.2043",
+          "nama": "Seuleunggieng Beurabo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teungoh_drien_gogo",
+          "kode": "11.07.14.2044",
+          "nama": "Teungoh Drien Gogo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumbang_gogo",
+          "kode": "11.07.14.2045",
+          "nama": "Kumbang Gogo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_gogos",
+          "kode": "11.07.14.2046",
+          "nama": "Mesjid Gogos",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuha_gogo",
+          "kode": "11.07.14.2047",
+          "nama": "Tuha Gogo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_glee_gogo",
+          "kode": "11.07.14.2048",
+          "nama": "Glee Gogo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meuke_gogo",
+          "kode": "11.07.14.2049",
+          "nama": "Meuke Gogo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_raya_gogo",
+          "kode": "11.07.14.2050",
+          "nama": "Raya Gogo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_grong_grong_gogo",
+          "kode": "11.07.14.2051",
+          "nama": "Grong-Grong Gogo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aron_bunot_gogo",
+          "kode": "11.07.14.2052",
+          "nama": "Aron Bunot Gogo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buloh_gogo",
+          "kode": "11.07.14.2053",
+          "nama": "Buloh Gogo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tunong_tanjong",
+          "kode": "11.07.14.2054",
+          "nama": "Tunong Tanjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keupula_tanjong",
+          "kode": "11.07.14.2055",
+          "nama": "Keupula Tanjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jok_tanjong",
+          "kode": "11.07.14.2056",
+          "nama": "Jok Tanjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leun_tanjong",
+          "kode": "11.07.14.2057",
+          "nama": "Leun Tanjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pante_crueng_tanjong",
+          "kode": "11.07.14.2058",
+          "nama": "Pante Crueng Tanjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_keutapang_tanjong",
+          "kode": "11.07.14.2059",
+          "nama": "Cot Keutapang Tanjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siron_tanjong",
+          "kode": "11.07.14.2060",
+          "nama": "Siron Tanjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_tanjong",
+          "kode": "11.07.14.2061",
+          "nama": "Mesjid Tanjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_khang_tanjong",
+          "kode": "11.07.14.2062",
+          "nama": "Khang Tanjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meuriya_tanjong",
+          "kode": "11.07.14.2063",
+          "nama": "Meuriya Tanjong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_hagu_tanjong",
+          "kode": "11.07.14.2064",
+          "nama": "Pulo Hagu Tanjong",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_peukan_baro",
+      "kode": "11.07.15",
+      "nama": "Peukan Baro",
+      "desa_kelurahan": [
+        {
+          "key": "desa_dua_paya",
+          "kode": "11.07.15.2001",
+          "nama": "Dua Paya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_mulu",
+          "kode": "11.07.15.2002",
+          "nama": "Cot Mulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_bubue",
+          "kode": "11.07.15.2003",
+          "nama": "Dayah Bubue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjong_hagu",
+          "kode": "11.07.15.2004",
+          "nama": "Tanjong Hagu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumboe_buga",
+          "kode": "11.07.15.2005",
+          "nama": "Sumboe Buga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rambayan_kupula",
+          "kode": "11.07.15.2006",
+          "nama": "Rambayan Kupula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rambayan_lueng",
+          "kode": "11.07.15.2007",
+          "nama": "Rambayan Lueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cempala_kuneng",
+          "kode": "11.07.15.2008",
+          "nama": "Cempala Kuneng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peunayong",
+          "kode": "11.07.15.2009",
+          "nama": "Peunayong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leuhop",
+          "kode": "11.07.15.2010",
+          "nama": "Leuhop",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumbang_waido",
+          "kode": "11.07.15.2011",
+          "nama": "Kumbang waido",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gampong_waido",
+          "kode": "11.07.15.2012",
+          "nama": "Gampong waido",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mee_krukon",
+          "kode": "11.07.15.2013",
+          "nama": "Mee Krukon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mee_lampoih_saka",
+          "kode": "11.07.15.2014",
+          "nama": "Mee Lampoih Saka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lueng_guci_rumpong",
+          "kode": "11.07.15.2015",
+          "nama": "Lueng Guci Rumpong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_seumideun",
+          "kode": "11.07.15.2016",
+          "nama": "Dayah Seumideun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_guci_rumpong",
+          "kode": "11.07.15.2017",
+          "nama": "Mesjid Guci Rumpong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_reuba_waido",
+          "kode": "11.07.15.2018",
+          "nama": "Reuba Waido",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_teungku",
+          "kode": "11.07.15.2019",
+          "nama": "Dayah Teungku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jurong_raya",
+          "kode": "11.07.15.2020",
+          "nama": "Jurong Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balee_rastong",
+          "kode": "11.07.15.2021",
+          "nama": "Balee Rastong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lueng_mesjid",
+          "kode": "11.07.15.2022",
+          "nama": "Lueng Mesjid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teungoh_baroh",
+          "kode": "11.07.15.2023",
+          "nama": "Teungoh Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mee_hagu",
+          "kode": "11.07.15.2024",
+          "nama": "Mee Hagu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_sukon",
+          "kode": "11.07.15.2025",
+          "nama": "Dayah Sukon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_raya",
+          "kode": "11.07.15.2026",
+          "nama": "Blang Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balee_pineung",
+          "kode": "11.07.15.2027",
+          "nama": "Balee Pineung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_menjee_mesjid",
+          "kode": "11.07.15.2028",
+          "nama": "Menjee Mesjid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mee_tanoh",
+          "kode": "11.07.15.2029",
+          "nama": "Mee Tanoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sialet_alet",
+          "kode": "11.07.15.2030",
+          "nama": "Sialet-Alet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bluek_arab",
+          "kode": "11.07.15.2031",
+          "nama": "Bluek Arab",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puuk",
+          "kode": "11.07.15.2032",
+          "nama": "Puuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_muara",
+          "kode": "11.07.15.2033",
+          "nama": "Dayah Muara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawiet",
+          "kode": "11.07.15.2034",
+          "nama": "Sawiet",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulee_tutue",
+          "kode": "11.07.15.2035",
+          "nama": "Ulee Tutue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jim",
+          "kode": "11.07.15.2036",
+          "nama": "Jim",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keutapang",
+          "kode": "11.07.15.2037",
+          "nama": "Keutapang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meuleuweuk",
+          "kode": "11.07.15.2038",
+          "nama": "Meuleuweuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jurong",
+          "kode": "11.07.15.2039",
+          "nama": "Jurong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_raya_krueng_seumideun",
+          "kode": "11.07.15.2040",
+          "nama": "Raya Krueng Seumideun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukon_krueng_seumideun",
+          "kode": "11.07.15.2041",
+          "nama": "Sukon Krueng Seumideun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mee_krueng_seumideun",
+          "kode": "11.07.15.2042",
+          "nama": "Mee Krueng Seumideun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_krueng_seumideun",
+          "kode": "11.07.15.2043",
+          "nama": "Blang Krueng Seumideun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keureumbok",
+          "kode": "11.07.15.2044",
+          "nama": "Keureumbok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulee_cot_seupeng",
+          "kode": "11.07.15.2045",
+          "nama": "Ulee Cot Seupeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kabat",
+          "kode": "11.07.15.2046",
+          "nama": "Kabat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_seupeng",
+          "kode": "11.07.15.2049",
+          "nama": "Blang Seupeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gampong_krueng_seumideun",
+          "kode": "11.07.15.2050",
+          "nama": "Gampong Krueng Seumideun",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pidie",
+      "kode": "11.07.16",
+      "nama": "Pidie",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tijue",
+          "kode": "11.07.16.2001",
+          "nama": "Tijue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lampeudeu_tunong",
+          "kode": "11.07.16.2002",
+          "nama": "Lampeudeu Tunong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puuk",
+          "kode": "11.07.16.2003",
+          "nama": "Puuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lampeudue_baroh",
+          "kode": "11.07.16.2004",
+          "nama": "Lampeudue Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paya",
+          "kode": "11.07.16.2005",
+          "nama": "Paya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_runtoh",
+          "kode": "11.07.16.2006",
+          "nama": "Mesjid Runtoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_teungoh",
+          "kode": "11.07.16.2007",
+          "nama": "Dayah Teungoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baroh",
+          "kode": "11.07.16.2008",
+          "nama": "Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_tanoh",
+          "kode": "11.07.16.2009",
+          "nama": "Dayah Tanoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_geunduek",
+          "kode": "11.07.16.2010",
+          "nama": "Cot Geunduek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumpok_laweung",
+          "kode": "11.07.16.2011",
+          "nama": "Tumpok Laweung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulee_ceue_keulibeut",
+          "kode": "11.07.16.2012",
+          "nama": "Ulee Ceue Keulibeut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keudee",
+          "kode": "11.07.16.2013",
+          "nama": "Keudee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulee_tutue",
+          "kode": "11.07.16.2014",
+          "nama": "Ulee Tutue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_tutong",
+          "kode": "11.07.16.2015",
+          "nama": "Dayah Tutong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lampoh_lada",
+          "kode": "11.07.16.2016",
+          "nama": "Lampoh Lada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keuniree",
+          "kode": "11.07.16.2017",
+          "nama": "Keuniree",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumpok_40",
+          "kode": "11.07.16.2018",
+          "nama": "Tumpok 40",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_teungoh",
+          "kode": "11.07.16.2019",
+          "nama": "Cot Teungoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_rheng",
+          "kode": "11.07.16.2020",
+          "nama": "Cot Rheng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labui",
+          "kode": "11.07.16.2021",
+          "nama": "Labui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gampong",
+          "kode": "11.07.16.2022",
+          "nama": "Gampong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_pisang",
+          "kode": "11.07.16.2023",
+          "nama": "Pulo Pisang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamkuta",
+          "kode": "11.07.16.2024",
+          "nama": "Lamkuta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampong_pukat",
+          "kode": "11.07.16.2025",
+          "nama": "Kampong Pukat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampong_barat",
+          "kode": "11.07.16.2026",
+          "nama": "Kampong Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paloh",
+          "kode": "11.07.16.2027",
+          "nama": "Paloh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampong_baro",
+          "kode": "11.07.16.2028",
+          "nama": "Kampong Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_bubee",
+          "kode": "11.07.16.2029",
+          "nama": "Pulo Bubee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tibang",
+          "kode": "11.07.16.2030",
+          "nama": "Tibang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rawa",
+          "kode": "11.07.16.2031",
+          "nama": "Rawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peukan_baro",
+          "kode": "11.07.16.2032",
+          "nama": "Peukan Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mancang",
+          "kode": "11.07.16.2033",
+          "nama": "Mancang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gajah_ayee",
+          "kode": "11.07.16.2034",
+          "nama": "Gajah Ayee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lhok_keutapang",
+          "kode": "11.07.16.2035",
+          "nama": "Lhok Keutapang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dalueng",
+          "kode": "11.07.16.2036",
+          "nama": "Dalueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulee_ceue_teubeng",
+          "kode": "11.07.16.2037",
+          "nama": "Ulee Ceue Teubeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meucat_teubeng",
+          "kode": "11.07.16.2038",
+          "nama": "Meucat Teubeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_teubeng",
+          "kode": "11.07.16.2039",
+          "nama": "Dayah Teubeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjong_teubeng",
+          "kode": "11.07.16.2040",
+          "nama": "Tanjong Teubeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jawa_teubeng",
+          "kode": "11.07.16.2041",
+          "nama": "Jawa Teubeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bayu_teubeng",
+          "kode": "11.07.16.2042",
+          "nama": "Bayu Teubeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_abo_teubeng",
+          "kode": "11.07.16.2043",
+          "nama": "Abo Teubeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keutapang_sanggeue",
+          "kode": "11.07.16.2044",
+          "nama": "Keutapang Sanggeue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krueng_dhoe",
+          "kode": "11.07.16.2045",
+          "nama": "Krueng Dhoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sirong",
+          "kode": "11.07.16.2046",
+          "nama": "Sirong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keutumbu",
+          "kode": "11.07.16.2047",
+          "nama": "Keutumbu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jeumpa",
+          "kode": "11.07.16.2048",
+          "nama": "Jeumpa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_raya_sanggeue",
+          "kode": "11.07.16.2049",
+          "nama": "Raya sanggeue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jeuleupee",
+          "kode": "11.07.16.2050",
+          "nama": "Jeuleupee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ujong_langgo",
+          "kode": "11.07.16.2051",
+          "nama": "Ujong Langgo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_glumpang",
+          "kode": "11.07.16.2052",
+          "nama": "Cot Glumpang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seuriweuk",
+          "kode": "11.07.16.2053",
+          "nama": "Seuriweuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_utue",
+          "kode": "11.07.16.2054",
+          "nama": "Mesjid Utue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leubue",
+          "kode": "11.07.16.2055",
+          "nama": "Leubue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batee",
+          "kode": "11.07.16.2056",
+          "nama": "Batee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_raya_uteu",
+          "kode": "11.07.16.2057",
+          "nama": "Raya Uteu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seukeumbrok",
+          "kode": "11.07.16.2058",
+          "nama": "Seukeumbrok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bie",
+          "kode": "11.07.16.2059",
+          "nama": "Bie",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_kula",
+          "kode": "11.07.16.2060",
+          "nama": "Blang Kula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alue",
+          "kode": "11.07.16.2061",
+          "nama": "ALue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seukee",
+          "kode": "11.07.16.2062",
+          "nama": "Seukee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paya_linteung",
+          "kode": "11.07.16.2063",
+          "nama": "Paya Linteung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puli",
+          "kode": "11.07.16.2064",
+          "nama": "Puli",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sakti",
+      "kode": "11.07.17",
+      "nama": "Sakti",
+      "desa_kelurahan": [
+        {
+          "key": "desa_balue_tanoh",
+          "kode": "11.07.17.2001",
+          "nama": "Balue Tanoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balue_kulu",
+          "kode": "11.07.17.2002",
+          "nama": "Balue Kulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lhok_empeh",
+          "kode": "11.07.17.2003",
+          "nama": "Lhok Empeh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_sukon",
+          "kode": "11.07.17.2004",
+          "nama": "Cot Sukon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_tuha",
+          "kode": "11.07.17.2005",
+          "nama": "Dayah Tuha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampong_cot",
+          "kode": "11.07.17.2006",
+          "nama": "Kampong Cot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paloh_jeureula",
+          "kode": "11.07.17.2007",
+          "nama": "Paloh Jeureula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barieh",
+          "kode": "11.07.17.2008",
+          "nama": "Barieh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kandang",
+          "kode": "11.07.17.2009",
+          "nama": "Kandang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_riweuek",
+          "kode": "11.07.17.2010",
+          "nama": "Riweuek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mancang",
+          "kode": "11.07.17.2011",
+          "nama": "Mancang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampong_pisang_bucue",
+          "kode": "11.07.17.2012",
+          "nama": "Kampong Pisang Bucue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bucue",
+          "kode": "11.07.17.2013",
+          "nama": "Bucue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lhok_panah",
+          "kode": "11.07.17.2014",
+          "nama": "Lhok Panah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_murong_cot",
+          "kode": "11.07.17.2015",
+          "nama": "Murong Cot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cumbok_lie",
+          "kode": "11.07.17.2016",
+          "nama": "Cumbok Lie",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lam_ujong",
+          "kode": "11.07.17.2017",
+          "nama": "Lam Ujong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_murong_lhok",
+          "kode": "11.07.17.2018",
+          "nama": "Murong Lhok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_cot",
+          "kode": "11.07.17.2019",
+          "nama": "Blang Cot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_cantek",
+          "kode": "11.07.17.2020",
+          "nama": "Cot Cantek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_kumot_baroh",
+          "kode": "11.07.17.2021",
+          "nama": "Blang Kumot Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_kumot_tunong",
+          "kode": "11.07.17.2022",
+          "nama": "Blang Kumot Tunong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cumbok_niwa",
+          "kode": "11.07.17.2023",
+          "nama": "Cumbok Niwa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_leupeuem_mesjid",
+          "kode": "11.07.17.2024",
+          "nama": "Leupeuem Mesjid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_jeumpa",
+          "kode": "11.07.17.2025",
+          "nama": "Pulo Jeumpa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beutong_pocut",
+          "kode": "11.07.17.2026",
+          "nama": "Beutong Pocut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beutong_perlak",
+          "kode": "11.07.17.2027",
+          "nama": "Beutong Perlak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampong_jeumpa",
+          "kode": "11.07.17.2028",
+          "nama": "Kampong Jeumpa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pante_krueng",
+          "kode": "11.07.17.2029",
+          "nama": "Pante Krueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jurong_pante",
+          "kode": "11.07.17.2030",
+          "nama": "Jurong Pante",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mali_lamkuta",
+          "kode": "11.07.17.2032",
+          "nama": "Mali Lamkuta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mali_uke",
+          "kode": "11.07.17.2033",
+          "nama": "Mali Uke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mali_mesjid",
+          "kode": "11.07.17.2034",
+          "nama": "Mali Mesjid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mali_cot",
+          "kode": "11.07.17.2035",
+          "nama": "Mali Cot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tangkueng",
+          "kode": "11.07.17.2036",
+          "nama": "Tangkueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lhok_mee",
+          "kode": "11.07.17.2037",
+          "nama": "Lhok Mee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lameue_mns_raya",
+          "kode": "11.07.17.2038",
+          "nama": "Lameue Mns. Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lameue_mns_baro",
+          "kode": "11.07.17.2039",
+          "nama": "Lameue Mns. Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lameue_mns_lueng",
+          "kode": "11.07.17.2040",
+          "nama": "Lameue Mns. Lueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_keureumbok",
+          "kode": "11.07.17.2041",
+          "nama": "Pulo Keureumbok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_kp_pisang",
+          "kode": "11.07.17.2042",
+          "nama": "Dayah Kp Pisang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mns_blang_sakti",
+          "kode": "11.07.17.2043",
+          "nama": "Mns Blang Sakti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_perlak_baroh",
+          "kode": "11.07.17.2044",
+          "nama": "Perlak Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lingkok",
+          "kode": "11.07.17.2045",
+          "nama": "Lingkok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasar_kota_bakti",
+          "kode": "11.07.17.2046",
+          "nama": "Pasar Kota Bakti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mns_balee",
+          "kode": "11.07.17.2047",
+          "nama": "Mns Balee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_perlak_asan",
+          "kode": "11.07.17.2048",
+          "nama": "Perlak Asan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampong_baro",
+          "kode": "11.07.17.2049",
+          "nama": "Kampong Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mali_guyui",
+          "kode": "11.07.17.2050",
+          "nama": "Mali Guyui",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_simpang_tiga",
+      "kode": "11.07.18",
+      "nama": "Simpang Tiga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_raya_paya",
+          "kode": "11.07.18.2001",
+          "nama": "Raya Paya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_bungie",
+          "kode": "11.07.18.2002",
+          "nama": "Mesjid Bungie",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liliep",
+          "kode": "11.07.18.2003",
+          "nama": "Liliep",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ujong_baroh",
+          "kode": "11.07.18.2004",
+          "nama": "Ujong Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peukan_sot",
+          "kode": "11.07.18.2005",
+          "nama": "Peukan Sot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukon",
+          "kode": "11.07.18.2006",
+          "nama": "Sukon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_raya_paleue",
+          "kode": "11.07.18.2007",
+          "nama": "Raya Paleue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lambideng",
+          "kode": "11.07.18.2008",
+          "nama": "Lambideng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_paleue",
+          "kode": "11.07.18.2009",
+          "nama": "Cot Paleue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seukee",
+          "kode": "11.07.18.2010",
+          "nama": "Seukee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cebrek",
+          "kode": "11.07.18.2011",
+          "nama": "Cebrek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_linggong_sagoe",
+          "kode": "11.07.18.2012",
+          "nama": "Linggong Sagoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kulam_baro",
+          "kode": "11.07.18.2013",
+          "nama": "Kulam Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_empeh",
+          "kode": "11.07.18.2014",
+          "nama": "Empeh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nien",
+          "kode": "11.07.18.2015",
+          "nama": "Nien",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ceureucok_timur",
+          "kode": "11.07.18.2016",
+          "nama": "Ceureucok Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ceureukcok_barat",
+          "kode": "11.07.18.2017",
+          "nama": "Ceureukcok Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jaja_baroh",
+          "kode": "11.07.18.2018",
+          "nama": "Jaja Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jaja_tunong",
+          "kode": "11.07.18.2019",
+          "nama": "Jaja Tunong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_gigieng",
+          "kode": "11.07.18.2020",
+          "nama": "Mesjid Gigieng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gong",
+          "kode": "11.07.18.2021",
+          "nama": "Gong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_raya",
+          "kode": "11.07.18.2022",
+          "nama": "Pulo Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_blang",
+          "kode": "11.07.18.2023",
+          "nama": "Pulo Blang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mamplam",
+          "kode": "11.07.18.2024",
+          "nama": "Mamplam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_lhee",
+          "kode": "11.07.18.2025",
+          "nama": "Meunasah Lhee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pante",
+          "kode": "11.07.18.2026",
+          "nama": "Pante",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kupula",
+          "kode": "11.07.18.2027",
+          "nama": "Kupula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mantak_raya",
+          "kode": "11.07.18.2028",
+          "nama": "Mantak Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peukan_tuha",
+          "kode": "11.07.18.2029",
+          "nama": "Peukan Tuha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_lampoh_awe",
+          "kode": "11.07.18.2030",
+          "nama": "Dayah Lampoh Awe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_blang",
+          "kode": "11.07.18.2031",
+          "nama": "Meunasah Blang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_gajah_mate",
+          "kode": "11.07.18.2032",
+          "nama": "Pulo Gajah Mate",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seuk_ceukok",
+          "kode": "11.07.18.2033",
+          "nama": "Seuk Ceukok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_tu",
+          "kode": "11.07.18.2034",
+          "nama": "Pulo Tu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_jurong",
+          "kode": "11.07.18.2035",
+          "nama": "Meunasah Jurong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampong_blang",
+          "kode": "11.07.18.2036",
+          "nama": "Kampong Blang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang",
+          "kode": "11.07.18.2037",
+          "nama": "Padang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_ara",
+          "kode": "11.07.18.2038",
+          "nama": "Cot Ara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_blang_cut",
+          "kode": "11.07.18.2039",
+          "nama": "Dayah Blang Cut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teungoh_mangki",
+          "kode": "11.07.18.2040",
+          "nama": "Teungoh Mangki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_blang",
+          "kode": "11.07.18.2041",
+          "nama": "Dayah Blang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_madika",
+          "kode": "11.07.18.2042",
+          "nama": "Madika",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sagoe",
+          "kode": "11.07.18.2043",
+          "nama": "Sagoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ceureucok_sagoe",
+          "kode": "11.07.18.2044",
+          "nama": "Ceureucok Sagoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bunien",
+          "kode": "11.07.18.2045",
+          "nama": "Bunien",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paloh_tok_due",
+          "kode": "11.07.18.2046",
+          "nama": "Paloh Tok Due",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_tungoe",
+          "kode": "11.07.18.2047",
+          "nama": "Mesjid Tungoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_leuen",
+          "kode": "11.07.18.2048",
+          "nama": "Blang Leuen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ujong_gampong",
+          "kode": "11.07.18.2049",
+          "nama": "Ujong Gampong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_jaja",
+          "kode": "11.07.18.2050",
+          "nama": "Cot Jaja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lheue",
+          "kode": "11.07.18.2051",
+          "nama": "Lheue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulee_barat",
+          "kode": "11.07.18.2052",
+          "nama": "Ulee Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tangse",
+      "kode": "11.07.19",
+      "nama": "Tangse",
+      "desa_kelurahan": [
+        {
+          "key": "desa_keude_tangse",
+          "kode": "11.07.19.2001",
+          "nama": "Keude Tangse",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_mesjid_i",
+          "kode": "11.07.19.2002",
+          "nama": "Pulo Mesjid I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_mesjid_ii",
+          "kode": "11.07.19.2003",
+          "nama": "Pulo Mesjid II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_sejahtera",
+          "kode": "11.07.19.2004",
+          "nama": "Pulo Sejahtera",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_kawa",
+          "kode": "11.07.19.2005",
+          "nama": "Pulo Kawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_seunong",
+          "kode": "11.07.19.2006",
+          "nama": "Pulo Seunong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nubok_badeuk",
+          "kode": "11.07.19.2007",
+          "nama": "Nubok Badeuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_jeurat",
+          "kode": "11.07.19.2008",
+          "nama": "Blang Jeurat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_baro",
+          "kode": "11.07.19.2009",
+          "nama": "Pulo Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_layan",
+          "kode": "11.07.19.2010",
+          "nama": "Layan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_dalam",
+          "kode": "11.07.19.2011",
+          "nama": "Blang Dalam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peunalom_i",
+          "kode": "11.07.19.2012",
+          "nama": "Peunalom I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peunalom_ii",
+          "kode": "11.07.19.2013",
+          "nama": "Peunalom II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krueng_meuriam",
+          "kode": "11.07.19.2014",
+          "nama": "Krueng Meuriam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_teungoh",
+          "kode": "11.07.19.2015",
+          "nama": "Blang Teungoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_dhot",
+          "kode": "11.07.19.2016",
+          "nama": "Blang Dhot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_bungong",
+          "kode": "11.07.19.2017",
+          "nama": "Blang Bungong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulee_gunong",
+          "kode": "11.07.19.2018",
+          "nama": "Ulee Gunong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keubon_nilam",
+          "kode": "11.07.19.2019",
+          "nama": "Keubon Nilam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paya_guci",
+          "kode": "11.07.19.2020",
+          "nama": "Paya Guci",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ranto_panyang",
+          "kode": "11.07.19.2021",
+          "nama": "Ranto Panyang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_malo",
+          "kode": "11.07.19.2022",
+          "nama": "Blang Malo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_krueng_seukeuek",
+          "kode": "11.07.19.2023",
+          "nama": "Krueng Seukeuek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beungga",
+          "kode": "11.07.19.2024",
+          "nama": "Beungga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alue_calong",
+          "kode": "11.07.19.2025",
+          "nama": "Alue Calong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_ie",
+          "kode": "11.07.19.2026",
+          "nama": "Pulo Ie",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lhok_keutapang",
+          "kode": "11.07.19.2027",
+          "nama": "Lhok Keutapang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_pandak",
+          "kode": "11.07.19.2028",
+          "nama": "Blang Pandak",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tiro_truseb",
+      "kode": "11.07.21",
+      "nama": "Tiro/Truseb",
+      "desa_kelurahan": [
+        {
+          "key": "desa_rabo",
+          "kode": "11.07.21.2001",
+          "nama": "Rabo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_siblah",
+          "kode": "11.07.21.2002",
+          "nama": "Pulo Siblah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lhok_igeuh",
+          "kode": "11.07.21.2003",
+          "nama": "Lhok Igeuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_glumpang",
+          "kode": "11.07.21.2004",
+          "nama": "Pulo Glumpang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_mancang",
+          "kode": "11.07.21.2005",
+          "nama": "Meunasah Mancang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_tambo",
+          "kode": "11.07.21.2006",
+          "nama": "Pulo Tambo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_keunari",
+          "kode": "11.07.21.2007",
+          "nama": "Pulo Keunari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_peunadok",
+          "kode": "11.07.21.2008",
+          "nama": "Peunadok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_mesjid",
+          "kode": "11.07.21.2009",
+          "nama": "Pulo Mesjid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meunasah_panah",
+          "kode": "11.07.21.2010",
+          "nama": "Meunasah Panah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_trieng_cudo_baroh",
+          "kode": "11.07.21.2011",
+          "nama": "Trieng Cudo Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_trieng_cudo_tunong",
+          "kode": "11.07.21.2012",
+          "nama": "Trieng Cudo Tunong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mampree",
+          "kode": "11.07.21.2013",
+          "nama": "Mampree",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daya_baroh",
+          "kode": "11.07.21.2014",
+          "nama": "Daya Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daya_teungoh",
+          "kode": "11.07.21.2015",
+          "nama": "Daya Teungoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daya_kampong_baro",
+          "kode": "11.07.21.2016",
+          "nama": "Daya Kampong Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daya_cot",
+          "kode": "11.07.21.2017",
+          "nama": "Daya Cot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_rikui",
+          "kode": "11.07.21.2018",
+          "nama": "Blang Rikui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panton_beunot",
+          "kode": "11.07.21.2019",
+          "nama": "Panton Beunot",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_keumala",
+      "kode": "11.07.22",
+      "nama": "Keumala",
+      "desa_kelurahan": [
+        {
+          "key": "desa_u_gadeng",
+          "kode": "11.07.22.2001",
+          "nama": "U Gadeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumbang",
+          "kode": "11.07.22.2002",
+          "nama": "Kumbang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sagoe",
+          "kode": "11.07.22.2003",
+          "nama": "Sagoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_keumala",
+          "kode": "11.07.22.2004",
+          "nama": "Dayah Keumala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jijiem",
+          "kode": "11.07.22.2005",
+          "nama": "Jijiem",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rheng",
+          "kode": "11.07.22.2006",
+          "nama": "Rheng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_nuran",
+          "kode": "11.07.22.2007",
+          "nama": "Cot Nuran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_pante",
+          "kode": "11.07.22.2008",
+          "nama": "Pulo Pante",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paloh_teungoh",
+          "kode": "11.07.22.2009",
+          "nama": "Paloh Teungoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_asan_nicah",
+          "kode": "11.07.22.2010",
+          "nama": "Asan Nicah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_papeun_nicah",
+          "kode": "11.07.22.2011",
+          "nama": "Papeun Nicah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_seupeng",
+          "kode": "11.07.22.2012",
+          "nama": "Pulo Seupeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_nicah",
+          "kode": "11.07.22.2013",
+          "nama": "Mesjid Nicah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tunong",
+          "kode": "11.07.22.2014",
+          "nama": "Tunong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pako",
+          "kode": "11.07.22.2015",
+          "nama": "Pako",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_baro",
+          "kode": "11.07.22.2016",
+          "nama": "Pulo Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_kreh",
+          "kode": "11.07.22.2017",
+          "nama": "Cot Kreh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_cahi",
+          "kode": "11.07.22.2031",
+          "nama": "Pulo Cahi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mutiara_timur",
+      "kode": "11.07.24",
+      "nama": "Mutiara Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_baroh_ujong_rimba",
+          "kode": "11.07.24.2001",
+          "nama": "Baroh Ujong Rimba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jojo",
+          "kode": "11.07.24.2002",
+          "nama": "Jojo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gampong_cot_usi",
+          "kode": "11.07.24.2003",
+          "nama": "Gampong Cot Usi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_usi",
+          "kode": "11.07.24.2004",
+          "nama": "Dayah Usi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paloh_lhok_usi",
+          "kode": "11.07.24.2005",
+          "nama": "Paloh lhok Usi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_campli_usi",
+          "kode": "11.07.24.2006",
+          "nama": "Campli Usi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mee_tanjong_usi",
+          "kode": "11.07.24.2007",
+          "nama": "Mee Tanjong Usi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_usi",
+          "kode": "11.07.24.2008",
+          "nama": "Mesjid Usi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paloh_raya",
+          "kode": "11.07.24.2009",
+          "nama": "Paloh Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nibong",
+          "kode": "11.07.24.2010",
+          "nama": "Nibong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baro_ujong_rimba",
+          "kode": "11.07.24.2011",
+          "nama": "Baro Ujong Rimba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rinti",
+          "kode": "11.07.24.2012",
+          "nama": "Rinti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_didoh",
+          "kode": "11.07.24.2013",
+          "nama": "Didoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meugit",
+          "kode": "11.07.24.2014",
+          "nama": "Meugit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_empeh",
+          "kode": "11.07.24.2015",
+          "nama": "Empeh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_riek",
+          "kode": "11.07.24.2016",
+          "nama": "Blang Riek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balee_ujong_rimba",
+          "kode": "11.07.24.2017",
+          "nama": "Balee Ujong Rimba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mon_ara",
+          "kode": "11.07.24.2018",
+          "nama": "Mon Ara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kulam_ara",
+          "kode": "11.07.24.2019",
+          "nama": "Kulam Ara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blangong_basah",
+          "kode": "11.07.24.2020",
+          "nama": "Blangong Basah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rambong",
+          "kode": "11.07.24.2021",
+          "nama": "Rambong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gampong_lada",
+          "kode": "11.07.24.2022",
+          "nama": "Gampong Lada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_kumba",
+          "kode": "11.07.24.2023",
+          "nama": "Dayah Kumba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cot_kuthang",
+          "kode": "11.07.24.2024",
+          "nama": "Cot Kuthang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_tanoh",
+          "kode": "11.07.24.2025",
+          "nama": "Dayah Tanoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulee_tutue",
+          "kode": "11.07.24.2026",
+          "nama": "Ulee Tutue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beureueh_ii",
+          "kode": "11.07.24.2027",
+          "nama": "Beureueh II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_jeurat_manyang",
+          "kode": "11.07.24.2028",
+          "nama": "Mesjid Jeurat Manyang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paloh_tinggi",
+          "kode": "11.07.24.2029",
+          "nama": "Paloh Tinggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karieng",
+          "kode": "11.07.24.2030",
+          "nama": "Karieng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sagoe_teumpeun",
+          "kode": "11.07.24.2031",
+          "nama": "Sagoe Teumpeun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tong_peria",
+          "kode": "11.07.24.2032",
+          "nama": "Tong Peria",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tong_weng",
+          "kode": "11.07.24.2033",
+          "nama": "Tong Weng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_drien",
+          "kode": "11.07.24.2034",
+          "nama": "Pulo Drien",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_gumpueng",
+          "kode": "11.07.24.2035",
+          "nama": "Mesjid Gumpueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulee_gampong",
+          "kode": "11.07.24.2036",
+          "nama": "Ulee Gampong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_barieh",
+          "kode": "11.07.24.2037",
+          "nama": "Barieh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jumphoih_adan",
+          "kode": "11.07.24.2038",
+          "nama": "Jumphoih Adan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mee_adan",
+          "kode": "11.07.24.2039",
+          "nama": "Mee Adan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_adan",
+          "kode": "11.07.24.2040",
+          "nama": "Dayah Adan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alue_adan",
+          "kode": "11.07.24.2041",
+          "nama": "Alue Adan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rambot_adan",
+          "kode": "11.07.24.2042",
+          "nama": "Rambot Adan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meucat_adan",
+          "kode": "11.07.24.2043",
+          "nama": "Meucat Adan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tiba_mesjid",
+          "kode": "11.07.24.2044",
+          "nama": "Tiba Mesjid",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tiba_raya",
+          "kode": "11.07.24.2045",
+          "nama": "Tiba Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_reubat",
+          "kode": "11.07.24.2046",
+          "nama": "Reubat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simbe",
+          "kode": "11.07.24.2047",
+          "nama": "Simbe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jiem",
+          "kode": "11.07.24.2048",
+          "nama": "Jiem",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_grong_grong",
+      "kode": "11.07.25",
+      "nama": "Grong-grong",
+      "desa_kelurahan": [
+        {
+          "key": "desa_gintong",
+          "kode": "11.07.25.2001",
+          "nama": "Gintong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_beureuleung",
+          "kode": "11.07.25.2002",
+          "nama": "Mesjid Beureuleung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beureuleung",
+          "kode": "11.07.25.2003",
+          "nama": "Beureuleung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baroh",
+          "kode": "11.07.25.2004",
+          "nama": "Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mee",
+          "kode": "11.07.25.2005",
+          "nama": "Mee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paya",
+          "kode": "11.07.25.2006",
+          "nama": "Paya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teungoh",
+          "kode": "11.07.25.2007",
+          "nama": "Teungoh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangge_pilok",
+          "kode": "11.07.25.2008",
+          "nama": "Pangge Pilok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karieng",
+          "kode": "11.07.25.2009",
+          "nama": "Karieng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_grong_grong",
+          "kode": "11.07.25.2010",
+          "nama": "Grong-Grong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nicah",
+          "kode": "11.07.25.2011",
+          "nama": "Nicah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_memeuaneuk",
+          "kode": "11.07.25.2012",
+          "nama": "Mesjid Memeuaneuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daka",
+          "kode": "11.07.25.2013",
+          "nama": "Daka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sentosa",
+          "kode": "11.07.25.2014",
+          "nama": "Sentosa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukon",
+          "kode": "11.07.25.2015",
+          "nama": "Sukon",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mane",
+      "kode": "11.07.27",
+      "nama": "Mane",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lutueng",
+          "kode": "11.07.27.2001",
+          "nama": "Lutueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_dalam",
+          "kode": "11.07.27.2002",
+          "nama": "Blang Dalam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mane",
+          "kode": "11.07.27.2003",
+          "nama": "Mane",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_turue_cut",
+          "kode": "11.07.27.2004",
+          "nama": "Turue Cut",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_glumpang_baro",
+      "kode": "11.07.29",
+      "nama": "Glumpang Baro",
+      "desa_kelurahan": [
+        {
+          "key": "desa_u_bungkok",
+          "kode": "11.07.29.2001",
+          "nama": "U. Bungkok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mee_teumpeun",
+          "kode": "11.07.29.2002",
+          "nama": "Mee Teumpeun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumbang_unoe",
+          "kode": "11.07.29.2003",
+          "nama": "Kumbang Unoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sagoe",
+          "kode": "11.07.29.2004",
+          "nama": "Sagoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_geunteng",
+          "kode": "11.07.29.2005",
+          "nama": "Geunteng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jurong_baro",
+          "kode": "11.07.29.2006",
+          "nama": "Jurong Baro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukon_paku",
+          "kode": "11.07.29.2007",
+          "nama": "Sukon Paku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_iboih",
+          "kode": "11.07.29.2008",
+          "nama": "Pulo Iboih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sangget",
+          "kode": "11.07.29.2009",
+          "nama": "Sangget",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_baroh",
+          "kode": "11.07.29.2010",
+          "nama": "Blang Baroh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manyang",
+          "kode": "11.07.29.2011",
+          "nama": "Manyang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_panjoe",
+          "kode": "11.07.29.2012",
+          "nama": "Pulo Panjoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balee_gantung",
+          "kode": "11.07.29.2013",
+          "nama": "Balee Gantung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daboih",
+          "kode": "11.07.29.2014",
+          "nama": "Daboih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seureukui_cebrek",
+          "kode": "11.07.29.2015",
+          "nama": "Seureukui Cebrek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_glumpang_bungkok",
+          "kode": "11.07.29.2016",
+          "nama": "Glumpang Bungkok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ukee",
+          "kode": "11.07.29.2017",
+          "nama": "Ukee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumbang_trueng_campli",
+          "kode": "11.07.29.2018",
+          "nama": "Kumbang Trueng Campli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_palong",
+          "kode": "11.07.29.2019",
+          "nama": "Palong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seukee",
+          "kode": "11.07.29.2020",
+          "nama": "Seukee",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bungong",
+          "kode": "11.07.29.2021",
+          "nama": "Bungong",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_titeue",
+      "kode": "11.07.31",
+      "nama": "Titeue",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lingkok",
+          "kode": "11.07.31.2001",
+          "nama": "Lingkok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pante_kulu",
+          "kode": "11.07.31.2002",
+          "nama": "Pante Kulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_uke",
+          "kode": "11.07.31.2003",
+          "nama": "Uke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pante_siren",
+          "kode": "11.07.31.2004",
+          "nama": "Pante Siren",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_raya",
+          "kode": "11.07.31.2005",
+          "nama": "Pulo Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cut",
+          "kode": "11.07.31.2006",
+          "nama": "Cut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dayah_meunara",
+          "kode": "11.07.31.2007",
+          "nama": "Dayah Meunara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paloh_naleueng",
+          "kode": "11.07.31.2008",
+          "nama": "Paloh Naleueng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulo_lhoih",
+          "kode": "11.07.31.2009",
+          "nama": "Pulo Lhoih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mesjid_tongpudeng",
+          "kode": "11.07.31.2010",
+          "nama": "Mesjid Tongpudeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_blang_tho",
+          "kode": "11.07.31.2011",
+          "nama": "Blang Tho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_asan_tongpudeng",
+          "kode": "11.07.31.2012",
+          "nama": "Asan Tongpudeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alue",
+          "kode": "11.07.31.2013",
+          "nama": "Alue",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "provinsi": {
+    "key": "sumatera_utara",
+    "kode": "12",
+    "nama": "Sumatera Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kota_sibolga",
+    "kode": "12.73",
+    "nama": "Kota Sibolga",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 4,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 17,
+    "jumlah_desa_kelurahan": 17
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sibolga_utara",
+      "kode": "12.73.01",
+      "nama": "Sibolga Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_huta_barangan",
+          "kode": "12.73.01.1001",
+          "nama": "Huta Barangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_angin_nauli",
+          "kode": "12.73.01.1002",
+          "nama": "Angin Nauli",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_huta_tonga_tonga",
+          "kode": "12.73.01.1003",
+          "nama": "Huta Tonga-tonga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sibolga_ilir",
+          "kode": "12.73.01.1004",
+          "nama": "Sibolga Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_simare_mare",
+          "kode": "12.73.01.1005",
+          "nama": "Simare-Mare",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sibolga_kota",
+      "kode": "12.73.02",
+      "nama": "Sibolga Kota",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kota_baringin",
+          "kode": "12.73.02.1001",
+          "nama": "Kota Baringin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_baru",
+          "kode": "12.73.02.1002",
+          "nama": "Pasar Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_belakang",
+          "kode": "12.73.02.1003",
+          "nama": "Pasar Belakang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pancuran_gerobak",
+          "kode": "12.73.02.1004",
+          "nama": "Pancuran Gerobak",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sibolga_selatan",
+      "kode": "12.73.03",
+      "nama": "Sibolga Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_aek_habil",
+          "kode": "12.73.03.1001",
+          "nama": "Aek Habil",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_aek_manis",
+          "kode": "12.73.03.1002",
+          "nama": "Aek Manis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_aek_muara_pinang",
+          "kode": "12.73.03.1003",
+          "nama": "Aek Muara Pinang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_aek_parombunan",
+          "kode": "12.73.03.1004",
+          "nama": "Aek Parombunan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sibolga_sambas",
+      "kode": "12.73.04",
+      "nama": "Sibolga Sambas",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pancuran_kerambil",
+          "kode": "12.73.04.1001",
+          "nama": "Pancuran Kerambil",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pancuran_dewa",
+          "kode": "12.73.04.1002",
+          "nama": "Pancuran Dewa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pancuran_pinang",
+          "kode": "12.73.04.1003",
+          "nama": "Pancuran Pinang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pancuran_bambu",
+          "kode": "12.73.04.1004",
+          "nama": "Pancuran Bambu",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

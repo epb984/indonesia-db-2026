@@ -1,0 +1,356 @@
+{
+  "provinsi": {
+    "key": "kalimantan_timur",
+    "kode": "64",
+    "nama": "Kalimantan Timur"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_mahakam_ulu",
+    "kode": "64.11",
+    "nama": "Kabupaten Mahakam Ulu",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 50,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 50
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_long_bagun",
+      "kode": "64.11.01",
+      "nama": "Long Bagun",
+      "desa_kelurahan": [
+        {
+          "key": "desa_long_hurai",
+          "kode": "64.11.01.2001",
+          "nama": "Long Hurai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_melaham",
+          "kode": "64.11.01.2002",
+          "nama": "Long Melaham",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_memahak_besar",
+          "kode": "64.11.01.2003",
+          "nama": "Memahak Besar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_memahak_ulu",
+          "kode": "64.11.01.2004",
+          "nama": "Memahak Ulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_majang",
+          "kode": "64.11.01.2005",
+          "nama": "Batu Majang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ujoh_bilang",
+          "kode": "64.11.01.2006",
+          "nama": "Ujoh Bilang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_bagun_ilir",
+          "kode": "64.11.01.2007",
+          "nama": "Long Bagun Ilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_bagun_ulu",
+          "kode": "64.11.01.2008",
+          "nama": "Long Bagun Ulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batoq_kelo",
+          "kode": "64.11.01.2009",
+          "nama": "Batoq Kelo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_merah",
+          "kode": "64.11.01.2010",
+          "nama": "Long Merah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rukun_damai",
+          "kode": "64.11.01.2011",
+          "nama": "Rukun Damai",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_long_hubung",
+      "kode": "64.11.02",
+      "nama": "Long Hubung",
+      "desa_kelurahan": [
+        {
+          "key": "desa_long_hubung",
+          "kode": "64.11.02.2001",
+          "nama": "Long Hubung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_memahak_teboq",
+          "kode": "64.11.02.2002",
+          "nama": "Memahak Teboq",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lutan",
+          "kode": "64.11.02.2003",
+          "nama": "Lutan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matalibaq",
+          "kode": "64.11.02.2004",
+          "nama": "Matalibaq",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_datah_bilang_ilir",
+          "kode": "64.11.02.2005",
+          "nama": "Datah Bilang Ilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_datah_bilang_ulu",
+          "kode": "64.11.02.2006",
+          "nama": "Datah Bilang Ulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tri_pariq_makmur",
+          "kode": "64.11.02.2007",
+          "nama": "Tri Pariq Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wana_pariq",
+          "kode": "64.11.02.2008",
+          "nama": "Wana Pariq",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_datah_bilang_baru",
+          "kode": "64.11.02.2009",
+          "nama": "Datah Bilang Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sirau",
+          "kode": "64.11.02.2010",
+          "nama": "Sirau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_hubung_ulu",
+          "kode": "64.11.02.2011",
+          "nama": "Long Hubung Ulu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_laham",
+      "kode": "64.11.03",
+      "nama": "Laham",
+      "desa_kelurahan": [
+        {
+          "key": "desa_laham",
+          "kode": "64.11.03.2001",
+          "nama": "Laham",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_gelawang",
+          "kode": "64.11.03.2002",
+          "nama": "Long Gelawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muara_ratah",
+          "kode": "64.11.03.2003",
+          "nama": "Muara Ratah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_danum_paroy",
+          "kode": "64.11.03.2004",
+          "nama": "Danum Paroy",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nyaribungan",
+          "kode": "64.11.03.2005",
+          "nama": "Nyaribungan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_long_apari",
+      "kode": "64.11.04",
+      "nama": "Long Apari",
+      "desa_kelurahan": [
+        {
+          "key": "desa_long_penaneh_i",
+          "kode": "64.11.04.2001",
+          "nama": "Long Penaneh I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_kerioq",
+          "kode": "64.11.04.2002",
+          "nama": "Long Kerioq",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_penaneh_ii",
+          "kode": "64.11.04.2003",
+          "nama": "Long Penaneh II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tiong_ohang",
+          "kode": "64.11.04.2004",
+          "nama": "Tiong Ohang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_penaneh_iii",
+          "kode": "64.11.04.2005",
+          "nama": "Long Penaneh III",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tiong_bu_u",
+          "kode": "64.11.04.2006",
+          "nama": "Tiong Bu'u",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_naha_buan",
+          "kode": "64.11.04.2007",
+          "nama": "Naha Buan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_naha_tifab",
+          "kode": "64.11.04.2008",
+          "nama": "Naha Tifab",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_naha_silat",
+          "kode": "64.11.04.2009",
+          "nama": "Naha Silat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_apari",
+          "kode": "64.11.04.2010",
+          "nama": "Long Apari",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_long_pahangai",
+      "kode": "64.11.05",
+      "nama": "Long Pahangai",
+      "desa_kelurahan": [
+        {
+          "key": "desa_delang_kerohong",
+          "kode": "64.11.05.2001",
+          "nama": "Delang Kerohong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_pakaq",
+          "kode": "64.11.05.2002",
+          "nama": "Long Pakaq",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_lunuk",
+          "kode": "64.11.05.2003",
+          "nama": "Long Lunuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_isun",
+          "kode": "64.11.05.2004",
+          "nama": "Long Isun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_naha_aru",
+          "kode": "64.11.05.2005",
+          "nama": "Naha Aru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_datah_naha",
+          "kode": "64.11.05.2006",
+          "nama": "Datah Naha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lirung_ubing",
+          "kode": "64.11.05.2007",
+          "nama": "Lirung Ubing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_pahangai_i",
+          "kode": "64.11.05.2008",
+          "nama": "Long Pahangai I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_pahangai_ii",
+          "kode": "64.11.05.2009",
+          "nama": "Long Pahangai II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_tuyoq",
+          "kode": "64.11.05.2010",
+          "nama": "Long Tuyoq",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_liu_mulang",
+          "kode": "64.11.05.2011",
+          "nama": "Liu Mulang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_pakaq_baru",
+          "kode": "64.11.05.2012",
+          "nama": "Long Pakaq Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_long_lunuk_baru",
+          "kode": "64.11.05.2013",
+          "nama": "Long Lunuk Baru",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

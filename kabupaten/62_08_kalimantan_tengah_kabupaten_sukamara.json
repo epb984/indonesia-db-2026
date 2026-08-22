@@ -1,0 +1,248 @@
+{
+  "provinsi": {
+    "key": "kalimantan_tengah",
+    "kode": "62",
+    "nama": "Kalimantan Tengah"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_sukamara",
+    "kode": "62.08",
+    "nama": "Kabupaten Sukamara",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 29,
+    "jumlah_kelurahan": 3,
+    "jumlah_desa_kelurahan": 32
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sukamara",
+      "kode": "62.08.01",
+      "nama": "Sukamara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mendawai",
+          "kode": "62.08.01.1003",
+          "nama": "Mendawai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padang",
+          "kode": "62.08.01.1004",
+          "nama": "Padang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_natai_sedawak",
+          "kode": "62.08.01.2001",
+          "nama": "Natai Sedawak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pudu",
+          "kode": "62.08.01.2002",
+          "nama": "Pudu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kartamulia",
+          "kode": "62.08.01.2005",
+          "nama": "Kartamulia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukaraja",
+          "kode": "62.08.01.2006",
+          "nama": "Sukaraja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangkalan_muntai",
+          "kode": "62.08.01.2007",
+          "nama": "Pangkalan Muntai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_petarikan",
+          "kode": "62.08.01.2008",
+          "nama": "Petarikan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jelai",
+      "kode": "62.08.02",
+      "nama": "Jelai",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kuala_jelai",
+          "kode": "62.08.02.1001",
+          "nama": "Kuala Jelai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_pulau_nibung",
+          "kode": "62.08.02.2002",
+          "nama": "Pulau Nibung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_baru",
+          "kode": "62.08.02.2003",
+          "nama": "Sungai Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_bundung",
+          "kode": "62.08.02.2004",
+          "nama": "Sungai Bundung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_raja",
+          "kode": "62.08.02.2005",
+          "nama": "Sungai Raja",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_balai_riam",
+      "kode": "62.08.03",
+      "nama": "Balai Riam",
+      "desa_kelurahan": [
+        {
+          "key": "desa_jihing",
+          "kode": "62.08.03.2001",
+          "nama": "Jihing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_dua",
+          "kode": "62.08.03.2002",
+          "nama": "Air Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lupu_peruca",
+          "kode": "62.08.03.2005",
+          "nama": "Lupu Peruca",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balai_riam",
+          "kode": "62.08.03.2006",
+          "nama": "Balai Riam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pempaning",
+          "kode": "62.08.03.2007",
+          "nama": "Pempaning",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sekuningan_baru",
+          "kode": "62.08.03.2011",
+          "nama": "Sekuningan Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bangun_jaya",
+          "kode": "62.08.03.2012",
+          "nama": "Bangun Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_sungkai",
+          "kode": "62.08.03.2013",
+          "nama": "Bukit Sungkai",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pantai_lunci",
+      "kode": "62.08.04",
+      "nama": "Pantai Lunci",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sungai_damar",
+          "kode": "62.08.04.2001",
+          "nama": "Sungai Damar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_tabuk",
+          "kode": "62.08.04.2002",
+          "nama": "Sungai Tabuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_cabang_barat",
+          "kode": "62.08.04.2003",
+          "nama": "Sungai Cabang Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_pasir",
+          "kode": "62.08.04.2004",
+          "nama": "Sungai Pasir",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_permata_kecubung",
+      "kode": "62.08.05",
+      "nama": "Permata Kecubung",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kenawan",
+          "kode": "62.08.05.2001",
+          "nama": "Kenawan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laman_baru",
+          "kode": "62.08.05.2002",
+          "nama": "Laman Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ajang",
+          "kode": "62.08.05.2003",
+          "nama": "Ajang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_semantun",
+          "kode": "62.08.05.2004",
+          "nama": "Semantun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nibung_terjun",
+          "kode": "62.08.05.2005",
+          "nama": "Nibung Terjun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_natai_kondang",
+          "kode": "62.08.05.2006",
+          "nama": "Natai Kondang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sembikuan",
+          "kode": "62.08.05.2007",
+          "nama": "Sembikuan",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

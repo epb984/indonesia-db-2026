@@ -1,0 +1,237 @@
+{
+  "provinsi": {
+    "key": "kalimantan_barat",
+    "kode": "61",
+    "nama": "Kalimantan Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kota_pontianak",
+    "kode": "61.71",
+    "nama": "Kota Pontianak",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 6,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 29,
+    "jumlah_desa_kelurahan": 29
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_pontianak_selatan",
+      "kode": "61.71.01",
+      "nama": "Pontianak Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_benuamelayu_laut",
+          "kode": "61.71.01.1002",
+          "nama": "Benuamelayu Laut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_benuamelayu_darat",
+          "kode": "61.71.01.1003",
+          "nama": "Benuamelayu Darat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_parittokaya",
+          "kode": "61.71.01.1004",
+          "nama": "Parittokaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kotabaru",
+          "kode": "61.71.01.1005",
+          "nama": "Kotabaru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_akcaya",
+          "kode": "61.71.01.1006",
+          "nama": "Akcaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pontianak_timur",
+      "kode": "61.71.02",
+      "nama": "Pontianak Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_paritmayor",
+          "kode": "61.71.02.1001",
+          "nama": "Paritmayor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_banjar_serasan",
+          "kode": "61.71.02.1002",
+          "nama": "Banjar Serasan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_saigon",
+          "kode": "61.71.02.1003",
+          "nama": "Saigon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_hulu",
+          "kode": "61.71.02.1004",
+          "nama": "Tanjung Hulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_hilir",
+          "kode": "61.71.02.1005",
+          "nama": "Tanjung Hilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dalambugis",
+          "kode": "61.71.02.1006",
+          "nama": "Dalambugis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tambelansampit",
+          "kode": "61.71.02.1007",
+          "nama": "Tambelansampit",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pontianak_barat",
+      "kode": "61.71.03",
+      "nama": "Pontianak Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pallima",
+          "kode": "61.71.03.1001",
+          "nama": "Pallima",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungaijawi_dalam",
+          "kode": "61.71.03.1002",
+          "nama": "Sungaijawi Dalam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungaijawi_luar",
+          "kode": "61.71.03.1003",
+          "nama": "Sungaijawi Luar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungaibeliung",
+          "kode": "61.71.03.1004",
+          "nama": "Sungaibeliung",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pontianak_utara",
+      "kode": "61.71.04",
+      "nama": "Pontianak Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_siantan_hulu",
+          "kode": "61.71.04.1001",
+          "nama": "Siantan Hulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_siantan_tengah",
+          "kode": "61.71.04.1002",
+          "nama": "Siantan Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_siantan_hilir",
+          "kode": "61.71.04.1003",
+          "nama": "Siantan Hilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batulayang",
+          "kode": "61.71.04.1004",
+          "nama": "Batulayang",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pontianak_kota",
+      "kode": "61.71.05",
+      "nama": "Pontianak Kota",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sungaibangkong",
+          "kode": "61.71.05.1001",
+          "nama": "Sungaibangkong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_daratsekip",
+          "kode": "61.71.05.1002",
+          "nama": "Daratsekip",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tengah",
+          "kode": "61.71.05.1003",
+          "nama": "Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mariana",
+          "kode": "61.71.05.1004",
+          "nama": "Mariana",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungaijawi",
+          "kode": "61.71.05.1005",
+          "nama": "Sungaijawi",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pontianak_tenggara",
+      "kode": "61.71.06",
+      "nama": "Pontianak Tenggara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bansir_laut",
+          "kode": "61.71.06.1001",
+          "nama": "Bansir Laut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bansir_darat",
+          "kode": "61.71.06.1002",
+          "nama": "Bansir Darat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bangkabelitung_laut",
+          "kode": "61.71.06.1003",
+          "nama": "Bangkabelitung Laut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bangkabelitung_darat",
+          "kode": "61.71.06.1004",
+          "nama": "Bangkabelitung Darat",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

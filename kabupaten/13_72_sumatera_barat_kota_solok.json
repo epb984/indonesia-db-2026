@@ -1,0 +1,113 @@
+{
+  "provinsi": {
+    "key": "sumatera_barat",
+    "kode": "13",
+    "nama": "Sumatera Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kota_solok",
+    "kode": "13.72",
+    "nama": "Kota Solok",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 2,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 13,
+    "jumlah_desa_kelurahan": 13
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_lubuk_sikarah",
+      "kode": "13.72.01",
+      "nama": "Lubuk Sikarah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanah_garam",
+          "kode": "13.72.01.1001",
+          "nama": "Tanah Garam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_vi_suku",
+          "kode": "13.72.01.1002",
+          "nama": "VI Suku",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sinapa_piliang",
+          "kode": "13.72.01.1003",
+          "nama": "Sinapa Piliang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ix_korong",
+          "kode": "13.72.01.1004",
+          "nama": "IX Korong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampai_tabu_karambia",
+          "kode": "13.72.01.1005",
+          "nama": "Kampai Tabu Karambia",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_aro_iv_korong",
+          "kode": "13.72.01.1006",
+          "nama": "Aro IV Korong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_simpang_rumbio",
+          "kode": "13.72.01.1007",
+          "nama": "Simpang Rumbio",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjung_harapan",
+      "kode": "13.72.02",
+      "nama": "Tanjung Harapan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_koto_panjang",
+          "kode": "13.72.02.1001",
+          "nama": "Koto Panjang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_pandan_air_mati",
+          "kode": "13.72.02.1002",
+          "nama": "Pasar Pandan Air Mati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_paku",
+          "kode": "13.72.02.1003",
+          "nama": "Tanjung Paku",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nan_balimo",
+          "kode": "13.72.02.1004",
+          "nama": "Nan Balimo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_jawa",
+          "kode": "13.72.02.1005",
+          "nama": "Kampung Jawa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_laing",
+          "kode": "13.72.02.1006",
+          "nama": "Laing",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

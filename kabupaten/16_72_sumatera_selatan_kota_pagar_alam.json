@@ -1,0 +1,266 @@
+{
+  "provinsi": {
+    "key": "sumatera_selatan",
+    "kode": "16",
+    "nama": "Sumatera Selatan"
+  },
+  "kabupaten_kota": {
+    "key": "kota_pagar_alam",
+    "kode": "16.72",
+    "nama": "Kota Pagar Alam",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 35,
+    "jumlah_desa_kelurahan": 35
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_pagar_alam_utara",
+      "kode": "16.72.01",
+      "nama": "Pagar Alam Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sukorejo",
+          "kode": "16.72.01.1001",
+          "nama": "Sukorejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bangun_rejo",
+          "kode": "16.72.01.1002",
+          "nama": "Bangun Rejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pagar_alam",
+          "kode": "16.72.01.1005",
+          "nama": "Pagar Alam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_alun_dua",
+          "kode": "16.72.01.1007",
+          "nama": "Alun Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_selibar",
+          "kode": "16.72.01.1014",
+          "nama": "Selibar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_beringin_jaya",
+          "kode": "16.72.01.1016",
+          "nama": "Beringin Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dempo_makmur",
+          "kode": "16.72.01.1018",
+          "nama": "Dempo Makmur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kuripan_babas",
+          "kode": "16.72.01.1019",
+          "nama": "Kuripan Babas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bangun_jaya",
+          "kode": "16.72.01.1020",
+          "nama": "Bangun Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_curup_jare",
+          "kode": "16.72.01.1021",
+          "nama": "Curup Jare",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pagar_alam_selatan",
+      "kode": "16.72.02",
+      "nama": "Pagar Alam Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sidorejo",
+          "kode": "16.72.02.1003",
+          "nama": "Sidorejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nendagung",
+          "kode": "16.72.02.1004",
+          "nama": "Nendagung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_dempo",
+          "kode": "16.72.02.1005",
+          "nama": "Gunung Dempo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tebat_giri_indah",
+          "kode": "16.72.02.1018",
+          "nama": "Tebat Giri Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tumbak_ulas",
+          "kode": "16.72.02.1019",
+          "nama": "Tumbak Ulas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ulu_rurah",
+          "kode": "16.72.02.1020",
+          "nama": "Ulu Rurah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_agung",
+          "kode": "16.72.02.1021",
+          "nama": "Tanjung Agung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_besemah_serasan",
+          "kode": "16.72.02.1022",
+          "nama": "Besemah Serasan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dempo_utara",
+      "kode": "16.72.03",
+      "nama": "Dempo Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_jangkar_mas",
+          "kode": "16.72.03.1006",
+          "nama": "Jangkar Mas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bumi_agung",
+          "kode": "16.72.03.1012",
+          "nama": "Bumi Agung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_muara_siban",
+          "kode": "16.72.03.1019",
+          "nama": "Muara Siban",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_agung_lawangan",
+          "kode": "16.72.03.1022",
+          "nama": "Agung Lawangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pagar_wangi",
+          "kode": "16.72.03.1023",
+          "nama": "Pagar Wangi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_burung_dinang",
+          "kode": "16.72.03.1024",
+          "nama": "Burung Dinang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rebah_tinggi",
+          "kode": "16.72.03.1025",
+          "nama": "Rebah Tinggi",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dempo_selatan",
+      "kode": "16.72.04",
+      "nama": "Dempo Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_lubuk_buntak",
+          "kode": "16.72.04.1002",
+          "nama": "Lubuk Buntak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_prahu_dipo",
+          "kode": "16.72.04.1018",
+          "nama": "Prahu Dipo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kance_diwe",
+          "kode": "16.72.04.1020",
+          "nama": "Kance Diwe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_atung_bungsu",
+          "kode": "16.72.04.1021",
+          "nama": "Atung Bungsu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_penjalang",
+          "kode": "16.72.04.1022",
+          "nama": "Penjalang",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dempo_tengah",
+      "kode": "16.72.05",
+      "nama": "Dempo Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_karang_dalo",
+          "kode": "16.72.05.1001",
+          "nama": "Karang Dalo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pelang_kenidai",
+          "kode": "16.72.05.1003",
+          "nama": "Pelang Kenidai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jokoh",
+          "kode": "16.72.05.1008",
+          "nama": "Jokoh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padang_temu",
+          "kode": "16.72.05.1011",
+          "nama": "Padang Temu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_candi_jaya",
+          "kode": "16.72.05.1012",
+          "nama": "Candi Jaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

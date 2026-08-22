@@ -1,0 +1,394 @@
+{
+  "provinsi": {
+    "key": "banten",
+    "kode": "36",
+    "nama": "Banten"
+  },
+  "kabupaten_kota": {
+    "key": "kota_tangerang_selatan",
+    "kode": "36.74",
+    "nama": "Kota Tangerang Selatan",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 7,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 54,
+    "jumlah_desa_kelurahan": 54
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_serpong",
+      "kode": "36.74.01",
+      "nama": "Serpong",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_ciater",
+          "kode": "36.74.01.1001",
+          "nama": "Ciater",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rawabuntu",
+          "kode": "36.74.01.1002",
+          "nama": "Rawabuntu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rawa_mekar_jaya",
+          "kode": "36.74.01.1003",
+          "nama": "Rawa Mekar Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lengkong_gudang",
+          "kode": "36.74.01.1004",
+          "nama": "Lengkong Gudang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lengkong_wetan",
+          "kode": "36.74.01.1005",
+          "nama": "Lengkong Wetan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_buaran",
+          "kode": "36.74.01.1006",
+          "nama": "Buaran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lengkong_gudang_timur",
+          "kode": "36.74.01.1007",
+          "nama": "Lengkong Gudang Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cilenggang",
+          "kode": "36.74.01.1008",
+          "nama": "Cilenggang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_serpong",
+          "kode": "36.74.01.1009",
+          "nama": "Serpong",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_serpong_utara",
+      "kode": "36.74.02",
+      "nama": "Serpong Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pakulonan",
+          "kode": "36.74.02.1001",
+          "nama": "Pakulonan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pakualam",
+          "kode": "36.74.02.1002",
+          "nama": "Pakualam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pakujaya",
+          "kode": "36.74.02.1003",
+          "nama": "Pakujaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_jagung",
+          "kode": "36.74.02.1004",
+          "nama": "Pondok Jagung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_jagung_timur",
+          "kode": "36.74.02.1005",
+          "nama": "Pondok Jagung Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jelupang",
+          "kode": "36.74.02.1006",
+          "nama": "Jelupang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lengkong_karya",
+          "kode": "36.74.02.1007",
+          "nama": "Lengkong Karya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pondok_aren",
+      "kode": "36.74.03",
+      "nama": "Pondok Aren",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pondok_betung",
+          "kode": "36.74.03.1001",
+          "nama": "Pondok Betung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_pucung",
+          "kode": "36.74.03.1002",
+          "nama": "Pondok Pucung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_karya",
+          "kode": "36.74.03.1003",
+          "nama": "Pondok Karya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_jaya",
+          "kode": "36.74.03.1004",
+          "nama": "Pondok Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_aren",
+          "kode": "36.74.03.1005",
+          "nama": "Pondok Aren",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_kacang_barat",
+          "kode": "36.74.03.1006",
+          "nama": "Pondok Kacang Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_kacang_timur",
+          "kode": "36.74.03.1007",
+          "nama": "Pondok Kacang Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_parigi",
+          "kode": "36.74.03.1008",
+          "nama": "Parigi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_parigi_baru",
+          "kode": "36.74.03.1009",
+          "nama": "Parigi Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jurangmangu_barat",
+          "kode": "36.74.03.1010",
+          "nama": "Jurangmangu Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jurangmangu_timur",
+          "kode": "36.74.03.1011",
+          "nama": "Jurangmangu Timur",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ciputat",
+      "kode": "36.74.04",
+      "nama": "Ciputat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sawah_baru",
+          "kode": "36.74.04.1001",
+          "nama": "Sawah Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_serua",
+          "kode": "36.74.04.1002",
+          "nama": "Serua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ciputat",
+          "kode": "36.74.04.1003",
+          "nama": "Ciputat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sawah",
+          "kode": "36.74.04.1004",
+          "nama": "Sawah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_serua_indah",
+          "kode": "36.74.04.1005",
+          "nama": "Serua Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jombang",
+          "kode": "36.74.04.1006",
+          "nama": "Jombang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipayung",
+          "kode": "36.74.04.1007",
+          "nama": "Cipayung",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ciputat_timur",
+      "kode": "36.74.05",
+      "nama": "Ciputat Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cempaka_putih",
+          "kode": "36.74.05.1001",
+          "nama": "Cempaka Putih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_ranji",
+          "kode": "36.74.05.1002",
+          "nama": "Pondok Ranji",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pisangan",
+          "kode": "36.74.05.1003",
+          "nama": "Pisangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cireundeu",
+          "kode": "36.74.05.1004",
+          "nama": "Cireundeu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rempoa",
+          "kode": "36.74.05.1005",
+          "nama": "Rempoa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rengas",
+          "kode": "36.74.05.1006",
+          "nama": "Rengas",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pamulang",
+      "kode": "36.74.06",
+      "nama": "Pamulang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pamulang_barat",
+          "kode": "36.74.06.1001",
+          "nama": "Pamulang Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_benda_baru",
+          "kode": "36.74.06.1002",
+          "nama": "Benda Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_benda",
+          "kode": "36.74.06.1003",
+          "nama": "Pondok Benda",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_cabe_udik",
+          "kode": "36.74.06.1004",
+          "nama": "Pondok Cabe Udik",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_cabe_ilir",
+          "kode": "36.74.06.1005",
+          "nama": "Pondok Cabe Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedaung",
+          "kode": "36.74.06.1006",
+          "nama": "Kedaung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bambu_apus",
+          "kode": "36.74.06.1007",
+          "nama": "Bambu Apus",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pamulang_timur",
+          "kode": "36.74.06.1008",
+          "nama": "Pamulang Timur",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_setu",
+      "kode": "36.74.07",
+      "nama": "Setu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_muncul",
+          "kode": "36.74.07.1001",
+          "nama": "Muncul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_setu",
+          "kode": "36.74.07.1002",
+          "nama": "Setu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_keranggan",
+          "kode": "36.74.07.1003",
+          "nama": "Keranggan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kademangan",
+          "kode": "36.74.07.1004",
+          "nama": "Kademangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_babakan",
+          "kode": "36.74.07.1005",
+          "nama": "Babakan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bakti_jaya",
+          "kode": "36.74.07.1006",
+          "nama": "Bakti Jaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

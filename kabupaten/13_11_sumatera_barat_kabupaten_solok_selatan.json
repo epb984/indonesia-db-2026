@@ -1,0 +1,304 @@
+{
+  "provinsi": {
+    "key": "sumatera_barat",
+    "kode": "13",
+    "nama": "Sumatera Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_solok_selatan",
+    "kode": "13.11",
+    "nama": "Kabupaten Solok Selatan",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 7,
+    "jumlah_desa": 39,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 39
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sangir",
+      "kode": "13.11.01",
+      "nama": "Sangir",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lubuk_gadang",
+          "kode": "13.11.01.2001",
+          "nama": "Lubuk Gadang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuk_gadang_timur",
+          "kode": "13.11.01.2002",
+          "nama": "Lubuk Gadang Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuk_gadang_selatan",
+          "kode": "13.11.01.2003",
+          "nama": "Lubuk Gadang Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuk_gadang_utara",
+          "kode": "13.11.01.2004",
+          "nama": "Lubuk Gadang Utara",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sungai_pagu",
+      "kode": "13.11.02",
+      "nama": "Sungai Pagu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pasir_talang",
+          "kode": "13.11.02.2001",
+          "nama": "Pasir Talang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_baru",
+          "kode": "13.11.02.2002",
+          "nama": "Koto Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sako_pasia_talang",
+          "kode": "13.11.02.2004",
+          "nama": "Sako Pasia Talang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasar_muara_labuh",
+          "kode": "13.11.02.2005",
+          "nama": "Pasar Muara Labuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulakek_koto_baru",
+          "kode": "13.11.02.2006",
+          "nama": "Pulakek Koto Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bomas",
+          "kode": "13.11.02.2007",
+          "nama": "Bomas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sako_utara_pasia_talang",
+          "kode": "13.11.02.2008",
+          "nama": "Sako Utara Pasia Talang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sako_selatan_pasia_talang",
+          "kode": "13.11.02.2009",
+          "nama": "Sako Selatan Pasia Talang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasir_talang_barat",
+          "kode": "13.11.02.2010",
+          "nama": "Pasir Talang Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasir_talang_timur",
+          "kode": "13.11.02.2011",
+          "nama": "Pasir Talang Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasir_talang_selatan",
+          "kode": "13.11.02.2012",
+          "nama": "Pasir Talang Selatan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_koto_parik_gadang_diateh",
+      "kode": "13.11.03",
+      "nama": "Koto Parik Gadang Diateh",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pakan_rabaa",
+          "kode": "13.11.03.2001",
+          "nama": "Pakan Rabaa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pakan_rabaa_timur",
+          "kode": "13.11.03.2002",
+          "nama": "Pakan Rabaa Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pakan_rabaa_utara",
+          "kode": "13.11.03.2003",
+          "nama": "Pakan Rabaa Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pakan_rabaa_tengah",
+          "kode": "13.11.03.2004",
+          "nama": "Pakan Rabaa Tengah",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sangir_jujuan",
+      "kode": "13.11.04",
+      "nama": "Sangir Jujuan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lubuk_malako",
+          "kode": "13.11.04.2001",
+          "nama": "Lubuk Malako",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bidar_alam",
+          "kode": "13.11.04.2002",
+          "nama": "Bidar Alam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang_air_dingin",
+          "kode": "13.11.04.2004",
+          "nama": "Padang Air Dingin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang_limau_sundai",
+          "kode": "13.11.04.2005",
+          "nama": "Padang Limau Sundai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang_gantiang",
+          "kode": "13.11.04.2006",
+          "nama": "Padang Gantiang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sangir_batang_hari",
+      "kode": "13.11.05",
+      "nama": "Sangir Batang Hari",
+      "desa_kelurahan": [
+        {
+          "key": "desa_abai",
+          "kode": "13.11.05.2001",
+          "nama": "Abai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dusun_tangah",
+          "kode": "13.11.05.2002",
+          "nama": "Dusun Tangah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuk_ulang_aling",
+          "kode": "13.11.05.2003",
+          "nama": "Lubuk Ulang Aling",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ranah_pantai_cermin",
+          "kode": "13.11.05.2004",
+          "nama": "Ranah Pantai Cermin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitapus",
+          "kode": "13.11.05.2005",
+          "nama": "Sitapus",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuk_ulang_aling_selatan",
+          "kode": "13.11.05.2006",
+          "nama": "Lubuk Ulang Aling Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuk_ulang_aling_tengah",
+          "kode": "13.11.05.2007",
+          "nama": "Lubuk Ulang Aling Tengah",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pauh_duo",
+      "kode": "13.11.06",
+      "nama": "Pauh Duo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_alam_pauh_duo",
+          "kode": "13.11.06.2001",
+          "nama": "Alam Pauh Duo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kapau_alam_pauh_duo",
+          "kode": "13.11.06.2002",
+          "nama": "Kapau Alam Pauh Duo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_luak_kapau_alam_pauh_duo",
+          "kode": "13.11.06.2003",
+          "nama": "Luak Kapau Alam Pauh Duo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pauh_duo_nan_batigo",
+          "kode": "13.11.06.2004",
+          "nama": "Pauh Duo Nan Batigo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sangir_balai_janggo",
+      "kode": "13.11.07",
+      "nama": "Sangir Balai Janggo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sungai_kunyit",
+          "kode": "13.11.07.2001",
+          "nama": "Sungai Kunyit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talao_sungai_kunyit",
+          "kode": "13.11.07.2002",
+          "nama": "Talao Sungai Kunyit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_kunyit_barat",
+          "kode": "13.11.07.2003",
+          "nama": "Sungai Kunyit Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talunan_maju",
+          "kode": "13.11.07.2004",
+          "nama": "Talunan Maju",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "provinsi": {
+    "key": "bali",
+    "kode": "51",
+    "nama": "Bali"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_jembrana",
+    "kode": "51.01",
+    "nama": "Kabupaten Jembrana",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 41,
+    "jumlah_kelurahan": 10,
+    "jumlah_desa_kelurahan": 51
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_negara",
+      "kode": "51.01.01",
+      "nama": "Negara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_baler_bale_agung",
+          "kode": "51.01.01.1006",
+          "nama": "Baler Bale Agung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_banjar_tengah",
+          "kode": "51.01.01.1008",
+          "nama": "Banjar Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lelateng",
+          "kode": "51.01.01.1013",
+          "nama": "Lelateng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_loloan_barat",
+          "kode": "51.01.01.1014",
+          "nama": "Loloan Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_cupel",
+          "kode": "51.01.01.2001",
+          "nama": "Cupel",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baluk",
+          "kode": "51.01.01.2002",
+          "nama": "Baluk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banyubiru",
+          "kode": "51.01.01.2003",
+          "nama": "Banyubiru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaliakah",
+          "kode": "51.01.01.2004",
+          "nama": "Kaliakah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_berangbang",
+          "kode": "51.01.01.2005",
+          "nama": "Berangbang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tegal_badeng_timur",
+          "kode": "51.01.01.2009",
+          "nama": "Tegal Badeng Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tegal_badeng_barat",
+          "kode": "51.01.01.2010",
+          "nama": "Tegal Badeng Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pengambengan",
+          "kode": "51.01.01.2011",
+          "nama": "Pengambengan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mendoyo",
+      "kode": "51.01.02",
+      "nama": "Mendoyo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tegalcangkring",
+          "kode": "51.01.02.1006",
+          "nama": "Tegalcangkring",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_mendoyo_dauh_tukad",
+          "kode": "51.01.02.2001",
+          "nama": "Mendoyo Dauh Tukad",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pohsanten",
+          "kode": "51.01.02.2002",
+          "nama": "Pohsanten",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mendoyo_dangin_tukad",
+          "kode": "51.01.02.2003",
+          "nama": "Mendoyo Dangin Tukad",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pergung",
+          "kode": "51.01.02.2004",
+          "nama": "Pergung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_delodberawah",
+          "kode": "51.01.02.2005",
+          "nama": "Delodberawah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_penyaringan",
+          "kode": "51.01.02.2007",
+          "nama": "Penyaringan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yehembang",
+          "kode": "51.01.02.2008",
+          "nama": "Yehembang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yeh_sumbul",
+          "kode": "51.01.02.2009",
+          "nama": "Yeh Sumbul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yehembang_kauh",
+          "kode": "51.01.02.2010",
+          "nama": "Yehembang Kauh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yehembang_kangin",
+          "kode": "51.01.02.2011",
+          "nama": "Yehembang Kangin",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pekutatan",
+      "kode": "51.01.03",
+      "nama": "Pekutatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_medewi",
+          "kode": "51.01.03.2001",
+          "nama": "Medewi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulukan",
+          "kode": "51.01.03.2002",
+          "nama": "Pulukan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_asahduren",
+          "kode": "51.01.03.2003",
+          "nama": "Asahduren",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pekutatan",
+          "kode": "51.01.03.2004",
+          "nama": "Pekutatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangyangan",
+          "kode": "51.01.03.2005",
+          "nama": "Pangyangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gumbrih",
+          "kode": "51.01.03.2006",
+          "nama": "Gumbrih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manggissari",
+          "kode": "51.01.03.2007",
+          "nama": "Manggissari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pengeragoan",
+          "kode": "51.01.03.2008",
+          "nama": "Pengeragoan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_melaya",
+      "kode": "51.01.04",
+      "nama": "Melaya",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_gilimanuk",
+          "kode": "51.01.04.1001",
+          "nama": "Gilimanuk",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_melaya",
+          "kode": "51.01.04.2002",
+          "nama": "Melaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_belimbingsari",
+          "kode": "51.01.04.2003",
+          "nama": "Belimbingsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ekasari",
+          "kode": "51.01.04.2004",
+          "nama": "Ekasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nusasari",
+          "kode": "51.01.04.2005",
+          "nama": "Nusasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_warnasari",
+          "kode": "51.01.04.2006",
+          "nama": "Warnasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_candikusuma",
+          "kode": "51.01.04.2007",
+          "nama": "Candikusuma",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuwed",
+          "kode": "51.01.04.2008",
+          "nama": "Tuwed",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tukadaya",
+          "kode": "51.01.04.2009",
+          "nama": "Tukadaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manistutu",
+          "kode": "51.01.04.2010",
+          "nama": "Manistutu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jembrana",
+      "kode": "51.01.05",
+      "nama": "Jembrana",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pendem",
+          "kode": "51.01.05.1001",
+          "nama": "Pendem",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_loloan_timur",
+          "kode": "51.01.05.1003",
+          "nama": "Loloan Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dauhwaru",
+          "kode": "51.01.05.1005",
+          "nama": "Dauhwaru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sangkaragung",
+          "kode": "51.01.05.1009",
+          "nama": "Sangkaragung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_perancak",
+          "kode": "51.01.05.2002",
+          "nama": "Perancak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_agung",
+          "kode": "51.01.05.2004",
+          "nama": "Batu Agung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_budeng",
+          "kode": "51.01.05.2006",
+          "nama": "Budeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_kuning",
+          "kode": "51.01.05.2007",
+          "nama": "Air Kuning",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yehkuning",
+          "kode": "51.01.05.2008",
+          "nama": "Yehkuning",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dangintukadaya",
+          "kode": "51.01.05.2010",
+          "nama": "Dangintukadaya",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

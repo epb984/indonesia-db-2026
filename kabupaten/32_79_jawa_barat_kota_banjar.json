@@ -1,0 +1,199 @@
+{
+  "provinsi": {
+    "key": "jawa_barat",
+    "kode": "32",
+    "nama": "Jawa Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kota_banjar",
+    "kode": "32.79",
+    "nama": "Kota Banjar",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 4,
+    "jumlah_desa": 16,
+    "jumlah_kelurahan": 9,
+    "jumlah_desa_kelurahan": 25
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_banjar",
+      "kode": "32.79.01",
+      "nama": "Banjar",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_banjar",
+          "kode": "32.79.01.1001",
+          "nama": "Banjar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mekarsari",
+          "kode": "32.79.01.1002",
+          "nama": "Mekarsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_situbatu",
+          "kode": "32.79.01.1006",
+          "nama": "Situbatu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_balokang",
+          "kode": "32.79.01.2003",
+          "nama": "Balokang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cibeureum",
+          "kode": "32.79.01.2004",
+          "nama": "Cibeureum",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_neglasari",
+          "kode": "32.79.01.2005",
+          "nama": "Neglasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jajawar",
+          "kode": "32.79.01.2007",
+          "nama": "Jajawar",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pataruman",
+      "kode": "32.79.02",
+      "nama": "Pataruman",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_hegarsari",
+          "kode": "32.79.02.1001",
+          "nama": "Hegarsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pataruman",
+          "kode": "32.79.02.1002",
+          "nama": "Pataruman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_mulyasari",
+          "kode": "32.79.02.2003",
+          "nama": "Mulyasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batulawang",
+          "kode": "32.79.02.2004",
+          "nama": "Batulawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karyamukti",
+          "kode": "32.79.02.2005",
+          "nama": "Karyamukti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_binangun",
+          "kode": "32.79.02.2006",
+          "nama": "Binangun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukamukti",
+          "kode": "32.79.02.2007",
+          "nama": "Sukamukti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinartanjung",
+          "kode": "32.79.02.2008",
+          "nama": "Sinartanjung",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_purwaharja",
+      "kode": "32.79.03",
+      "nama": "Purwaharja",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_purwaharja",
+          "kode": "32.79.03.1001",
+          "nama": "Purwaharja",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karangpanimbal",
+          "kode": "32.79.03.1004",
+          "nama": "Karangpanimbal",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_raharja",
+          "kode": "32.79.03.2002",
+          "nama": "Raharja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekarharja",
+          "kode": "32.79.03.2003",
+          "nama": "Mekarharja",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_langensari",
+      "kode": "32.79.04",
+      "nama": "Langensari",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_muktisari",
+          "kode": "32.79.04.1004",
+          "nama": "Muktisari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bojongkantong",
+          "kode": "32.79.04.1005",
+          "nama": "Bojongkantong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_langensari",
+          "kode": "32.79.04.2001",
+          "nama": "Langensari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rejasari",
+          "kode": "32.79.04.2002",
+          "nama": "Rejasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waringinsari",
+          "kode": "32.79.04.2003",
+          "nama": "Waringinsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kujangsari",
+          "kode": "32.79.04.2006",
+          "nama": "Kujangsari",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

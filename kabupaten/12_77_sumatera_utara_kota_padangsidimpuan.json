@@ -1,0 +1,537 @@
+{
+  "provinsi": {
+    "key": "sumatera_utara",
+    "kode": "12",
+    "nama": "Sumatera Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kota_padangsidimpuan",
+    "kode": "12.77",
+    "nama": "Kota Padangsidimpuan",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 6,
+    "jumlah_desa": 42,
+    "jumlah_kelurahan": 37,
+    "jumlah_desa_kelurahan": 79
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_padangsidimpuan_utara",
+      "kode": "12.77.01",
+      "nama": "Padangsidimpuan Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_wek_i",
+          "kode": "12.77.01.1001",
+          "nama": "Wek I",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wek_ii",
+          "kode": "12.77.01.1002",
+          "nama": "Wek II",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wek_iii",
+          "kode": "12.77.01.1003",
+          "nama": "Wek III",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wek_iv",
+          "kode": "12.77.01.1004",
+          "nama": "Wek IV",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanobato",
+          "kode": "12.77.01.1005",
+          "nama": "Tanobato",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tobat",
+          "kode": "12.77.01.1006",
+          "nama": "Tobat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batang_ayumi_jae",
+          "kode": "12.77.01.1007",
+          "nama": "Batang Ayumi Jae",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batang_ayumi_julu",
+          "kode": "12.77.01.1008",
+          "nama": "Batang Ayumi Julu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sadabuan",
+          "kode": "12.77.01.1009",
+          "nama": "Sadabuan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panyanggar",
+          "kode": "12.77.01.1010",
+          "nama": "Panyanggar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bonan_dolok",
+          "kode": "12.77.01.1011",
+          "nama": "Bonan Dolok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_losung_batu",
+          "kode": "12.77.01.1012",
+          "nama": "Losung Batu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_timbangan",
+          "kode": "12.77.01.1013",
+          "nama": "Timbangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bincar",
+          "kode": "12.77.01.1014",
+          "nama": "Bincar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kantin",
+          "kode": "12.77.01.1015",
+          "nama": "Kantin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kayu_ombun",
+          "kode": "12.77.01.1016",
+          "nama": "Kayu Ombun",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_padangsidimpuan_selatan",
+      "kode": "12.77.02",
+      "nama": "Padangsidimpuan Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_wek_v",
+          "kode": "12.77.02.1001",
+          "nama": "Wek V",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wek_vi",
+          "kode": "12.77.02.1002",
+          "nama": "Wek VI",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_losung",
+          "kode": "12.77.02.1003",
+          "nama": "Losung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sitamiang",
+          "kode": "12.77.02.1004",
+          "nama": "Sitamiang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ujung_padang",
+          "kode": "12.77.02.1005",
+          "nama": "Ujung Padang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_aek_tampang",
+          "kode": "12.77.02.1006",
+          "nama": "Aek Tampang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padang_matinggi",
+          "kode": "12.77.02.1007",
+          "nama": "Padang Matinggi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_silandit",
+          "kode": "12.77.02.1008",
+          "nama": "Silandit",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sidangkal",
+          "kode": "12.77.02.1009",
+          "nama": "Sidangkal",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_hanopan",
+          "kode": "12.77.02.1010",
+          "nama": "Hanopan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padang_matinggi_lestari",
+          "kode": "12.77.02.1011",
+          "nama": "Padang Matinggi Lestari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sitamiang_baru",
+          "kode": "12.77.02.1012",
+          "nama": "Sitamiang Baru",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_padangsidimpuan_batunadua",
+      "kode": "12.77.03",
+      "nama": "Padangsidimpuan Batunadua",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_batunadua_jae",
+          "kode": "12.77.03.1001",
+          "nama": "Batunadua Jae",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batunadua_julu",
+          "kode": "12.77.03.1002",
+          "nama": "Batunadua Julu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_purwodadi",
+          "kode": "12.77.03.2003",
+          "nama": "Purwodadi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunung_hasahatan",
+          "kode": "12.77.03.2004",
+          "nama": "Gunung Hasahatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ujunggurap",
+          "kode": "12.77.03.2005",
+          "nama": "Ujunggurap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aek_tuhul",
+          "kode": "12.77.03.2006",
+          "nama": "Aek Tuhul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baruas",
+          "kode": "12.77.03.2007",
+          "nama": "Baruas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siloting",
+          "kode": "12.77.03.2008",
+          "nama": "Siloting",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aek_bayur",
+          "kode": "12.77.03.2009",
+          "nama": "Aek Bayur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pudun_jae",
+          "kode": "12.77.03.2010",
+          "nama": "Pudun Jae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pudun_julu",
+          "kode": "12.77.03.2011",
+          "nama": "Pudun Julu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batang_bahal",
+          "kode": "12.77.03.2012",
+          "nama": "Batang Bahal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aek_najaji",
+          "kode": "12.77.03.2013",
+          "nama": "Aek Najaji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simirik",
+          "kode": "12.77.03.2014",
+          "nama": "Simirik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bargottopong",
+          "kode": "12.77.03.2015",
+          "nama": "Bargottopong",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_padangsidimpuan_hutaimbaru",
+      "kode": "12.77.04",
+      "nama": "Padangsidimpuan Hutaimbaru",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_hutaimbaru",
+          "kode": "12.77.04.1001",
+          "nama": "Hutaimbaru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lubuk_raya",
+          "kode": "12.77.04.1002",
+          "nama": "Lubuk Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sabungan_jae",
+          "kode": "12.77.04.1003",
+          "nama": "Sabungan Jae",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lembah_lubuk_manik",
+          "kode": "12.77.04.1004",
+          "nama": "Lembah Lubuk Manik",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_palopat_maria",
+          "kode": "12.77.04.1005",
+          "nama": "Palopat Maria",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sabungan_sipabangun",
+          "kode": "12.77.04.2006",
+          "nama": "Sabungan Sipabangun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_singali",
+          "kode": "12.77.04.2007",
+          "nama": "Singali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_huta_padang",
+          "kode": "12.77.04.2008",
+          "nama": "Huta Padang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_partihaman_saroha",
+          "kode": "12.77.04.2009",
+          "nama": "Partihaman Saroha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tinjoman_lama",
+          "kode": "12.77.04.2010",
+          "nama": "Tinjoman Lama",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_padangsidimpuan_tenggara",
+      "kode": "12.77.05",
+      "nama": "Padangsidimpuan Tenggara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sihitang",
+          "kode": "12.77.05.1001",
+          "nama": "Sihitang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pijor_koling",
+          "kode": "12.77.05.1002",
+          "nama": "Pijor Koling",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_palopat_pijor_koling",
+          "kode": "12.77.05.2003",
+          "nama": "Palopat Pijor Koling",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salambue",
+          "kode": "12.77.05.2004",
+          "nama": "Salambue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purbatua_pijor_koling",
+          "kode": "12.77.05.2005",
+          "nama": "Purbatua Pijor Koling",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sigulang",
+          "kode": "12.77.05.2006",
+          "nama": "Sigulang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manunggang_julu",
+          "kode": "12.77.05.2007",
+          "nama": "Manunggang Julu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_goti",
+          "kode": "12.77.05.2008",
+          "nama": "Goti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manegen",
+          "kode": "12.77.05.2009",
+          "nama": "Manegen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_huta_koje",
+          "kode": "12.77.05.2010",
+          "nama": "Huta Koje",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutalimbong",
+          "kode": "12.77.05.2011",
+          "nama": "Hutalimbong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_huta_padang",
+          "kode": "12.77.05.2012",
+          "nama": "Huta Padang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_perkebunan_pijor_koling",
+          "kode": "12.77.05.2013",
+          "nama": "Perkebunan Pijor Koling",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labuhan_labo",
+          "kode": "12.77.05.2014",
+          "nama": "Labuhan Labo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_huta_lombang",
+          "kode": "12.77.05.2015",
+          "nama": "Huta Lombang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manunggang_jae",
+          "kode": "12.77.05.2016",
+          "nama": "Manunggang Jae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labuhan_rasoki",
+          "kode": "12.77.05.2017",
+          "nama": "Labuhan Rasoki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tarutung_baru",
+          "kode": "12.77.05.2018",
+          "nama": "Tarutung Baru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_padangsidimpuan_angkola_julu",
+      "kode": "12.77.06",
+      "nama": "Padangsidimpuan Angkola Julu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_joring_lombang",
+          "kode": "12.77.06.2001",
+          "nama": "Joring Lombang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_layan",
+          "kode": "12.77.06.2002",
+          "nama": "Batu Layan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simasom",
+          "kode": "12.77.06.2003",
+          "nama": "Simasom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pintu_langit_jae",
+          "kode": "12.77.06.2004",
+          "nama": "Pintu Langit Jae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mompang",
+          "kode": "12.77.06.2005",
+          "nama": "Mompang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rimba_soping",
+          "kode": "12.77.06.2006",
+          "nama": "Rimba Soping",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simatohir",
+          "kode": "12.77.06.2007",
+          "nama": "Simatohir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_joring_natobang",
+          "kode": "12.77.06.2008",
+          "nama": "Joring Natobang",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

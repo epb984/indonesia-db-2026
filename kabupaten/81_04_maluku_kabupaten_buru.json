@@ -1,0 +1,583 @@
+{
+  "provinsi": {
+    "key": "maluku",
+    "kode": "81",
+    "nama": "Maluku"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_buru",
+    "kode": "81.04",
+    "nama": "Kabupaten Buru",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 10,
+    "jumlah_desa": 82,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 82
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_namlea",
+      "kode": "81.04.01",
+      "nama": "Namlea",
+      "desa_kelurahan": [
+        {
+          "key": "desa_namlea",
+          "kode": "81.04.01.2001",
+          "nama": "Namlea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lala",
+          "kode": "81.04.01.2002",
+          "nama": "Lala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karang_jaya",
+          "kode": "81.04.01.2003",
+          "nama": "Karang Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siahoni",
+          "kode": "81.04.01.2009",
+          "nama": "Siahoni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jamilu",
+          "kode": "81.04.01.2010",
+          "nama": "Jamilu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sanleko",
+          "kode": "81.04.01.2011",
+          "nama": "Sanleko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_boy",
+          "kode": "81.04.01.2012",
+          "nama": "Batu boy",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_air_buaya",
+      "kode": "81.04.02",
+      "nama": "Air Buaya",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waepure",
+          "kode": "81.04.02.2004",
+          "nama": "Waepure",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waemangit",
+          "kode": "81.04.02.2005",
+          "nama": "Waemangit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_buaya",
+          "kode": "81.04.02.2006",
+          "nama": "Air Buaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_karang",
+          "kode": "81.04.02.2007",
+          "nama": "Tanjung Karang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bara",
+          "kode": "81.04.02.2008",
+          "nama": "Bara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selwadu",
+          "kode": "81.04.02.2014",
+          "nama": "Selwadu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wasbaka",
+          "kode": "81.04.02.2018",
+          "nama": "Wasbaka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampung_baru",
+          "kode": "81.04.02.2019",
+          "nama": "Kampung Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batlale",
+          "kode": "81.04.02.2020",
+          "nama": "Batlale",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_awilinan",
+          "kode": "81.04.02.2023",
+          "nama": "Awilinan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_waeapo",
+      "kode": "81.04.03",
+      "nama": "Waeapo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_savana_jaya",
+          "kode": "81.04.03.2001",
+          "nama": "Savana Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waetele",
+          "kode": "81.04.03.2002",
+          "nama": "Waetele",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waekasar",
+          "kode": "81.04.03.2003",
+          "nama": "Waekasar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waenetat",
+          "kode": "81.04.03.2004",
+          "nama": "Waenetat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waekerta",
+          "kode": "81.04.03.2016",
+          "nama": "Waekerta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wanareja",
+          "kode": "81.04.03.2019",
+          "nama": "Wanareja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gogorea",
+          "kode": "81.04.03.2027",
+          "nama": "Gogorea",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_waplau",
+      "kode": "81.04.06",
+      "nama": "Waplau",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lamahang",
+          "kode": "81.04.06.2001",
+          "nama": "Lamahang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waplau",
+          "kode": "81.04.06.2002",
+          "nama": "Waplau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waeura",
+          "kode": "81.04.06.2003",
+          "nama": "Waeura",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_samalagi",
+          "kode": "81.04.06.2004",
+          "nama": "Samalagi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_namsina",
+          "kode": "81.04.06.2005",
+          "nama": "Namsina",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hatawano",
+          "kode": "81.04.06.2006",
+          "nama": "Hatawano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waelihang",
+          "kode": "81.04.06.2007",
+          "nama": "Waelihang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waprea",
+          "kode": "81.04.06.2008",
+          "nama": "Waprea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waepotih",
+          "kode": "81.04.06.2009",
+          "nama": "Waepotih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_skikilale",
+          "kode": "81.04.06.2010",
+          "nama": "Skikilale",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_batabual",
+      "kode": "81.04.10",
+      "nama": "Batabual",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ilath",
+          "kode": "81.04.10.2001",
+          "nama": "Ilath",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_jungku",
+          "kode": "81.04.10.2002",
+          "nama": "Batu Jungku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pela",
+          "kode": "81.04.10.2003",
+          "nama": "Pela",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waemorat",
+          "kode": "81.04.10.2004",
+          "nama": "Waemorat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_namlea_ilath",
+          "kode": "81.04.10.2006",
+          "nama": "Namlea Ilath",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lolong_guba",
+      "kode": "81.04.11",
+      "nama": "Lolong Guba",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kubalahin",
+          "kode": "81.04.11.2001",
+          "nama": "Kubalahin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waegeren",
+          "kode": "81.04.11.2002",
+          "nama": "Waegeren",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_grandeng",
+          "kode": "81.04.11.2003",
+          "nama": "Grandeng",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lele",
+          "kode": "81.04.11.2004",
+          "nama": "Lele",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wanakarta",
+          "kode": "81.04.11.2005",
+          "nama": "Wanakarta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wabloy",
+          "kode": "81.04.11.2006",
+          "nama": "Wabloy",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ohilahin",
+          "kode": "81.04.11.2007",
+          "nama": "Ohilahin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tifu",
+          "kode": "81.04.11.2008",
+          "nama": "Tifu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wapsalit",
+          "kode": "81.04.11.2009",
+          "nama": "Wapsalit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nafrua",
+          "kode": "81.04.11.2010",
+          "nama": "Nafrua",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_waelata",
+      "kode": "81.04.12",
+      "nama": "Waelata",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waelo",
+          "kode": "81.04.12.2001",
+          "nama": "Waelo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_debowae",
+          "kode": "81.04.12.2002",
+          "nama": "Debowae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parbulu",
+          "kode": "81.04.12.2003",
+          "nama": "Parbulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waetina",
+          "kode": "81.04.12.2004",
+          "nama": "Waetina",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waeleman",
+          "kode": "81.04.12.2005",
+          "nama": "Waeleman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_basalale",
+          "kode": "81.04.12.2006",
+          "nama": "Basalale",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waflan",
+          "kode": "81.04.12.2007",
+          "nama": "Waflan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dava",
+          "kode": "81.04.12.2008",
+          "nama": "Dava",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waehata",
+          "kode": "81.04.12.2009",
+          "nama": "Waehata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_widit",
+          "kode": "81.04.12.2010",
+          "nama": "Widit",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_fena_leisela",
+      "kode": "81.04.13",
+      "nama": "Fena Leisela",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wamlana",
+          "kode": "81.04.13.2001",
+          "nama": "Wamlana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balbalu",
+          "kode": "81.04.13.2002",
+          "nama": "Balbalu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waspait",
+          "kode": "81.04.13.2003",
+          "nama": "Waspait",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waedanga",
+          "kode": "81.04.13.2004",
+          "nama": "Waedanga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lemanpoli",
+          "kode": "81.04.13.2005",
+          "nama": "Lemanpoli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waelana_lana",
+          "kode": "81.04.13.2006",
+          "nama": "Waelana-lana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waereman",
+          "kode": "81.04.13.2007",
+          "nama": "Waereman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waemite",
+          "kode": "81.04.13.2008",
+          "nama": "Waemite",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wasi",
+          "kode": "81.04.13.2009",
+          "nama": "Wasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waekose",
+          "kode": "81.04.13.2010",
+          "nama": "Waekose",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wamana_baru",
+          "kode": "81.04.13.2011",
+          "nama": "Wamana Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_raheriat",
+          "kode": "81.04.13.2012",
+          "nama": "Raheriat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waenibe",
+          "kode": "81.04.13.2013",
+          "nama": "Waenibe",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_teluk_kaiely",
+      "kode": "81.04.14",
+      "nama": "Teluk Kaiely",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kaiely",
+          "kode": "81.04.14.2001",
+          "nama": "Kaiely",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_masarete",
+          "kode": "81.04.14.2002",
+          "nama": "Masarete",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waelapia",
+          "kode": "81.04.14.2003",
+          "nama": "Waelapia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaki_air",
+          "kode": "81.04.14.2004",
+          "nama": "Kaki Air",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seith",
+          "kode": "81.04.14.2005",
+          "nama": "Seith",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lilialy",
+      "kode": "81.04.15",
+      "nama": "Lilialy",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ubung",
+          "kode": "81.04.15.2001",
+          "nama": "Ubung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jikumerasa",
+          "kode": "81.04.15.2002",
+          "nama": "Jikumerasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waemiting",
+          "kode": "81.04.15.2003",
+          "nama": "Waemiting",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawa",
+          "kode": "81.04.15.2004",
+          "nama": "Sawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waeperang",
+          "kode": "81.04.15.2005",
+          "nama": "Waeperang",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

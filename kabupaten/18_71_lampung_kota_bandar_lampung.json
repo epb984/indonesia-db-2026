@@ -1,0 +1,917 @@
+{
+  "provinsi": {
+    "key": "lampung",
+    "kode": "18",
+    "nama": "Lampung"
+  },
+  "kabupaten_kota": {
+    "key": "kota_bandar_lampung",
+    "kode": "18.71",
+    "nama": "Kota Bandar Lampung",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 20,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 126,
+    "jumlah_desa_kelurahan": 126
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_kedaton",
+      "kode": "18.71.01",
+      "nama": "Kedaton",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kedaton",
+          "kode": "18.71.01.1003",
+          "nama": "Kedaton",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_surabaya",
+          "kode": "18.71.01.1004",
+          "nama": "Surabaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukamenanti",
+          "kode": "18.71.01.1005",
+          "nama": "Sukamenanti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sidodadi",
+          "kode": "18.71.01.1006",
+          "nama": "Sidodadi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukamenanti_baru",
+          "kode": "18.71.01.1009",
+          "nama": "Sukamenanti Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_penengahan",
+          "kode": "18.71.01.1010",
+          "nama": "Penengahan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_penengahan_raya",
+          "kode": "18.71.01.1012",
+          "nama": "Penengahan Raya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sukarame",
+      "kode": "18.71.02",
+      "nama": "Sukarame",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sukarame",
+          "kode": "18.71.02.1003",
+          "nama": "Sukarame",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_way_dadi",
+          "kode": "18.71.02.1004",
+          "nama": "Way Dadi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukarame_baru",
+          "kode": "18.71.02.1006",
+          "nama": "Sukarame Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_way_dadi_baru",
+          "kode": "18.71.02.1007",
+          "nama": "Way Dadi Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_korpri_jaya",
+          "kode": "18.71.02.1008",
+          "nama": "Korpri jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_korpri_raya",
+          "kode": "18.71.02.1009",
+          "nama": "Korpri Raya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjungkarang_barat",
+      "kode": "18.71.03",
+      "nama": "Tanjungkarang Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_gedong_air",
+          "kode": "18.71.03.1001",
+          "nama": "Gedong Air",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukajawa",
+          "kode": "18.71.03.1002",
+          "nama": "Sukajawa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_susunan_baru",
+          "kode": "18.71.03.1004",
+          "nama": "Susunan Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukadana_ham",
+          "kode": "18.71.03.1006",
+          "nama": "Sukadana Ham",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kelapa_tiga_permai",
+          "kode": "18.71.03.1008",
+          "nama": "Kelapa Tiga Permai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukajawa_baru",
+          "kode": "18.71.03.1010",
+          "nama": "Sukajawa Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_segalamider",
+          "kode": "18.71.03.1011",
+          "nama": "Segalamider",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_panjang",
+      "kode": "18.71.04",
+      "nama": "Panjang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_panjang_selatan",
+          "kode": "18.71.04.1001",
+          "nama": "Panjang Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_srengsem",
+          "kode": "18.71.04.1002",
+          "nama": "Srengsem",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_panjang_utara",
+          "kode": "18.71.04.1003",
+          "nama": "Panjang Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pidada",
+          "kode": "18.71.04.1004",
+          "nama": "Pidada",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_maritim",
+          "kode": "18.71.04.1007",
+          "nama": "Karang Maritim",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_way_lunik",
+          "kode": "18.71.04.1008",
+          "nama": "Way Lunik",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ketapang",
+          "kode": "18.71.04.1009",
+          "nama": "Ketapang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ketapang_kuala",
+          "kode": "18.71.04.1010",
+          "nama": "Ketapang Kuala",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjungkarang_timur",
+      "kode": "18.71.05",
+      "nama": "Tanjungkarang Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kota_baru",
+          "kode": "18.71.05.1002",
+          "nama": "Kota Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_agung",
+          "kode": "18.71.05.1003",
+          "nama": "Tanjung Agung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebon_jeruk",
+          "kode": "18.71.05.1004",
+          "nama": "Kebon Jeruk",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sawah_lama",
+          "kode": "18.71.05.1005",
+          "nama": "Sawah Lama",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sawah_brebes",
+          "kode": "18.71.05.1006",
+          "nama": "Sawah Brebes",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjungkarang_pusat",
+      "kode": "18.71.06",
+      "nama": "Tanjungkarang Pusat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_durian_payung",
+          "kode": "18.71.06.1001",
+          "nama": "Durian Payung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gotong_royong",
+          "kode": "18.71.06.1002",
+          "nama": "Gotong Royong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_palapa",
+          "kode": "18.71.06.1005",
+          "nama": "Palapa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kaliawi",
+          "kode": "18.71.06.1006",
+          "nama": "Kaliawi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kelapa_tiga",
+          "kode": "18.71.06.1007",
+          "nama": "Kelapa Tiga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasir_gintung",
+          "kode": "18.71.06.1010",
+          "nama": "Pasir Gintung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kaliawi_persada",
+          "kode": "18.71.06.1012",
+          "nama": "Kaliawi Persada",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_telukbetung_selatan",
+      "kode": "18.71.07",
+      "nama": "Telukbetung Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pesawahan",
+          "kode": "18.71.07.1001",
+          "nama": "Pesawahan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_telukbetung",
+          "kode": "18.71.07.1002",
+          "nama": "Telukbetung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_talang",
+          "kode": "18.71.07.1008",
+          "nama": "Talang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gedong_pakuon",
+          "kode": "18.71.07.1009",
+          "nama": "Gedong Pakuon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumur_putri",
+          "kode": "18.71.07.1012",
+          "nama": "Sumur Putri",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunungmas",
+          "kode": "18.71.07.1013",
+          "nama": "Gunungmas",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_telukbetung_barat",
+      "kode": "18.71.08",
+      "nama": "Telukbetung Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bakung",
+          "kode": "18.71.08.1005",
+          "nama": "Bakung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kuripan",
+          "kode": "18.71.08.1006",
+          "nama": "Kuripan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_negeri_olok_gading",
+          "kode": "18.71.08.1007",
+          "nama": "Negeri Olok Gading",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukarame_ii",
+          "kode": "18.71.08.1008",
+          "nama": "Sukarame II",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_putuk",
+          "kode": "18.71.08.1009",
+          "nama": "Batu Putuk",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_telukbetung_utara",
+      "kode": "18.71.09",
+      "nama": "Telukbetung Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kupang_kota",
+          "kode": "18.71.09.1001",
+          "nama": "Kupang Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kupang_raya",
+          "kode": "18.71.09.1003",
+          "nama": "Kupang Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kupang_teba",
+          "kode": "18.71.09.1004",
+          "nama": "Kupang Teba",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pengajaran",
+          "kode": "18.71.09.1006",
+          "nama": "Pengajaran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gulak_galik",
+          "kode": "18.71.09.1007",
+          "nama": "Gulak Galik",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumur_batu",
+          "kode": "18.71.09.1008",
+          "nama": "Sumur Batu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rajabasa",
+      "kode": "18.71.10",
+      "nama": "Rajabasa",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_rajabasa",
+          "kode": "18.71.10.1001",
+          "nama": "Rajabasa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gedong_meneng",
+          "kode": "18.71.10.1002",
+          "nama": "Gedong Meneng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rajabasa_nunyai",
+          "kode": "18.71.10.1005",
+          "nama": "Rajabasa Nunyai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rajabasa_pemuka",
+          "kode": "18.71.10.1006",
+          "nama": "Rajabasa Pemuka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gedong_meneng_baru",
+          "kode": "18.71.10.1007",
+          "nama": "Gedong Meneng Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rajabasa_raya",
+          "kode": "18.71.10.1008",
+          "nama": "Rajabasa Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rajabasa_jaya",
+          "kode": "18.71.10.1009",
+          "nama": "Rajabasa Jaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjung_senang",
+      "kode": "18.71.11",
+      "nama": "Tanjung Senang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_senang",
+          "kode": "18.71.11.1001",
+          "nama": "Tanjung Senang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_way_kandis",
+          "kode": "18.71.11.1002",
+          "nama": "Way Kandis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_labuhan_dalam",
+          "kode": "18.71.11.1003",
+          "nama": "Labuhan Dalam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_perumnas_way_kandis",
+          "kode": "18.71.11.1004",
+          "nama": "Perumnas Way Kandis",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pematang_wangi",
+          "kode": "18.71.11.1005",
+          "nama": "Pematang Wangi",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sukabumi",
+      "kode": "18.71.12",
+      "nama": "Sukabumi",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sukabumi",
+          "kode": "18.71.12.1002",
+          "nama": "Sukabumi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukabumi_indah",
+          "kode": "18.71.12.1004",
+          "nama": "Sukabumi Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_campang_raya",
+          "kode": "18.71.12.1007",
+          "nama": "Campang Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nusantara_permai",
+          "kode": "18.71.12.1008",
+          "nama": "Nusantara Permai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_campang_jaya",
+          "kode": "18.71.12.1009",
+          "nama": "Campang Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_way_gubak",
+          "kode": "18.71.12.1010",
+          "nama": "Way Gubak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_way_laga",
+          "kode": "18.71.12.1011",
+          "nama": "Way Laga",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kemiling",
+      "kode": "18.71.13",
+      "nama": "Kemiling",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sumber_rejo",
+          "kode": "18.71.13.1001",
+          "nama": "Sumber Rejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_beringin_jaya",
+          "kode": "18.71.13.1003",
+          "nama": "Beringin Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kemiling_permai",
+          "kode": "18.71.13.1004",
+          "nama": "Kemiling Permai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumber_agung",
+          "kode": "18.71.13.1005",
+          "nama": "Sumber Agung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedaung",
+          "kode": "18.71.13.1006",
+          "nama": "Kedaung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pinang_jaya",
+          "kode": "18.71.13.1007",
+          "nama": "Pinang Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumberrejo_sejahtera",
+          "kode": "18.71.13.1008",
+          "nama": "Sumberrejo Sejahtera",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kemiling_raya",
+          "kode": "18.71.13.1009",
+          "nama": "Kemiling Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_beringin_raya",
+          "kode": "18.71.13.1010",
+          "nama": "Beringin Raya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_labuhan_ratu",
+      "kode": "18.71.14",
+      "nama": "Labuhan Ratu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_labuhan_ratu",
+          "kode": "18.71.14.1001",
+          "nama": "Labuhan Ratu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_labuhan_ratu_raya",
+          "kode": "18.71.14.1002",
+          "nama": "Labuhan Ratu Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sepang_jaya",
+          "kode": "18.71.14.1003",
+          "nama": "Sepang Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kota_sepang",
+          "kode": "18.71.14.1004",
+          "nama": "Kota Sepang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_baru_raya",
+          "kode": "18.71.14.1006",
+          "nama": "Kampung Baru Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_baru",
+          "kode": "18.71.14.1007",
+          "nama": "Kampung Baru",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_way_halim",
+      "kode": "18.71.15",
+      "nama": "Way Halim",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_perumnas_way_halim",
+          "kode": "18.71.15.1001",
+          "nama": "Perumnas Way Halim",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_way_halim_permai",
+          "kode": "18.71.15.1002",
+          "nama": "Way Halim Permai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunungsulah",
+          "kode": "18.71.15.1003",
+          "nama": "Gunungsulah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jagabaya_i",
+          "kode": "18.71.15.1004",
+          "nama": "Jagabaya I",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jagabaya_ii",
+          "kode": "18.71.15.1005",
+          "nama": "Jagabaya II",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jagabaya_iii",
+          "kode": "18.71.15.1006",
+          "nama": "Jagabaya III",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_langkapura",
+      "kode": "18.71.16",
+      "nama": "Langkapura",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_langkapura",
+          "kode": "18.71.16.1001",
+          "nama": "Langkapura",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_langkapura_baru",
+          "kode": "18.71.16.1002",
+          "nama": "Langkapura Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunungterang",
+          "kode": "18.71.16.1003",
+          "nama": "Gunungterang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bilabong_jaya",
+          "kode": "18.71.16.1005",
+          "nama": "Bilabong Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunungagung",
+          "kode": "18.71.16.1006",
+          "nama": "Gunungagung",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_enggal",
+      "kode": "18.71.17",
+      "nama": "Enggal",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_enggal",
+          "kode": "18.71.17.1001",
+          "nama": "Enggal",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pelita",
+          "kode": "18.71.17.1002",
+          "nama": "Pelita",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjungkarang",
+          "kode": "18.71.17.1003",
+          "nama": "Tanjungkarang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunungsari",
+          "kode": "18.71.17.1004",
+          "nama": "Gunungsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rawalaut",
+          "kode": "18.71.17.1005",
+          "nama": "Rawalaut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pahoman",
+          "kode": "18.71.17.1006",
+          "nama": "Pahoman",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kedamaian",
+      "kode": "18.71.18",
+      "nama": "Kedamaian",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kedamaian",
+          "kode": "18.71.18.1001",
+          "nama": "Kedamaian",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bumi_kedamaian",
+          "kode": "18.71.18.1002",
+          "nama": "Bumi Kedamaian",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjungagung_raya",
+          "kode": "18.71.18.1003",
+          "nama": "Tanjungagung Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjungbaru",
+          "kode": "18.71.18.1004",
+          "nama": "Tanjungbaru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalibalau_kencana",
+          "kode": "18.71.18.1005",
+          "nama": "Kalibalau Kencana",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjungraya",
+          "kode": "18.71.18.1006",
+          "nama": "Tanjungraya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjunggading",
+          "kode": "18.71.18.1007",
+          "nama": "Tanjunggading",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_telukbetung_timur",
+      "kode": "18.71.19",
+      "nama": "Telukbetung Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kota_karang",
+          "kode": "18.71.19.1001",
+          "nama": "Kota Karang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kota_karang_raya",
+          "kode": "18.71.19.1002",
+          "nama": "Kota Karang Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_parwata",
+          "kode": "18.71.19.1003",
+          "nama": "Parwata",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_keteguhan",
+          "kode": "18.71.19.1004",
+          "nama": "Keteguhan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukamaju",
+          "kode": "18.71.19.1005",
+          "nama": "Sukamaju",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_way_tataan",
+          "kode": "18.71.19.1006",
+          "nama": "Way Tataan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bumi_waras",
+      "kode": "18.71.20",
+      "nama": "Bumi Waras",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sukaraja",
+          "kode": "18.71.20.1001",
+          "nama": "Sukaraja",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bumi_waras",
+          "kode": "18.71.20.1002",
+          "nama": "Bumi Waras",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_garuntang",
+          "kode": "18.71.20.1003",
+          "nama": "Garuntang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bumi_raya",
+          "kode": "18.71.20.1004",
+          "nama": "Bumi Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kangkung",
+          "kode": "18.71.20.1005",
+          "nama": "Kangkung",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

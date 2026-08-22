@@ -1,0 +1,573 @@
+{
+  "provinsi": {
+    "key": "maluku_utara",
+    "kode": "82",
+    "nama": "Maluku Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_kepulauan_sula",
+    "kode": "82.05",
+    "nama": "Kabupaten Kepulauan Sula",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 12,
+    "jumlah_desa": 78,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 78
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_mangoli_timur",
+      "kode": "82.05.01",
+      "nama": "Mangoli Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waitina",
+          "kode": "82.05.01.2001",
+          "nama": "Waitina",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kau",
+          "kode": "82.05.01.2006",
+          "nama": "Kau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waitamela",
+          "kode": "82.05.01.2007",
+          "nama": "Waitamela",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karamat_titdoy",
+          "kode": "82.05.01.2013",
+          "nama": "Karamat Titdoy",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_naflo",
+          "kode": "82.05.01.2016",
+          "nama": "Naflo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sanana",
+      "kode": "82.05.02",
+      "nama": "Sanana",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mangon",
+          "kode": "82.05.02.2001",
+          "nama": "Mangon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fagudu",
+          "kode": "82.05.02.2002",
+          "nama": "Fagudu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waibau",
+          "kode": "82.05.02.2003",
+          "nama": "Waibau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_falahu",
+          "kode": "82.05.02.2004",
+          "nama": "Falahu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fatcei",
+          "kode": "82.05.02.2005",
+          "nama": "Fatcei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fogi",
+          "kode": "82.05.02.2006",
+          "nama": "Fogi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waihama",
+          "kode": "82.05.02.2007",
+          "nama": "Waihama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wai_ipa",
+          "kode": "82.05.02.2008",
+          "nama": "Wai Ipa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_umaloya",
+          "kode": "82.05.02.2009",
+          "nama": "Umaloya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pastina",
+          "kode": "82.05.02.2010",
+          "nama": "Pastina",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wailau",
+          "kode": "82.05.02.2011",
+          "nama": "Wailau",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sulabesi_barat",
+      "kode": "82.05.03",
+      "nama": "Sulabesi Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wai_ina",
+          "kode": "82.05.03.2005",
+          "nama": "Wai Ina",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kabau_pantai",
+          "kode": "82.05.03.2006",
+          "nama": "Kabau Pantai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ona",
+          "kode": "82.05.03.2007",
+          "nama": "Ona",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kabau_darat",
+          "kode": "82.05.03.2008",
+          "nama": "Kabau Darat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nahi",
+          "kode": "82.05.03.2009",
+          "nama": "Nahi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paratina",
+          "kode": "82.05.03.2010",
+          "nama": "Paratina",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mangoli_barat",
+      "kode": "82.05.06",
+      "nama": "Mangoli Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_dofa",
+          "kode": "82.05.06.2001",
+          "nama": "Dofa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lekokadai",
+          "kode": "82.05.06.2002",
+          "nama": "Lekokadai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lekosula",
+          "kode": "82.05.06.2003",
+          "nama": "Lekosula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pas_ipa",
+          "kode": "82.05.06.2009",
+          "nama": "Pas Ipa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pelita",
+          "kode": "82.05.06.2014",
+          "nama": "Pelita",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_johor",
+          "kode": "82.05.06.2017",
+          "nama": "Johor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lelyaba",
+          "kode": "82.05.06.2018",
+          "nama": "Lelyaba",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sulabesi_tengah",
+      "kode": "82.05.07",
+      "nama": "Sulabesi Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waiboga",
+          "kode": "82.05.07.2001",
+          "nama": "Waiboga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_soamole",
+          "kode": "82.05.07.2002",
+          "nama": "Soamole",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waiman",
+          "kode": "82.05.07.2003",
+          "nama": "Waiman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fat_iba",
+          "kode": "82.05.07.2004",
+          "nama": "Fat Iba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bega",
+          "kode": "82.05.07.2005",
+          "nama": "Bega",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manaf",
+          "kode": "82.05.07.2006",
+          "nama": "Manaf",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sulabesi_timur",
+      "kode": "82.05.08",
+      "nama": "Sulabesi Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waigoiyofa",
+          "kode": "82.05.08.2001",
+          "nama": "Waigoiyofa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baleha",
+          "kode": "82.05.08.2002",
+          "nama": "Baleha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fatkauyon",
+          "kode": "82.05.08.2003",
+          "nama": "Fatkauyon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wailia",
+          "kode": "82.05.08.2004",
+          "nama": "Wailia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sama",
+          "kode": "82.05.08.2005",
+          "nama": "Sama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waisepa",
+          "kode": "82.05.08.2006",
+          "nama": "Waisepa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sulabesi_selatan",
+      "kode": "82.05.09",
+      "nama": "Sulabesi Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_waigai",
+          "kode": "82.05.09.2001",
+          "nama": "Waigai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fuata",
+          "kode": "82.05.09.2002",
+          "nama": "Fuata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wainib",
+          "kode": "82.05.09.2003",
+          "nama": "Wainib",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_skom",
+          "kode": "82.05.09.2004",
+          "nama": "Skom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wai_tamua",
+          "kode": "82.05.09.2005",
+          "nama": "Wai Tamua",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mangoli_utara_timur",
+      "kode": "82.05.10",
+      "nama": "Mangoli Utara Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kawata",
+          "kode": "82.05.10.2001",
+          "nama": "Kawata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waisakai",
+          "kode": "82.05.10.2002",
+          "nama": "Waisakai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pelita_jaya",
+          "kode": "82.05.10.2003",
+          "nama": "Pelita Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waisum",
+          "kode": "82.05.10.2004",
+          "nama": "Waisum",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mangoli_tengah",
+      "kode": "82.05.11",
+      "nama": "Mangoli Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_buruakol",
+          "kode": "82.05.11.2001",
+          "nama": "Buruakol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_capalulu",
+          "kode": "82.05.11.2002",
+          "nama": "Capalulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_urifola",
+          "kode": "82.05.11.2003",
+          "nama": "Urifola",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mangoli",
+          "kode": "82.05.11.2004",
+          "nama": "Mangoli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wailoba",
+          "kode": "82.05.11.2005",
+          "nama": "Wailoba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paslal",
+          "kode": "82.05.11.2006",
+          "nama": "Paslal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waitulia",
+          "kode": "82.05.11.2007",
+          "nama": "Waitulia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wai_u",
+          "kode": "82.05.11.2008",
+          "nama": "Wai U",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jere",
+          "kode": "82.05.11.2009",
+          "nama": "Jere",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mangoli_selatan",
+      "kode": "82.05.12",
+      "nama": "Mangoli Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kaporo",
+          "kode": "82.05.12.2001",
+          "nama": "Kaporo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waikafia",
+          "kode": "82.05.12.2002",
+          "nama": "Waikafia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buya",
+          "kode": "82.05.12.2003",
+          "nama": "Buya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_auponhia",
+          "kode": "82.05.12.2004",
+          "nama": "Auponhia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wailab",
+          "kode": "82.05.12.2005",
+          "nama": "Wailab",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mangoli_utara",
+      "kode": "82.05.13",
+      "nama": "Mangoli Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_falabisahaya",
+          "kode": "82.05.13.2001",
+          "nama": "Falabisahaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_modapia",
+          "kode": "82.05.13.2002",
+          "nama": "Modapia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_modapuhi",
+          "kode": "82.05.13.2003",
+          "nama": "Modapuhi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pastabulu",
+          "kode": "82.05.13.2004",
+          "nama": "Pastabulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saniahaya",
+          "kode": "82.05.13.2005",
+          "nama": "Saniahaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_minaluli",
+          "kode": "82.05.13.2006",
+          "nama": "Minaluli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_modapuhi_trans",
+          "kode": "82.05.13.2007",
+          "nama": "Modapuhi Trans",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sanana_utara",
+      "kode": "82.05.18",
+      "nama": "Sanana Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_man_gega",
+          "kode": "82.05.18.2001",
+          "nama": "Man-Gega",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bajo",
+          "kode": "82.05.18.2002",
+          "nama": "Bajo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pohea",
+          "kode": "82.05.18.2003",
+          "nama": "Pohea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fukweu",
+          "kode": "82.05.18.2004",
+          "nama": "Fukweu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wainin",
+          "kode": "82.05.18.2005",
+          "nama": "Wainin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_malbufa",
+          "kode": "82.05.18.2006",
+          "nama": "Malbufa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fokalik",
+          "kode": "82.05.18.2007",
+          "nama": "Fokalik",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

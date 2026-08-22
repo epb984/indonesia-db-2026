@@ -1,0 +1,372 @@
+{
+  "provinsi": {
+    "key": "sulawesi_selatan",
+    "kode": "73",
+    "nama": "Sulawesi Selatan"
+  },
+  "kabupaten_kota": {
+    "key": "kota_palopo",
+    "kode": "73.73",
+    "nama": "Kota Palopo",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 9,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 48,
+    "jumlah_desa_kelurahan": 48
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_wara",
+      "kode": "73.73.01",
+      "nama": "Wara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tompotikka",
+          "kode": "73.73.01.1001",
+          "nama": "Tompotikka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_boting",
+          "kode": "73.73.01.1002",
+          "nama": "Boting",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ammasangan",
+          "kode": "73.73.01.1003",
+          "nama": "Ammasangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lagaligo",
+          "kode": "73.73.01.1005",
+          "nama": "Lagaligo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dangerakko",
+          "kode": "73.73.01.1011",
+          "nama": "Dangerakko",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pajalesang",
+          "kode": "73.73.01.1012",
+          "nama": "Pajalesang",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wara_utara",
+      "kode": "73.73.02",
+      "nama": "Wara Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_batupasi",
+          "kode": "73.73.02.1002",
+          "nama": "Batupasi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sabbamparu",
+          "kode": "73.73.02.1003",
+          "nama": "Sabbamparu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_salobulo",
+          "kode": "73.73.02.1005",
+          "nama": "Salobulo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_penggoli",
+          "kode": "73.73.02.1007",
+          "nama": "Penggoli",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_luminda",
+          "kode": "73.73.02.1008",
+          "nama": "Luminda",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pattene",
+          "kode": "73.73.02.1009",
+          "nama": "Pattene",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wara_selatan",
+      "kode": "73.73.03",
+      "nama": "Wara Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_takkalala",
+          "kode": "73.73.03.1001",
+          "nama": "Takkalala",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_songka",
+          "kode": "73.73.03.1002",
+          "nama": "Songka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sampoddo",
+          "kode": "73.73.03.1006",
+          "nama": "Sampoddo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_binturu",
+          "kode": "73.73.03.1007",
+          "nama": "Binturu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_telluwanua",
+      "kode": "73.73.04",
+      "nama": "Telluwanua",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_maroangin",
+          "kode": "73.73.04.1002",
+          "nama": "Maroangin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mancani",
+          "kode": "73.73.04.1003",
+          "nama": "Mancani",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumarambu",
+          "kode": "73.73.04.1004",
+          "nama": "Sumarambu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_salubattang",
+          "kode": "73.73.04.1005",
+          "nama": "Salubattang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jaya",
+          "kode": "73.73.04.1006",
+          "nama": "Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_walenrang",
+          "kode": "73.73.04.1007",
+          "nama": "Batu Walenrang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pentojangan",
+          "kode": "73.73.04.1008",
+          "nama": "Pentojangan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wara_timur",
+      "kode": "73.73.05",
+      "nama": "Wara Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_surutanga",
+          "kode": "73.73.05.1001",
+          "nama": "Surutanga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_benteng",
+          "kode": "73.73.05.1002",
+          "nama": "Benteng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pontap",
+          "kode": "73.73.05.1003",
+          "nama": "Pontap",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_malatunrung",
+          "kode": "73.73.05.1004",
+          "nama": "Malatunrung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_salekoe",
+          "kode": "73.73.05.1005",
+          "nama": "Salekoe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_salutellue",
+          "kode": "73.73.05.1006",
+          "nama": "Salutellue",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ponjalae",
+          "kode": "73.73.05.1007",
+          "nama": "Ponjalae",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wara_barat",
+      "kode": "73.73.06",
+      "nama": "Wara Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tamarundung",
+          "kode": "73.73.06.1001",
+          "nama": "Tamarundung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_battang",
+          "kode": "73.73.06.1002",
+          "nama": "Battang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lebang",
+          "kode": "73.73.06.1003",
+          "nama": "Lebang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_battang_barat",
+          "kode": "73.73.06.1004",
+          "nama": "Battang Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padang_lambe",
+          "kode": "73.73.06.1005",
+          "nama": "Padang Lambe",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sendana",
+      "kode": "73.73.07",
+      "nama": "Sendana",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mawa",
+          "kode": "73.73.07.1001",
+          "nama": "Mawa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_purangi",
+          "kode": "73.73.07.1002",
+          "nama": "Purangi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_peta",
+          "kode": "73.73.07.1003",
+          "nama": "Peta",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sendana",
+          "kode": "73.73.07.1004",
+          "nama": "Sendana",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mungkajang",
+      "kode": "73.73.08",
+      "nama": "Mungkajang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mungkajang",
+          "kode": "73.73.08.1001",
+          "nama": "Mungkajang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_murante",
+          "kode": "73.73.08.1002",
+          "nama": "Murante",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_latuppa",
+          "kode": "73.73.08.1003",
+          "nama": "Latuppa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kambo",
+          "kode": "73.73.08.1004",
+          "nama": "Kambo",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bara",
+      "kode": "73.73.09",
+      "nama": "Bara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_temmalebba",
+          "kode": "73.73.09.1001",
+          "nama": "Temmalebba",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_balandai",
+          "kode": "73.73.09.1002",
+          "nama": "Balandai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rampoang",
+          "kode": "73.73.09.1003",
+          "nama": "Rampoang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_to_bulung",
+          "kode": "73.73.09.1004",
+          "nama": "To'Bulung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_buntu_datu",
+          "kode": "73.73.09.1005",
+          "nama": "Buntu Datu",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

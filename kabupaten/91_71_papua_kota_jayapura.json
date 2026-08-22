@@ -1,0 +1,290 @@
+{
+  "provinsi": {
+    "key": "papua",
+    "kode": "91",
+    "nama": "Papua"
+  },
+  "kabupaten_kota": {
+    "key": "kota_jayapura",
+    "kode": "91.71",
+    "nama": "Kota Jayapura",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 14,
+    "jumlah_kelurahan": 25,
+    "jumlah_desa_kelurahan": 39
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_jayapura_utara",
+      "kode": "91.71.01",
+      "nama": "Jayapura Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_gurabesi",
+          "kode": "91.71.01.1001",
+          "nama": "Gurabesi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bayangkara",
+          "kode": "91.71.01.1002",
+          "nama": "Bayangkara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_trikora",
+          "kode": "91.71.01.1003",
+          "nama": "Trikora",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_imbi",
+          "kode": "91.71.01.1004",
+          "nama": "Imbi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_ria",
+          "kode": "91.71.01.1005",
+          "nama": "Tanjung Ria",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mandala",
+          "kode": "91.71.01.1006",
+          "nama": "Mandala",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_angkasapura",
+          "kode": "91.71.01.1007",
+          "nama": "Angkasapura",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_kayo_batu",
+          "kode": "91.71.01.2008",
+          "nama": "Kayo Batu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jayapura_selatan",
+      "kode": "91.71.02",
+      "nama": "Jayapura Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_argapura",
+          "kode": "91.71.02.1001",
+          "nama": "Argapura",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ardipura",
+          "kode": "91.71.02.1002",
+          "nama": "Ardipura",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_numbay",
+          "kode": "91.71.02.1003",
+          "nama": "Numbay",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_entrop",
+          "kode": "91.71.02.1005",
+          "nama": "Entrop",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_hamadi",
+          "kode": "91.71.02.1006",
+          "nama": "Hamadi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_tahima_sorama",
+          "kode": "91.71.02.2007",
+          "nama": "Tahima Sorama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tobati",
+          "kode": "91.71.02.2008",
+          "nama": "Tobati",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_abepura",
+      "kode": "91.71.03",
+      "nama": "Abepura",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_asano",
+          "kode": "91.71.03.1002",
+          "nama": "Asano",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_awiyo",
+          "kode": "91.71.03.1008",
+          "nama": "Awiyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_yobe",
+          "kode": "91.71.03.1010",
+          "nama": "Yobe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_abepantai",
+          "kode": "91.71.03.1011",
+          "nama": "Abepantai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kota_baru",
+          "kode": "91.71.03.1012",
+          "nama": "Kota Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_vim",
+          "kode": "91.71.03.1014",
+          "nama": "Vim",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wahno",
+          "kode": "91.71.03.1015",
+          "nama": "Wahno",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_way_mhorock",
+          "kode": "91.71.03.1016",
+          "nama": "Way Mhorock",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_nafri",
+          "kode": "91.71.03.2001",
+          "nama": "Nafri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_enggros",
+          "kode": "91.71.03.2004",
+          "nama": "Enggros",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koya_koso",
+          "kode": "91.71.03.2007",
+          "nama": "Koya Koso",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_muara_tami",
+      "kode": "91.71.04",
+      "nama": "Muara Tami",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_koya_barat",
+          "kode": "91.71.04.1004",
+          "nama": "Koya Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_koya_timur",
+          "kode": "91.71.04.1005",
+          "nama": "Koya Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_skouw_mabo",
+          "kode": "91.71.04.2001",
+          "nama": "Skouw Mabo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_skouw_yambe",
+          "kode": "91.71.04.2002",
+          "nama": "Skouw Yambe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_skouw_sae",
+          "kode": "91.71.04.2003",
+          "nama": "Skouw Sae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_holtekamp",
+          "kode": "91.71.04.2006",
+          "nama": "Holtekamp",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koya_tengah",
+          "kode": "91.71.04.2007",
+          "nama": "Koya Tengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mosso",
+          "kode": "91.71.04.2008",
+          "nama": "Mosso",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_heram",
+      "kode": "91.71.05",
+      "nama": "Heram",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_hedam",
+          "kode": "91.71.05.1001",
+          "nama": "Hedam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_waena",
+          "kode": "91.71.05.1002",
+          "nama": "Waena",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_yabansai",
+          "kode": "91.71.05.1004",
+          "nama": "Yabansai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_yoka",
+          "kode": "91.71.05.2003",
+          "nama": "Yoka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waena",
+          "kode": "91.71.05.2005",
+          "nama": "Waena",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "provinsi": {
+    "key": "jawa_timur",
+    "kode": "35",
+    "nama": "Jawa Timur"
+  },
+  "kabupaten_kota": {
+    "key": "kota_mojokerto",
+    "kode": "35.76",
+    "nama": "Kota Mojokerto",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 3,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 18,
+    "jumlah_desa_kelurahan": 18
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_prajuritkulon",
+      "kode": "35.76.01",
+      "nama": "Prajuritkulon",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mentikan",
+          "kode": "35.76.01.1003",
+          "nama": "Mentikan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kauman",
+          "kode": "35.76.01.1004",
+          "nama": "Kauman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pulorejo",
+          "kode": "35.76.01.1005",
+          "nama": "Pulorejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_prajuritkulon",
+          "kode": "35.76.01.1006",
+          "nama": "Prajuritkulon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_surodinawan",
+          "kode": "35.76.01.1007",
+          "nama": "Surodinawan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_blooto",
+          "kode": "35.76.01.1008",
+          "nama": "Blooto",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_magersari",
+      "kode": "35.76.02",
+      "nama": "Magersari",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_gununggedangan",
+          "kode": "35.76.02.1001",
+          "nama": "Gununggedangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_magersari",
+          "kode": "35.76.02.1003",
+          "nama": "Magersari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gedongan",
+          "kode": "35.76.02.1004",
+          "nama": "Gedongan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_balongsari",
+          "kode": "35.76.02.1008",
+          "nama": "Balongsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedundung",
+          "kode": "35.76.02.1009",
+          "nama": "Kedundung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wates",
+          "kode": "35.76.02.1010",
+          "nama": "Wates",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kranggan",
+      "kode": "35.76.03",
+      "nama": "Kranggan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kranggan",
+          "kode": "35.76.03.1001",
+          "nama": "Kranggan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_miji",
+          "kode": "35.76.03.1002",
+          "nama": "Miji",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_meri",
+          "kode": "35.76.03.1003",
+          "nama": "Meri",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jagalan",
+          "kode": "35.76.03.1004",
+          "nama": "Jagalan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sentanan",
+          "kode": "35.76.03.1005",
+          "nama": "Sentanan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_purwotengah",
+          "kode": "35.76.03.1006",
+          "nama": "Purwotengah",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

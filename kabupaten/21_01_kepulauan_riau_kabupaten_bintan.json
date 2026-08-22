@@ -1,0 +1,397 @@
+{
+  "provinsi": {
+    "key": "kepulauan_riau",
+    "kode": "21",
+    "nama": "Kepulauan Riau"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_bintan",
+    "kode": "21.01",
+    "nama": "Kabupaten Bintan",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 10,
+    "jumlah_desa": 36,
+    "jumlah_kelurahan": 15,
+    "jumlah_desa_kelurahan": 51
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_gunung_kijang",
+      "kode": "21.01.04",
+      "nama": "Gunung Kijang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kawal",
+          "kode": "21.01.04.1005",
+          "nama": "Kawal",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_gunung_kijang",
+          "kode": "21.01.04.2001",
+          "nama": "Gunung Kijang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_malang_rapat",
+          "kode": "21.01.04.2002",
+          "nama": "Malang Rapat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teluk_bakau",
+          "kode": "21.01.04.2003",
+          "nama": "Teluk Bakau",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bintan_timur",
+      "kode": "21.01.06",
+      "nama": "Bintan Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kijang_kota",
+          "kode": "21.01.06.1008",
+          "nama": "Kijang Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_lekop",
+          "kode": "21.01.06.1009",
+          "nama": "Sungai Lekop",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_lengkuas",
+          "kode": "21.01.06.1010",
+          "nama": "Gunung Lengkuas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_enam",
+          "kode": "21.01.06.1011",
+          "nama": "Sungai Enam",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bintan_utara",
+      "kode": "21.01.07",
+      "nama": "Bintan Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_uban_kota",
+          "kode": "21.01.07.1001",
+          "nama": "Tanjung Uban Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_uban_utara",
+          "kode": "21.01.07.1002",
+          "nama": "Tanjung Uban Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_uban_selatan",
+          "kode": "21.01.07.1003",
+          "nama": "Tanjung Uban Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_uban_timur",
+          "kode": "21.01.07.1011",
+          "nama": "Tanjung Uban Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lancang_kuning",
+          "kode": "21.01.07.2005",
+          "nama": "Lancang Kuning",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_teluk_bintan",
+      "kode": "21.01.08",
+      "nama": "Teluk Bintan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tembeling_tanjung",
+          "kode": "21.01.08.1006",
+          "nama": "Tembeling Tanjung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_bintan_buyu",
+          "kode": "21.01.08.2001",
+          "nama": "Bintan Buyu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangkil",
+          "kode": "21.01.08.2002",
+          "nama": "Pangkil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_penaga",
+          "kode": "21.01.08.2003",
+          "nama": "Penaga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pengujan",
+          "kode": "21.01.08.2004",
+          "nama": "Pengujan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tembeling",
+          "kode": "21.01.08.2005",
+          "nama": "Tembeling",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tambelan",
+      "kode": "21.01.09",
+      "nama": "Tambelan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_teluk_sekuni",
+          "kode": "21.01.09.1001",
+          "nama": "Teluk Sekuni",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_batu_lepuk",
+          "kode": "21.01.09.2002",
+          "nama": "Batu Lepuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampung_hilir",
+          "kode": "21.01.09.2003",
+          "nama": "Kampung Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampung_melayu",
+          "kode": "21.01.09.2004",
+          "nama": "Kampung Melayu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_mentebung",
+          "kode": "21.01.09.2005",
+          "nama": "Pulau Mentebung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_pinang",
+          "kode": "21.01.09.2006",
+          "nama": "Pulau Pinang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kukup",
+          "kode": "21.01.09.2007",
+          "nama": "Kukup",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pengikik",
+          "kode": "21.01.09.2008",
+          "nama": "Pengikik",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_teluk_sebong",
+      "kode": "21.01.10",
+      "nama": "Teluk Sebong",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kota_baru",
+          "kode": "21.01.10.1007",
+          "nama": "Kota Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_berakit",
+          "kode": "21.01.10.2001",
+          "nama": "Berakit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ekang_anculai",
+          "kode": "21.01.10.2002",
+          "nama": "Ekang Anculai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pengudang",
+          "kode": "21.01.10.2003",
+          "nama": "Pengudang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sebong_lagoi",
+          "kode": "21.01.10.2004",
+          "nama": "Sebong Lagoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sebong_pereh",
+          "kode": "21.01.10.2005",
+          "nama": "Sebong Pereh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sri_bintan",
+          "kode": "21.01.10.2006",
+          "nama": "Sri Bintan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_toapaya",
+      "kode": "21.01.12",
+      "nama": "Toapaya",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_toapaya_asri",
+          "kode": "21.01.12.1004",
+          "nama": "Toapaya Asri",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_toapaya",
+          "kode": "21.01.12.2001",
+          "nama": "Toapaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toapaya_utara",
+          "kode": "21.01.12.2002",
+          "nama": "Toapaya Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toapaya_selatan",
+          "kode": "21.01.12.2003",
+          "nama": "Toapaya Selatan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mantang",
+      "kode": "21.01.13",
+      "nama": "Mantang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mantang_baru",
+          "kode": "21.01.13.2001",
+          "nama": "Mantang Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mantang_besar",
+          "kode": "21.01.13.2002",
+          "nama": "Mantang Besar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mantang_lama",
+          "kode": "21.01.13.2003",
+          "nama": "Mantang Lama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dendun",
+          "kode": "21.01.13.2004",
+          "nama": "Dendun",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bintan_pesisir",
+      "kode": "21.01.14",
+      "nama": "Bintan Pesisir",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kelong",
+          "kode": "21.01.14.2001",
+          "nama": "Kelong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mapur",
+          "kode": "21.01.14.2002",
+          "nama": "Mapur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_numbing",
+          "kode": "21.01.14.2003",
+          "nama": "Numbing",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_gelubi",
+          "kode": "21.01.14.2004",
+          "nama": "Air Gelubi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_seri_kuala_lobam",
+      "kode": "21.01.15",
+      "nama": "Seri Kuala Lobam",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_teluk_lobam",
+          "kode": "21.01.15.1003",
+          "nama": "Teluk Lobam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_permai",
+          "kode": "21.01.15.1005",
+          "nama": "Tanjung Permai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_busung",
+          "kode": "21.01.15.2001",
+          "nama": "Busung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teluk_sasah",
+          "kode": "21.01.15.2002",
+          "nama": "Teluk Sasah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuala_sempang",
+          "kode": "21.01.15.2004",
+          "nama": "Kuala Sempang",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

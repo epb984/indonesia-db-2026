@@ -1,0 +1,620 @@
+{
+  "provinsi": {
+    "key": "sulawesi_utara",
+    "kode": "71",
+    "nama": "Sulawesi Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kota_manado",
+    "kode": "71.71",
+    "nama": "Kota Manado",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 11,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 87,
+    "jumlah_desa_kelurahan": 87
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_bunaken",
+      "kode": "71.71.01",
+      "nama": "Bunaken",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_molas",
+          "kode": "71.71.01.1001",
+          "nama": "Molas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tongkaina",
+          "kode": "71.71.01.1006",
+          "nama": "Tongkaina",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_meras",
+          "kode": "71.71.01.1007",
+          "nama": "Meras",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bailang",
+          "kode": "71.71.01.1008",
+          "nama": "Bailang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pandu",
+          "kode": "71.71.01.1009",
+          "nama": "Pandu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tuminting",
+      "kode": "71.71.02",
+      "nama": "Tuminting",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bitung_karangria",
+          "kode": "71.71.02.1001",
+          "nama": "Bitung Karangria",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tuminting",
+          "kode": "71.71.02.1002",
+          "nama": "Tuminting",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tumumpa_satu",
+          "kode": "71.71.02.1003",
+          "nama": "Tumumpa Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_maasing",
+          "kode": "71.71.02.1004",
+          "nama": "Maasing",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sindulang_satu",
+          "kode": "71.71.02.1005",
+          "nama": "Sindulang Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sindulang_dua",
+          "kode": "71.71.02.1006",
+          "nama": "Sindulang Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_islam",
+          "kode": "71.71.02.1007",
+          "nama": "Islam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tumumpa_dua",
+          "kode": "71.71.02.1008",
+          "nama": "Tumumpa Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumompo",
+          "kode": "71.71.02.1009",
+          "nama": "Sumompo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mahawu",
+          "kode": "71.71.02.1010",
+          "nama": "Mahawu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_singkil",
+      "kode": "71.71.03",
+      "nama": "Singkil",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_singkil_satu",
+          "kode": "71.71.03.1001",
+          "nama": "Singkil Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_singkil_dua",
+          "kode": "71.71.03.1002",
+          "nama": "Singkil Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wawonasa",
+          "kode": "71.71.03.1003",
+          "nama": "Wawonasa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karame",
+          "kode": "71.71.03.1004",
+          "nama": "Karame",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ketang_baru",
+          "kode": "71.71.03.1005",
+          "nama": "Ketang Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ternate_baru",
+          "kode": "71.71.03.1006",
+          "nama": "Ternate Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kombos_barat",
+          "kode": "71.71.03.1007",
+          "nama": "Kombos Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kombos_timur",
+          "kode": "71.71.03.1008",
+          "nama": "Kombos Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ternate_tanjung",
+          "kode": "71.71.03.1009",
+          "nama": "Ternate Tanjung",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wenang",
+      "kode": "71.71.04",
+      "nama": "Wenang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tikala_kumaraka",
+          "kode": "71.71.04.1001",
+          "nama": "Tikala Kumaraka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mahakeret_timur",
+          "kode": "71.71.04.1002",
+          "nama": "Mahakeret Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mahakeret_barat",
+          "kode": "71.71.04.1003",
+          "nama": "Mahakeret Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teling_bawah",
+          "kode": "71.71.04.1004",
+          "nama": "Teling Bawah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wenang_utara",
+          "kode": "71.71.04.1005",
+          "nama": "Wenang Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wenang_selatan",
+          "kode": "71.71.04.1006",
+          "nama": "Wenang Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pinaesaan",
+          "kode": "71.71.04.1007",
+          "nama": "Pinaesaan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_calaca",
+          "kode": "71.71.04.1008",
+          "nama": "Calaca",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_istiqlal",
+          "kode": "71.71.04.1009",
+          "nama": "Istiqlal",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lawangirung",
+          "kode": "71.71.04.1010",
+          "nama": "Lawangirung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_komo_luar",
+          "kode": "71.71.04.1011",
+          "nama": "Komo Luar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bumi_beringin",
+          "kode": "71.71.04.1012",
+          "nama": "Bumi Beringin",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tikala",
+      "kode": "71.71.05",
+      "nama": "Tikala",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tikala_baru",
+          "kode": "71.71.05.1008",
+          "nama": "Tikala Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_taas",
+          "kode": "71.71.05.1009",
+          "nama": "Taas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_paal_iv",
+          "kode": "71.71.05.1010",
+          "nama": "Paal IV",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_banjer",
+          "kode": "71.71.05.1011",
+          "nama": "Banjer",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tikala_ares",
+          "kode": "71.71.05.1012",
+          "nama": "Tikala Ares",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sario",
+      "kode": "71.71.06",
+      "nama": "Sario",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sario_utara",
+          "kode": "71.71.06.1001",
+          "nama": "Sario Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sario_kotabaru",
+          "kode": "71.71.06.1002",
+          "nama": "Sario Kotabaru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sario_tumpaan",
+          "kode": "71.71.06.1003",
+          "nama": "Sario Tumpaan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sario",
+          "kode": "71.71.06.1004",
+          "nama": "Sario",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_titiwungan_utara",
+          "kode": "71.71.06.1005",
+          "nama": "Titiwungan Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_titiwungan_selatan",
+          "kode": "71.71.06.1006",
+          "nama": "Titiwungan Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ranotana",
+          "kode": "71.71.06.1007",
+          "nama": "Ranotana",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wanea",
+      "kode": "71.71.07",
+      "nama": "Wanea",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_wanea",
+          "kode": "71.71.07.1001",
+          "nama": "Wanea",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_batu",
+          "kode": "71.71.07.1002",
+          "nama": "Tanjung Batu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pakowa",
+          "kode": "71.71.07.1003",
+          "nama": "Pakowa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bumi_nyiur",
+          "kode": "71.71.07.1004",
+          "nama": "Bumi Nyiur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ranotana_weru",
+          "kode": "71.71.07.1005",
+          "nama": "Ranotana Weru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teling_atas",
+          "kode": "71.71.07.1006",
+          "nama": "Teling Atas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tingkulu",
+          "kode": "71.71.07.1007",
+          "nama": "Tingkulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karombasan_utara",
+          "kode": "71.71.07.1008",
+          "nama": "Karombasan Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karombasan_selatan",
+          "kode": "71.71.07.1009",
+          "nama": "Karombasan Selatan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mapanget",
+      "kode": "71.71.08",
+      "nama": "Mapanget",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_paniki_bawah",
+          "kode": "71.71.08.1001",
+          "nama": "Paniki Bawah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lapangan",
+          "kode": "71.71.08.1002",
+          "nama": "Lapangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mapanget_barat",
+          "kode": "71.71.08.1003",
+          "nama": "Mapanget Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kima_atas",
+          "kode": "71.71.08.1004",
+          "nama": "Kima Atas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_buha",
+          "kode": "71.71.08.1005",
+          "nama": "Buha",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bengkol",
+          "kode": "71.71.08.1006",
+          "nama": "Bengkol",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kairagi_satu",
+          "kode": "71.71.08.1008",
+          "nama": "Kairagi Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kairagi_dua",
+          "kode": "71.71.08.1009",
+          "nama": "Kairagi Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_paniki_satu",
+          "kode": "71.71.08.1010",
+          "nama": "Paniki Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_paniki_dua",
+          "kode": "71.71.08.1011",
+          "nama": "Paniki Dua",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_malalayang",
+      "kode": "71.71.09",
+      "nama": "Malalayang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_malalayang_satu",
+          "kode": "71.71.09.1001",
+          "nama": "Malalayang Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bahu",
+          "kode": "71.71.09.1002",
+          "nama": "Bahu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kleak",
+          "kode": "71.71.09.1003",
+          "nama": "Kleak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_kota",
+          "kode": "71.71.09.1004",
+          "nama": "Batu Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_malalayang_satu_timur",
+          "kode": "71.71.09.1005",
+          "nama": "Malalayang Satu Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_malalayang_satu_barat",
+          "kode": "71.71.09.1006",
+          "nama": "Malalayang Satu Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_malalayang_dua",
+          "kode": "71.71.09.1007",
+          "nama": "Malalayang Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_winangun_satu",
+          "kode": "71.71.09.1008",
+          "nama": "Winangun Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_winangun_dua",
+          "kode": "71.71.09.1009",
+          "nama": "Winangun Dua",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bunaken_kepulauan",
+      "kode": "71.71.10",
+      "nama": "Bunaken Kepulauan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bunaken",
+          "kode": "71.71.10.1001",
+          "nama": "Bunaken",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_manado_tua_satu",
+          "kode": "71.71.10.1002",
+          "nama": "Manado Tua Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_manado_tua_dua",
+          "kode": "71.71.10.1003",
+          "nama": "Manado Tua Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_alung_banua",
+          "kode": "71.71.10.1004",
+          "nama": "Alung Banua",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_paal_dua",
+      "kode": "71.71.11",
+      "nama": "Paal Dua",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_ranomuut",
+          "kode": "71.71.11.1001",
+          "nama": "Ranomuut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kairagi_weru",
+          "kode": "71.71.11.1002",
+          "nama": "Kairagi Weru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_paal_dua",
+          "kode": "71.71.11.1003",
+          "nama": "Paal Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_perkamil",
+          "kode": "71.71.11.1004",
+          "nama": "Perkamil",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_malendeng",
+          "kode": "71.71.11.1005",
+          "nama": "Malendeng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dendengan_dalam",
+          "kode": "71.71.11.1006",
+          "nama": "Dendengan Dalam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dendengan_luar",
+          "kode": "71.71.11.1007",
+          "nama": "Dendengan Luar",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

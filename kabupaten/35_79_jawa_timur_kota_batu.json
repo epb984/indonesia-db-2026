@@ -1,0 +1,186 @@
+{
+  "provinsi": {
+    "key": "jawa_timur",
+    "kode": "35",
+    "nama": "Jawa Timur"
+  },
+  "kabupaten_kota": {
+    "key": "kota_batu",
+    "kode": "35.79",
+    "nama": "Kota Batu",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 3,
+    "jumlah_desa": 19,
+    "jumlah_kelurahan": 5,
+    "jumlah_desa_kelurahan": 24
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_batu",
+      "kode": "35.79.01",
+      "nama": "Batu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_temas",
+          "kode": "35.79.01.1001",
+          "nama": "Temas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ngaglik",
+          "kode": "35.79.01.1002",
+          "nama": "Ngaglik",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_songgokerto",
+          "kode": "35.79.01.1003",
+          "nama": "Songgokerto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sisir",
+          "kode": "35.79.01.1004",
+          "nama": "Sisir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sumberejo",
+          "kode": "35.79.01.2005",
+          "nama": "Sumberejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oro_oro_ombo",
+          "kode": "35.79.01.2006",
+          "nama": "Oro-oro Ombo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidomulyo",
+          "kode": "35.79.01.2007",
+          "nama": "Sidomulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pesanggrahan",
+          "kode": "35.79.01.2008",
+          "nama": "Pesanggrahan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bumiaji",
+      "kode": "35.79.02",
+      "nama": "Bumiaji",
+      "desa_kelurahan": [
+        {
+          "key": "desa_punten",
+          "kode": "35.79.02.2001",
+          "nama": "Punten",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunungsari",
+          "kode": "35.79.02.2002",
+          "nama": "Gunungsari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tulungrejo",
+          "kode": "35.79.02.2003",
+          "nama": "Tulungrejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumbergondo",
+          "kode": "35.79.02.2004",
+          "nama": "Sumbergondo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pandanrejo",
+          "kode": "35.79.02.2005",
+          "nama": "Pandanrejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bumiaji",
+          "kode": "35.79.02.2006",
+          "nama": "Bumiaji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_giripurno",
+          "kode": "35.79.02.2007",
+          "nama": "Giripurno",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulukerto",
+          "kode": "35.79.02.2008",
+          "nama": "Bulukerto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumberbrantas",
+          "kode": "35.79.02.2009",
+          "nama": "Sumberbrantas",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_junrejo",
+      "kode": "35.79.03",
+      "nama": "Junrejo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_dadaprejo",
+          "kode": "35.79.03.1001",
+          "nama": "Dadaprejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_beji",
+          "kode": "35.79.03.2002",
+          "nama": "Beji",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_junrejo",
+          "kode": "35.79.03.2003",
+          "nama": "Junrejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tlekung",
+          "kode": "35.79.03.2004",
+          "nama": "Tlekung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mojorejo",
+          "kode": "35.79.03.2005",
+          "nama": "Mojorejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pendem",
+          "kode": "35.79.03.2006",
+          "nama": "Pendem",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_torongrejo",
+          "kode": "35.79.03.2007",
+          "nama": "Torongrejo",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

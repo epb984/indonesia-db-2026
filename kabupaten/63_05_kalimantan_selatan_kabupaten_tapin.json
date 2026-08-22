@@ -1,0 +1,915 @@
+{
+  "provinsi": {
+    "key": "kalimantan_selatan",
+    "kode": "63",
+    "nama": "Kalimantan Selatan"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_tapin",
+    "kode": "63.05",
+    "nama": "Kabupaten Tapin",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 12,
+    "jumlah_desa": 126,
+    "jumlah_kelurahan": 9,
+    "jumlah_desa_kelurahan": 135
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_binuang",
+      "kode": "63.05.01",
+      "nama": "Binuang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_binuang",
+          "kode": "63.05.01.1001",
+          "nama": "Binuang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karangan_putih",
+          "kode": "63.05.01.1017",
+          "nama": "Karangan Putih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_raya_belanti",
+          "kode": "63.05.01.1018",
+          "nama": "Raya Belanti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_tungkap",
+          "kode": "63.05.01.2003",
+          "nama": "Tungkap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_a_yani_pura",
+          "kode": "63.05.01.2006",
+          "nama": "A. Yani Pura",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_pinang",
+          "kode": "63.05.01.2007",
+          "nama": "Pulau Pinang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pualam_sari",
+          "kode": "63.05.01.2008",
+          "nama": "Pualam Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunung_batu",
+          "kode": "63.05.01.2009",
+          "nama": "Gunung Batu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_pinang_utara",
+          "kode": "63.05.01.2012",
+          "nama": "Pulau Pinang Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang_sari",
+          "kode": "63.05.01.2016",
+          "nama": "Padang Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekar_sari",
+          "kode": "63.05.01.2019",
+          "nama": "Mekar Sari",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tapin_selatan",
+      "kode": "63.05.02",
+      "nama": "Tapin Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tambarangan",
+          "kode": "63.05.02.1004",
+          "nama": "Tambarangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_tatakan",
+          "kode": "63.05.02.2001",
+          "nama": "Tatakan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suato_tatakan",
+          "kode": "63.05.02.2002",
+          "nama": "Suato Tatakan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawang",
+          "kode": "63.05.02.2005",
+          "nama": "Sawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lawahan",
+          "kode": "63.05.02.2006",
+          "nama": "Lawahan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_timbaan",
+          "kode": "63.05.02.2007",
+          "nama": "Timbaan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rumintin",
+          "kode": "63.05.02.2009",
+          "nama": "Rumintin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cempaka",
+          "kode": "63.05.02.2011",
+          "nama": "Cempaka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_harapan_masa",
+          "kode": "63.05.02.2012",
+          "nama": "Harapan Masa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tandui",
+          "kode": "63.05.02.2016",
+          "nama": "Tandui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hatiwin",
+          "kode": "63.05.02.2017",
+          "nama": "Hatiwin",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tapin_tengah",
+      "kode": "63.05.03",
+      "nama": "Tapin Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pandulangan",
+          "kode": "63.05.03.2001",
+          "nama": "Pandulangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labung",
+          "kode": "63.05.03.2002",
+          "nama": "Labung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mandurian",
+          "kode": "63.05.03.2003",
+          "nama": "Mandurian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_serawi",
+          "kode": "63.05.03.2004",
+          "nama": "Serawi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pematang_karangan_hulu",
+          "kode": "63.05.03.2005",
+          "nama": "Pematang Karangan Hulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pematang_karangan",
+          "kode": "63.05.03.2006",
+          "nama": "Pematang Karangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pandahan",
+          "kode": "63.05.03.2007",
+          "nama": "Pandahan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pematang_karangan_hilir",
+          "kode": "63.05.03.2008",
+          "nama": "Pematang Karangan Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hiyung",
+          "kode": "63.05.03.2009",
+          "nama": "Hiyung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_andhika",
+          "kode": "63.05.03.2010",
+          "nama": "Andhika",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukaramai",
+          "kode": "63.05.03.2011",
+          "nama": "Sukaramai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tirik",
+          "kode": "63.05.03.2012",
+          "nama": "Tirik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kepayang",
+          "kode": "63.05.03.2013",
+          "nama": "Kepayang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batang_lantik",
+          "kode": "63.05.03.2014",
+          "nama": "Batang Lantik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mandurian_hilir",
+          "kode": "63.05.03.2015",
+          "nama": "Mandurian Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_bahalang",
+          "kode": "63.05.03.2016",
+          "nama": "Sungai Bahalang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_papagan_makmur",
+          "kode": "63.05.03.2017",
+          "nama": "Papagan Makmur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tapin_utara",
+      "kode": "63.05.04",
+      "nama": "Tapin Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_rangda_malingkung",
+          "kode": "63.05.04.1001",
+          "nama": "Rangda Malingkung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kupang",
+          "kode": "63.05.04.1002",
+          "nama": "Kupang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rantau_kanan",
+          "kode": "63.05.04.1003",
+          "nama": "Rantau Kanan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rantau_kiwa",
+          "kode": "63.05.04.1004",
+          "nama": "Rantau Kiwa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_keramat",
+          "kode": "63.05.04.2005",
+          "nama": "Keramat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_antasari",
+          "kode": "63.05.04.2006",
+          "nama": "Antasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jingah_babaris",
+          "kode": "63.05.04.2007",
+          "nama": "Jingah Babaris",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banua_hanyar",
+          "kode": "63.05.04.2008",
+          "nama": "Banua Hanyar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banua_halat_kiri",
+          "kode": "63.05.04.2009",
+          "nama": "Banua Halat Kiri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banua_halat_kanan",
+          "kode": "63.05.04.2010",
+          "nama": "Banua Halat Kanan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_perintis_raya",
+          "kode": "63.05.04.2011",
+          "nama": "Perintis Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kakaran",
+          "kode": "63.05.04.2012",
+          "nama": "Kakaran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_antasari_hilir",
+          "kode": "63.05.04.2013",
+          "nama": "Antasari Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumbu_raya",
+          "kode": "63.05.04.2014",
+          "nama": "Lumbu Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banua_hanyar_hulu",
+          "kode": "63.05.04.2015",
+          "nama": "Banua Hanyar Hulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_badaun",
+          "kode": "63.05.04.2016",
+          "nama": "Badaun",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_candi_laras_selatan",
+      "kode": "63.05.05",
+      "nama": "Candi Laras Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_margasari_hulu",
+          "kode": "63.05.05.2001",
+          "nama": "Margasari Hulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_candi_laras",
+          "kode": "63.05.05.2002",
+          "nama": "Candi Laras",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baringin_a",
+          "kode": "63.05.05.2003",
+          "nama": "Baringin A",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marampiau",
+          "kode": "63.05.05.2004",
+          "nama": "Marampiau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pabaungan_hilir",
+          "kode": "63.05.05.2005",
+          "nama": "Pabaungan Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pabaungan_hulu",
+          "kode": "63.05.05.2006",
+          "nama": "Pabaungan Hulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_rutas",
+          "kode": "63.05.05.2007",
+          "nama": "Sungai Rutas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baringin_b",
+          "kode": "63.05.05.2008",
+          "nama": "Baringin B",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marampiau_hilir",
+          "kode": "63.05.05.2009",
+          "nama": "Marampiau Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_rutas_hulu",
+          "kode": "63.05.05.2010",
+          "nama": "Sungai Rutas Hulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baulin",
+          "kode": "63.05.05.2011",
+          "nama": "Baulin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pabaungan_pantai",
+          "kode": "63.05.05.2012",
+          "nama": "Pabaungan Pantai",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_candi_laras_utara",
+      "kode": "63.05.06",
+      "nama": "Candi Laras Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_keladan",
+          "kode": "63.05.06.2001",
+          "nama": "Keladan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_salai",
+          "kode": "63.05.06.2002",
+          "nama": "Sungai Salai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pariok",
+          "kode": "63.05.06.2003",
+          "nama": "Pariok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_margasari_hilir",
+          "kode": "63.05.06.2004",
+          "nama": "Margasari Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batalas",
+          "kode": "63.05.06.2005",
+          "nama": "Batalas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rawana",
+          "kode": "63.05.06.2006",
+          "nama": "Rawana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buas_buas",
+          "kode": "63.05.06.2007",
+          "nama": "Buas-Buas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teluk_haur",
+          "kode": "63.05.06.2008",
+          "nama": "Teluk Haur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_puting",
+          "kode": "63.05.06.2009",
+          "nama": "Sungai Puting",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawaja",
+          "kode": "63.05.06.2010",
+          "nama": "Sawaja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_salai_hilir",
+          "kode": "63.05.06.2011",
+          "nama": "Sungai Salai Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buas_buas_hilir",
+          "kode": "63.05.06.2012",
+          "nama": "Buas-Buas Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rawana_hulu",
+          "kode": "63.05.06.2013",
+          "nama": "Rawana Hulu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bakarangan",
+      "kode": "63.05.07",
+      "nama": "Bakarangan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_parigi_kecil",
+          "kode": "63.05.07.2001",
+          "nama": "Parigi Kecil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bakarangan",
+          "kode": "63.05.07.2002",
+          "nama": "Bakarangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parigi",
+          "kode": "63.05.07.2003",
+          "nama": "Parigi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paul",
+          "kode": "63.05.07.2004",
+          "nama": "Paul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gadung",
+          "kode": "63.05.07.2005",
+          "nama": "Gadung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bundung",
+          "kode": "63.05.07.2006",
+          "nama": "Bundung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tangkawang",
+          "kode": "63.05.07.2007",
+          "nama": "Tangkawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waringin",
+          "kode": "63.05.07.2008",
+          "nama": "Waringin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gadung_keramat",
+          "kode": "63.05.07.2009",
+          "nama": "Gadung Keramat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_masta",
+          "kode": "63.05.07.2010",
+          "nama": "Masta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ketapang",
+          "kode": "63.05.07.2011",
+          "nama": "Ketapang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tangkawang_baru",
+          "kode": "63.05.07.2012",
+          "nama": "Tangkawang Baru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_piani",
+      "kode": "63.05.08",
+      "nama": "Piani",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pipitak_jaya",
+          "kode": "63.05.08.2001",
+          "nama": "Pipitak Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_miawa",
+          "kode": "63.05.08.2002",
+          "nama": "Miawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_ampar",
+          "kode": "63.05.08.2003",
+          "nama": "Batu Ampar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_harakit",
+          "kode": "63.05.08.2004",
+          "nama": "Harakit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batung",
+          "kode": "63.05.08.2005",
+          "nama": "Batung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balawaian",
+          "kode": "63.05.08.2006",
+          "nama": "Balawaian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baramban",
+          "kode": "63.05.08.2007",
+          "nama": "Baramban",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buniin_jaya",
+          "kode": "63.05.08.2008",
+          "nama": "Buniin Jaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bungur",
+      "kode": "63.05.09",
+      "nama": "Bungur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kalumpang",
+          "kode": "63.05.09.2001",
+          "nama": "Kalumpang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banua_padang",
+          "kode": "63.05.09.2002",
+          "nama": "Banua Padang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bungur",
+          "kode": "63.05.09.2003",
+          "nama": "Bungur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banua_padang_hilir",
+          "kode": "63.05.09.2004",
+          "nama": "Banua Padang Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_shabah",
+          "kode": "63.05.09.2005",
+          "nama": "Shabah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hangui",
+          "kode": "63.05.09.2006",
+          "nama": "Hangui",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rantau_bujur",
+          "kode": "63.05.09.2007",
+          "nama": "Rantau Bujur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purut",
+          "kode": "63.05.09.2008",
+          "nama": "Purut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bungur_baru",
+          "kode": "63.05.09.2009",
+          "nama": "Bungur Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_timbung",
+          "kode": "63.05.09.2010",
+          "nama": "Timbung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paring_guling",
+          "kode": "63.05.09.2011",
+          "nama": "Paring Guling",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_linuh",
+          "kode": "63.05.09.2012",
+          "nama": "Linuh",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lokpaikat",
+      "kode": "63.05.10",
+      "nama": "Lokpaikat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bitahan",
+          "kode": "63.05.10.1007",
+          "nama": "Bitahan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_binderang",
+          "kode": "63.05.10.2001",
+          "nama": "Binderang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parandakan",
+          "kode": "63.05.10.2002",
+          "nama": "Parandakan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lokpaikat",
+          "kode": "63.05.10.2003",
+          "nama": "Lokpaikat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bataratat",
+          "kode": "63.05.10.2004",
+          "nama": "Bataratat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bitahan_baru",
+          "kode": "63.05.10.2005",
+          "nama": "Bitahan Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puncak_harapan",
+          "kode": "63.05.10.2006",
+          "nama": "Puncak Harapan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_budi_mulya",
+          "kode": "63.05.10.2008",
+          "nama": "Budi Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ayunan_papan",
+          "kode": "63.05.10.2009",
+          "nama": "Ayunan Papan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_salam_babaris",
+      "kode": "63.05.11",
+      "nama": "Salam Babaris",
+      "desa_kelurahan": [
+        {
+          "key": "desa_salam_babaris",
+          "kode": "63.05.11.2001",
+          "nama": "Salam Babaris",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suato_lama",
+          "kode": "63.05.11.2002",
+          "nama": "Suato Lama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kambang_habang_lama",
+          "kode": "63.05.11.2003",
+          "nama": "Kambang Habang Lama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pantai_cabe",
+          "kode": "63.05.11.2004",
+          "nama": "Pantai Cabe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suato_baru",
+          "kode": "63.05.11.2005",
+          "nama": "Suato Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kambang_habang_baru",
+          "kode": "63.05.11.2006",
+          "nama": "Kambang Habang Baru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_hatungun",
+      "kode": "63.05.12",
+      "nama": "Hatungun",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tarungin",
+          "kode": "63.05.12.2001",
+          "nama": "Tarungin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matang_batas",
+          "kode": "63.05.12.2002",
+          "nama": "Matang Batas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hatungun",
+          "kode": "63.05.12.2003",
+          "nama": "Hatungun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_burakai",
+          "kode": "63.05.12.2004",
+          "nama": "Burakai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_hapu",
+          "kode": "63.05.12.2005",
+          "nama": "Batu Hapu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kambang_kuning",
+          "kode": "63.05.12.2006",
+          "nama": "Kambang Kuning",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_asam_randah",
+          "kode": "63.05.12.2007",
+          "nama": "Asam Randah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bagak",
+          "kode": "63.05.12.2008",
+          "nama": "Bagak",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

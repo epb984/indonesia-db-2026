@@ -1,0 +1,483 @@
+{
+  "provinsi": {
+    "key": "sulawesi_barat",
+    "kode": "76",
+    "nama": "Sulawesi Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_pasangkayu",
+    "kode": "76.01",
+    "nama": "Kabupaten Pasangkayu",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 12,
+    "jumlah_desa": 59,
+    "jumlah_kelurahan": 4,
+    "jumlah_desa_kelurahan": 63
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_bambalamotu",
+      "kode": "76.01.01",
+      "nama": "Bambalamotu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bambalamotu",
+          "kode": "76.01.01.1006",
+          "nama": "Bambalamotu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_polewali",
+          "kode": "76.01.01.2003",
+          "nama": "Polewali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_randomayang",
+          "kode": "76.01.01.2004",
+          "nama": "Randomayang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangiang",
+          "kode": "76.01.01.2007",
+          "nama": "Pangiang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalola",
+          "kode": "76.01.01.2008",
+          "nama": "Kalola",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wulai",
+          "kode": "76.01.01.2009",
+          "nama": "Wulai",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pasangkayu",
+      "kode": "76.01.02",
+      "nama": "Pasangkayu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pasangkayu",
+          "kode": "76.01.02.1001",
+          "nama": "Pasangkayu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_martajaya",
+          "kode": "76.01.02.1002",
+          "nama": "Martajaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_pakava",
+          "kode": "76.01.02.2010",
+          "nama": "Pakava",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karya_bersama",
+          "kode": "76.01.02.2014",
+          "nama": "Karya Bersama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ako",
+          "kode": "76.01.02.2015",
+          "nama": "Ako",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunung_sari",
+          "kode": "76.01.02.2016",
+          "nama": "Gunung Sari",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_baras",
+      "kode": "76.01.03",
+      "nama": "Baras",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_baras",
+          "kode": "76.01.03.1001",
+          "nama": "Baras",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_balanti",
+          "kode": "76.01.03.2002",
+          "nama": "Balanti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_motu",
+          "kode": "76.01.03.2003",
+          "nama": "Motu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulu_parigi",
+          "kode": "76.01.03.2012",
+          "nama": "Bulu Parigi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_towoni",
+          "kode": "76.01.03.2013",
+          "nama": "Towoni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kasano",
+          "kode": "76.01.03.2016",
+          "nama": "Kasano",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sarudu",
+      "kode": "76.01.04",
+      "nama": "Sarudu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sarudu",
+          "kode": "76.01.04.2001",
+          "nama": "Sarudu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulu_mario",
+          "kode": "76.01.04.2003",
+          "nama": "Bulu Mario",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumasari",
+          "kode": "76.01.04.2005",
+          "nama": "Kumasari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_patika",
+          "kode": "76.01.04.2011",
+          "nama": "Patika",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doda",
+          "kode": "76.01.04.2012",
+          "nama": "Doda",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dapurang",
+      "kode": "76.01.05",
+      "nama": "Dapurang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_dapurang",
+          "kode": "76.01.05.2001",
+          "nama": "Dapurang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_benggaulu",
+          "kode": "76.01.05.2002",
+          "nama": "Benggaulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tirtabuana",
+          "kode": "76.01.05.2003",
+          "nama": "Tirtabuana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulu_bonggu",
+          "kode": "76.01.05.2004",
+          "nama": "Bulu Bonggu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sarasa",
+          "kode": "76.01.05.2005",
+          "nama": "Sarasa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_duripoku",
+      "kode": "76.01.06",
+      "nama": "Duripoku",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tammarunang",
+          "kode": "76.01.06.2001",
+          "nama": "Tammarunang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saptanajaya",
+          "kode": "76.01.06.2002",
+          "nama": "Saptanajaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taranggi",
+          "kode": "76.01.06.2003",
+          "nama": "Taranggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sipakainga",
+          "kode": "76.01.06.2004",
+          "nama": "Sipakainga",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bulu_taba",
+      "kode": "76.01.07",
+      "nama": "Bulu Taba",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lilimori",
+          "kode": "76.01.07.2001",
+          "nama": "Lilimori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karave",
+          "kode": "76.01.07.2002",
+          "nama": "Karave",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_harapan",
+          "kode": "76.01.07.2003",
+          "nama": "Bukit Harapan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kastabuana",
+          "kode": "76.01.07.2004",
+          "nama": "Kastabuana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumber_sari",
+          "kode": "76.01.07.2005",
+          "nama": "Sumber Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lelejae",
+          "kode": "76.01.07.2006",
+          "nama": "Lelejae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ompi",
+          "kode": "76.01.07.2007",
+          "nama": "Ompi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tikke_raya",
+      "kode": "76.01.08",
+      "nama": "Tikke Raya",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tikke",
+          "kode": "76.01.08.2001",
+          "nama": "Tikke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_makmur_jaya",
+          "kode": "76.01.08.2002",
+          "nama": "Makmur Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lariang",
+          "kode": "76.01.08.2003",
+          "nama": "Lariang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pajalele",
+          "kode": "76.01.08.2004",
+          "nama": "Pajalele",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jengeng_raya",
+          "kode": "76.01.08.2005",
+          "nama": "Jengeng Raya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pedongga",
+      "kode": "76.01.09",
+      "nama": "Pedongga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_malei",
+          "kode": "76.01.09.2001",
+          "nama": "Malei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pedanda",
+          "kode": "76.01.09.2002",
+          "nama": "Pedanda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_oge",
+          "kode": "76.01.09.2003",
+          "nama": "Batu Oge",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_martasari",
+          "kode": "76.01.09.2004",
+          "nama": "Martasari",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bambaira",
+      "kode": "76.01.10",
+      "nama": "Bambaira",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bambaira",
+          "kode": "76.01.10.2001",
+          "nama": "Bambaira",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kasoloang",
+          "kode": "76.01.10.2002",
+          "nama": "Kasoloang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tampaure",
+          "kode": "76.01.10.2003",
+          "nama": "Tampaure",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kaluku_nangka",
+          "kode": "76.01.10.2004",
+          "nama": "Kaluku Nangka",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sarjo",
+      "kode": "76.01.11",
+      "nama": "Sarjo",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sarjo",
+          "kode": "76.01.11.2001",
+          "nama": "Sarjo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maponu",
+          "kode": "76.01.11.2002",
+          "nama": "Maponu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_letawa",
+          "kode": "76.01.11.2003",
+          "nama": "Letawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sarude",
+          "kode": "76.01.11.2004",
+          "nama": "Sarude",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lariang",
+      "kode": "76.01.12",
+      "nama": "Lariang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_parabu",
+          "kode": "76.01.12.2001",
+          "nama": "Parabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kenangan",
+          "kode": "76.01.12.2002",
+          "nama": "Kenangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bajawali",
+          "kode": "76.01.12.2003",
+          "nama": "Bajawali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_singgani",
+          "kode": "76.01.12.2004",
+          "nama": "Singgani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kulu",
+          "kode": "76.01.12.2005",
+          "nama": "Kulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_matoru",
+          "kode": "76.01.12.2006",
+          "nama": "Batu Matoru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bambakoro",
+          "kode": "76.01.12.2007",
+          "nama": "Bambakoro",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

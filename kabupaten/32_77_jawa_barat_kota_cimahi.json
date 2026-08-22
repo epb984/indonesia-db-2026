@@ -1,0 +1,132 @@
+{
+  "provinsi": {
+    "key": "jawa_barat",
+    "kode": "32",
+    "nama": "Jawa Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kota_cimahi",
+    "kode": "32.77",
+    "nama": "Kota Cimahi",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 3,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 15,
+    "jumlah_desa_kelurahan": 15
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_cimahi_selatan",
+      "kode": "32.77.01",
+      "nama": "Cimahi Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_melong",
+          "kode": "32.77.01.1001",
+          "nama": "Melong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cibeureum",
+          "kode": "32.77.01.1002",
+          "nama": "Cibeureum",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_utama",
+          "kode": "32.77.01.1003",
+          "nama": "Utama",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_leuwigajah",
+          "kode": "32.77.01.1004",
+          "nama": "Leuwigajah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cibeber",
+          "kode": "32.77.01.1005",
+          "nama": "Cibeber",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cimahi_tengah",
+      "kode": "32.77.02",
+      "nama": "Cimahi Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_baros",
+          "kode": "32.77.02.1001",
+          "nama": "Baros",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cigugur_tengah",
+          "kode": "32.77.02.1002",
+          "nama": "Cigugur Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karangmekar",
+          "kode": "32.77.02.1003",
+          "nama": "Karangmekar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_setiamanah",
+          "kode": "32.77.02.1004",
+          "nama": "Setiamanah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padasuka",
+          "kode": "32.77.02.1005",
+          "nama": "Padasuka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cimahi",
+          "kode": "32.77.02.1006",
+          "nama": "Cimahi",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cimahi_utara",
+      "kode": "32.77.03",
+      "nama": "Cimahi Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pasirkaliki",
+          "kode": "32.77.03.1001",
+          "nama": "Pasirkaliki",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cibabat",
+          "kode": "32.77.03.1002",
+          "nama": "Cibabat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_citeureup",
+          "kode": "32.77.03.1003",
+          "nama": "Citeureup",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cipageran",
+          "kode": "32.77.03.1004",
+          "nama": "Cipageran",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

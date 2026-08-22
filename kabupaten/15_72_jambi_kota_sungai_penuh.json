@@ -1,0 +1,491 @@
+{
+  "provinsi": {
+    "key": "jambi",
+    "kode": "15",
+    "nama": "Jambi"
+  },
+  "kabupaten_kota": {
+    "key": "kota_sungai_penuh",
+    "kode": "15.72",
+    "nama": "Kota Sungai Penuh",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 65,
+    "jumlah_kelurahan": 4,
+    "jumlah_desa_kelurahan": 69
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sungai_penuh",
+      "kode": "15.72.01",
+      "nama": "Sungai Penuh",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sungai_penuh",
+          "kode": "15.72.01.1001",
+          "nama": "Sungai Penuh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_sungai_penuh",
+          "kode": "15.72.01.1003",
+          "nama": "Pasar Sungai Penuh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_pasar_baru",
+          "kode": "15.72.01.2004",
+          "nama": "Pasar Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gedang",
+          "kode": "15.72.01.2006",
+          "nama": "Gedang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_amar_sakti",
+          "kode": "15.72.01.2014",
+          "nama": "Amar Sakti",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pesisir_bukit",
+      "kode": "15.72.02",
+      "nama": "Pesisir Bukit",
+      "desa_kelurahan": [
+        {
+          "key": "desa_koto_renah",
+          "kode": "15.72.02.2001",
+          "nama": "Koto Renah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_keras",
+          "kode": "15.72.02.2002",
+          "nama": "Koto Keras",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_bento",
+          "kode": "15.72.02.2003",
+          "nama": "Koto Bento",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_lolo",
+          "kode": "15.72.02.2004",
+          "nama": "Koto Lolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_tengah",
+          "kode": "15.72.02.2005",
+          "nama": "Koto Tengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_duo",
+          "kode": "15.72.02.2008",
+          "nama": "Koto Duo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_liuk",
+          "kode": "15.72.02.2010",
+          "nama": "Sungai Liuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_seberang",
+          "kode": "15.72.02.2011",
+          "nama": "Seberang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumur_gedang",
+          "kode": "15.72.02.2015",
+          "nama": "Sumur Gedang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_hamparan_rawang",
+      "kode": "15.72.03",
+      "nama": "Hamparan Rawang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kampung_diilir",
+          "kode": "15.72.03.2001",
+          "nama": "Kampung Diilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_beringin",
+          "kode": "15.72.03.2002",
+          "nama": "Koto Beringin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maliki_air",
+          "kode": "15.72.03.2003",
+          "nama": "Maliki Air",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung",
+          "kode": "15.72.03.2004",
+          "nama": "Tanjung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_teluk",
+          "kode": "15.72.03.2005",
+          "nama": "Koto Teluk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampung_dalam",
+          "kode": "15.72.03.2006",
+          "nama": "Kampung Dalam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang_tiga_rawang",
+          "kode": "15.72.03.2007",
+          "nama": "Simpang Tiga Rawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_larik_kemahan",
+          "kode": "15.72.03.2008",
+          "nama": "Larik Kemahan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dusun_diilir",
+          "kode": "15.72.03.2009",
+          "nama": "Dusun Diilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paling_serumpun",
+          "kode": "15.72.03.2010",
+          "nama": "Paling Serumpun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_dian",
+          "kode": "15.72.03.2011",
+          "nama": "Koto Dian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_muda",
+          "kode": "15.72.03.2012",
+          "nama": "Tanjung Muda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cempaka",
+          "kode": "15.72.03.2013",
+          "nama": "Cempaka",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanah_kampung",
+      "kode": "15.72.04",
+      "nama": "Tanah Kampung",
+      "desa_kelurahan": [
+        {
+          "key": "desa_baru_debai",
+          "kode": "15.72.04.2001",
+          "nama": "Baru Debai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pendung_hiang",
+          "kode": "15.72.04.2002",
+          "nama": "Pendung Hiang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_pudung",
+          "kode": "15.72.04.2003",
+          "nama": "Koto Pudung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_dumo",
+          "kode": "15.72.04.2004",
+          "nama": "Koto Dumo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sembilan",
+          "kode": "15.72.04.2005",
+          "nama": "Sembilan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_tuo",
+          "kode": "15.72.04.2006",
+          "nama": "Koto Tuo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_panap",
+          "kode": "15.72.04.2007",
+          "nama": "Koto Panap",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_tengah",
+          "kode": "15.72.04.2008",
+          "nama": "Koto Tengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_bunga",
+          "kode": "15.72.04.2009",
+          "nama": "Tanjung Bunga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_padang",
+          "kode": "15.72.04.2010",
+          "nama": "Koto Padang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_karang",
+          "kode": "15.72.04.2011",
+          "nama": "Tanjung Karang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kt_baru_tanah_kampung",
+          "kode": "15.72.04.2012",
+          "nama": "Kt. Baru Tanah Kampung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekar_jaya",
+          "kode": "15.72.04.2013",
+          "nama": "Mekar Jaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kumun_debai",
+      "kode": "15.72.05",
+      "nama": "Kumun Debai",
+      "desa_kelurahan": [
+        {
+          "key": "desa_kumun_hilir",
+          "kode": "15.72.05.2001",
+          "nama": "Kumun Hilir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumun_mudik",
+          "kode": "15.72.05.2002",
+          "nama": "Kumun Mudik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_air_teluh",
+          "kode": "15.72.05.2003",
+          "nama": "Air Teluh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sandaran_galeh",
+          "kode": "15.72.05.2004",
+          "nama": "Sandaran Galeh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_debai",
+          "kode": "15.72.05.2005",
+          "nama": "Debai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pinggir_air",
+          "kode": "15.72.05.2006",
+          "nama": "Pinggir Air",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_renah_kayu_embun",
+          "kode": "15.72.05.2007",
+          "nama": "Renah Kayu Embun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulu_air",
+          "kode": "15.72.05.2008",
+          "nama": "Ulu Air",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muara_jaya",
+          "kode": "15.72.05.2009",
+          "nama": "Muara Jaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pondok_tinggi",
+      "kode": "15.72.06",
+      "nama": "Pondok Tinggi",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pondok_tinggi",
+          "kode": "15.72.06.1008",
+          "nama": "Pondok Tinggi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sungai_jernih",
+          "kode": "15.72.06.2001",
+          "nama": "Sungai Jernih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aur_duri",
+          "kode": "15.72.06.2002",
+          "nama": "Aur Duri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pondok_agung",
+          "kode": "15.72.06.2003",
+          "nama": "Pondok Agung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_permanti",
+          "kode": "15.72.06.2004",
+          "nama": "Permanti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lawang_agung",
+          "kode": "15.72.06.2005",
+          "nama": "Lawang Agung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karya_bakti",
+          "kode": "15.72.06.2006",
+          "nama": "Karya Bakti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_lebu",
+          "kode": "15.72.06.2007",
+          "nama": "Koto Lebu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_koto_baru",
+      "kode": "15.72.07",
+      "nama": "Koto Baru",
+      "desa_kelurahan": [
+        {
+          "key": "desa_koto_baru",
+          "kode": "15.72.07.2001",
+          "nama": "Koto Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_limau_manis",
+          "kode": "15.72.07.2002",
+          "nama": "Koto Limau Manis",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kampung_tengah",
+          "kode": "15.72.07.2003",
+          "nama": "Kampung Tengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dujung_sakti",
+          "kode": "15.72.07.2004",
+          "nama": "Dujung Sakti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_permai_indah",
+          "kode": "15.72.07.2005",
+          "nama": "Permai Indah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_srimenanti",
+          "kode": "15.72.07.2006",
+          "nama": "Srimenanti",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sungai_bungkal",
+      "kode": "15.72.08",
+      "nama": "Sungai Bungkal",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_dusun_baru",
+          "kode": "15.72.08.1005",
+          "nama": "Dusun Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sumur_anyir",
+          "kode": "15.72.08.2001",
+          "nama": "Sumur Anyir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_tinggi",
+          "kode": "15.72.08.2002",
+          "nama": "Koto Tinggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talang_lindung",
+          "kode": "15.72.08.2003",
+          "nama": "Talang Lindung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pelayang_raya",
+          "kode": "15.72.08.2004",
+          "nama": "Pelayang Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_ning",
+          "kode": "15.72.08.2006",
+          "nama": "Sungai Ning",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "provinsi": {
+    "key": "sulawesi_utara",
+    "kode": "71",
+    "nama": "Sulawesi Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kota_kotamobagu",
+    "kode": "71.74",
+    "nama": "Kota Kotamobagu",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 4,
+    "jumlah_desa": 15,
+    "jumlah_kelurahan": 18,
+    "jumlah_desa_kelurahan": 33
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_kotamobagu_utara",
+      "kode": "71.74.01",
+      "nama": "Kotamobagu Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_biga",
+          "kode": "71.74.01.1005",
+          "nama": "Biga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_upai",
+          "kode": "71.74.01.1006",
+          "nama": "Upai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_genggulang",
+          "kode": "71.74.01.1007",
+          "nama": "Genggulang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_bilalang_satu",
+          "kode": "71.74.01.2001",
+          "nama": "Bilalang Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bilalang_dua",
+          "kode": "71.74.01.2002",
+          "nama": "Bilalang Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pontodon",
+          "kode": "71.74.01.2003",
+          "nama": "Pontodon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sia",
+          "kode": "71.74.01.2004",
+          "nama": "Sia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pontodon_timur",
+          "kode": "71.74.01.2008",
+          "nama": "Pontodon Timur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kotamobagu_timur",
+      "kode": "71.74.02",
+      "nama": "Kotamobagu Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kotobangun",
+          "kode": "71.74.02.1003",
+          "nama": "Kotobangun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tumubui",
+          "kode": "71.74.02.1004",
+          "nama": "Tumubui",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sinindian",
+          "kode": "71.74.02.1005",
+          "nama": "Sinindian",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_matali",
+          "kode": "71.74.02.1006",
+          "nama": "Matali",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_motoboi_besar",
+          "kode": "71.74.02.1007",
+          "nama": "Motoboi Besar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kobo_besar",
+          "kode": "71.74.02.1008",
+          "nama": "Kobo Besar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_moyag",
+          "kode": "71.74.02.2001",
+          "nama": "Moyag",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kobo_kecil",
+          "kode": "71.74.02.2002",
+          "nama": "Kobo Kecil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_moyag_tampoan",
+          "kode": "71.74.02.2009",
+          "nama": "Moyag Tampoan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_moyag_todulan",
+          "kode": "71.74.02.2010",
+          "nama": "Moyag Todulan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kotamobagu_selatan",
+      "kode": "71.74.03",
+      "nama": "Kotamobagu Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_motoboi_kecil",
+          "kode": "71.74.03.1007",
+          "nama": "Motoboi Kecil",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mongondow",
+          "kode": "71.74.03.1008",
+          "nama": "Mongondow",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pobundayan",
+          "kode": "71.74.03.1009",
+          "nama": "Pobundayan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_poyowa_besar_satu",
+          "kode": "71.74.03.2001",
+          "nama": "Poyowa Besar Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_poyowa_besar_dua",
+          "kode": "71.74.03.2002",
+          "nama": "Poyowa Besar Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tabang",
+          "kode": "71.74.03.2003",
+          "nama": "Tabang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bungko",
+          "kode": "71.74.03.2004",
+          "nama": "Bungko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kopandakan_satu",
+          "kode": "71.74.03.2005",
+          "nama": "Kopandakan Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_poyowa_kecil",
+          "kode": "71.74.03.2006",
+          "nama": "Poyowa Kecil",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kotamobagu_barat",
+      "kode": "71.74.04",
+      "nama": "Kotamobagu Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mongkonai",
+          "kode": "71.74.04.1001",
+          "nama": "Mongkonai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_molinow",
+          "kode": "71.74.04.1002",
+          "nama": "Molinow",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mogolaing",
+          "kode": "71.74.04.1003",
+          "nama": "Mogolaing",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gogagoman",
+          "kode": "71.74.04.1004",
+          "nama": "Gogagoman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kotamobagu",
+          "kode": "71.74.04.1005",
+          "nama": "Kotamobagu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mongkonai_barat",
+          "kode": "71.74.04.1006",
+          "nama": "Mongkonai Barat",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

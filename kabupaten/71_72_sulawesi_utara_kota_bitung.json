@@ -1,0 +1,491 @@
+{
+  "provinsi": {
+    "key": "sulawesi_utara",
+    "kode": "71",
+    "nama": "Sulawesi Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kota_bitung",
+    "kode": "71.72",
+    "nama": "Kota Bitung",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 69,
+    "jumlah_desa_kelurahan": 69
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_lembeh_selatan",
+      "kode": "71.72.01",
+      "nama": "Lembeh Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pasir_panjang",
+          "kode": "71.72.01.1001",
+          "nama": "Pasir Panjang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_paudean",
+          "kode": "71.72.01.1002",
+          "nama": "Paudean",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batulubang",
+          "kode": "71.72.01.1003",
+          "nama": "Batulubang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_papusungan",
+          "kode": "71.72.01.1004",
+          "nama": "Papusungan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pancuran",
+          "kode": "71.72.01.1006",
+          "nama": "Pancuran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dorbolaang",
+          "kode": "71.72.01.1011",
+          "nama": "Dorbolaang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kelapa_dua",
+          "kode": "71.72.01.1016",
+          "nama": "Kelapa Dua",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_madidir",
+      "kode": "71.72.02",
+      "nama": "Madidir",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_wangurer_barat",
+          "kode": "71.72.02.1001",
+          "nama": "Wangurer Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_paceda",
+          "kode": "71.72.02.1002",
+          "nama": "Paceda",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_madidir_ure",
+          "kode": "71.72.02.1003",
+          "nama": "Madidir Ure",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kadoodan",
+          "kode": "71.72.02.1004",
+          "nama": "Kadoodan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_madidir_weru",
+          "kode": "71.72.02.1006",
+          "nama": "Madidir Weru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_madidir_unet",
+          "kode": "71.72.02.1007",
+          "nama": "Madidir Unet",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wangurer_timur",
+          "kode": "71.72.02.1009",
+          "nama": "Wangurer timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wangurer_utara",
+          "kode": "71.72.02.1011",
+          "nama": "Wangurer Utara",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ranowulu",
+      "kode": "71.72.03",
+      "nama": "Ranowulu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_karondoran",
+          "kode": "71.72.03.1001",
+          "nama": "Karondoran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kumeresot",
+          "kode": "71.72.03.1002",
+          "nama": "Kumeresot",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pinokalan",
+          "kode": "71.72.03.1004",
+          "nama": "Pinokalan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tewaan",
+          "kode": "71.72.03.1005",
+          "nama": "Tewaan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_danowudu",
+          "kode": "71.72.03.1006",
+          "nama": "Danowudu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_duasadara",
+          "kode": "71.72.03.1007",
+          "nama": "Duasadara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_apela_dua",
+          "kode": "71.72.03.1008",
+          "nama": "Apela Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_apela_satu",
+          "kode": "71.72.03.1009",
+          "nama": "Apela Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pinasungkulan",
+          "kode": "71.72.03.1010",
+          "nama": "Pinasungkulan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batuputih_atas",
+          "kode": "71.72.03.1011",
+          "nama": "Batuputih Atas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batuputih_bawah",
+          "kode": "71.72.03.1012",
+          "nama": "Batuputih Bawah",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_aertembaga",
+      "kode": "71.72.04",
+      "nama": "Aertembaga",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pateten_satu",
+          "kode": "71.72.04.1003",
+          "nama": "Pateten Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_winenet_satu",
+          "kode": "71.72.04.1004",
+          "nama": "Winenet Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_aertembaga_satu",
+          "kode": "71.72.04.1005",
+          "nama": "Aertembaga Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tandurusa",
+          "kode": "71.72.04.1006",
+          "nama": "Tandurusa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_makawidey",
+          "kode": "71.72.04.1007",
+          "nama": "Makawidey",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pinangunian",
+          "kode": "71.72.04.1008",
+          "nama": "Pinangunian",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pateten_dua",
+          "kode": "71.72.04.1011",
+          "nama": "Pateten Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_winenet_dua",
+          "kode": "71.72.04.1012",
+          "nama": "Winenet Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kasawari",
+          "kode": "71.72.04.1013",
+          "nama": "Kasawari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_aertembaga_dua",
+          "kode": "71.72.04.1014",
+          "nama": "Aertembaga Dua",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_matuari",
+      "kode": "71.72.05",
+      "nama": "Matuari",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_merah",
+          "kode": "71.72.05.1001",
+          "nama": "Tanjung Merah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sagerat",
+          "kode": "71.72.05.1002",
+          "nama": "Sagerat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_manembo_nembo_atas",
+          "kode": "71.72.05.1003",
+          "nama": "Manembo-nembo Atas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_manembo_nembo",
+          "kode": "71.72.05.1007",
+          "nama": "Manembo-nembo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sagerat_weru_satu",
+          "kode": "71.72.05.1011",
+          "nama": "Sagerat Weru Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sagerat_weru_dua",
+          "kode": "71.72.05.1012",
+          "nama": "Sagerat Weru Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_manembo_nembo_tengah",
+          "kode": "71.72.05.1013",
+          "nama": "Manembo-nembo Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tendeki",
+          "kode": "71.72.05.1014",
+          "nama": "Tendeki",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_girian",
+      "kode": "71.72.06",
+      "nama": "Girian",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_girian_atas",
+          "kode": "71.72.06.1001",
+          "nama": "Girian Atas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_girian_weru_satu",
+          "kode": "71.72.06.1002",
+          "nama": "Girian Weru Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_girian_bawah",
+          "kode": "71.72.06.1003",
+          "nama": "Girian Bawah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_girian_permai",
+          "kode": "71.72.06.1004",
+          "nama": "Girian Permai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_girian_weru_dua",
+          "kode": "71.72.06.1005",
+          "nama": "Girian Weru Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_girian_indah",
+          "kode": "71.72.06.1006",
+          "nama": "Girian Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wangurer",
+          "kode": "71.72.06.1007",
+          "nama": "Wangurer",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_maesa",
+      "kode": "71.72.07",
+      "nama": "Maesa",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bitung_barat_satu",
+          "kode": "71.72.07.1001",
+          "nama": "Bitung Barat Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pakadoodan",
+          "kode": "71.72.07.1002",
+          "nama": "Pakadoodan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bitung_barat_dua",
+          "kode": "71.72.07.1003",
+          "nama": "Bitung Barat Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bitung_tengah",
+          "kode": "71.72.07.1004",
+          "nama": "Bitung Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bitung_timur",
+          "kode": "71.72.07.1005",
+          "nama": "Bitung Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kakenturan_satu",
+          "kode": "71.72.07.1006",
+          "nama": "Kakenturan Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kekenturan_dua",
+          "kode": "71.72.07.1007",
+          "nama": "Kekenturan Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pateten_tiga",
+          "kode": "71.72.07.1008",
+          "nama": "Pateten Tiga",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lembeh_utara",
+      "kode": "71.72.08",
+      "nama": "Lembeh Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mawali",
+          "kode": "71.72.08.1001",
+          "nama": "Mawali",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pintukota",
+          "kode": "71.72.08.1002",
+          "nama": "Pintukota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_binuang",
+          "kode": "71.72.08.1003",
+          "nama": "Binuang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_motto",
+          "kode": "71.72.08.1004",
+          "nama": "Motto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lirang",
+          "kode": "71.72.08.1005",
+          "nama": "Lirang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_posokan",
+          "kode": "71.72.08.1006",
+          "nama": "Posokan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nusu",
+          "kode": "71.72.08.1007",
+          "nama": "Nusu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kareko",
+          "kode": "71.72.08.1008",
+          "nama": "Kareko",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_woka",
+          "kode": "71.72.08.1009",
+          "nama": "Gunung Woka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batukota",
+          "kode": "71.72.08.1010",
+          "nama": "Batukota",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

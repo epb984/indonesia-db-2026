@@ -1,0 +1,335 @@
+{
+  "provinsi": {
+    "key": "sulawesi_tenggara",
+    "kode": "74",
+    "nama": "Sulawesi Tenggara"
+  },
+  "kabupaten_kota": {
+    "key": "kota_bau_bau",
+    "kode": "74.72",
+    "nama": "Kota Bau Bau",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 43,
+    "jumlah_desa_kelurahan": 43
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_betoambari",
+      "kode": "74.72.01",
+      "nama": "Betoambari",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_katobengke",
+          "kode": "74.72.01.1007",
+          "nama": "Katobengke",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_waborobo",
+          "kode": "74.72.01.1012",
+          "nama": "Waborobo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sulaa",
+          "kode": "74.72.01.1013",
+          "nama": "Sulaa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lipu",
+          "kode": "74.72.01.1014",
+          "nama": "Lipu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_labalawa",
+          "kode": "74.72.01.1016",
+          "nama": "Labalawa",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wolio",
+      "kode": "74.72.02",
+      "nama": "Wolio",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_wale",
+          "kode": "74.72.02.1001",
+          "nama": "Wale",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tomba",
+          "kode": "74.72.02.1002",
+          "nama": "Tomba",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bataraguru",
+          "kode": "74.72.02.1003",
+          "nama": "Bataraguru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wangkanapi",
+          "kode": "74.72.02.1004",
+          "nama": "Wangkanapi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batulo",
+          "kode": "74.72.02.1005",
+          "nama": "Batulo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kadolo_katapi",
+          "kode": "74.72.02.1007",
+          "nama": "Kadolo Katapi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukit_wolio_indah",
+          "kode": "74.72.02.1011",
+          "nama": "Bukit Wolio Indah",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sorawolio",
+      "kode": "74.72.03",
+      "nama": "Sorawolio",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kaisabu_baru",
+          "kode": "74.72.03.1001",
+          "nama": "Kaisabu Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karya_baru",
+          "kode": "74.72.03.1002",
+          "nama": "Karya Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gonda_baru",
+          "kode": "74.72.03.1003",
+          "nama": "Gonda Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bugi",
+          "kode": "74.72.03.1004",
+          "nama": "Bugi",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bungi",
+      "kode": "74.72.04",
+      "nama": "Bungi",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_liabuku",
+          "kode": "74.72.04.1001",
+          "nama": "Liabuku",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ngkaring_karing",
+          "kode": "74.72.04.1002",
+          "nama": "Ngkaring Karing",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampeonaho",
+          "kode": "74.72.04.1003",
+          "nama": "Kampeonaho",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_waliabuku",
+          "kode": "74.72.04.1008",
+          "nama": "Waliabuku",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tampuna",
+          "kode": "74.72.04.1010",
+          "nama": "Tampuna",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kokalukuna",
+      "kode": "74.72.05",
+      "nama": "Kokalukuna",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_liwuto",
+          "kode": "74.72.05.1001",
+          "nama": "Liwuto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukanaeyo",
+          "kode": "74.72.05.1002",
+          "nama": "Sukanaeyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lakologou",
+          "kode": "74.72.05.1003",
+          "nama": "Lakologou",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_waruruma",
+          "kode": "74.72.05.1004",
+          "nama": "Waruruma",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kadolomoko",
+          "kode": "74.72.05.1005",
+          "nama": "Kadolomoko",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kadolo",
+          "kode": "74.72.05.1006",
+          "nama": "Kadolo",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_murhum",
+      "kode": "74.72.06",
+      "nama": "Murhum",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_wajo",
+          "kode": "74.72.06.1007",
+          "nama": "Wajo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lamangga",
+          "kode": "74.72.06.1008",
+          "nama": "Lamangga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_melai",
+          "kode": "74.72.06.1009",
+          "nama": "Melai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baadia",
+          "kode": "74.72.06.1010",
+          "nama": "Baadia",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanganapada",
+          "kode": "74.72.06.1011",
+          "nama": "Tanganapada",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lea_lea",
+      "kode": "74.72.07",
+      "nama": "Lea-Lea",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_lowu_lowu",
+          "kode": "74.72.07.1001",
+          "nama": "Lowu-Lowu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalia_lia",
+          "kode": "74.72.07.1002",
+          "nama": "Kalia-Lia",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_palabusa",
+          "kode": "74.72.07.1003",
+          "nama": "Palabusa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kolese",
+          "kode": "74.72.07.1004",
+          "nama": "Kolese",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kantalai",
+          "kode": "74.72.07.1005",
+          "nama": "Kantalai",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_batupoaro",
+      "kode": "74.72.08",
+      "nama": "Batupoaro",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bonebone",
+          "kode": "74.72.08.1001",
+          "nama": "Bonebone",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tarafu",
+          "kode": "74.72.08.1002",
+          "nama": "Tarafu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wameo",
+          "kode": "74.72.08.1003",
+          "nama": "Wameo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kaobula",
+          "kode": "74.72.08.1004",
+          "nama": "Kaobula",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lanto",
+          "kode": "74.72.08.1005",
+          "nama": "Lanto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nganganaumala",
+          "kode": "74.72.08.1006",
+          "nama": "Nganganaumala",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

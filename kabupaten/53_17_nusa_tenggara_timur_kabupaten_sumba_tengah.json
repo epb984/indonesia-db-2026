@@ -1,0 +1,453 @@
+{
+  "provinsi": {
+    "key": "nusa_tenggara_timur",
+    "kode": "53",
+    "nama": "Nusa Tenggara Timur"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_sumba_tengah",
+    "kode": "53.17",
+    "nama": "Kabupaten Sumba Tengah",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 6,
+    "jumlah_desa": 65,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 65
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_katiku_tana",
+      "kode": "53.17.01",
+      "nama": "Katiku Tana",
+      "desa_kelurahan": [
+        {
+          "key": "desa_makata_keri",
+          "kode": "53.17.01.2001",
+          "nama": "Makata Keri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kabela_wuntu",
+          "kode": "53.17.01.2003",
+          "nama": "Kabela Wuntu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mata_woga",
+          "kode": "53.17.01.2004",
+          "nama": "Mata Woga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_umbu_riri",
+          "kode": "53.17.01.2019",
+          "nama": "Umbu Riri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_anakalang",
+          "kode": "53.17.01.2023",
+          "nama": "Anakalang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dewa_jara",
+          "kode": "53.17.01.2024",
+          "nama": "Dewa Jara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mata_redi",
+          "kode": "53.17.01.2025",
+          "nama": "Mata Redi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_umbu_ratu_nggay_barat",
+      "kode": "53.17.02",
+      "nama": "Umbu Ratu Nggay Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_praimadeta",
+          "kode": "53.17.02.2002",
+          "nama": "Praimadeta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pondok",
+          "kode": "53.17.02.2003",
+          "nama": "Pondok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maderi",
+          "kode": "53.17.02.2004",
+          "nama": "Maderi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_anajiaka",
+          "kode": "53.17.02.2005",
+          "nama": "Anajiaka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wairasa",
+          "kode": "53.17.02.2006",
+          "nama": "Wairasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_umbu_kawolu",
+          "kode": "53.17.02.2007",
+          "nama": "Umbu Kawolu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_umbu_mamijuk",
+          "kode": "53.17.02.2008",
+          "nama": "Umbu Mamijuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_umbu_pabal",
+          "kode": "53.17.02.2009",
+          "nama": "Umbu Pabal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_umbu_langang",
+          "kode": "53.17.02.2010",
+          "nama": "Umbu Langang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_umbu_pabal_selatan",
+          "kode": "53.17.02.2021",
+          "nama": "Umbu Pabal Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_umbu_jodu",
+          "kode": "53.17.02.2022",
+          "nama": "Umbu Jodu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_anapalu",
+          "kode": "53.17.02.2023",
+          "nama": "Anapalu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daha_elu",
+          "kode": "53.17.02.2024",
+          "nama": "Daha Elu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dewa_tana",
+          "kode": "53.17.02.2025",
+          "nama": "Dewa Tana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mata_waikajawi",
+          "kode": "53.17.02.2027",
+          "nama": "Mata Waikajawi",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mamboro",
+      "kode": "53.17.03",
+      "nama": "Mamboro",
+      "desa_kelurahan": [
+        {
+          "key": "desa_wendewa_timur",
+          "kode": "53.17.03.2001",
+          "nama": "Wendewa Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wendewa_selatan",
+          "kode": "53.17.03.2002",
+          "nama": "Wendewa Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wendewa_utara",
+          "kode": "53.17.03.2003",
+          "nama": "Wendewa Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wendewa_barat",
+          "kode": "53.17.03.2004",
+          "nama": "Wendewa Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cendana",
+          "kode": "53.17.03.2005",
+          "nama": "Cendana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wee_luri",
+          "kode": "53.17.03.2006",
+          "nama": "Wee Luri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ole_ate",
+          "kode": "53.17.03.2007",
+          "nama": "Ole Ate",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manu_wolu",
+          "kode": "53.17.03.2008",
+          "nama": "Manu Wolu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watu_asa",
+          "kode": "53.17.03.2009",
+          "nama": "Watu Asa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bondo_sulla",
+          "kode": "53.17.03.2010",
+          "nama": "Bondo Sulla",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_susu_wendewa",
+          "kode": "53.17.03.2011",
+          "nama": "Susu Wendewa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ole_dewa",
+          "kode": "53.17.03.2012",
+          "nama": "Ole Dewa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cendana_barat",
+          "kode": "53.17.03.2013",
+          "nama": "Cendana Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_umbu_ratu_nggay",
+      "kode": "53.17.04",
+      "nama": "Umbu Ratu Nggay",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mbilur_pangadu",
+          "kode": "53.17.04.2001",
+          "nama": "Mbilur Pangadu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_soru",
+          "kode": "53.17.04.2002",
+          "nama": "Soru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_praikoruku_jangga",
+          "kode": "53.17.04.2003",
+          "nama": "Praikoruku Jangga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lenang",
+          "kode": "53.17.04.2007",
+          "nama": "Lenang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tana_mbanas",
+          "kode": "53.17.04.2008",
+          "nama": "Tana Mbanas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padira_tana",
+          "kode": "53.17.04.2009",
+          "nama": "Padira Tana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngadu_bolu",
+          "kode": "53.17.04.2010",
+          "nama": "Ngadu Bolu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tana_mbanas_selatan",
+          "kode": "53.17.04.2014",
+          "nama": "Tana Mbanas Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tana_mbanas_barat",
+          "kode": "53.17.04.2015",
+          "nama": "Tana Mbanas Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngadu_olu",
+          "kode": "53.17.04.2016",
+          "nama": "Ngadu Olu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lenang_selatan",
+          "kode": "53.17.04.2017",
+          "nama": "Lenang Selatan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_katiku_tana_selatan",
+      "kode": "53.17.05",
+      "nama": "Katiku Tana Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_konda_maloba",
+          "kode": "53.17.05.2001",
+          "nama": "Konda Maloba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tana_modu",
+          "kode": "53.17.05.2002",
+          "nama": "Tana Modu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_malinjak",
+          "kode": "53.17.05.2003",
+          "nama": "Malinjak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wailawa",
+          "kode": "53.17.05.2004",
+          "nama": "Wailawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dameka",
+          "kode": "53.17.05.2005",
+          "nama": "Dameka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waimanu",
+          "kode": "53.17.05.2006",
+          "nama": "Waimanu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manurara",
+          "kode": "53.17.05.2007",
+          "nama": "Manurara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_elu",
+          "kode": "53.17.05.2008",
+          "nama": "Elu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oka_wacu",
+          "kode": "53.17.05.2009",
+          "nama": "Oka Wacu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_umbu_ratu_nggay_tengah",
+      "kode": "53.17.06",
+      "nama": "Umbu Ratu Nggay Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bolu_bokat",
+          "kode": "53.17.06.2001",
+          "nama": "Bolu Bokat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mara_desa",
+          "kode": "53.17.06.2002",
+          "nama": "Mara Desa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_weluk_praimemang",
+          "kode": "53.17.06.2003",
+          "nama": "Weluk Praimemang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bolu_bokat_utara",
+          "kode": "53.17.06.2004",
+          "nama": "Bolu Bokat Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maradesa_timur",
+          "kode": "53.17.06.2005",
+          "nama": "Maradesa Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maradesa_selatan",
+          "kode": "53.17.06.2006",
+          "nama": "Maradesa Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bolu_bokat_barat",
+          "kode": "53.17.06.2007",
+          "nama": "Bolu Bokat Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wangga_waiyengu",
+          "kode": "53.17.06.2008",
+          "nama": "Wangga Waiyengu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sambali_loku",
+          "kode": "53.17.06.2009",
+          "nama": "Sambali Loku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_holur_kambata",
+          "kode": "53.17.06.2010",
+          "nama": "Holur Kambata",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

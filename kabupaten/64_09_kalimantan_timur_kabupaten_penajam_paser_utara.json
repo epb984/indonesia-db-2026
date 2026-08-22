@@ -1,0 +1,373 @@
+{
+  "provinsi": {
+    "key": "kalimantan_timur",
+    "kode": "64",
+    "nama": "Kalimantan Timur"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_penajam_paser_utara",
+    "kode": "64.09",
+    "nama": "Kabupaten Penajam Paser Utara",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 4,
+    "jumlah_desa": 30,
+    "jumlah_kelurahan": 24,
+    "jumlah_desa_kelurahan": 54
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_penajam",
+      "kode": "64.09.01",
+      "nama": "Penajam",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_tengah",
+          "kode": "64.09.01.1001",
+          "nama": "Tanjung Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_salo_loang",
+          "kode": "64.09.01.1002",
+          "nama": "Salo Loang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_petung",
+          "kode": "64.09.01.1003",
+          "nama": "Petung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lawe_lawe",
+          "kode": "64.09.01.1004",
+          "nama": "Lawe-lawe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pejala",
+          "kode": "64.09.01.1005",
+          "nama": "Pejala",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_baru",
+          "kode": "64.09.01.1006",
+          "nama": "Kampung Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sesumpu",
+          "kode": "64.09.01.1007",
+          "nama": "Sesumpu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_parit",
+          "kode": "64.09.01.1008",
+          "nama": "Sungai Parit",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nipah_nipah",
+          "kode": "64.09.01.1009",
+          "nama": "Nipah-Nipah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nenang",
+          "kode": "64.09.01.1010",
+          "nama": "Nenang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_penajam",
+          "kode": "64.09.01.1011",
+          "nama": "Penajam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_seteleng",
+          "kode": "64.09.01.1012",
+          "nama": "Gunung Seteleng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_buluminung",
+          "kode": "64.09.01.1013",
+          "nama": "Buluminung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sotek",
+          "kode": "64.09.01.1014",
+          "nama": "Sotek",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sepan",
+          "kode": "64.09.01.1015",
+          "nama": "Sepan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_riko",
+          "kode": "64.09.01.1016",
+          "nama": "Riko",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gersik",
+          "kode": "64.09.01.1017",
+          "nama": "Gersik",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jenebora",
+          "kode": "64.09.01.1018",
+          "nama": "Jenebora",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pantai_lango",
+          "kode": "64.09.01.1019",
+          "nama": "Pantai Lango",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_giri_mukti",
+          "kode": "64.09.01.2020",
+          "nama": "Giri Mukti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_subur",
+          "kode": "64.09.01.2021",
+          "nama": "Bukit Subur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidorejo",
+          "kode": "64.09.01.2022",
+          "nama": "Sidorejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_giri_purwa",
+          "kode": "64.09.01.2023",
+          "nama": "Giri Purwa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_waru",
+      "kode": "64.09.02",
+      "nama": "Waru",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_waru",
+          "kode": "64.09.02.1003",
+          "nama": "Waru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_api_api",
+          "kode": "64.09.02.2001",
+          "nama": "Api-api",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sesulu",
+          "kode": "64.09.02.2002",
+          "nama": "Sesulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bangun_mulya",
+          "kode": "64.09.02.2004",
+          "nama": "Bangun Mulya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_babulu",
+      "kode": "64.09.03",
+      "nama": "Babulu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_babulu_darat",
+          "kode": "64.09.03.2001",
+          "nama": "Babulu Darat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labangka",
+          "kode": "64.09.03.2002",
+          "nama": "Labangka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_babulu_laut",
+          "kode": "64.09.03.2003",
+          "nama": "Babulu Laut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunung_intan",
+          "kode": "64.09.03.2004",
+          "nama": "Gunung Intan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunung_makmur",
+          "kode": "64.09.03.2005",
+          "nama": "Gunung Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sebakung_jaya",
+          "kode": "64.09.03.2006",
+          "nama": "Sebakung Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rawa_mulia",
+          "kode": "64.09.03.2007",
+          "nama": "Rawa Mulia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sri_raharja",
+          "kode": "64.09.03.2008",
+          "nama": "Sri Raharja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sumber_sari",
+          "kode": "64.09.03.2009",
+          "nama": "Sumber Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rintik",
+          "kode": "64.09.03.2010",
+          "nama": "Rintik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gunung_mulia",
+          "kode": "64.09.03.2011",
+          "nama": "Gunung Mulia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labangka_barat",
+          "kode": "64.09.03.2012",
+          "nama": "Labangka Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sepaku",
+      "kode": "64.09.04",
+      "nama": "Sepaku",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sepaku",
+          "kode": "64.09.04.1005",
+          "nama": "Sepaku",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pemaluan",
+          "kode": "64.09.04.1006",
+          "nama": "Pemaluan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_maridan",
+          "kode": "64.09.04.1007",
+          "nama": "Maridan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mentawir",
+          "kode": "64.09.04.1008",
+          "nama": "Mentawir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_tengin_baru",
+          "kode": "64.09.04.2001",
+          "nama": "Tengin Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_raya",
+          "kode": "64.09.04.2002",
+          "nama": "Bukit Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_raja",
+          "kode": "64.09.04.2003",
+          "nama": "Suka Raja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bumi_harapan",
+          "kode": "64.09.04.2004",
+          "nama": "Bumi Harapan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_argo_mulyo",
+          "kode": "64.09.04.2009",
+          "nama": "Argo Mulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_semoi_dua",
+          "kode": "64.09.04.2010",
+          "nama": "Semoi Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suko_mulyo",
+          "kode": "64.09.04.2011",
+          "nama": "Suko Mulyo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wono_sari",
+          "kode": "64.09.04.2012",
+          "nama": "Wono Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karang_jinawi",
+          "kode": "64.09.04.2013",
+          "nama": "Karang Jinawi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_binuang",
+          "kode": "64.09.04.2014",
+          "nama": "Binuang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_telemow",
+          "kode": "64.09.04.2015",
+          "nama": "Telemow",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

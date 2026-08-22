@@ -1,0 +1,186 @@
+{
+  "provinsi": {
+    "key": "sumatera_barat",
+    "kode": "13",
+    "nama": "Sumatera Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kota_bukittinggi",
+    "kode": "13.75",
+    "nama": "Kota Bukittinggi",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 3,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 24,
+    "jumlah_desa_kelurahan": 24
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_guguak_panjang",
+      "kode": "13.75.01",
+      "nama": "Guguak Panjang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tarok_dipo",
+          "kode": "13.75.01.1001",
+          "nama": "Tarok Dipo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukit_cangang_kayu_ramang",
+          "kode": "13.75.01.1002",
+          "nama": "Bukit Cangang Kayu Ramang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pakan_kurai",
+          "kode": "13.75.01.1003",
+          "nama": "Pakan Kurai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_aur_tajungkang_tangah_sawah",
+          "kode": "13.75.01.1004",
+          "nama": "Aur Tajungkang Tangah Sawah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_benteng_pasar_atas",
+          "kode": "13.75.01.1005",
+          "nama": "Benteng Pasar Atas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kayu_kubu",
+          "kode": "13.75.01.1006",
+          "nama": "Kayu Kubu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukik_apik_puhun",
+          "kode": "13.75.01.1007",
+          "nama": "Bukik Apik Puhun",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mandiangin_koto_selayan",
+      "kode": "13.75.02",
+      "nama": "Mandiangin Koto Selayan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_campago_guguk_bulek",
+          "kode": "13.75.02.1001",
+          "nama": "Campago Guguk Bulek",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_campago_ipuh",
+          "kode": "13.75.02.1002",
+          "nama": "Campago Ipuh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_puhun_tembok",
+          "kode": "13.75.02.1003",
+          "nama": "Puhun Tembok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kubu_gulai_bancah",
+          "kode": "13.75.02.1004",
+          "nama": "Kubu Gulai Bancah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_puhun_pintu_kabun",
+          "kode": "13.75.02.1005",
+          "nama": "Puhun Pintu Kabun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pulai_anak_air",
+          "kode": "13.75.02.1006",
+          "nama": "Pulai Anak Air",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_koto_selayan",
+          "kode": "13.75.02.1007",
+          "nama": "Koto Selayan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_garegeh",
+          "kode": "13.75.02.1008",
+          "nama": "Garegeh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_manggis_ganting",
+          "kode": "13.75.02.1009",
+          "nama": "Manggis Ganting",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_aur_birugo_tigo_baleh",
+      "kode": "13.75.03",
+      "nama": "Aur Birugo Tigo Baleh",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_aur_kuning",
+          "kode": "13.75.03.1001",
+          "nama": "Aur Kuning",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_birugo",
+          "kode": "13.75.03.1002",
+          "nama": "Birugo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_belakang_balok",
+          "kode": "13.75.03.1003",
+          "nama": "Belakang Balok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sapiran",
+          "kode": "13.75.03.1004",
+          "nama": "Sapiran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kubu_tanjung",
+          "kode": "13.75.03.1005",
+          "nama": "Kubu Tanjung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pakan_labuah",
+          "kode": "13.75.03.1006",
+          "nama": "Pakan Labuah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_parit_antang",
+          "kode": "13.75.03.1007",
+          "nama": "Parit Antang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ladang_cakiah",
+          "kode": "13.75.03.1008",
+          "nama": "Ladang Cakiah",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "provinsi": {
+    "key": "sumatera_barat",
+    "kode": "13",
+    "nama": "Sumatera Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kota_sawahlunto",
+    "kode": "13.73",
+    "nama": "Kota Sawahlunto",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 4,
+    "jumlah_desa": 27,
+    "jumlah_kelurahan": 10,
+    "jumlah_desa_kelurahan": 37
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_lembah_segar",
+      "kode": "13.73.01",
+      "nama": "Lembah Segar",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_aur_mulio",
+          "kode": "13.73.01.1001",
+          "nama": "Aur Mulio",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kubang_sirakuk_utara",
+          "kode": "13.73.01.1002",
+          "nama": "Kubang Sirakuk Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kubang_s_selatan",
+          "kode": "13.73.01.1003",
+          "nama": "Kubang S. Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar",
+          "kode": "13.73.01.1004",
+          "nama": "Pasar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanah_lapang",
+          "kode": "13.73.01.1005",
+          "nama": "Tanah Lapang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_aia_dingin",
+          "kode": "13.73.01.1006",
+          "nama": "Aia Dingin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lunto_timur",
+          "kode": "13.73.01.2007",
+          "nama": "Lunto Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lunto_barat",
+          "kode": "13.73.01.2008",
+          "nama": "Lunto Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kubang_tangah",
+          "kode": "13.73.01.2009",
+          "nama": "Kubang Tangah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kubang_utara_sikabu",
+          "kode": "13.73.01.2010",
+          "nama": "Kubang Utara Sikabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasa_kubang",
+          "kode": "13.73.01.2011",
+          "nama": "Pasa Kubang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_barangin",
+      "kode": "13.73.02",
+      "nama": "Barangin",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_saringan",
+          "kode": "13.73.02.1001",
+          "nama": "Saringan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lubang_panjang",
+          "kode": "13.73.02.1002",
+          "nama": "Lubang Panjang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_durian_i",
+          "kode": "13.73.02.1003",
+          "nama": "Durian I",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_durian_ii",
+          "kode": "13.73.02.1004",
+          "nama": "Durian II",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_santur",
+          "kode": "13.73.02.2005",
+          "nama": "Santur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kolok_mudiak",
+          "kode": "13.73.02.2006",
+          "nama": "Kolok Mudiak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kolok_nan_tuo",
+          "kode": "13.73.02.2007",
+          "nama": "Kolok Nan Tuo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talago_gunung",
+          "kode": "13.73.02.2008",
+          "nama": "Talago Gunung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumindai",
+          "kode": "13.73.02.2009",
+          "nama": "Lumindai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balai_batu_sandaran",
+          "kode": "13.73.02.2010",
+          "nama": "Balai Batu Sandaran",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_silungkang",
+      "kode": "13.73.03",
+      "nama": "Silungkang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_silungkang_duo",
+          "kode": "13.73.03.2001",
+          "nama": "Silungkang Duo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_silungkang_oso",
+          "kode": "13.73.03.2002",
+          "nama": "Silungkang Oso",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_silungkang_tigo",
+          "kode": "13.73.03.2003",
+          "nama": "Silungkang Tigo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muaro_kalaban",
+          "kode": "13.73.03.2004",
+          "nama": "Muaro Kalaban",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taratak_boncah",
+          "kode": "13.73.03.2005",
+          "nama": "Taratak Boncah",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_talawi",
+      "kode": "13.73.04",
+      "nama": "Talawi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_talawi_hilie",
+          "kode": "13.73.04.2001",
+          "nama": "Talawi Hilie",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talawi_mudiak",
+          "kode": "13.73.04.2002",
+          "nama": "Talawi Mudiak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_gadang",
+          "kode": "13.73.04.2003",
+          "nama": "Bukit Gadang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_tanjung",
+          "kode": "13.73.04.2004",
+          "nama": "Batu Tanjung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kumbayau",
+          "kode": "13.73.04.2005",
+          "nama": "Kumbayau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumpuk_tangah",
+          "kode": "13.73.04.2006",
+          "nama": "Tumpuk Tangah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_datar_mansiang",
+          "kode": "13.73.04.2007",
+          "nama": "Datar Mansiang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sijantang_koto",
+          "kode": "13.73.04.2008",
+          "nama": "Sijantang Koto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salak",
+          "kode": "13.73.04.2009",
+          "nama": "Salak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sikalang",
+          "kode": "13.73.04.2010",
+          "nama": "Sikalang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rantih",
+          "kode": "13.73.04.2011",
+          "nama": "Rantih",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "provinsi": {
+    "key": "maluku_utara",
+    "kode": "82",
+    "nama": "Maluku Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kota_ternate",
+    "kode": "82.71",
+    "nama": "Kota Ternate",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 78,
+    "jumlah_desa_kelurahan": 78
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_pulau_ternate",
+      "kode": "82.71.01",
+      "nama": "Pulau Ternate",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_jambula",
+          "kode": "82.71.01.1001",
+          "nama": "Jambula",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_foramadiahi",
+          "kode": "82.71.01.1002",
+          "nama": "Foramadiahi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kastela",
+          "kode": "82.71.01.1003",
+          "nama": "Kastela",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rua",
+          "kode": "82.71.01.1004",
+          "nama": "Rua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_afe_taduma",
+          "kode": "82.71.01.1005",
+          "nama": "Afe Taduma",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dorpedu",
+          "kode": "82.71.01.1019",
+          "nama": "Dorpedu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kota_ternate_selatan",
+      "kode": "82.71.02",
+      "nama": "Kota Ternate Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sasa",
+          "kode": "82.71.02.1001",
+          "nama": "Sasa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gambesi",
+          "kode": "82.71.02.1002",
+          "nama": "Gambesi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_fitu",
+          "kode": "82.71.02.1003",
+          "nama": "Fitu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalumata",
+          "kode": "82.71.02.1004",
+          "nama": "Kalumata",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kayu_merah",
+          "kode": "82.71.02.1005",
+          "nama": "Kayu Merah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bastiong_talangame",
+          "kode": "82.71.02.1006",
+          "nama": "Bastiong Talangame",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ubo_ubo",
+          "kode": "82.71.02.1007",
+          "nama": "Ubo-Ubo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mangga_dua",
+          "kode": "82.71.02.1008",
+          "nama": "Mangga Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jati",
+          "kode": "82.71.02.1009",
+          "nama": "Jati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_toboko",
+          "kode": "82.71.02.1010",
+          "nama": "Toboko",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanah_tinggi",
+          "kode": "82.71.02.1011",
+          "nama": "Tanah Tinggi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanah_tinggi_barat",
+          "kode": "82.71.02.1020",
+          "nama": "Tanah Tinggi Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mangga_dua_utara",
+          "kode": "82.71.02.1021",
+          "nama": "Mangga Dua Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jati_perumnas",
+          "kode": "82.71.02.1022",
+          "nama": "Jati Perumnas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tabona",
+          "kode": "82.71.02.1023",
+          "nama": "Tabona",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bastiong_karance",
+          "kode": "82.71.02.1024",
+          "nama": "Bastiong Karance",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ngade",
+          "kode": "82.71.02.1025",
+          "nama": "Ngade",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kota_ternate_utara",
+      "kode": "82.71.03",
+      "nama": "Kota Ternate Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_soa",
+          "kode": "82.71.03.1007",
+          "nama": "Soa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_soa_sio",
+          "kode": "82.71.03.1008",
+          "nama": "Soa Sio",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kasturian",
+          "kode": "82.71.03.1009",
+          "nama": "Kasturian",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_salero",
+          "kode": "82.71.03.1010",
+          "nama": "Salero",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_toboleu",
+          "kode": "82.71.03.1011",
+          "nama": "Toboleu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sangaji",
+          "kode": "82.71.03.1012",
+          "nama": "Sangaji",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dufa_dufa",
+          "kode": "82.71.03.1013",
+          "nama": "Dufa-Dufa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tafure",
+          "kode": "82.71.03.1014",
+          "nama": "Tafure",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tabam",
+          "kode": "82.71.03.1015",
+          "nama": "Tabam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sango",
+          "kode": "82.71.03.1016",
+          "nama": "Sango",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tarau",
+          "kode": "82.71.03.1017",
+          "nama": "Tarau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sangaji_utara",
+          "kode": "82.71.03.1019",
+          "nama": "Sangaji utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_akehuda",
+          "kode": "82.71.03.1020",
+          "nama": "Akehuda",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tubo",
+          "kode": "82.71.03.1021",
+          "nama": "Tubo",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_moti",
+      "kode": "82.71.04",
+      "nama": "Moti",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_takofi",
+          "kode": "82.71.04.1001",
+          "nama": "Takofi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_moti_kota",
+          "kode": "82.71.04.1002",
+          "nama": "Moti Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tafamutu",
+          "kode": "82.71.04.1003",
+          "nama": "Tafamutu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tafaga",
+          "kode": "82.71.04.1004",
+          "nama": "Tafaga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_figur",
+          "kode": "82.71.04.1006",
+          "nama": "Figur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tadenas",
+          "kode": "82.71.04.1007",
+          "nama": "Tadenas",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pulau_batang_dua",
+      "kode": "82.71.05",
+      "nama": "Pulau Batang Dua",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mayau",
+          "kode": "82.71.05.1001",
+          "nama": "Mayau",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tifure",
+          "kode": "82.71.05.1002",
+          "nama": "Tifure",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lelewi",
+          "kode": "82.71.05.1003",
+          "nama": "Lelewi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bido",
+          "kode": "82.71.05.1004",
+          "nama": "Bido",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pantai_sagu",
+          "kode": "82.71.05.1005",
+          "nama": "Pantai Sagu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_perum_bersatu",
+          "kode": "82.71.05.1006",
+          "nama": "Perum Bersatu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kota_ternate_tengah",
+      "kode": "82.71.06",
+      "nama": "Kota Ternate Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_takoma",
+          "kode": "82.71.06.1001",
+          "nama": "Takoma",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanah_raja",
+          "kode": "82.71.06.1002",
+          "nama": "Tanah Raja",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_muhajirin",
+          "kode": "82.71.06.1003",
+          "nama": "Muhajirin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_stadion",
+          "kode": "82.71.06.1004",
+          "nama": "Stadion",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_maliaro",
+          "kode": "82.71.06.1005",
+          "nama": "Maliaro",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_pisang",
+          "kode": "82.71.06.1006",
+          "nama": "Kampung Pisang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_marikurubu",
+          "kode": "82.71.06.1007",
+          "nama": "Marikurubu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kota_baru",
+          "kode": "82.71.06.1008",
+          "nama": "Kota Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gamalama",
+          "kode": "82.71.06.1009",
+          "nama": "Gamalama",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalumpang",
+          "kode": "82.71.06.1010",
+          "nama": "Kalumpang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_moya",
+          "kode": "82.71.06.1011",
+          "nama": "Moya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_santiong",
+          "kode": "82.71.06.1012",
+          "nama": "Santiong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_makassar_barat",
+          "kode": "82.71.06.1013",
+          "nama": "Makassar Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_makassar_timur",
+          "kode": "82.71.06.1014",
+          "nama": "Makassar Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_salahuddin",
+          "kode": "82.71.06.1015",
+          "nama": "Salahuddin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tongole",
+          "kode": "82.71.06.1016",
+          "nama": "Tongole",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pulau_hiri",
+      "kode": "82.71.07",
+      "nama": "Pulau Hiri",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_faudu",
+          "kode": "82.71.07.1001",
+          "nama": "Faudu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tomajiko",
+          "kode": "82.71.07.1002",
+          "nama": "Tomajiko",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dorari_isa",
+          "kode": "82.71.07.1003",
+          "nama": "Dorari Isa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_togolobe",
+          "kode": "82.71.07.1004",
+          "nama": "Togolobe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mado",
+          "kode": "82.71.07.1005",
+          "nama": "Mado",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tafraka",
+          "kode": "82.71.07.1006",
+          "nama": "Tafraka",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ternate_barat",
+      "kode": "82.71.08",
+      "nama": "Ternate Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tagafo",
+          "kode": "82.71.08.1001",
+          "nama": "Tagafo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_loto",
+          "kode": "82.71.08.1002",
+          "nama": "Loto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_takome",
+          "kode": "82.71.08.1003",
+          "nama": "Takome",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sulamadaha",
+          "kode": "82.71.08.1004",
+          "nama": "Sulamadaha",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tobololo",
+          "kode": "82.71.08.1005",
+          "nama": "Tobololo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bula",
+          "kode": "82.71.08.1006",
+          "nama": "Bula",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kulaba",
+          "kode": "82.71.08.1007",
+          "nama": "Kulaba",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

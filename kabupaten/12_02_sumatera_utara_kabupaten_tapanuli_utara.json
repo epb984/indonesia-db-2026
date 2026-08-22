@@ -1,0 +1,1638 @@
+{
+  "provinsi": {
+    "key": "sumatera_utara",
+    "kode": "12",
+    "nama": "Sumatera Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_tapanuli_utara",
+    "kode": "12.02",
+    "nama": "Kabupaten Tapanuli Utara",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 15,
+    "jumlah_desa": 241,
+    "jumlah_kelurahan": 11,
+    "jumlah_desa_kelurahan": 252
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_tarutung",
+      "kode": "12.02.01",
+      "nama": "Tarutung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_partoli_toruan",
+          "kode": "12.02.01.1001",
+          "nama": "Partoli Toruan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_hutatoruan_v",
+          "kode": "12.02.01.1002",
+          "nama": "Hutatoruan V",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_hutatoruan_vi",
+          "kode": "12.02.01.1003",
+          "nama": "Hutatoruan VI",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_hutatoruan_vii",
+          "kode": "12.02.01.1004",
+          "nama": "Hutatoruan VII",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_hutatoruan_ix",
+          "kode": "12.02.01.1005",
+          "nama": "Hutatoruan IX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_hutatoruan_x",
+          "kode": "12.02.01.1006",
+          "nama": "Hutatoruan X",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_hutatoruan_xi",
+          "kode": "12.02.01.1007",
+          "nama": "Hutatoruan XI",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_parbubu_i",
+          "kode": "12.02.01.2008",
+          "nama": "Parbubu I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parbubu_ii",
+          "kode": "12.02.01.2009",
+          "nama": "Parbubu II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutapea_banuarea",
+          "kode": "12.02.01.2010",
+          "nama": "Hutapea Banuarea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siandor_andor",
+          "kode": "12.02.01.2011",
+          "nama": "Siandor-andor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutauruk",
+          "kode": "12.02.01.2012",
+          "nama": "Hutauruk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hapoltahan",
+          "kode": "12.02.01.2013",
+          "nama": "Hapoltahan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parbubu_dolok",
+          "kode": "12.02.01.2014",
+          "nama": "Parbubu Dolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aek_siansimun",
+          "kode": "12.02.01.2015",
+          "nama": "Aek Siansimun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_htgalung_siwaluompo",
+          "kode": "12.02.01.2016",
+          "nama": "Htgalung Siwaluompo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parbubu_pea",
+          "kode": "12.02.01.2017",
+          "nama": "Parbubu Pea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutatoruan_iv",
+          "kode": "12.02.01.2018",
+          "nama": "Hutatoruan IV",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sosunggulon",
+          "kode": "12.02.01.2019",
+          "nama": "Sosunggulon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutatoruan_viii",
+          "kode": "12.02.01.2020",
+          "nama": "Hutatoruan VIII",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simamora",
+          "kode": "12.02.01.2021",
+          "nama": "Simamora",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parbaju_toruan",
+          "kode": "12.02.01.2022",
+          "nama": "Parbaju Toruan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parbaju_julu",
+          "kode": "12.02.01.2023",
+          "nama": "Parbaju Julu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parbaju_tonga",
+          "kode": "12.02.01.2024",
+          "nama": "Parbaju Tonga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitampurung",
+          "kode": "12.02.01.2025",
+          "nama": "Sitampurung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siraja_oloan",
+          "kode": "12.02.01.2026",
+          "nama": "Siraja Oloan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jambur_nauli",
+          "kode": "12.02.01.2027",
+          "nama": "Jambur Nauli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sihujur",
+          "kode": "12.02.01.2028",
+          "nama": "Sihujur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_partali_julu",
+          "kode": "12.02.01.2029",
+          "nama": "Partali Julu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutatoruan_i",
+          "kode": "12.02.01.2030",
+          "nama": "Hutatoruan I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutatoruan_iii",
+          "kode": "12.02.01.2031",
+          "nama": "Hutatoruan III",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siatas_barita",
+      "kode": "12.02.02",
+      "nama": "Siatas Barita",
+      "desa_kelurahan": [
+        {
+          "key": "desa_siraja_hutagalung",
+          "kode": "12.02.02.2001",
+          "nama": "Siraja Hutagalung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pansur_napitu",
+          "kode": "12.02.02.2002",
+          "nama": "Pansur Napitu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simanampang",
+          "kode": "12.02.02.2003",
+          "nama": "Simanampang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sidagal",
+          "kode": "12.02.02.2004",
+          "nama": "Sidagal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simarakir_julu",
+          "kode": "12.02.02.2005",
+          "nama": "Simarakir Julu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_enda_portibi",
+          "kode": "12.02.02.2006",
+          "nama": "Enda Portibi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simorangkir_habinsaran",
+          "kode": "12.02.02.2007",
+          "nama": "Simorangkir Habinsaran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sangkaran",
+          "kode": "12.02.02.2008",
+          "nama": "Sangkaran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_siagian_jae",
+          "kode": "12.02.02.2009",
+          "nama": "Lumban Siagian Jae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_siagian_julu",
+          "kode": "12.02.02.2010",
+          "nama": "Lumban Siagian Julu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitompul",
+          "kode": "12.02.02.2011",
+          "nama": "Sitompul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lobu_hole",
+          "kode": "12.02.02.2012",
+          "nama": "Lobu Hole",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_adiankoting",
+      "kode": "12.02.03",
+      "nama": "Adiankoting",
+      "desa_kelurahan": [
+        {
+          "key": "desa_dolok_nauli",
+          "kode": "12.02.03.2001",
+          "nama": "Dolok Nauli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pansurbatu",
+          "kode": "12.02.03.2002",
+          "nama": "Pansurbatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pardomuan_nauli",
+          "kode": "12.02.03.2003",
+          "nama": "Pardomuan Nauli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siantar_naipospos",
+          "kode": "12.02.03.2004",
+          "nama": "Siantar Naipospos",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sibalanga",
+          "kode": "12.02.03.2005",
+          "nama": "Sibalanga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pagaran_lambung_iii",
+          "kode": "12.02.03.2006",
+          "nama": "Pagaran Lambung III",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pagaran_lambung_iv",
+          "kode": "12.02.03.2007",
+          "nama": "Pagaran Lambung IV",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_adian_koting",
+          "kode": "12.02.03.2008",
+          "nama": "Adian Koting",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangaran_pisang",
+          "kode": "12.02.03.2009",
+          "nama": "Pangaran Pisang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banuaji_iv",
+          "kode": "12.02.03.2010",
+          "nama": "Banuaji IV",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banuaji_i",
+          "kode": "12.02.03.2011",
+          "nama": "Banuaji I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banuaji_ii",
+          "kode": "12.02.03.2012",
+          "nama": "Banuaji II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangaran_lambung_i",
+          "kode": "12.02.03.2013",
+          "nama": "Pangaran Lambung I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangaran_lambung_ii",
+          "kode": "12.02.03.2014",
+          "nama": "Pangaran Lambung II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pansurbatu_i",
+          "kode": "12.02.03.2015",
+          "nama": "Pansurbatu I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pansurbatu_ii",
+          "kode": "12.02.03.2016",
+          "nama": "Pansurbatu II",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sipoholon",
+      "kode": "12.02.04",
+      "nama": "Sipoholon",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_situmeang_habinsaran",
+          "kode": "12.02.04.1001",
+          "nama": "Situmeang Habinsaran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_hutauruk",
+          "kode": "12.02.04.2002",
+          "nama": "Hutauruk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simanungkalit",
+          "kode": "12.02.04.2003",
+          "nama": "Simanungkalit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_situmeang_hasundutan",
+          "kode": "12.02.04.2004",
+          "nama": "Situmeang Hasundutan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sipahutar",
+          "kode": "12.02.04.2005",
+          "nama": "Sipahutar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tapian_nauli",
+          "kode": "12.02.04.2007",
+          "nama": "Tapian Nauli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_huta_raja",
+          "kode": "12.02.04.2008",
+          "nama": "Huta Raja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lobu_singkam",
+          "kode": "12.02.04.2009",
+          "nama": "Lobu Singkam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rura_julu_dolok",
+          "kode": "12.02.04.2010",
+          "nama": "Rura Julu Dolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rura_julu_toruan",
+          "kode": "12.02.04.2011",
+          "nama": "Rura Julu Toruan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutaraja_hasundutan",
+          "kode": "12.02.04.2012",
+          "nama": "Hutaraja Hasundutan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pagarbatu",
+          "kode": "12.02.04.2013",
+          "nama": "Pagarbatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutaraja_simanungkalit",
+          "kode": "12.02.04.2014",
+          "nama": "Hutaraja Simanungkalit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutauruk_hasundutan",
+          "kode": "12.02.04.2015",
+          "nama": "Hutauruk Hasundutan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pahae_julu",
+      "kode": "12.02.05",
+      "nama": "Pahae Julu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_onan_hasang",
+          "kode": "12.02.05.1001",
+          "nama": "Onan Hasang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_simasom",
+          "kode": "12.02.05.2002",
+          "nama": "Simasom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_janji_natogu",
+          "kode": "12.02.05.2003",
+          "nama": "Janji Natogu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pagur_dotan",
+          "kode": "12.02.05.2004",
+          "nama": "Pagur Dotan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sibaganding",
+          "kode": "12.02.05.2005",
+          "nama": "Sibaganding",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_garaga",
+          "kode": "12.02.05.2006",
+          "nama": "Lumban Garaga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitolu_ama",
+          "kode": "12.02.05.2007",
+          "nama": "Sitolu Ama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_tonga",
+          "kode": "12.02.05.2008",
+          "nama": "Lumban Tonga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_dolok",
+          "kode": "12.02.05.2009",
+          "nama": "Lumban Dolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simataniari",
+          "kode": "12.02.05.2010",
+          "nama": "Simataniari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_jaean",
+          "kode": "12.02.05.2011",
+          "nama": "Lumban Jaean",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_huta_barat",
+          "kode": "12.02.05.2012",
+          "nama": "Huta Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lontung_dolok",
+          "kode": "12.02.05.2013",
+          "nama": "Lontung Dolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simanampang",
+          "kode": "12.02.05.2014",
+          "nama": "Simanampang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lobu_pining",
+          "kode": "12.02.05.2015",
+          "nama": "Lobu Pining",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pantis",
+          "kode": "12.02.05.2016",
+          "nama": "Pantis",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_gaol",
+          "kode": "12.02.05.2017",
+          "nama": "Lumban Gaol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simardangiang",
+          "kode": "12.02.05.2018",
+          "nama": "Simardangiang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simasom_toruan",
+          "kode": "12.02.05.2019",
+          "nama": "Simasom Toruan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pahae_jae",
+      "kode": "12.02.06",
+      "nama": "Pahae Jae",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sarulla",
+          "kode": "12.02.06.1001",
+          "nama": "Sarulla",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_tordolok_nauli",
+          "kode": "12.02.06.2002",
+          "nama": "Tordolok Nauli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sigurung_gurung",
+          "kode": "12.02.06.2003",
+          "nama": "Sigurung-gurung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_silangkitang",
+          "kode": "12.02.06.2004",
+          "nama": "Silangkitang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitoluompu",
+          "kode": "12.02.06.2005",
+          "nama": "Sitoluompu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siopat_bahal",
+          "kode": "12.02.06.2006",
+          "nama": "Siopat Bahal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pardomuan_nainggolan",
+          "kode": "12.02.06.2007",
+          "nama": "Pardomuan Nainggolan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nahornop_marsada",
+          "kode": "12.02.06.2008",
+          "nama": "Nahornop Marsada",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parsaoran_samosir",
+          "kode": "12.02.06.2009",
+          "nama": "Parsaoran Samosir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_maju",
+          "kode": "12.02.06.2010",
+          "nama": "Suka Maju",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_setia",
+          "kode": "12.02.06.2011",
+          "nama": "Setia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parsaoran_nainggolan",
+          "kode": "12.02.06.2012",
+          "nama": "Parsaoran Nainggolan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pardamean_nainggolan",
+          "kode": "12.02.06.2013",
+          "nama": "Pardamean Nainggolan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_simangumban",
+      "kode": "12.02.07",
+      "nama": "Simangumban",
+      "desa_kelurahan": [
+        {
+          "key": "desa_silosung",
+          "kode": "12.02.07.2001",
+          "nama": "Silosung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dolok_sanggul",
+          "kode": "12.02.07.2002",
+          "nama": "Dolok Sanggul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simangumban_jae",
+          "kode": "12.02.07.2003",
+          "nama": "Simangumban Jae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aek_nabara",
+          "kode": "12.02.07.2004",
+          "nama": "Aek Nabara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dolok_saut",
+          "kode": "12.02.07.2005",
+          "nama": "Dolok Saut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simangumban_julu",
+          "kode": "12.02.07.2006",
+          "nama": "Simangumban Julu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lobu_sihim",
+          "kode": "12.02.07.2007",
+          "nama": "Lobu Sihim",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pardomuan",
+          "kode": "12.02.07.2008",
+          "nama": "Pardomuan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_purbatua",
+      "kode": "12.02.08",
+      "nama": "Purbatua",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sidua_bahal",
+          "kode": "12.02.08.2001",
+          "nama": "Sidua Bahal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sibulan_bulan",
+          "kode": "12.02.08.2002",
+          "nama": "Sibulan Bulan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonani_dolok",
+          "kode": "12.02.08.2003",
+          "nama": "Bonani Dolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pardomuan_j_angkola",
+          "kode": "12.02.08.2004",
+          "nama": "Pardomuan J.Angkola",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutanagodang",
+          "kode": "12.02.08.2005",
+          "nama": "Hutanagodang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_robean",
+          "kode": "12.02.08.2006",
+          "nama": "Robean",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_janji_nauli",
+          "kode": "12.02.08.2007",
+          "nama": "Janji Nauli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selamat",
+          "kode": "12.02.08.2008",
+          "nama": "Selamat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purba_tua",
+          "kode": "12.02.08.2009",
+          "nama": "Purba Tua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitolu_bahal",
+          "kode": "12.02.08.2010",
+          "nama": "Sitolu Bahal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parsaoran_j_angkola",
+          "kode": "12.02.08.2011",
+          "nama": "Parsaoran J. Angkola",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siborongborong",
+      "kode": "12.02.09",
+      "nama": "Siborongborong",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_psr_siborong_borong",
+          "kode": "12.02.09.1001",
+          "nama": "Psr Siborong Borong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_siborong_borong_i",
+          "kode": "12.02.09.2002",
+          "nama": "Siborong Borong I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siborong_borong_ii",
+          "kode": "12.02.09.2003",
+          "nama": "Siborong Borong II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitampurung",
+          "kode": "12.02.09.2004",
+          "nama": "Sitampurung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitabotabo",
+          "kode": "12.02.09.2005",
+          "nama": "Sitabotabo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bahal_batu_i",
+          "kode": "12.02.09.2006",
+          "nama": "Bahal Batu I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bahal_batu_ii",
+          "kode": "12.02.09.2007",
+          "nama": "Bahal Batu II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bahal_batu_iii",
+          "kode": "12.02.09.2008",
+          "nama": "Bahal Batu III",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lobu_siregar_i",
+          "kode": "12.02.09.2009",
+          "nama": "Lobu Siregar I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lobu_siregar_ii",
+          "kode": "12.02.09.2010",
+          "nama": "Lobu Siregar II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pohan_julu",
+          "kode": "12.02.09.2011",
+          "nama": "Pohan Julu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pohan_tonga",
+          "kode": "12.02.09.2012",
+          "nama": "Pohan Tonga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pohan_jae",
+          "kode": "12.02.09.2013",
+          "nama": "Pohan Jae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paniaran",
+          "kode": "12.02.09.2014",
+          "nama": "Paniaran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parik_sabungan",
+          "kode": "12.02.09.2015",
+          "nama": "Parik Sabungan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutabulu",
+          "kode": "12.02.09.2016",
+          "nama": "Hutabulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_tonga_tonga",
+          "kode": "12.02.09.2017",
+          "nama": "Lumban Tonga Tonga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sigumbang",
+          "kode": "12.02.09.2018",
+          "nama": "Sigumbang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siaro",
+          "kode": "12.02.09.2019",
+          "nama": "Siaro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_silait_lait",
+          "kode": "12.02.09.2020",
+          "nama": "Silait-Lait",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitabotabo_toruan",
+          "kode": "12.02.09.2021",
+          "nama": "Sitabotabo Toruan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pagaran",
+      "kode": "12.02.10",
+      "nama": "Pagaran",
+      "desa_kelurahan": [
+        {
+          "key": "desa_simamora_hasibuan",
+          "kode": "12.02.10.2001",
+          "nama": "Simamora Hasibuan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_julu",
+          "kode": "12.02.10.2002",
+          "nama": "Lumban Julu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pagaran",
+          "kode": "12.02.10.2003",
+          "nama": "Pagaran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sibaragas",
+          "kode": "12.02.10.2004",
+          "nama": "Sibaragas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sipultak",
+          "kode": "12.02.10.2005",
+          "nama": "Sipultak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubis",
+          "kode": "12.02.10.2006",
+          "nama": "Lubis",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banualuhu",
+          "kode": "12.02.10.2007",
+          "nama": "Banualuhu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parhorboan",
+          "kode": "12.02.10.2008",
+          "nama": "Parhorboan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_motung",
+          "kode": "12.02.10.2009",
+          "nama": "Lumban Motung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_ina_ina",
+          "kode": "12.02.10.2010",
+          "nama": "Lumban Ina Ina",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doloksaribu",
+          "kode": "12.02.10.2011",
+          "nama": "Doloksaribu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_silintong",
+          "kode": "12.02.10.2012",
+          "nama": "Lumban Silintong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sipultak_dolok",
+          "kode": "12.02.10.2013",
+          "nama": "Sipultak Dolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hasibuan",
+          "kode": "12.02.10.2014",
+          "nama": "Hasibuan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_parmonangan",
+      "kode": "12.02.11",
+      "nama": "Parmonangan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_manalu",
+          "kode": "12.02.11.2001",
+          "nama": "Manalu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manalu_purba",
+          "kode": "12.02.11.2002",
+          "nama": "Manalu Purba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manalu_dolok",
+          "kode": "12.02.11.2003",
+          "nama": "Manalu Dolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutajulu",
+          "kode": "12.02.11.2004",
+          "nama": "Hutajulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aek_raja",
+          "kode": "12.02.11.2005",
+          "nama": "Aek Raja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutatinggi",
+          "kode": "12.02.11.2006",
+          "nama": "Hutatinggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lobusunut",
+          "kode": "12.02.11.2007",
+          "nama": "Lobusunut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sisordak",
+          "kode": "12.02.11.2008",
+          "nama": "Sisordak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pertengahan",
+          "kode": "12.02.11.2009",
+          "nama": "Pertengahan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutatua",
+          "kode": "12.02.11.2010",
+          "nama": "Hutatua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutajulu_parbalik",
+          "kode": "12.02.11.2011",
+          "nama": "Hutajulu Parbalik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_horisan_ranggitgit",
+          "kode": "12.02.11.2012",
+          "nama": "Horisan Ranggitgit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purba_dolok",
+          "kode": "12.02.11.2013",
+          "nama": "Purba Dolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batuarimo",
+          "kode": "12.02.11.2014",
+          "nama": "Batuarimo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sipahutar",
+      "kode": "12.02.12",
+      "nama": "Sipahutar",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sabungannihuta_iv",
+          "kode": "12.02.12.2001",
+          "nama": "Sabungannihuta IV",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sabungannihuta_i",
+          "kode": "12.02.12.2002",
+          "nama": "Sabungannihuta I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sipahutar_i",
+          "kode": "12.02.12.2003",
+          "nama": "Sipahutar I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sipahutar_ii",
+          "kode": "12.02.12.2004",
+          "nama": "Sipahutar II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sipahutar_iii",
+          "kode": "12.02.12.2005",
+          "nama": "Sipahutar III",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onan_runggu_i",
+          "kode": "12.02.12.2006",
+          "nama": "Onan Runggu I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tapian_nauli_iii",
+          "kode": "12.02.12.2007",
+          "nama": "Tapian Nauli III",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onan_runggu_iii",
+          "kode": "12.02.12.2008",
+          "nama": "Onan Runggu III",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siabal_abal_iii",
+          "kode": "12.02.12.2009",
+          "nama": "Siabal-abal III",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siabal_abal_i",
+          "kode": "12.02.12.2010",
+          "nama": "Siabal-abal I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aek_nauli_ii",
+          "kode": "12.02.12.2011",
+          "nama": "Aek Nauli II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tapian_nauli_ii",
+          "kode": "12.02.12.2012",
+          "nama": "Tapian Nauli II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sabungannihuta_iii",
+          "kode": "12.02.12.2013",
+          "nama": "Sabungannihuta III",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onan_runggu_iv",
+          "kode": "12.02.12.2014",
+          "nama": "Onan Runggu IV",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siabal_abal_ii",
+          "kode": "12.02.12.2015",
+          "nama": "Siabal-abal II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aek_nauli_i",
+          "kode": "12.02.12.2016",
+          "nama": "Aek Nauli I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aek_nauli_iii",
+          "kode": "12.02.12.2017",
+          "nama": "Aek Nauli III",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onan_runggu_ii",
+          "kode": "12.02.12.2018",
+          "nama": "Onan Runggu II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tapian_nauli_i",
+          "kode": "12.02.12.2019",
+          "nama": "Tapian Nauli I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sabungannihuta_ii",
+          "kode": "12.02.12.2020",
+          "nama": "Sabungannihuta II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sabungannihuta_v",
+          "kode": "12.02.12.2021",
+          "nama": "Sabungannihuta V",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siabal_abal_iv",
+          "kode": "12.02.12.2022",
+          "nama": "Siabal-abal IV",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aek_nauli_iv",
+          "kode": "12.02.12.2023",
+          "nama": "Aek Nauli IV",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siabal_abal_v",
+          "kode": "12.02.12.2024",
+          "nama": "Siabal-abal V",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siabal_abal_vi",
+          "kode": "12.02.12.2025",
+          "nama": "Siabal-abal VI",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pangaribuan",
+      "kode": "12.02.13",
+      "nama": "Pangaribuan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pakpahan",
+          "kode": "12.02.13.2001",
+          "nama": "Pakpahan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sampagul",
+          "kode": "12.02.13.2002",
+          "nama": "Sampagul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_godung_borotan",
+          "kode": "12.02.13.2003",
+          "nama": "Godung Borotan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parratusan",
+          "kode": "12.02.13.2004",
+          "nama": "Parratusan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_siregar",
+          "kode": "12.02.13.2005",
+          "nama": "Lumban Siregar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sigotom_julu",
+          "kode": "12.02.13.2006",
+          "nama": "Sigotom Julu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rahut_bosi",
+          "kode": "12.02.13.2007",
+          "nama": "Rahut Bosi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_nadua",
+          "kode": "12.02.13.2008",
+          "nama": "Batu Nadua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_silantom_tonga",
+          "kode": "12.02.13.2009",
+          "nama": "Silantom Tonga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_silantom_julu",
+          "kode": "12.02.13.2010",
+          "nama": "Silantom Julu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pansurnatolu",
+          "kode": "12.02.13.2011",
+          "nama": "Pansurnatolu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parlombuan",
+          "kode": "12.02.13.2012",
+          "nama": "Parlombuan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_purbatua",
+          "kode": "12.02.13.2013",
+          "nama": "Purbatua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_sinaga_simatupang",
+          "kode": "12.02.13.2014",
+          "nama": "Lumban Sinaga Simatupang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batumanumpak",
+          "kode": "12.02.13.2015",
+          "nama": "Batumanumpak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sibingke",
+          "kode": "12.02.13.2016",
+          "nama": "Sibingke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_najumambe",
+          "kode": "12.02.13.2017",
+          "nama": "Najumambe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parsibarungan",
+          "kode": "12.02.13.2018",
+          "nama": "Parsibarungan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_harianja",
+          "kode": "12.02.13.2019",
+          "nama": "Harianja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_silantom_jae",
+          "kode": "12.02.13.2020",
+          "nama": "Silantom Jae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang_parsadaan",
+          "kode": "12.02.13.2021",
+          "nama": "Padang Parsadaan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parsorminan_i",
+          "kode": "12.02.13.2022",
+          "nama": "Parsorminan I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutaraja",
+          "kode": "12.02.13.2023",
+          "nama": "Hutaraja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rahut_bosi_onan",
+          "kode": "12.02.13.2024",
+          "nama": "Rahut Bosi Onan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sigotom_timur",
+          "kode": "12.02.13.2025",
+          "nama": "Sigotom Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sigotom_dolok_nauli",
+          "kode": "12.02.13.2026",
+          "nama": "Sigotom Dolok Nauli",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_garoga",
+      "kode": "12.02.14",
+      "nama": "Garoga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_garoga_sibargot",
+          "kode": "12.02.14.2001",
+          "nama": "Garoga Sibargot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lontung_jae_i",
+          "kode": "12.02.14.2002",
+          "nama": "Lontung Jae I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parsosoran",
+          "kode": "12.02.14.2003",
+          "nama": "Parsosoran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang_siandomang",
+          "kode": "12.02.14.2004",
+          "nama": "Padang Siandomang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sibaganding",
+          "kode": "12.02.14.2005",
+          "nama": "Sibaganding",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sirmpang_bolon",
+          "kode": "12.02.14.2006",
+          "nama": "Sirmpang Bolon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gonting_garoga",
+          "kode": "12.02.14.2007",
+          "nama": "Gonting Garoga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lontung_jae_ii",
+          "kode": "12.02.14.2008",
+          "nama": "Lontung Jae II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gonting_salak",
+          "kode": "12.02.14.2009",
+          "nama": "Gonting Salak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sibalanga",
+          "kode": "12.02.14.2010",
+          "nama": "Sibalanga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aek_tangga",
+          "kode": "12.02.14.2011",
+          "nama": "Aek Tangga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parinsoran",
+          "kode": "12.02.14.2012",
+          "nama": "Parinsoran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parmanuhan",
+          "kode": "12.02.14.2013",
+          "nama": "Parmanuhan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_muara",
+      "kode": "12.02.15",
+      "nama": "Muara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_hutanagodang",
+          "kode": "12.02.15.2001",
+          "nama": "Hutanagodang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_unte_mungkur",
+          "kode": "12.02.15.2002",
+          "nama": "Unte Mungkur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutalontung",
+          "kode": "12.02.15.2003",
+          "nama": "Hutalontung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutaginjang",
+          "kode": "12.02.15.2004",
+          "nama": "Hutaginjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dolok_matumbur",
+          "kode": "12.02.15.2005",
+          "nama": "Dolok Matumbur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mariba_ni_aek",
+          "kode": "12.02.15.2006",
+          "nama": "Mariba Ni Aek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sampuran",
+          "kode": "12.02.15.2007",
+          "nama": "Sampuran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_silando",
+          "kode": "12.02.15.2008",
+          "nama": "Silando",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sibandang",
+          "kode": "12.02.15.2009",
+          "nama": "Sibandang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simatupang",
+          "kode": "12.02.15.2010",
+          "nama": "Simatupang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_silali_toruan",
+          "kode": "12.02.15.2011",
+          "nama": "Silali Toruan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batubinumbun",
+          "kode": "12.02.15.2012",
+          "nama": "Batubinumbun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitanggor",
+          "kode": "12.02.15.2013",
+          "nama": "Sitanggor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_papande",
+          "kode": "12.02.15.2014",
+          "nama": "Papande",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aritonang",
+          "kode": "12.02.15.2015",
+          "nama": "Aritonang",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

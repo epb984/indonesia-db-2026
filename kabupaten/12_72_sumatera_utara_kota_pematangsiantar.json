@@ -1,0 +1,395 @@
+{
+  "provinsi": {
+    "key": "sumatera_utara",
+    "kode": "12",
+    "nama": "Sumatera Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kota_pematangsiantar",
+    "kode": "12.72",
+    "nama": "Kota Pematangsiantar",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 53,
+    "jumlah_desa_kelurahan": 53
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_siantar_timur",
+      "kode": "12.72.01",
+      "nama": "Siantar Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kebun_sayur",
+          "kode": "12.72.01.1001",
+          "nama": "Kebun Sayur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tomuan",
+          "kode": "12.72.01.1002",
+          "nama": "Tomuan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pahlawan",
+          "kode": "12.72.01.1003",
+          "nama": "Pahlawan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_asuhan",
+          "kode": "12.72.01.1004",
+          "nama": "Asuhan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_merdeka",
+          "kode": "12.72.01.1005",
+          "nama": "Merdeka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pardomuan",
+          "kode": "12.72.01.1006",
+          "nama": "Pardomuan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_siopat_suhu",
+          "kode": "12.72.01.1007",
+          "nama": "Siopat Suhu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siantar_barat",
+      "kode": "12.72.02",
+      "nama": "Siantar Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_dwikora",
+          "kode": "12.72.02.1001",
+          "nama": "Dwikora",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_proklamasi",
+          "kode": "12.72.02.1002",
+          "nama": "Proklamasi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bantan",
+          "kode": "12.72.02.1003",
+          "nama": "Bantan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_timbang_galung",
+          "kode": "12.72.02.1004",
+          "nama": "Timbang Galung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_simarito",
+          "kode": "12.72.02.1005",
+          "nama": "Simarito",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sipinggolpinggol",
+          "kode": "12.72.02.1006",
+          "nama": "Sipinggolpinggol",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_banjar",
+          "kode": "12.72.02.1007",
+          "nama": "Banjar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teladan",
+          "kode": "12.72.02.1008",
+          "nama": "Teladan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siantar_utara",
+      "kode": "12.72.03",
+      "nama": "Siantar Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_melayu",
+          "kode": "12.72.03.1001",
+          "nama": "Melayu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_martoba",
+          "kode": "12.72.03.1002",
+          "nama": "Martoba",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baru",
+          "kode": "12.72.03.1003",
+          "nama": "Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukadame",
+          "kode": "12.72.03.1004",
+          "nama": "Sukadame",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kahean",
+          "kode": "12.72.03.1005",
+          "nama": "Kahean",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sigulanggulang",
+          "kode": "12.72.03.1006",
+          "nama": "Sigulanggulang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bane",
+          "kode": "12.72.03.1007",
+          "nama": "Bane",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siantar_selatan",
+      "kode": "12.72.04",
+      "nama": "Siantar Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_toba",
+          "kode": "12.72.04.1001",
+          "nama": "Toba",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karo",
+          "kode": "12.72.04.1002",
+          "nama": "Karo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_simalungun",
+          "kode": "12.72.04.1003",
+          "nama": "Simalungun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_martimbang",
+          "kode": "12.72.04.1004",
+          "nama": "Martimbang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kristen",
+          "kode": "12.72.04.1005",
+          "nama": "Kristen",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_aek_nauli",
+          "kode": "12.72.04.1006",
+          "nama": "Aek Nauli",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siantar_marihat",
+      "kode": "12.72.05",
+      "nama": "Siantar Marihat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sukaraja",
+          "kode": "12.72.05.1002",
+          "nama": "Sukaraja",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baringin_pancur_nauli",
+          "kode": "12.72.05.1005",
+          "nama": "Baringin Pancur Nauli",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pardamean",
+          "kode": "12.72.05.1006",
+          "nama": "Pardamean",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukamaju",
+          "kode": "12.72.05.1007",
+          "nama": "Sukamaju",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_parhorasan_nauli",
+          "kode": "12.72.05.1008",
+          "nama": "Parhorasan Nauli",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukamakmur",
+          "kode": "12.72.05.1009",
+          "nama": "Sukamakmur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mekar_nauli",
+          "kode": "12.72.05.1010",
+          "nama": "Mekar Nauli",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siantar_martoba",
+      "kode": "12.72.06",
+      "nama": "Siantar Martoba",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sumber_jaya",
+          "kode": "12.72.06.1001",
+          "nama": "Sumber Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tambun_nabolon",
+          "kode": "12.72.06.1003",
+          "nama": "Tambun Nabolon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_naga_pita",
+          "kode": "12.72.06.1007",
+          "nama": "Naga Pita",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_sayur",
+          "kode": "12.72.06.1008",
+          "nama": "Pondok Sayur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_tongah",
+          "kode": "12.72.06.1009",
+          "nama": "Tanjung Tongah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_naga_pitu",
+          "kode": "12.72.06.1010",
+          "nama": "Naga Pitu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_pinggir",
+          "kode": "12.72.06.1011",
+          "nama": "Tanjung Pinggir",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siantar_sitalasari",
+      "kode": "12.72.07",
+      "nama": "Siantar Sitalasari",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_gurilla",
+          "kode": "12.72.07.1001",
+          "nama": "Gurilla",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bah_kapul",
+          "kode": "12.72.07.1002",
+          "nama": "Bah Kapul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_setia_negara",
+          "kode": "12.72.07.1003",
+          "nama": "Setia Negara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukit_sofa",
+          "kode": "12.72.07.1004",
+          "nama": "Bukit Sofa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bah_sorma",
+          "kode": "12.72.07.1005",
+          "nama": "Bah Sorma",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_siantar_marimbun",
+      "kode": "12.72.08",
+      "nama": "Siantar Marimbun",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_simarimbun",
+          "kode": "12.72.08.1001",
+          "nama": "Simarimbun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tong_marimbun",
+          "kode": "12.72.08.1002",
+          "nama": "Tong Marimbun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_naga_huta",
+          "kode": "12.72.08.1003",
+          "nama": "Naga Huta",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_naga_huta_timur",
+          "kode": "12.72.08.1004",
+          "nama": "Naga Huta Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pematang_marihat",
+          "kode": "12.72.08.1005",
+          "nama": "Pematang Marihat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_marihat_jaya",
+          "kode": "12.72.08.1006",
+          "nama": "Marihat Jaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,646 @@
+{
+  "provinsi": {
+    "key": "sulawesi_tenggara",
+    "kode": "74",
+    "nama": "Sulawesi Tenggara"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_konawe_kepulauan",
+    "kode": "74.12",
+    "nama": "Kabupaten Konawe Kepulauan",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 7,
+    "jumlah_desa": 89,
+    "jumlah_kelurahan": 7,
+    "jumlah_desa_kelurahan": 96
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_wawonii_barat",
+      "kode": "74.12.01",
+      "nama": "Wawonii Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_langara_laut",
+          "kode": "74.12.01.1001",
+          "nama": "Langara Laut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_langara_iwawo",
+          "kode": "74.12.01.2002",
+          "nama": "Langara Iwawo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wawolaa",
+          "kode": "74.12.01.2003",
+          "nama": "Wawolaa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langara_indah",
+          "kode": "74.12.01.2004",
+          "nama": "Langara Indah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamoluo",
+          "kode": "74.12.01.2005",
+          "nama": "Lamoluo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_permai",
+          "kode": "74.12.01.2006",
+          "nama": "Bukit Permai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wawobili",
+          "kode": "74.12.01.2007",
+          "nama": "Wawobili",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langaro_bajo",
+          "kode": "74.12.01.2008",
+          "nama": "Langaro Bajo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mata_langara",
+          "kode": "74.12.01.2009",
+          "nama": "Mata Langara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mata_baho",
+          "kode": "74.12.01.2010",
+          "nama": "Mata Baho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lanowatu",
+          "kode": "74.12.01.2011",
+          "nama": "Lanowatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lantula",
+          "kode": "74.12.01.2012",
+          "nama": "Lantula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasir_putih",
+          "kode": "74.12.01.2013",
+          "nama": "Pasir Putih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langkowala",
+          "kode": "74.12.01.2014",
+          "nama": "langkowala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kawa_kawali",
+          "kode": "74.12.01.2015",
+          "nama": "Kawa-Kawali",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langara_tanjung_batu",
+          "kode": "74.12.01.2016",
+          "nama": "Langara Tanjung Batu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wawonii_utara",
+      "kode": "74.12.02",
+      "nama": "Wawonii Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_lansilowo",
+          "kode": "74.12.02.1008",
+          "nama": "Lansilowo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_waworope",
+          "kode": "74.12.02.2001",
+          "nama": "Waworope",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dongkalaea",
+          "kode": "74.12.02.2002",
+          "nama": "Dongkalaea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labeau",
+          "kode": "74.12.02.2003",
+          "nama": "Labeau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tambaone",
+          "kode": "74.12.02.2004",
+          "nama": "Tambaone",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_palingi",
+          "kode": "74.12.02.2005",
+          "nama": "Palingi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mawa",
+          "kode": "74.12.02.2006",
+          "nama": "Mawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mata_buranga",
+          "kode": "74.12.02.2007",
+          "nama": "Mata Buranga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tambaone_utama",
+          "kode": "74.12.02.2009",
+          "nama": "Tambaone Utama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wawoea",
+          "kode": "74.12.02.2010",
+          "nama": "Wawoea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_palingi_barat",
+          "kode": "74.12.02.2011",
+          "nama": "Palingi Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumburano",
+          "kode": "74.12.02.2012",
+          "nama": "Tumburano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mataiwoi",
+          "kode": "74.12.02.2013",
+          "nama": "Mataiwoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labisa",
+          "kode": "74.12.02.2014",
+          "nama": "Labisa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mata_bubu",
+          "kode": "74.12.02.2015",
+          "nama": "Mata Bubu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wawobeau",
+          "kode": "74.12.02.2016",
+          "nama": "Wawobeau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tapum_batu",
+          "kode": "74.12.02.2017",
+          "nama": "Tapum Batu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_palingi_timur",
+          "kode": "74.12.02.2018",
+          "nama": "Palingi Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tongalere",
+          "kode": "74.12.02.2019",
+          "nama": "Tongalere",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tepolawa",
+          "kode": "74.12.02.2020",
+          "nama": "Tepolawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawa_indah",
+          "kode": "74.12.02.2021",
+          "nama": "Sawa Indah",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wawonii_timur_laut",
+      "kode": "74.12.03",
+      "nama": "Wawonii Timur Laut",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_ladianta",
+          "kode": "74.12.03.1004",
+          "nama": "Ladianta",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_bangun_mekar",
+          "kode": "74.12.03.2001",
+          "nama": "Bangun Mekar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_noko",
+          "kode": "74.12.03.2002",
+          "nama": "Noko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tangkombuno",
+          "kode": "74.12.03.2003",
+          "nama": "Tangkombuno",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dimba",
+          "kode": "74.12.03.2005",
+          "nama": "Dimba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mata_dimba",
+          "kode": "74.12.03.2006",
+          "nama": "Mata Dimba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puurau",
+          "kode": "74.12.03.2007",
+          "nama": "Puurau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_watuondo",
+          "kode": "74.12.03.2008",
+          "nama": "Watuondo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_patande",
+          "kode": "74.12.03.2009",
+          "nama": "Patande",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baho_bubu",
+          "kode": "74.12.03.2010",
+          "nama": "Baho Bubu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wawonii_timur",
+      "kode": "74.12.04",
+      "nama": "Wawonii Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_munse",
+          "kode": "74.12.04.1001",
+          "nama": "Munse",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lebo",
+          "kode": "74.12.04.2002",
+          "nama": "Lebo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tekonea",
+          "kode": "74.12.04.2003",
+          "nama": "Tekonea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wakadawu",
+          "kode": "74.12.04.2004",
+          "nama": "Wakadawu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_munse_indah",
+          "kode": "74.12.04.2005",
+          "nama": "Munse Indah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lapulu",
+          "kode": "74.12.04.2006",
+          "nama": "Lapulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_laywo_jaya",
+          "kode": "74.12.04.2007",
+          "nama": "Laywo Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nanga",
+          "kode": "74.12.04.2008",
+          "nama": "Nanga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_butuea",
+          "kode": "74.12.04.2009",
+          "nama": "Butuea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lembono",
+          "kode": "74.12.04.2010",
+          "nama": "Lembono",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saburano",
+          "kode": "74.12.04.2011",
+          "nama": "Saburano",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wawonii_tenggara",
+      "kode": "74.12.05",
+      "nama": "Wawonii Tenggara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_polara",
+          "kode": "74.12.05.1005",
+          "nama": "Polara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_nambo_jaya",
+          "kode": "74.12.05.2001",
+          "nama": "Nambo Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_masolo",
+          "kode": "74.12.05.2002",
+          "nama": "Masolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinaulu_jaya",
+          "kode": "74.12.05.2003",
+          "nama": "Sinaulu Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tondonggito",
+          "kode": "74.12.05.2004",
+          "nama": "Tondonggito",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_roko_roko",
+          "kode": "74.12.05.2006",
+          "nama": "Roko Roko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dompo_dompo_jaya",
+          "kode": "74.12.05.2007",
+          "nama": "Dompo-dompo Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teparoko",
+          "kode": "74.12.05.2008",
+          "nama": "Teparoko",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukarela_jaya",
+          "kode": "74.12.05.2009",
+          "nama": "Sukarela Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sainoa_indah",
+          "kode": "74.12.05.2011",
+          "nama": "Sainoa Indah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wunse_jaya",
+          "kode": "74.12.05.2012",
+          "nama": "Wunse Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinar_masolo",
+          "kode": "74.12.05.2013",
+          "nama": "Sinar Masolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_waturai",
+          "kode": "74.12.05.2014",
+          "nama": "Waturai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bahaba",
+          "kode": "74.12.05.2015",
+          "nama": "Bahaba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kekea",
+          "kode": "74.12.05.2016",
+          "nama": "Kekea",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wawonii_selatan",
+      "kode": "74.12.06",
+      "nama": "Wawonii Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sawaea",
+          "kode": "74.12.06.1006",
+          "nama": "Sawaea",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_wungkolo",
+          "kode": "74.12.06.2001",
+          "nama": "Wungkolo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bobolio",
+          "kode": "74.12.06.2002",
+          "nama": "Bobolio",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wawosou",
+          "kode": "74.12.06.2003",
+          "nama": "Wawosou",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lawey",
+          "kode": "74.12.06.2004",
+          "nama": "Lawey",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baku_baku",
+          "kode": "74.12.06.2005",
+          "nama": "Baku-baku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawapatani",
+          "kode": "74.12.06.2007",
+          "nama": "Sawapatani",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wawouso_baru",
+          "kode": "74.12.06.2008",
+          "nama": "Wawouso Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puuwatu",
+          "kode": "74.12.06.2009",
+          "nama": "Puuwatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wawoone",
+          "kode": "74.12.06.2010",
+          "nama": "Wawoone",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langgara_jaya",
+          "kode": "74.12.06.2011",
+          "nama": "Langgara Jaya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wawonii_tengah",
+      "kode": "74.12.07",
+      "nama": "Wawonii Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_lampeapi",
+          "kode": "74.12.07.1003",
+          "nama": "Lampeapi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_batumea",
+          "kode": "74.12.07.2001",
+          "nama": "Batumea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wawo_indah",
+          "kode": "74.12.07.2002",
+          "nama": "Wawo Indah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lamongupa",
+          "kode": "74.12.07.2004",
+          "nama": "Lamongupa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbu_tumbu_jaya",
+          "kode": "74.12.07.2005",
+          "nama": "Tumbu Tumbu Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_morobea",
+          "kode": "74.12.07.2006",
+          "nama": "Morobea",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekar_sari",
+          "kode": "74.12.07.2007",
+          "nama": "Mekar Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rawa_indah",
+          "kode": "74.12.07.2008",
+          "nama": "Rawa Indah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lampeapi_baru",
+          "kode": "74.12.07.2009",
+          "nama": "Lampeapi Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pesue",
+          "kode": "74.12.07.2010",
+          "nama": "Pesue",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_puurau",
+          "kode": "74.12.07.2011",
+          "nama": "Puurau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baho_puu_wulu",
+          "kode": "74.12.07.2012",
+          "nama": "Baho Puu Wulu",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

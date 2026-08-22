@@ -1,0 +1,477 @@
+{
+  "provinsi": {
+    "key": "sumatera_barat",
+    "kode": "13",
+    "nama": "Sumatera Barat"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_pasaman",
+    "kode": "13.08",
+    "nama": "Kabupaten Pasaman",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 12,
+    "jumlah_desa": 62,
+    "jumlah_kelurahan": 0,
+    "jumlah_desa_kelurahan": 62
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_bonjol",
+      "kode": "13.08.04",
+      "nama": "Bonjol",
+      "desa_kelurahan": [
+        {
+          "key": "desa_limo_koto",
+          "kode": "13.08.04.2001",
+          "nama": "Limo Koto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_kaciak",
+          "kode": "13.08.04.2002",
+          "nama": "Koto Kaciak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ganggo_mudiak",
+          "kode": "13.08.04.2003",
+          "nama": "Ganggo Mudiak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ganggo_hilia",
+          "kode": "13.08.04.2004",
+          "nama": "Ganggo Hilia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_kaciak_barat",
+          "kode": "13.08.04.2007",
+          "nama": "Koto Kaciak Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lubuk_sikaping",
+      "kode": "13.08.05",
+      "nama": "Lubuk Sikaping",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tanjuang_baringin",
+          "kode": "13.08.05.2001",
+          "nama": "Tanjuang Baringin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jambak",
+          "kode": "13.08.05.2002",
+          "nama": "Jambak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_durian_tinggi",
+          "kode": "13.08.05.2003",
+          "nama": "Durian Tinggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pauah",
+          "kode": "13.08.05.2004",
+          "nama": "Pauah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aia_manggih",
+          "kode": "13.08.05.2005",
+          "nama": "Aia Manggih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sundata",
+          "kode": "13.08.05.2006",
+          "nama": "Sundata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjuang_baringin_utara",
+          "kode": "13.08.05.2007",
+          "nama": "Tanjuang Baringin Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjuang_baringin_selatan",
+          "kode": "13.08.05.2008",
+          "nama": "Tanjuang Baringin Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aia_manggih_utara",
+          "kode": "13.08.05.2009",
+          "nama": "Aia Manggih Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aia_manggih_selatan",
+          "kode": "13.08.05.2010",
+          "nama": "Aia Manggih Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aia_manggih_barat",
+          "kode": "13.08.05.2011",
+          "nama": "Aia Manggih Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sundata_utara",
+          "kode": "13.08.05.2012",
+          "nama": "Sundata Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sundata_selatan",
+          "kode": "13.08.05.2013",
+          "nama": "Sundata Selatan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_panti",
+      "kode": "13.08.07",
+      "nama": "Panti",
+      "desa_kelurahan": [
+        {
+          "key": "desa_panti",
+          "kode": "13.08.07.2001",
+          "nama": "Panti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panti_timur",
+          "kode": "13.08.07.2003",
+          "nama": "Panti Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panti_selatan",
+          "kode": "13.08.07.2004",
+          "nama": "Panti Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panti_utara",
+          "kode": "13.08.07.2005",
+          "nama": "Panti Utara",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mapat_tunggul",
+      "kode": "13.08.08",
+      "nama": "Mapat Tunggul",
+      "desa_kelurahan": [
+        {
+          "key": "desa_muara_tais",
+          "kode": "13.08.08.2001",
+          "nama": "Muara Tais",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuak_gadang",
+          "kode": "13.08.08.2002",
+          "nama": "Lubuak Gadang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pintu_padang",
+          "kode": "13.08.08.2005",
+          "nama": "Pintu Padang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muaro_tais_koto_gadang",
+          "kode": "13.08.08.2006",
+          "nama": "Muaro Tais Koto Gadang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_duo_koto",
+      "kode": "13.08.12",
+      "nama": "Duo Koto",
+      "desa_kelurahan": [
+        {
+          "key": "desa_simpang_tonang",
+          "kode": "13.08.12.2001",
+          "nama": "Simpang Tonang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cubadak",
+          "kode": "13.08.12.2002",
+          "nama": "Cubadak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang_tonang_selatan",
+          "kode": "13.08.12.2003",
+          "nama": "Simpang Tonang Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang_tonang_utara",
+          "kode": "13.08.12.2004",
+          "nama": "Simpang Tonang Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cubadak_timur",
+          "kode": "13.08.12.2005",
+          "nama": "Cubadak Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cubadak_tengah",
+          "kode": "13.08.12.2006",
+          "nama": "Cubadak Tengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cubadak_barat",
+          "kode": "13.08.12.2007",
+          "nama": "Cubadak Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tigo_nagari",
+      "kode": "13.08.13",
+      "nama": "Tigo Nagari",
+      "desa_kelurahan": [
+        {
+          "key": "desa_malampah",
+          "kode": "13.08.13.2001",
+          "nama": "Malampah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ladang_panjang",
+          "kode": "13.08.13.2002",
+          "nama": "Ladang Panjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_binjai",
+          "kode": "13.08.13.2003",
+          "nama": "Binjai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_malampah_barat",
+          "kode": "13.08.13.2004",
+          "nama": "Malampah Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ladang_panjang_barat",
+          "kode": "13.08.13.2005",
+          "nama": "Ladang Panjang Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rao",
+      "kode": "13.08.14",
+      "nama": "Rao",
+      "desa_kelurahan": [
+        {
+          "key": "desa_taruang_taruang",
+          "kode": "13.08.14.2002",
+          "nama": "Taruang Taruang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang_mantinggi",
+          "kode": "13.08.14.2005",
+          "nama": "Padang Mantinggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taruang_taruang_selatan",
+          "kode": "13.08.14.2008",
+          "nama": "Taruang Taruang Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_taruang_taruang_utara",
+          "kode": "13.08.14.2009",
+          "nama": "Taruang Taruang Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang_mantinggi_utara",
+          "kode": "13.08.14.2010",
+          "nama": "Padang Mantinggi Utara",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mapat_tunggul_selatan",
+      "kode": "13.08.15",
+      "nama": "Mapat Tunggul Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_silayang",
+          "kode": "13.08.15.2001",
+          "nama": "Silayang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muaro_sungai_lolo",
+          "kode": "13.08.15.2002",
+          "nama": "Muaro Sungai Lolo",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_simpang_alahan_mati",
+      "kode": "13.08.16",
+      "nama": "Simpang Alahan Mati",
+      "desa_kelurahan": [
+        {
+          "key": "desa_alahan_mati",
+          "kode": "13.08.16.2001",
+          "nama": "Alahan Mati",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang",
+          "kode": "13.08.16.2002",
+          "nama": "Simpang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_alahan_mati_hilia",
+          "kode": "13.08.16.2003",
+          "nama": "Alahan Mati Hilia",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simpang_utara",
+          "kode": "13.08.16.2004",
+          "nama": "Simpang Utara",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_padang_gelugur",
+      "kode": "13.08.17",
+      "nama": "Padang Gelugur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_padang_gelugur",
+          "kode": "13.08.17.2001",
+          "nama": "Padang Gelugur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sontang_cubadak",
+          "kode": "13.08.17.2002",
+          "nama": "Sontang Cubadak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitombol_padang_gelugua",
+          "kode": "13.08.17.2003",
+          "nama": "Sitombol Padang Gelugua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bahagia_padang_gelugua",
+          "kode": "13.08.17.2004",
+          "nama": "Bahagia Padang Gelugua",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rao_utara",
+      "kode": "13.08.18",
+      "nama": "Rao Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_koto_nopan",
+          "kode": "13.08.18.2001",
+          "nama": "Koto Nopan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koto_rajo",
+          "kode": "13.08.18.2002",
+          "nama": "Koto Rajo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_languang",
+          "kode": "13.08.18.2003",
+          "nama": "Languang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rao_selatan",
+      "kode": "13.08.19",
+      "nama": "Rao Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lansek_kadok",
+          "kode": "13.08.19.2001",
+          "nama": "Lansek Kadok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuak_layang",
+          "kode": "13.08.19.2002",
+          "nama": "Lubuak Layang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_betung",
+          "kode": "13.08.19.2003",
+          "nama": "Tanjung Betung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lansek_kadok_barat",
+          "kode": "13.08.19.2004",
+          "nama": "Lansek Kadok Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_betung_utara",
+          "kode": "13.08.19.2005",
+          "nama": "Tanjung Betung Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_betung_timur",
+          "kode": "13.08.19.2006",
+          "nama": "Tanjung Betung Timur",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

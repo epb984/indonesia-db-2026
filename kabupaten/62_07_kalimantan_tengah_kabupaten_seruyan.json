@@ -1,0 +1,691 @@
+{
+  "provinsi": {
+    "key": "kalimantan_tengah",
+    "kode": "62",
+    "nama": "Kalimantan Tengah"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_seruyan",
+    "kode": "62.07",
+    "nama": "Kabupaten Seruyan",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 10,
+    "jumlah_desa": 97,
+    "jumlah_kelurahan": 3,
+    "jumlah_desa_kelurahan": 100
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_seruyan_hilir",
+      "kode": "62.07.01",
+      "nama": "Seruyan Hilir",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kuala_pembuang_i",
+          "kode": "62.07.01.1001",
+          "nama": "Kuala Pembuang I",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kuala_pembuang_ii",
+          "kode": "62.07.01.1002",
+          "nama": "Kuala Pembuang II",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_pematang_limau",
+          "kode": "62.07.01.2005",
+          "nama": "Pematang Limau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_perlu",
+          "kode": "62.07.01.2006",
+          "nama": "Sungai Perlu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_rangas",
+          "kode": "62.07.01.2007",
+          "nama": "Tanjung Rangas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muara_dua",
+          "kode": "62.07.01.2008",
+          "nama": "Muara Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jahitan",
+          "kode": "62.07.01.2009",
+          "nama": "Jahitan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baung",
+          "kode": "62.07.01.2010",
+          "nama": "Baung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_persil_raya",
+          "kode": "62.07.01.2015",
+          "nama": "Persil Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_undang",
+          "kode": "62.07.01.2016",
+          "nama": "Sungai Undang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_seruyan_tengah",
+      "kode": "62.07.02",
+      "nama": "Seruyan Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_rantau_pulut",
+          "kode": "62.07.02.1016",
+          "nama": "Rantau Pulut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_gantung_pangayuh",
+          "kode": "62.07.02.2008",
+          "nama": "Gantung Pangayuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teluk_bayur",
+          "kode": "62.07.02.2009",
+          "nama": "Teluk Bayur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_mandang",
+          "kode": "62.07.02.2010",
+          "nama": "Suka Mandang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ayawan",
+          "kode": "62.07.02.2011",
+          "nama": "Ayawan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mugi_panyuhu",
+          "kode": "62.07.02.2012",
+          "nama": "Mugi Panyuhu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_buluh",
+          "kode": "62.07.02.2013",
+          "nama": "Bukit Buluh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_bai",
+          "kode": "62.07.02.2014",
+          "nama": "Tumbang Bai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_durian_tunggal",
+          "kode": "62.07.02.2015",
+          "nama": "Durian Tunggal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangke",
+          "kode": "62.07.02.2017",
+          "nama": "Pangke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panyumpa",
+          "kode": "62.07.02.2018",
+          "nama": "Panyumpa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sukorejo",
+          "kode": "62.07.02.2022",
+          "nama": "Sukorejo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bumi_jaya",
+          "kode": "62.07.02.2023",
+          "nama": "Bumi Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_jaya",
+          "kode": "62.07.02.2024",
+          "nama": "Suka Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panca_jaya",
+          "kode": "62.07.02.2026",
+          "nama": "Panca Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tangga_batu",
+          "kode": "62.07.02.2029",
+          "nama": "Tangga Batu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ringin_agung",
+          "kode": "62.07.02.2030",
+          "nama": "Ringin Agung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_agung",
+          "kode": "62.07.02.2031",
+          "nama": "Batu Agung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_makmur",
+          "kode": "62.07.02.2032",
+          "nama": "Suka Makmur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_maju",
+          "kode": "62.07.02.2033",
+          "nama": "Suka Maju",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_danau_sembuluh",
+      "kode": "62.07.03",
+      "nama": "Danau Sembuluh",
+      "desa_kelurahan": [
+        {
+          "key": "desa_telaga_pulang",
+          "kode": "62.07.03.2001",
+          "nama": "Telaga Pulang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cempaka_baru",
+          "kode": "62.07.03.2002",
+          "nama": "Cempaka Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_palingkau",
+          "kode": "62.07.03.2003",
+          "nama": "Palingkau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ulak_batu",
+          "kode": "62.07.03.2004",
+          "nama": "Ulak Batu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paren",
+          "kode": "62.07.03.2005",
+          "nama": "Paren",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_banua_usang",
+          "kode": "62.07.03.2006",
+          "nama": "Banua Usang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sembuluh_i",
+          "kode": "62.07.03.2013",
+          "nama": "Sembuluh I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sembuluh_ii",
+          "kode": "62.07.03.2014",
+          "nama": "Sembuluh II",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_hanau",
+      "kode": "62.07.04",
+      "nama": "Hanau",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tanjung_hanau",
+          "kode": "62.07.04.2001",
+          "nama": "Tanjung Hanau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parang_batang",
+          "kode": "62.07.04.2002",
+          "nama": "Parang Batang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bahaur",
+          "kode": "62.07.04.2003",
+          "nama": "Bahaur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pembuang_hulu_i",
+          "kode": "62.07.04.2004",
+          "nama": "Pembuang Hulu I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pembuang_hulu_ii",
+          "kode": "62.07.04.2005",
+          "nama": "Pembuang Hulu II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_derangga",
+          "kode": "62.07.04.2006",
+          "nama": "Derangga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paring_raya",
+          "kode": "62.07.04.2011",
+          "nama": "Paring Raya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_seruyan_hulu",
+      "kode": "62.07.05",
+      "nama": "Seruyan Hulu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tumbang_bahan",
+          "kode": "62.07.05.2020",
+          "nama": "Tumbang Bahan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_kalang",
+          "kode": "62.07.05.2021",
+          "nama": "Tumbang Kalang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tusuk_belawan",
+          "kode": "62.07.05.2022",
+          "nama": "Tusuk Belawan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marandang",
+          "kode": "62.07.05.2023",
+          "nama": "Marandang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_suei",
+          "kode": "62.07.05.2024",
+          "nama": "Tumbang Suei",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_manjul",
+          "kode": "62.07.05.2025",
+          "nama": "Tumbang Manjul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mojang_baru",
+          "kode": "62.07.05.2026",
+          "nama": "Mojang Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rantau_panjang",
+          "kode": "62.07.05.2027",
+          "nama": "Rantau Panjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mongoh_juoi",
+          "kode": "62.07.05.2028",
+          "nama": "Mongoh Juoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sepundu_hantu",
+          "kode": "62.07.05.2030",
+          "nama": "Sepundu Hantu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_kubang",
+          "kode": "62.07.05.2031",
+          "nama": "Tumbang Kubang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_laku",
+          "kode": "62.07.05.2032",
+          "nama": "Tumbang Laku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_paku",
+          "kode": "62.07.05.2033",
+          "nama": "Tanjung Paku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buntut_sapau",
+          "kode": "62.07.05.2034",
+          "nama": "Buntut Sapau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_taberau",
+          "kode": "62.07.05.2035",
+          "nama": "Tumbang Taberau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_riam_batang",
+          "kode": "62.07.05.2036",
+          "nama": "Riam Batang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_sepan",
+          "kode": "62.07.05.2037",
+          "nama": "Tumbang Sepan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_setawai",
+          "kode": "62.07.05.2038",
+          "nama": "Tumbang Setawai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_kasai",
+          "kode": "62.07.05.2039",
+          "nama": "Tumbang Kasai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_darap",
+          "kode": "62.07.05.2040",
+          "nama": "Tumbang Darap",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_seruyan_hilir_timur",
+      "kode": "62.07.06",
+      "nama": "Seruyan Hilir Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mekar_indah",
+          "kode": "62.07.06.2001",
+          "nama": "Mekar Indah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_halimaung_jaya",
+          "kode": "62.07.06.2002",
+          "nama": "Halimaung Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bangun_harja",
+          "kode": "62.07.06.2003",
+          "nama": "Bangun Harja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kartika_bhakti",
+          "kode": "62.07.06.2004",
+          "nama": "Kartika Bhakti",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pematang_panjang",
+          "kode": "62.07.06.2005",
+          "nama": "Pematang Panjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_bakau",
+          "kode": "62.07.06.2006",
+          "nama": "Sungai Bakau",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_seruyan_raya",
+      "kode": "62.07.07",
+      "nama": "Seruyan Raya",
+      "desa_kelurahan": [
+        {
+          "key": "desa_terawan",
+          "kode": "62.07.07.2001",
+          "nama": "Terawan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selunuk",
+          "kode": "62.07.07.2002",
+          "nama": "Selunuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lanpasa",
+          "kode": "62.07.07.2003",
+          "nama": "Lanpasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bangkal",
+          "kode": "62.07.07.2005",
+          "nama": "Bangkal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tabiku",
+          "kode": "62.07.07.2006",
+          "nama": "Tabiku",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_danau_seluluk",
+      "kode": "62.07.08",
+      "nama": "Danau Seluluk",
+      "desa_kelurahan": [
+        {
+          "key": "desa_asam_baru",
+          "kode": "62.07.08.2001",
+          "nama": "Asam Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_hara",
+          "kode": "62.07.08.2002",
+          "nama": "Tanjung Hara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_paring",
+          "kode": "62.07.08.2003",
+          "nama": "Tanjung Paring",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_rangas_ii",
+          "kode": "62.07.08.2004",
+          "nama": "Tanjung Rangas II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panimba_raya",
+          "kode": "62.07.08.2005",
+          "nama": "Panimba Raya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rungau_raya",
+          "kode": "62.07.08.2006",
+          "nama": "Rungau Raya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_batu_ampar",
+      "kode": "62.07.09",
+      "nama": "Batu Ampar",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sebabi",
+          "kode": "62.07.09.2001",
+          "nama": "Sebabi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sandul",
+          "kode": "62.07.09.2002",
+          "nama": "Sandul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kalang",
+          "kode": "62.07.09.2003",
+          "nama": "Kalang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_derawa",
+          "kode": "62.07.09.2004",
+          "nama": "Derawa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wana_tirta",
+          "kode": "62.07.09.2005",
+          "nama": "Wana Tirta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suka_mulya",
+          "kode": "62.07.09.2006",
+          "nama": "Suka Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_durian_kait",
+          "kode": "62.07.09.2007",
+          "nama": "Durian Kait",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sahabu",
+          "kode": "62.07.09.2008",
+          "nama": "Sahabu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_menangis",
+          "kode": "62.07.09.2009",
+          "nama": "Batu Menangis",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_suling_tambun",
+      "kode": "62.07.10",
+      "nama": "Suling Tambun",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tumbang_magin",
+          "kode": "62.07.10.2001",
+          "nama": "Tumbang Magin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_setoli",
+          "kode": "62.07.10.2002",
+          "nama": "Tumbang Setoli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_hentas",
+          "kode": "62.07.10.2003",
+          "nama": "Tumbang Hentas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_langkai",
+          "kode": "62.07.10.2004",
+          "nama": "Tumbang Langkai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_salau",
+          "kode": "62.07.10.2005",
+          "nama": "Tumbang Salau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumbang_gugup",
+          "kode": "62.07.10.2006",
+          "nama": "Tumbang Gugup",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rangkang_munduk",
+          "kode": "62.07.10.2007",
+          "nama": "Rangkang Munduk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_tukal",
+          "kode": "62.07.10.2008",
+          "nama": "Tanjung Tukal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rantau_betung",
+          "kode": "62.07.10.2009",
+          "nama": "Rantau Betung",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

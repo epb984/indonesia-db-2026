@@ -1,0 +1,812 @@
+{
+  "provinsi": {
+    "key": "nusa_tenggara_timur",
+    "kode": "53",
+    "nama": "Nusa Tenggara Timur"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_rote_ndao",
+    "kode": "53.14",
+    "nama": "Kabupaten Rote Ndao",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 11,
+    "jumlah_desa": 112,
+    "jumlah_kelurahan": 7,
+    "jumlah_desa_kelurahan": 119
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_rote_barat_daya",
+      "kode": "53.14.01",
+      "nama": "Rote Barat Daya",
+      "desa_kelurahan": [
+        {
+          "key": "desa_oeseli",
+          "kode": "53.14.01.2005",
+          "nama": "Oeseli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oebou",
+          "kode": "53.14.01.2006",
+          "nama": "Oebou",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lalukoen",
+          "kode": "53.14.01.2007",
+          "nama": "Lalukoen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oehandi",
+          "kode": "53.14.01.2008",
+          "nama": "Oehandi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oetefu",
+          "kode": "53.14.01.2009",
+          "nama": "Oetefu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batutua",
+          "kode": "53.14.01.2010",
+          "nama": "Batutua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_meoain",
+          "kode": "53.14.01.2011",
+          "nama": "Meoain",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oebafok",
+          "kode": "53.14.01.2012",
+          "nama": "Oebafok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oebatu",
+          "kode": "53.14.01.2013",
+          "nama": "Oebatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mbokak",
+          "kode": "53.14.01.2014",
+          "nama": "Mbokak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lekik",
+          "kode": "53.14.01.2015",
+          "nama": "Lekik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dolasi",
+          "kode": "53.14.01.2016",
+          "nama": "Dolasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oelasin",
+          "kode": "53.14.01.2017",
+          "nama": "Oelasin",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_landu",
+          "kode": "53.14.01.2018",
+          "nama": "Landu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lentera",
+          "kode": "53.14.01.2019",
+          "nama": "Lentera",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sanggandolu",
+          "kode": "53.14.01.2020",
+          "nama": "Sanggandolu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sakubatun",
+          "kode": "53.14.01.2021",
+          "nama": "Sakubatun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fuafuni",
+          "kode": "53.14.01.2022",
+          "nama": "Fuafuni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dalek_esa",
+          "kode": "53.14.01.2023",
+          "nama": "Dalek Esa",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rote_barat_laut",
+      "kode": "53.14.02",
+      "nama": "Rote Barat Laut",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_busalangga",
+          "kode": "53.14.02.1008",
+          "nama": "Busalangga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_temas",
+          "kode": "53.14.02.2004",
+          "nama": "Temas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_modosinal",
+          "kode": "53.14.02.2007",
+          "nama": "Modosinal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_netenaen",
+          "kode": "53.14.02.2009",
+          "nama": "Netenaen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ingguinak",
+          "kode": "53.14.02.2012",
+          "nama": "Ingguinak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oetutulu",
+          "kode": "53.14.02.2013",
+          "nama": "Oetutulu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daudolu",
+          "kode": "53.14.02.2014",
+          "nama": "Daudolu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tualima",
+          "kode": "53.14.02.2017",
+          "nama": "Tualima",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hundihuk",
+          "kode": "53.14.02.2019",
+          "nama": "Hundihuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saindule",
+          "kode": "53.14.02.2021",
+          "nama": "Saindule",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_busalangga_timur",
+          "kode": "53.14.02.2025",
+          "nama": "Busalangga Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_busalangga_barat",
+          "kode": "53.14.02.2026",
+          "nama": "Busalangga Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lobalain",
+      "kode": "53.14.03",
+      "nama": "Lobalain",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_namodale",
+          "kode": "53.14.03.1001",
+          "nama": "Namodale",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mokdale",
+          "kode": "53.14.03.1009",
+          "nama": "Mokdale",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_metina",
+          "kode": "53.14.03.1011",
+          "nama": "Metina",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_kuli",
+          "kode": "53.14.03.2002",
+          "nama": "Kuli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bebalain",
+          "kode": "53.14.03.2003",
+          "nama": "Bebalain",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kolobolon",
+          "kode": "53.14.03.2004",
+          "nama": "Kolobolon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_helebeik",
+          "kode": "53.14.03.2005",
+          "nama": "Helebeik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sanggaoen",
+          "kode": "53.14.03.2006",
+          "nama": "Sanggaoen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_holoama",
+          "kode": "53.14.03.2007",
+          "nama": "Holoama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuanatuk",
+          "kode": "53.14.03.2008",
+          "nama": "Tuanatuk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oelunggu",
+          "kode": "53.14.03.2010",
+          "nama": "Oelunggu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oematamboli",
+          "kode": "53.14.03.2012",
+          "nama": "Oematamboli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suelain",
+          "kode": "53.14.03.2013",
+          "nama": "Suelain",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baadale",
+          "kode": "53.14.03.2014",
+          "nama": "Baadale",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lekunik",
+          "kode": "53.14.03.2015",
+          "nama": "Lekunik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_loleoen",
+          "kode": "53.14.03.2016",
+          "nama": "Loleoen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kuli_aisele",
+          "kode": "53.14.03.2017",
+          "nama": "Kuli Aisele",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oeleka",
+          "kode": "53.14.03.2018",
+          "nama": "Oeleka",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rote_tengah",
+      "kode": "53.14.04",
+      "nama": "Rote Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_onatali",
+          "kode": "53.14.04.1002",
+          "nama": "Onatali",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_maubesi",
+          "kode": "53.14.04.2001",
+          "nama": "Maubesi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nggodimeda",
+          "kode": "53.14.04.2003",
+          "nama": "Nggodimeda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_limakoli",
+          "kode": "53.14.04.2004",
+          "nama": "Limakoli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lidamanu",
+          "kode": "53.14.04.2005",
+          "nama": "Lidamanu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_suebela",
+          "kode": "53.14.04.2010",
+          "nama": "Suebela",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lidabesi",
+          "kode": "53.14.04.2011",
+          "nama": "Lidabesi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siomeda",
+          "kode": "53.14.04.2013",
+          "nama": "Siomeda",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pantai_baru",
+      "kode": "53.14.05",
+      "nama": "Pantai Baru",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_olafulihaa",
+          "kode": "53.14.05.1009",
+          "nama": "Olafulihaa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_nusakdale",
+          "kode": "53.14.05.2001",
+          "nama": "Nusakdale",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batulilok",
+          "kode": "53.14.05.2002",
+          "nama": "Batulilok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lenupetu",
+          "kode": "53.14.05.2003",
+          "nama": "Lenupetu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sonimanu",
+          "kode": "53.14.05.2004",
+          "nama": "Sonimanu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oebau",
+          "kode": "53.14.05.2005",
+          "nama": "Oebau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oeledo",
+          "kode": "53.14.05.2006",
+          "nama": "Oeledo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keoen",
+          "kode": "53.14.05.2007",
+          "nama": "Keoen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_edalode",
+          "kode": "53.14.05.2008",
+          "nama": "Edalode",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tungganamo",
+          "kode": "53.14.05.2010",
+          "nama": "Tungganamo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tesa_bela",
+          "kode": "53.14.05.2011",
+          "nama": "Tesa Bela",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lekona",
+          "kode": "53.14.05.2012",
+          "nama": "Lekona",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oenggae",
+          "kode": "53.14.05.2013",
+          "nama": "Oenggae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fatelilo",
+          "kode": "53.14.05.2014",
+          "nama": "Fatelilo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ofalangga",
+          "kode": "53.14.05.2015",
+          "nama": "Ofalangga",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rote_timur",
+      "kode": "53.14.06",
+      "nama": "Rote Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_londalusi",
+          "kode": "53.14.06.1004",
+          "nama": "Londalusi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_mukekuku",
+          "kode": "53.14.06.2001",
+          "nama": "Mukekuku",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_faifua",
+          "kode": "53.14.06.2002",
+          "nama": "Faifua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hundihopo",
+          "kode": "53.14.06.2003",
+          "nama": "Hundihopo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_serubeba",
+          "kode": "53.14.06.2005",
+          "nama": "Serubeba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lakamola",
+          "kode": "53.14.06.2006",
+          "nama": "Lakamola",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matasio",
+          "kode": "53.14.06.2007",
+          "nama": "Matasio",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pengodua",
+          "kode": "53.14.06.2014",
+          "nama": "Pengodua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batefalu",
+          "kode": "53.14.06.2015",
+          "nama": "Batefalu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_papela",
+          "kode": "53.14.06.2016",
+          "nama": "Papela",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matanae",
+          "kode": "53.14.06.2017",
+          "nama": "Matanae",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rote_barat",
+      "kode": "53.14.07",
+      "nama": "Rote Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sedeoen",
+          "kode": "53.14.07.2001",
+          "nama": "Sedeoen",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nemberala",
+          "kode": "53.14.07.2002",
+          "nama": "Nemberala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oenggaut",
+          "kode": "53.14.07.2003",
+          "nama": "Oenggaut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bo_a",
+          "kode": "53.14.07.2004",
+          "nama": "Bo'a",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oenitas",
+          "kode": "53.14.07.2005",
+          "nama": "Oenitas",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oelolot",
+          "kode": "53.14.07.2006",
+          "nama": "Oelolot",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mbueain",
+          "kode": "53.14.07.2007",
+          "nama": "Mbueain",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rote_selatan",
+      "kode": "53.14.08",
+      "nama": "Rote Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_lenguselu",
+          "kode": "53.14.08.2001",
+          "nama": "Lenguselu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daleholu",
+          "kode": "53.14.08.2002",
+          "nama": "Daleholu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dodaek",
+          "kode": "53.14.08.2003",
+          "nama": "Dodaek",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tebole",
+          "kode": "53.14.08.2004",
+          "nama": "Tebole",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_inaoe",
+          "kode": "53.14.08.2005",
+          "nama": "Inaoe",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nggelodae",
+          "kode": "53.14.08.2006",
+          "nama": "Nggelodae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pilasue",
+          "kode": "53.14.08.2007",
+          "nama": "Pilasue",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ndao_nuse",
+      "kode": "53.14.09",
+      "nama": "Ndao Nuse",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mbali_lendeiki",
+          "kode": "53.14.09.2001",
+          "nama": "Mbali Lendeiki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_anarae",
+          "kode": "53.14.09.2002",
+          "nama": "Anarae",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mbiu_lombo",
+          "kode": "53.14.09.2003",
+          "nama": "Mbiu Lombo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nuse",
+          "kode": "53.14.09.2004",
+          "nama": "Nuse",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ndaonuse",
+          "kode": "53.14.09.2005",
+          "nama": "Ndaonuse",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_landu_leko",
+      "kode": "53.14.10",
+      "nama": "Landu Leko",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bolatena",
+          "kode": "53.14.10.2001",
+          "nama": "Bolatena",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lifuleo",
+          "kode": "53.14.10.2002",
+          "nama": "Lifuleo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sotimori",
+          "kode": "53.14.10.2003",
+          "nama": "Sotimori",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daeurendale",
+          "kode": "53.14.10.2004",
+          "nama": "Daeurendale",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_daiama",
+          "kode": "53.14.10.2005",
+          "nama": "Daiama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pukuafu",
+          "kode": "53.14.10.2006",
+          "nama": "Pukuafu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tena_lai",
+          "kode": "53.14.10.2007",
+          "nama": "Tena Lai",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_loaholu",
+      "kode": "53.14.11",
+      "nama": "Loaholu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_oelua",
+          "kode": "53.14.11.2001",
+          "nama": "Oelua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_holulai",
+          "kode": "53.14.11.2002",
+          "nama": "Holulai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tolama",
+          "kode": "53.14.11.2003",
+          "nama": "Tolama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oebole",
+          "kode": "53.14.11.2004",
+          "nama": "Oebole",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tasilo",
+          "kode": "53.14.11.2005",
+          "nama": "Tasilo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_boni",
+          "kode": "53.14.11.2006",
+          "nama": "Boni",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balaoli",
+          "kode": "53.14.11.2007",
+          "nama": "Balaoli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oebela",
+          "kode": "53.14.11.2008",
+          "nama": "Oebela",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lidor",
+          "kode": "53.14.11.2009",
+          "nama": "Lidor",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mundek",
+          "kode": "53.14.11.2010",
+          "nama": "Mundek",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

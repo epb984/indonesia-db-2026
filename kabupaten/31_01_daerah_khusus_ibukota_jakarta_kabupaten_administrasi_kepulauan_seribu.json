@@ -1,0 +1,71 @@
+{
+  "provinsi": {
+    "key": "dki_jakarta",
+    "kode": "31",
+    "nama": "Daerah Khusus Ibukota Jakarta"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_administrasi_kepulauan_seribu",
+    "kode": "31.01",
+    "nama": "Kabupaten Administrasi Kepulauan Seribu",
+    "tipe": "kabupaten_administrasi"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 2,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 6,
+    "jumlah_desa_kelurahan": 6
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_kepulauan_seribu_utara",
+      "kode": "31.01.01",
+      "nama": "Kepulauan Seribu Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pulau_panggang",
+          "kode": "31.01.01.1001",
+          "nama": "Pulau Panggang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pulau_kelapa",
+          "kode": "31.01.01.1002",
+          "nama": "Pulau Kelapa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pulau_harapan",
+          "kode": "31.01.01.1003",
+          "nama": "Pulau Harapan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kepulauan_seribu_selatan",
+      "kode": "31.01.02",
+      "nama": "Kepulauan Seribu Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pulau_untung_jawa",
+          "kode": "31.01.02.1001",
+          "nama": "Pulau Untung Jawa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pulau_tidung",
+          "kode": "31.01.02.1002",
+          "nama": "Pulau Tidung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pulau_pari",
+          "kode": "31.01.02.1003",
+          "nama": "Pulau Pari",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

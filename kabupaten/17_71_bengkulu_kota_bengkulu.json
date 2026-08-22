@@ -1,0 +1,486 @@
+{
+  "provinsi": {
+    "key": "bengkulu",
+    "kode": "17",
+    "nama": "Bengkulu"
+  },
+  "kabupaten_kota": {
+    "key": "kota_bengkulu",
+    "kode": "17.71",
+    "nama": "Kota Bengkulu",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 9,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 67,
+    "jumlah_desa_kelurahan": 67
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_selebar",
+      "kode": "17.71.01",
+      "nama": "Selebar",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pagar_dewa",
+          "kode": "17.71.01.1001",
+          "nama": "Pagar Dewa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukarami",
+          "kode": "17.71.01.1002",
+          "nama": "Sukarami",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pekan_sabtu",
+          "kode": "17.71.01.1003",
+          "nama": "Pekan Sabtu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bumu_ayu",
+          "kode": "17.71.01.1004",
+          "nama": "Bumu Ayu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_betungan",
+          "kode": "17.71.01.1005",
+          "nama": "Betungan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumur_dewa",
+          "kode": "17.71.01.1006",
+          "nama": "Sumur Dewa",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gading_cempaka",
+      "kode": "17.71.02",
+      "nama": "Gading Cempaka",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_padang_harapan",
+          "kode": "17.71.02.1001",
+          "nama": "Padang Harapan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jalan_gedang",
+          "kode": "17.71.02.1002",
+          "nama": "Jalan Gedang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sidomulyo",
+          "kode": "17.71.02.1021",
+          "nama": "Sidomulyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lingkar_barat",
+          "kode": "17.71.02.1024",
+          "nama": "Lingkar Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cempaka_permai",
+          "kode": "17.71.02.1027",
+          "nama": "Cempaka Permai",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_teluk_segara",
+      "kode": "17.71.03",
+      "nama": "Teluk Segara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_berkas",
+          "kode": "17.71.03.1001",
+          "nama": "Berkas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_baru",
+          "kode": "17.71.03.1002",
+          "nama": "Pasar Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jitra",
+          "kode": "17.71.03.1003",
+          "nama": "Jitra",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_melintang",
+          "kode": "17.71.03.1004",
+          "nama": "Pasar Melintang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebun_roos",
+          "kode": "17.71.03.1005",
+          "nama": "Kebun Roos",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tengah_padang",
+          "kode": "17.71.03.1007",
+          "nama": "Tengah Padang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bajak",
+          "kode": "17.71.03.1008",
+          "nama": "Bajak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pondok_besi",
+          "kode": "17.71.03.1010",
+          "nama": "Pondok Besi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebun_keling",
+          "kode": "17.71.03.1011",
+          "nama": "Kebun Keling",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumur_meleleh",
+          "kode": "17.71.03.1013",
+          "nama": "Sumur Meleleh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_malabero",
+          "kode": "17.71.03.1014",
+          "nama": "Malabero",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pintu_batu",
+          "kode": "17.71.03.1018",
+          "nama": "Pintu Batu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_bali",
+          "kode": "17.71.03.1019",
+          "nama": "Kampung Bali",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_muara_bangka_hulu",
+      "kode": "17.71.04",
+      "nama": "Muara Bangka Hulu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kandang_limun",
+          "kode": "17.71.04.1001",
+          "nama": "Kandang Limun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bentiring",
+          "kode": "17.71.04.1002",
+          "nama": "Bentiring",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pematang_gubernur",
+          "kode": "17.71.04.1003",
+          "nama": "Pematang Gubernur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rawa_makmur",
+          "kode": "17.71.04.1004",
+          "nama": "Rawa Makmur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_beringin_raya",
+          "kode": "17.71.04.1005",
+          "nama": "Beringin Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bentiring_permai",
+          "kode": "17.71.04.1006",
+          "nama": "Bentiring Permai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rawa_makmur_permai",
+          "kode": "17.71.04.1007",
+          "nama": "Rawa Makmur Permai",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kampung_melayu",
+      "kode": "17.71.05",
+      "nama": "Kampung Melayu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kandang",
+          "kode": "17.71.05.1001",
+          "nama": "Kandang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kandang_mas",
+          "kode": "17.71.05.1002",
+          "nama": "Kandang Mas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teluk_sepang",
+          "kode": "17.71.05.1003",
+          "nama": "Teluk Sepang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumber_jaya",
+          "kode": "17.71.05.1004",
+          "nama": "Sumber Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padang_serai",
+          "kode": "17.71.05.1005",
+          "nama": "Padang Serai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_muara_dua",
+          "kode": "17.71.05.1006",
+          "nama": "Muara Dua",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ratu_agung",
+      "kode": "17.71.06",
+      "nama": "Ratu Agung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kebun_tebeng",
+          "kode": "17.71.06.1001",
+          "nama": "Kebun Tebeng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanah_patah",
+          "kode": "17.71.06.1002",
+          "nama": "Tanah Patah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_nusa_indah",
+          "kode": "17.71.06.1003",
+          "nama": "Nusa Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebun_beler",
+          "kode": "17.71.06.1004",
+          "nama": "Kebun Beler",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebun_kenanga",
+          "kode": "17.71.06.1005",
+          "nama": "Kebun Kenanga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sawah_lebar",
+          "kode": "17.71.06.1006",
+          "nama": "Sawah Lebar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sawah_lebar_baru",
+          "kode": "17.71.06.1007",
+          "nama": "Sawah Lebar Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lempuing",
+          "kode": "17.71.06.1008",
+          "nama": "Lempuing",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ratu_samban",
+      "kode": "17.71.07",
+      "nama": "Ratu Samban",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_padang_jati",
+          "kode": "17.71.07.1001",
+          "nama": "Padang Jati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebun_dahri",
+          "kode": "17.71.07.1002",
+          "nama": "Kebun Dahri",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_belakang_pondok",
+          "kode": "17.71.07.1003",
+          "nama": "Belakang Pondok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_penurunan",
+          "kode": "17.71.07.1004",
+          "nama": "Penurunan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_anggut_bawah",
+          "kode": "17.71.07.1005",
+          "nama": "Anggut Bawah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_anggut_atas",
+          "kode": "17.71.07.1006",
+          "nama": "Anggut Atas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_anggut_dalam",
+          "kode": "17.71.07.1007",
+          "nama": "Anggut Dalam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebun_geran",
+          "kode": "17.71.07.1008",
+          "nama": "Kebun Geran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pengantungan",
+          "kode": "17.71.07.1009",
+          "nama": "Pengantungan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sungai_serut",
+      "kode": "17.71.08",
+      "nama": "Sungai Serut",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kampung_kelawi",
+          "kode": "17.71.08.1001",
+          "nama": "Kampung Kelawi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukamerindu",
+          "kode": "17.71.08.1002",
+          "nama": "Sukamerindu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_semarang",
+          "kode": "17.71.08.1003",
+          "nama": "Semarang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_agung",
+          "kode": "17.71.08.1004",
+          "nama": "Tanjung Agung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_jaya",
+          "kode": "17.71.08.1005",
+          "nama": "Tanjung Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_surabaya",
+          "kode": "17.71.08.1006",
+          "nama": "Surabaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_bengkulu",
+          "kode": "17.71.08.1007",
+          "nama": "Pasar Bengkulu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_singaran_pati",
+      "kode": "17.71.09",
+      "nama": "Singaran Pati",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_panorama",
+          "kode": "17.71.09.1001",
+          "nama": "Panorama",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jembatan_kecil",
+          "kode": "17.71.09.1002",
+          "nama": "Jembatan Kecil",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dusun_besar",
+          "kode": "17.71.09.1003",
+          "nama": "Dusun Besar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_padang_nangka",
+          "kode": "17.71.09.1004",
+          "nama": "Padang Nangka",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_timur_indah",
+          "kode": "17.71.09.1005",
+          "nama": "Timur Indah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lingkar_timur",
+          "kode": "17.71.09.1006",
+          "nama": "Lingkar Timur",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

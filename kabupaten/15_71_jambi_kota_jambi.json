@@ -1,0 +1,506 @@
+{
+  "provinsi": {
+    "key": "jambi",
+    "kode": "15",
+    "nama": "Jambi"
+  },
+  "kabupaten_kota": {
+    "key": "kota_jambi",
+    "kode": "15.71",
+    "nama": "Kota Jambi",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 11,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 68,
+    "jumlah_desa_kelurahan": 68
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_telanaipura",
+      "kode": "15.71.01",
+      "nama": "Telanaipura",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_simpang_iv_sipin",
+          "kode": "15.71.01.1001",
+          "nama": "Simpang IV Sipin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_buluran_kenali",
+          "kode": "15.71.01.1002",
+          "nama": "Buluran Kenali",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teluk_kenali",
+          "kode": "15.71.01.1003",
+          "nama": "Teluk Kenali",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_telanaipura",
+          "kode": "15.71.01.1004",
+          "nama": "Telanaipura",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_penyengat_rendah",
+          "kode": "15.71.01.1010",
+          "nama": "Penyengat Rendah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pematang_sulur",
+          "kode": "15.71.01.1011",
+          "nama": "Pematang Sulur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_aur_kenali",
+          "kode": "15.71.01.1012",
+          "nama": "Aur Kenali",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jambi_selatan",
+      "kode": "15.71.02",
+      "nama": "Jambi Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pasir_putih",
+          "kode": "15.71.02.1002",
+          "nama": "Pasir Putih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tambak_sari",
+          "kode": "15.71.02.1003",
+          "nama": "Tambak Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_thehok",
+          "kode": "15.71.02.1004",
+          "nama": "Thehok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wijaya_pura",
+          "kode": "15.71.02.1005",
+          "nama": "Wijaya Pura",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pakuan_baru",
+          "kode": "15.71.02.1006",
+          "nama": "Pakuan Baru",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jambi_timur",
+      "kode": "15.71.03",
+      "nama": "Jambi Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sijenjang",
+          "kode": "15.71.03.1001",
+          "nama": "Sijenjang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kasang_jaya",
+          "kode": "15.71.03.1002",
+          "nama": "Kasang Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_talang_banjar",
+          "kode": "15.71.03.1003",
+          "nama": "Talang Banjar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_budiman",
+          "kode": "15.71.03.1004",
+          "nama": "Budiman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sulanjana",
+          "kode": "15.71.03.1005",
+          "nama": "Sulanjana",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kasang",
+          "kode": "15.71.03.1006",
+          "nama": "Kasang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_sari",
+          "kode": "15.71.03.1007",
+          "nama": "Tanjung Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rajawali",
+          "kode": "15.71.03.1008",
+          "nama": "Rajawali",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_pinang",
+          "kode": "15.71.03.1010",
+          "nama": "Tanjung Pinang",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pasar_jambi",
+      "kode": "15.71.04",
+      "nama": "Pasar Jambi",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_beringin",
+          "kode": "15.71.04.1001",
+          "nama": "Beringin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_orang_kayo_hitam",
+          "kode": "15.71.04.1002",
+          "nama": "Orang Kayo Hitam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_jambi",
+          "kode": "15.71.04.1003",
+          "nama": "Pasar Jambi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_asam",
+          "kode": "15.71.04.1004",
+          "nama": "Sungai Asam",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pelayangan",
+      "kode": "15.71.05",
+      "nama": "Pelayangan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_arab_melayu",
+          "kode": "15.71.05.1001",
+          "nama": "Arab Melayu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mudung_laut",
+          "kode": "15.71.05.1002",
+          "nama": "Mudung Laut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jelmu",
+          "kode": "15.71.05.1003",
+          "nama": "Jelmu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tengah",
+          "kode": "15.71.05.1004",
+          "nama": "Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tahtul_yaman",
+          "kode": "15.71.05.1005",
+          "nama": "Tahtul Yaman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_johor",
+          "kode": "15.71.05.1006",
+          "nama": "Tanjung Johor",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_danau_teluk",
+      "kode": "15.71.06",
+      "nama": "Danau Teluk",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pasir_panjang",
+          "kode": "15.71.06.1001",
+          "nama": "Pasir Panjang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_raden",
+          "kode": "15.71.06.1002",
+          "nama": "Tanjung Raden",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_olak_kemang",
+          "kode": "15.71.06.1003",
+          "nama": "Olak Kemang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_pasir",
+          "kode": "15.71.06.1004",
+          "nama": "Tanjung Pasir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ulu_gedong",
+          "kode": "15.71.06.1005",
+          "nama": "Ulu Gedong",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kota_baru",
+      "kode": "15.71.07",
+      "nama": "Kota Baru",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_suka_karya",
+          "kode": "15.71.07.1001",
+          "nama": "Suka Karya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_simpang_iii_sipin",
+          "kode": "15.71.07.1002",
+          "nama": "Simpang III Sipin",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_paal_lima",
+          "kode": "15.71.07.1004",
+          "nama": "Paal Lima",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kenali_asam_bawah",
+          "kode": "15.71.07.1005",
+          "nama": "Kenali Asam Bawah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kenali_asam_atas",
+          "kode": "15.71.07.1006",
+          "nama": "Kenali Asam Atas",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_talang_gulo",
+          "kode": "15.71.07.1011",
+          "nama": "Talang Gulo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kenali_asam",
+          "kode": "15.71.07.1012",
+          "nama": "Kenali Asam",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jelutung",
+      "kode": "15.71.08",
+      "nama": "Jelutung",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_talang_jauh",
+          "kode": "15.71.08.1001",
+          "nama": "Talang Jauh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cempaka_putih",
+          "kode": "15.71.08.1002",
+          "nama": "Cempaka Putih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebun_handil",
+          "kode": "15.71.08.1003",
+          "nama": "Kebun Handil",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lebak_bandung",
+          "kode": "15.71.08.1004",
+          "nama": "Lebak Bandung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_payo_lebar",
+          "kode": "15.71.08.1005",
+          "nama": "Payo Lebar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jelutung",
+          "kode": "15.71.08.1006",
+          "nama": "Jelutung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_handil_jaya",
+          "kode": "15.71.08.1007",
+          "nama": "Handil Jaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_alam_barajo",
+      "kode": "15.71.09",
+      "nama": "Alam Barajo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kenali_besar",
+          "kode": "15.71.09.1001",
+          "nama": "Kenali Besar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rawa_sari",
+          "kode": "15.71.09.1002",
+          "nama": "Rawa Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mayang_mangurai",
+          "kode": "15.71.09.1003",
+          "nama": "Mayang Mangurai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bagan_pete",
+          "kode": "15.71.09.1004",
+          "nama": "Bagan Pete",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_beliung",
+          "kode": "15.71.09.1005",
+          "nama": "Beliung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_simpang_rimbo",
+          "kode": "15.71.09.1006",
+          "nama": "Simpang Rimbo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pinang_merah",
+          "kode": "15.71.09.1007",
+          "nama": "Pinang Merah",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_danau_sipin",
+      "kode": "15.71.10",
+      "nama": "Danau Sipin",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sungai_putri",
+          "kode": "15.71.10.1001",
+          "nama": "Sungai Putri",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_murni",
+          "kode": "15.71.10.1002",
+          "nama": "Murni",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_legok",
+          "kode": "15.71.10.1003",
+          "nama": "Legok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_selamat",
+          "kode": "15.71.10.1004",
+          "nama": "Selamat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_solok_sipin",
+          "kode": "15.71.10.1005",
+          "nama": "Solok Sipin",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_paal_merah",
+      "kode": "15.71.11",
+      "nama": "Paal Merah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_talang_bakung",
+          "kode": "15.71.11.1001",
+          "nama": "Talang Bakung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_payo_selincah",
+          "kode": "15.71.11.1002",
+          "nama": "Payo Selincah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_eka_jaya",
+          "kode": "15.71.11.1003",
+          "nama": "Eka Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lingkar_selatan",
+          "kode": "15.71.11.1004",
+          "nama": "Lingkar Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_paal_merah",
+          "kode": "15.71.11.1005",
+          "nama": "Paal Merah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bakung_jaya",
+          "kode": "15.71.11.1006",
+          "nama": "Bakung Jaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

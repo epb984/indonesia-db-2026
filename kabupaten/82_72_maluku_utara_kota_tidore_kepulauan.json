@@ -1,0 +1,611 @@
+{
+  "provinsi": {
+    "key": "maluku_utara",
+    "kode": "82",
+    "nama": "Maluku Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kota_tidore_kepulauan",
+    "kode": "82.72",
+    "nama": "Kota Tidore Kepulauan",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 8,
+    "jumlah_desa": 49,
+    "jumlah_kelurahan": 40,
+    "jumlah_desa_kelurahan": 89
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_tidore",
+      "kode": "82.72.01",
+      "nama": "Tidore",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_soasio",
+          "kode": "82.72.01.1001",
+          "nama": "Soasio",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gamtufkange",
+          "kode": "82.72.01.1002",
+          "nama": "Gamtufkange",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_indonesiana",
+          "kode": "82.72.01.1003",
+          "nama": "Indonesiana",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_seli",
+          "kode": "82.72.01.1005",
+          "nama": "Seli",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_soadara",
+          "kode": "82.72.01.1006",
+          "nama": "Soadara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_topo",
+          "kode": "82.72.01.1007",
+          "nama": "Topo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gurabunga",
+          "kode": "82.72.01.1008",
+          "nama": "Gurabunga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_goto",
+          "kode": "82.72.01.1012",
+          "nama": "Goto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tomagoba",
+          "kode": "82.72.01.1013",
+          "nama": "Tomagoba",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_folarora",
+          "kode": "82.72.01.1014",
+          "nama": "Folarora",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_topo_tiga",
+          "kode": "82.72.01.1015",
+          "nama": "Topo Tiga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tambula",
+          "kode": "82.72.01.1016",
+          "nama": "Tambula",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tuguwaji",
+          "kode": "82.72.01.1017",
+          "nama": "Tuguwaji",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_oba_utara",
+      "kode": "82.72.02",
+      "nama": "Oba Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_guraping",
+          "kode": "82.72.02.1002",
+          "nama": "Guraping",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sofifi",
+          "kode": "82.72.02.1003",
+          "nama": "Sofifi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_kaiyasa",
+          "kode": "82.72.02.2001",
+          "nama": "Kaiyasa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_oba",
+          "kode": "82.72.02.2005",
+          "nama": "Oba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_somahode",
+          "kode": "82.72.02.2006",
+          "nama": "Somahode",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ake_kolano",
+          "kode": "82.72.02.2007",
+          "nama": "Ake Kolano",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_balbar",
+          "kode": "82.72.02.2009",
+          "nama": "Balbar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bukit_durian",
+          "kode": "82.72.02.2010",
+          "nama": "Bukit Durian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_galala",
+          "kode": "82.72.02.2011",
+          "nama": "Galala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ampera",
+          "kode": "82.72.02.2012",
+          "nama": "Ampera",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kusu",
+          "kode": "82.72.02.2013",
+          "nama": "Kusu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_garojou",
+          "kode": "82.72.02.2014",
+          "nama": "Garojou",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gosale",
+          "kode": "82.72.02.2015",
+          "nama": "Gosale",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_oba",
+      "kode": "82.72.03",
+      "nama": "Oba",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_payahe",
+          "kode": "82.72.03.1004",
+          "nama": "Payahe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_woda",
+          "kode": "82.72.03.2001",
+          "nama": "Woda",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gita",
+          "kode": "82.72.03.2002",
+          "nama": "Gita",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toseho",
+          "kode": "82.72.03.2003",
+          "nama": "Toseho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kususinopa",
+          "kode": "82.72.03.2005",
+          "nama": "Kususinopa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bale",
+          "kode": "82.72.03.2008",
+          "nama": "Bale",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_koli",
+          "kode": "82.72.03.2009",
+          "nama": "Koli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kosa",
+          "kode": "82.72.03.2010",
+          "nama": "Kosa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tului",
+          "kode": "82.72.03.2011",
+          "nama": "Tului",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_todapa",
+          "kode": "82.72.03.2012",
+          "nama": "Todapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talasi",
+          "kode": "82.72.03.2013",
+          "nama": "Talasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sigela_yef",
+          "kode": "82.72.03.2014",
+          "nama": "Sigela Yef",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talagamori",
+          "kode": "82.72.03.2015",
+          "nama": "Talagamori",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tidore_selatan",
+      "kode": "82.72.04",
+      "nama": "Tidore Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_toloa",
+          "kode": "82.72.04.1001",
+          "nama": "Toloa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dokiri",
+          "kode": "82.72.04.1002",
+          "nama": "Dokiri",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tuguiha",
+          "kode": "82.72.04.1003",
+          "nama": "Tuguiha",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tomalou",
+          "kode": "82.72.04.1004",
+          "nama": "Tomalou",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gurabati",
+          "kode": "82.72.04.1005",
+          "nama": "Gurabati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tongowai",
+          "kode": "82.72.04.1006",
+          "nama": "Tongowai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_mare_kofo",
+          "kode": "82.72.04.2007",
+          "nama": "Mare Kofo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mare_gam",
+          "kode": "82.72.04.2008",
+          "nama": "Mare Gam",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tidore_utara",
+      "kode": "82.72.05",
+      "nama": "Tidore Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_rum",
+          "kode": "82.72.05.1001",
+          "nama": "Rum",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_fobaharu",
+          "kode": "82.72.05.1002",
+          "nama": "Fobaharu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jaya",
+          "kode": "82.72.05.1003",
+          "nama": "Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ome",
+          "kode": "82.72.05.1004",
+          "nama": "Ome",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mareku",
+          "kode": "82.72.05.1005",
+          "nama": "Mareku",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_afa_afa",
+          "kode": "82.72.05.1006",
+          "nama": "Afa Afa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bobo",
+          "kode": "82.72.05.1008",
+          "nama": "Bobo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gubu_kusuma",
+          "kode": "82.72.05.1009",
+          "nama": "Gubu Kusuma",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sirongo_folaraha",
+          "kode": "82.72.05.1010",
+          "nama": "Sirongo Folaraha",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_rum_balibunga",
+          "kode": "82.72.05.1011",
+          "nama": "Rum Balibunga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_maitara",
+          "kode": "82.72.05.2007",
+          "nama": "Maitara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maitara_selatan",
+          "kode": "82.72.05.2012",
+          "nama": "Maitara Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maitara_utara",
+          "kode": "82.72.05.2013",
+          "nama": "Maitara Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maitara_tengah",
+          "kode": "82.72.05.2014",
+          "nama": "Maitara Tengah",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_oba_tengah",
+      "kode": "82.72.06",
+      "nama": "Oba Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_akelamo",
+          "kode": "82.72.06.1001",
+          "nama": "Akelamo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lola",
+          "kode": "82.72.06.2002",
+          "nama": "Lola",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aketobololo",
+          "kode": "82.72.06.2003",
+          "nama": "Aketobololo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aketobatu",
+          "kode": "82.72.06.2004",
+          "nama": "Aketobatu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_akedotilou",
+          "kode": "82.72.06.2005",
+          "nama": "Akedotilou",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_akeguraci",
+          "kode": "82.72.06.2006",
+          "nama": "Akeguraci",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_akesai",
+          "kode": "82.72.06.2007",
+          "nama": "Akesai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_togeme",
+          "kode": "82.72.06.2008",
+          "nama": "Togeme",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tadupi",
+          "kode": "82.72.06.2009",
+          "nama": "Tadupi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_beringin_jaya",
+          "kode": "82.72.06.2010",
+          "nama": "Beringin Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tauno",
+          "kode": "82.72.06.2011",
+          "nama": "Tauno",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_fanaha",
+          "kode": "82.72.06.2012",
+          "nama": "Fanaha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_yehu",
+          "kode": "82.72.06.2013",
+          "nama": "Yehu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siokona",
+          "kode": "82.72.06.2014",
+          "nama": "Siokona",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_oba_selatan",
+      "kode": "82.72.07",
+      "nama": "Oba Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_maidi",
+          "kode": "82.72.07.2001",
+          "nama": "Maidi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lifofa",
+          "kode": "82.72.07.2002",
+          "nama": "Lifofa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hager",
+          "kode": "82.72.07.2003",
+          "nama": "Hager",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wama",
+          "kode": "82.72.07.2004",
+          "nama": "Wama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selamalofo",
+          "kode": "82.72.07.2005",
+          "nama": "Selamalofo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tagalaya",
+          "kode": "82.72.07.2006",
+          "nama": "Tagalaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nuku",
+          "kode": "82.72.07.2007",
+          "nama": "Nuku",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tidore_timur",
+      "kode": "82.72.08",
+      "nama": "Tidore Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mafututu",
+          "kode": "82.72.08.1001",
+          "nama": "Mafututu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tosa",
+          "kode": "82.72.08.1002",
+          "nama": "Tosa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dowora",
+          "kode": "82.72.08.1003",
+          "nama": "Dowora",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalaodi",
+          "kode": "82.72.08.1004",
+          "nama": "Kalaodi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cobodoe",
+          "kode": "82.72.08.1005",
+          "nama": "Cobodoe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_doyado",
+          "kode": "82.72.08.1006",
+          "nama": "Doyado",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jiko_cobo",
+          "kode": "82.72.08.1007",
+          "nama": "Jiko Cobo",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

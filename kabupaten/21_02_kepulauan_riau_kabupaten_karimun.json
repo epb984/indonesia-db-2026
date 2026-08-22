@@ -1,0 +1,545 @@
+{
+  "provinsi": {
+    "key": "kepulauan_riau",
+    "kode": "21",
+    "nama": "Kepulauan Riau"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_karimun",
+    "kode": "21.02",
+    "nama": "Kabupaten Karimun",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 14,
+    "jumlah_desa": 42,
+    "jumlah_kelurahan": 29,
+    "jumlah_desa_kelurahan": 71
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_moro",
+      "kode": "21.02.01",
+      "nama": "Moro",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_moro",
+          "kode": "21.02.01.1003",
+          "nama": "Moro",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_moro_timur",
+          "kode": "21.02.01.1010",
+          "nama": "Moro Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_pauh",
+          "kode": "21.02.01.2004",
+          "nama": "Pauh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jang",
+          "kode": "21.02.01.2009",
+          "nama": "Jang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pulau_moro",
+          "kode": "21.02.01.2014",
+          "nama": "Pulau Moro",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kundur",
+      "kode": "21.02.02",
+      "nama": "Kundur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_batu_barat",
+          "kode": "21.02.02.1001",
+          "nama": "Tanjung Batu Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_batu_kota",
+          "kode": "21.02.02.1002",
+          "nama": "Tanjung Batu Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gading_sari",
+          "kode": "21.02.02.1009",
+          "nama": "Gading Sari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sungai_sebesi",
+          "kode": "21.02.02.2004",
+          "nama": "Sungai Sebesi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_ungar",
+          "kode": "21.02.02.2005",
+          "nama": "Sungai Ungar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lubuk",
+          "kode": "21.02.02.2006",
+          "nama": "Lubuk",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_karimun",
+      "kode": "21.02.03",
+      "nama": "Karimun",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_balai",
+          "kode": "21.02.03.1001",
+          "nama": "Tanjung Balai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teluk_air",
+          "kode": "21.02.03.1002",
+          "nama": "Teluk Air",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_lakam_timur",
+          "kode": "21.02.03.1003",
+          "nama": "Sungai Lakam Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lubuk_semut",
+          "kode": "21.02.03.1006",
+          "nama": "Lubuk Semut",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_balai_kota",
+          "kode": "21.02.03.1007",
+          "nama": "Tanjung Balai Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_lakam_barat",
+          "kode": "21.02.03.1008",
+          "nama": "Sungai Lakam Barat",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_meral",
+      "kode": "21.02.04",
+      "nama": "Meral",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_meral_kota",
+          "kode": "21.02.04.1001",
+          "nama": "Meral Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baran_barat",
+          "kode": "21.02.04.1002",
+          "nama": "Baran Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_raya",
+          "kode": "21.02.04.1003",
+          "nama": "Sungai Raya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baran_timur",
+          "kode": "21.02.04.1006",
+          "nama": "Baran Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_pasir",
+          "kode": "21.02.04.1007",
+          "nama": "Sungai Pasir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_parit_benut",
+          "kode": "21.02.04.1008",
+          "nama": "Parit Benut",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tebing",
+      "kode": "21.02.05",
+      "nama": "Tebing",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tebing",
+          "kode": "21.02.05.1001",
+          "nama": "Tebing",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_teluk_uma",
+          "kode": "21.02.05.1002",
+          "nama": "Teluk Uma",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kapling",
+          "kode": "21.02.05.1003",
+          "nama": "Kapling",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pamak",
+          "kode": "21.02.05.1004",
+          "nama": "Pamak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_harjosari",
+          "kode": "21.02.05.1008",
+          "nama": "Harjosari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_pongkar",
+          "kode": "21.02.05.2007",
+          "nama": "Pongkar",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_buru",
+      "kode": "21.02.06",
+      "nama": "Buru",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_buru",
+          "kode": "21.02.06.1001",
+          "nama": "Buru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lubuk_puding",
+          "kode": "21.02.06.1002",
+          "nama": "Lubuk Puding",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_tanjung_hutan",
+          "kode": "21.02.06.2003",
+          "nama": "Tanjung Hutan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_batu_kecil",
+          "kode": "21.02.06.2004",
+          "nama": "Tanjung Batu Kecil",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kundur_utara",
+      "kode": "21.02.07",
+      "nama": "Kundur Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_berlian_kota",
+          "kode": "21.02.07.1012",
+          "nama": "Tanjung Berlian Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sungai_ungar_utara",
+          "kode": "21.02.07.2003",
+          "nama": "Sungai Ungar Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_teluk_radang",
+          "kode": "21.02.07.2004",
+          "nama": "Teluk Radang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_perayun",
+          "kode": "21.02.07.2010",
+          "nama": "Perayun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_berlian_barat",
+          "kode": "21.02.07.2013",
+          "nama": "Tanjung Berlian Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kundur_barat",
+      "kode": "21.02.08",
+      "nama": "Kundur Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sawang",
+          "kode": "21.02.08.1001",
+          "nama": "Sawang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_sawang_selatan",
+          "kode": "21.02.08.2002",
+          "nama": "Sawang Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sawang_laut",
+          "kode": "21.02.08.2003",
+          "nama": "Sawang Laut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kundur",
+          "kode": "21.02.08.2004",
+          "nama": "Kundur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gemuruh",
+          "kode": "21.02.08.2005",
+          "nama": "Gemuruh",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_durai",
+      "kode": "21.02.09",
+      "nama": "Durai",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sanglar",
+          "kode": "21.02.09.2002",
+          "nama": "Sanglar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_kilang",
+          "kode": "21.02.09.2003",
+          "nama": "Tanjung Kilang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_semembang",
+          "kode": "21.02.09.2004",
+          "nama": "Semembang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_telaga_tujuh",
+          "kode": "21.02.09.2005",
+          "nama": "Telaga Tujuh",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_meral_barat",
+      "kode": "21.02.10",
+      "nama": "Meral Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pasir_panjang",
+          "kode": "21.02.10.1001",
+          "nama": "Pasir Panjang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_darussalam",
+          "kode": "21.02.10.1002",
+          "nama": "Darussalam",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_pangke",
+          "kode": "21.02.10.2003",
+          "nama": "Pangke",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangke_barat",
+          "kode": "21.02.10.2004",
+          "nama": "Pangke Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ungar",
+      "kode": "21.02.11",
+      "nama": "Ungar",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_alai",
+          "kode": "21.02.11.1001",
+          "nama": "Alai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_batu_limau",
+          "kode": "21.02.11.2002",
+          "nama": "Batu Limau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ngal",
+          "kode": "21.02.11.2003",
+          "nama": "Ngal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_buluh",
+          "kode": "21.02.11.2004",
+          "nama": "Sungai Buluh",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_belat",
+      "kode": "21.02.12",
+      "nama": "Belat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sebele",
+          "kode": "21.02.12.2001",
+          "nama": "Sebele",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lebuh",
+          "kode": "21.02.12.2002",
+          "nama": "Lebuh",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_penarah",
+          "kode": "21.02.12.2003",
+          "nama": "Penarah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sungai_asam",
+          "kode": "21.02.12.2004",
+          "nama": "Sungai Asam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tebias",
+          "kode": "21.02.12.2005",
+          "nama": "Tebias",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_degong",
+          "kode": "21.02.12.2006",
+          "nama": "Degong",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_selat_gelam",
+      "kode": "21.02.13",
+      "nama": "Selat Gelam",
+      "desa_kelurahan": [
+        {
+          "key": "desa_parit",
+          "kode": "21.02.13.2001",
+          "nama": "Parit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tulang",
+          "kode": "21.02.13.2002",
+          "nama": "Tulang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selat_mendaun",
+          "kode": "21.02.13.2003",
+          "nama": "Selat Mendaun",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sugie_besar",
+      "kode": "21.02.14",
+      "nama": "Sugie Besar",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sugie",
+          "kode": "21.02.14.2001",
+          "nama": "Sugie",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_niur_permai",
+          "kode": "21.02.14.2002",
+          "nama": "Niur Permai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_keban",
+          "kode": "21.02.14.2003",
+          "nama": "Keban",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rawa_jaya",
+          "kode": "21.02.14.2004",
+          "nama": "Rawa Jaya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_pelanduk",
+          "kode": "21.02.14.2005",
+          "nama": "Tanjung Pelanduk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buluh_patah",
+          "kode": "21.02.14.2006",
+          "nama": "Buluh Patah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_selat_mie",
+          "kode": "21.02.14.2007",
+          "nama": "Selat Mie",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

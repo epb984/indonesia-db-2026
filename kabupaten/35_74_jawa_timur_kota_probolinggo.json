@@ -1,0 +1,230 @@
+{
+  "provinsi": {
+    "key": "jawa_timur",
+    "kode": "35",
+    "nama": "Jawa Timur"
+  },
+  "kabupaten_kota": {
+    "key": "kota_probolinggo",
+    "kode": "35.74",
+    "nama": "Kota Probolinggo",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 5,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 29,
+    "jumlah_desa_kelurahan": 29
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_kademangan",
+      "kode": "35.74.01",
+      "nama": "Kademangan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_ketapang",
+          "kode": "35.74.01.1001",
+          "nama": "Ketapang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_triwung_lor",
+          "kode": "35.74.01.1002",
+          "nama": "Triwung Lor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_triwung_kidul",
+          "kode": "35.74.01.1003",
+          "nama": "Triwung Kidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pohsangit_kidul",
+          "kode": "35.74.01.1007",
+          "nama": "Pohsangit Kidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kademangan",
+          "kode": "35.74.01.1008",
+          "nama": "Kademangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pilang",
+          "kode": "35.74.01.1009",
+          "nama": "Pilang",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_wonoasih",
+      "kode": "35.74.02",
+      "nama": "Wonoasih",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_jrebeng_kidul",
+          "kode": "35.74.02.1001",
+          "nama": "Jrebeng Kidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pakistaji",
+          "kode": "35.74.02.1002",
+          "nama": "Pakistaji",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedunggaleng",
+          "kode": "35.74.02.1003",
+          "nama": "Kedunggaleng",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedung_asem",
+          "kode": "35.74.02.1005",
+          "nama": "Kedung Asem",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumber_taman",
+          "kode": "35.74.02.1006",
+          "nama": "Sumber Taman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wonoasih",
+          "kode": "35.74.02.1007",
+          "nama": "Wonoasih",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_mayangan",
+      "kode": "35.74.03",
+      "nama": "Mayangan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_mayangan",
+          "kode": "35.74.03.1001",
+          "nama": "Mayangan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mangunharjo",
+          "kode": "35.74.03.1002",
+          "nama": "Mangunharjo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jati",
+          "kode": "35.74.03.1004",
+          "nama": "Jati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukabumi",
+          "kode": "35.74.03.1007",
+          "nama": "Sukabumi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wiroborang",
+          "kode": "35.74.03.1010",
+          "nama": "Wiroborang",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kanigaran",
+      "kode": "35.74.04",
+      "nama": "Kanigaran",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tisnonegaran",
+          "kode": "35.74.04.1001",
+          "nama": "Tisnonegaran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukoharjo",
+          "kode": "35.74.04.1002",
+          "nama": "Sukoharjo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kanigaran",
+          "kode": "35.74.04.1003",
+          "nama": "Kanigaran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebonsari_wetan",
+          "kode": "35.74.04.1004",
+          "nama": "Kebonsari Wetan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_curahgrinting",
+          "kode": "35.74.04.1005",
+          "nama": "Curahgrinting",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebonsari_kulon",
+          "kode": "35.74.04.1006",
+          "nama": "Kebonsari Kulon",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kedopok",
+      "kode": "35.74.05",
+      "nama": "Kedopok",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_jrebeng_kulon",
+          "kode": "35.74.05.1001",
+          "nama": "Jrebeng Kulon",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kareng_lor",
+          "kode": "35.74.05.1002",
+          "nama": "Kareng Lor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sumber_wetan",
+          "kode": "35.74.05.1003",
+          "nama": "Sumber Wetan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jrebeng_lor",
+          "kode": "35.74.05.1004",
+          "nama": "Jrebeng Lor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kedopok",
+          "kode": "35.74.05.1005",
+          "nama": "Kedopok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_jrebeng_wetan",
+          "kode": "35.74.05.1006",
+          "nama": "Jrebeng Wetan",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

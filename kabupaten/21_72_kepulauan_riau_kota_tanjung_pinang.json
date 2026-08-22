@@ -1,0 +1,157 @@
+{
+  "provinsi": {
+    "key": "kepulauan_riau",
+    "kode": "21",
+    "nama": "Kepulauan Riau"
+  },
+  "kabupaten_kota": {
+    "key": "kota_tanjung_pinang",
+    "kode": "21.72",
+    "nama": "Kota Tanjung Pinang",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 4,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 18,
+    "jumlah_desa_kelurahan": 18
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_tanjung_pinang_barat",
+      "kode": "21.72.01",
+      "nama": "Tanjung Pinang Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_pinang_barat",
+          "kode": "21.72.01.1001",
+          "nama": "Tanjung Pinang Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kemboja",
+          "kode": "21.72.01.1002",
+          "nama": "Kemboja",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_baru",
+          "kode": "21.72.01.1003",
+          "nama": "Kampung Baru",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukit_cermin",
+          "kode": "21.72.01.1004",
+          "nama": "Bukit Cermin",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjung_pinang_timur",
+      "kode": "21.72.02",
+      "nama": "Tanjung Pinang Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_melayu_kota_piring",
+          "kode": "21.72.02.1001",
+          "nama": "Melayu Kota Piring",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_bulang",
+          "kode": "21.72.02.1002",
+          "nama": "Kampung Bulang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_air_raja",
+          "kode": "21.72.02.1003",
+          "nama": "Air Raja",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_batu_ix",
+          "kode": "21.72.02.1004",
+          "nama": "Batu IX",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pinang_kencana",
+          "kode": "21.72.02.1005",
+          "nama": "Pinang Kencana",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tanjung_pinang_kota",
+      "kode": "21.72.03",
+      "nama": "Tanjung Pinang Kota",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_pinang_kota",
+          "kode": "21.72.03.1001",
+          "nama": "Tanjung Pinang Kota",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_senggarang",
+          "kode": "21.72.03.1003",
+          "nama": "Senggarang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_penyengat",
+          "kode": "21.72.03.1004",
+          "nama": "Penyengat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kampung_bugis",
+          "kode": "21.72.03.1005",
+          "nama": "Kampung Bugis",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bukit_bestari",
+      "kode": "21.72.04",
+      "nama": "Bukit Bestari",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_pinang_timur",
+          "kode": "21.72.04.1001",
+          "nama": "Tanjung Pinang Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dompak",
+          "kode": "21.72.04.1002",
+          "nama": "Dompak",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_ayun_sakti",
+          "kode": "21.72.04.1003",
+          "nama": "Tanjung Ayun Sakti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sei_jang",
+          "kode": "21.72.04.1004",
+          "nama": "Sei Jang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_unggat",
+          "kode": "21.72.04.1005",
+          "nama": "Tanjung Unggat",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

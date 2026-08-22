@@ -1,0 +1,888 @@
+{
+  "provinsi": {
+    "key": "sumatera_utara",
+    "kode": "12",
+    "nama": "Sumatera Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_samosir",
+    "kode": "12.17",
+    "nama": "Kabupaten Samosir",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 9,
+    "jumlah_desa": 128,
+    "jumlah_kelurahan": 6,
+    "jumlah_desa_kelurahan": 134
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_simanindo",
+      "kode": "12.17.01",
+      "nama": "Simanindo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tuktuk_siadong",
+          "kode": "12.17.01.1016",
+          "nama": "Tuktuk Siadong",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_tomok",
+          "kode": "12.17.01.2001",
+          "nama": "Tomok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sihusapi",
+          "kode": "12.17.01.2002",
+          "nama": "Sihusapi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maduma",
+          "kode": "12.17.01.2003",
+          "nama": "Maduma",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dosroha",
+          "kode": "12.17.01.2004",
+          "nama": "Dosroha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ambarita",
+          "kode": "12.17.01.2005",
+          "nama": "Ambarita",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_martoba",
+          "kode": "12.17.01.2006",
+          "nama": "Martoba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_garoga",
+          "kode": "12.17.01.2007",
+          "nama": "Garoga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simanindo_sangkal",
+          "kode": "12.17.01.2008",
+          "nama": "Simanindo Sangkal",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cinta_dame",
+          "kode": "12.17.01.2009",
+          "nama": "Cinta Dame",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_huta_ginjang",
+          "kode": "12.17.01.2010",
+          "nama": "Huta Ginjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pardomuan",
+          "kode": "12.17.01.2011",
+          "nama": "Pardomuan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parmonangan",
+          "kode": "12.17.01.2012",
+          "nama": "Parmonangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parbalohan",
+          "kode": "12.17.01.2013",
+          "nama": "Parbalohan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjungan",
+          "kode": "12.17.01.2014",
+          "nama": "Tanjungan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simarmata",
+          "kode": "12.17.01.2015",
+          "nama": "Simarmata",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tomok_parsaoran",
+          "kode": "12.17.01.2017",
+          "nama": "Tomok Parsaoran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_marlumba",
+          "kode": "12.17.01.2018",
+          "nama": "Marlumba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simanindo",
+          "kode": "12.17.01.2019",
+          "nama": "Simanindo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_unjur",
+          "kode": "12.17.01.2020",
+          "nama": "Unjur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siallagan_pindaraya",
+          "kode": "12.17.01.2021",
+          "nama": "Siallagan Pindaraya",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_onan_runggu",
+      "kode": "12.17.02",
+      "nama": "Onan Runggu",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pakpahan",
+          "kode": "12.17.02.2001",
+          "nama": "Pakpahan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_huta_hotang",
+          "kode": "12.17.02.2002",
+          "nama": "Huta Hotang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitinjak",
+          "kode": "12.17.02.2003",
+          "nama": "Sitinjak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pardomuan",
+          "kode": "12.17.02.2004",
+          "nama": "Pardomuan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tambun_sungkean",
+          "kode": "12.17.02.2005",
+          "nama": "Tambun Sungkean",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rina_bolak",
+          "kode": "12.17.02.2006",
+          "nama": "Rina Bolak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_onan_runggu",
+          "kode": "12.17.02.2007",
+          "nama": "Onan Runggu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitamiang",
+          "kode": "12.17.02.2008",
+          "nama": "Sitamiang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_janji_matogu",
+          "kode": "12.17.02.2009",
+          "nama": "Janji Matogu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_silima_lombu",
+          "kode": "12.17.02.2010",
+          "nama": "Silima Lombu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sipira",
+          "kode": "12.17.02.2011",
+          "nama": "Sipira",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_harian",
+          "kode": "12.17.02.2012",
+          "nama": "Harian",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_nainggolan",
+      "kode": "12.17.03",
+      "nama": "Nainggolan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_parhusip_iii",
+          "kode": "12.17.03.1011",
+          "nama": "Parhusip III",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sirumahombar",
+          "kode": "12.17.03.1012",
+          "nama": "Sirumahombar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_pangaloan",
+          "kode": "12.17.03.2001",
+          "nama": "Pangaloan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutarihit",
+          "kode": "12.17.03.2002",
+          "nama": "Hutarihit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinaga_uruk_pandiangan",
+          "kode": "12.17.03.2003",
+          "nama": "Sinaga Uruk Pandiangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toguan_galung",
+          "kode": "12.17.03.2004",
+          "nama": "Toguan Galung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pananggangan",
+          "kode": "12.17.03.2005",
+          "nama": "Pananggangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasaran_parsaoran",
+          "kode": "12.17.03.2006",
+          "nama": "Pasaran Parsaoran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sipinggan_lumban_siantar",
+          "kode": "12.17.03.2007",
+          "nama": "Sipinggan Lumban Siantar",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sibonor_ompu_ratus",
+          "kode": "12.17.03.2008",
+          "nama": "Sibonor Ompu Ratus",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nainggolan",
+          "kode": "12.17.03.2009",
+          "nama": "Nainggolan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasaran_i",
+          "kode": "12.17.03.2010",
+          "nama": "Pasaran I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pananggangan_ii",
+          "kode": "12.17.03.2013",
+          "nama": "Pananggangan II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sipinggan",
+          "kode": "12.17.03.2014",
+          "nama": "Sipinggan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_janji_marapot",
+          "kode": "12.17.03.2015",
+          "nama": "Janji Marapot",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_palipi",
+      "kode": "12.17.04",
+      "nama": "Palipi",
+      "desa_kelurahan": [
+        {
+          "key": "desa_suhutnihuta_pardomuan",
+          "kode": "12.17.04.2001",
+          "nama": "Suhutnihuta Pardomuan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gorat_pallombuan",
+          "kode": "12.17.04.2002",
+          "nama": "Gorat Pallombuan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_urat_ii",
+          "kode": "12.17.04.2003",
+          "nama": "Urat II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_palipi",
+          "kode": "12.17.04.2004",
+          "nama": "Palipi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pardomuan_nauli",
+          "kode": "12.17.04.2005",
+          "nama": "Pardomuan Nauli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hatoguan",
+          "kode": "12.17.04.2006",
+          "nama": "Hatoguan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simbolon_purba",
+          "kode": "12.17.04.2007",
+          "nama": "Simbolon Purba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sigaol_simbolon",
+          "kode": "12.17.04.2008",
+          "nama": "Sigaol Simbolon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_urat_timur",
+          "kode": "12.17.04.2009",
+          "nama": "Urat Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_saor_nauli_hatoguan",
+          "kode": "12.17.04.2010",
+          "nama": "Saor Nauli Hatoguan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parsaoran_urat",
+          "kode": "12.17.04.2011",
+          "nama": "Parsaoran Urat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutaginjang",
+          "kode": "12.17.04.2012",
+          "nama": "Hutaginjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sigaol_marbun",
+          "kode": "12.17.04.2014",
+          "nama": "Sigaol Marbun",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutadame",
+          "kode": "12.17.04.2018",
+          "nama": "Hutadame",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pallombuan",
+          "kode": "12.17.04.2019",
+          "nama": "Pallombuan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pamutaran",
+          "kode": "12.17.04.2020",
+          "nama": "Pamutaran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sideak",
+          "kode": "12.17.04.2021",
+          "nama": "Sideak",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_harian",
+      "kode": "12.17.05",
+      "nama": "Harian",
+      "desa_kelurahan": [
+        {
+          "key": "desa_sosor_dolok",
+          "kode": "12.17.05.2001",
+          "nama": "Sosor Dolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_partungkonaginjang",
+          "kode": "12.17.05.2002",
+          "nama": "Partungkonaginjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hariara_pohan",
+          "kode": "12.17.05.2003",
+          "nama": "Hariara Pohan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dolok_raja",
+          "kode": "12.17.05.2004",
+          "nama": "Dolok Raja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sampur_toba",
+          "kode": "12.17.05.2006",
+          "nama": "Sampur Toba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siparmahan",
+          "kode": "12.17.05.2007",
+          "nama": "Siparmahan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_turpuk_limbong",
+          "kode": "12.17.05.2008",
+          "nama": "Turpuk Limbong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_turpuk_sagala",
+          "kode": "12.17.05.2009",
+          "nama": "Turpuk Sagala",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_turpuk_malau",
+          "kode": "12.17.05.2010",
+          "nama": "Turpuk Malau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_turpuk_sihotang",
+          "kode": "12.17.05.2011",
+          "nama": "Turpuk Sihotang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_janji_martahan",
+          "kode": "12.17.05.2012",
+          "nama": "Janji Martahan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hutagalung",
+          "kode": "12.17.05.2014",
+          "nama": "Hutagalung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hariara_pintu",
+          "kode": "12.17.05.2015",
+          "nama": "Hariara Pintu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sianjar_mula_mula",
+      "kode": "12.17.06",
+      "nama": "Sianjar Mula Mula",
+      "desa_kelurahan": [
+        {
+          "key": "desa_huta_ginjang",
+          "kode": "12.17.06.2001",
+          "nama": "Huta Ginjang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_singkam",
+          "kode": "12.17.06.2002",
+          "nama": "Singkam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_hasinggaan",
+          "kode": "12.17.06.2003",
+          "nama": "Hasinggaan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aek_sipitudai",
+          "kode": "12.17.06.2004",
+          "nama": "Aek Sipitudai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_huta_gurgur",
+          "kode": "12.17.06.2005",
+          "nama": "Huta Gurgur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sianjur_mula_mula",
+          "kode": "12.17.06.2006",
+          "nama": "Sianjur Mula Mula",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_boho",
+          "kode": "12.17.06.2007",
+          "nama": "Boho",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siboro",
+          "kode": "12.17.06.2008",
+          "nama": "Siboro",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_simarihit",
+          "kode": "12.17.06.2009",
+          "nama": "Simarihit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ginolat",
+          "kode": "12.17.06.2010",
+          "nama": "Ginolat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bonan_dolok",
+          "kode": "12.17.06.2011",
+          "nama": "Bonan Dolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_habeahan_naburahan",
+          "kode": "12.17.06.2012",
+          "nama": "Habeahan Naburahan",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ronggur_nihuta",
+      "kode": "12.17.07",
+      "nama": "Ronggur Nihuta",
+      "desa_kelurahan": [
+        {
+          "key": "desa_salaon_toba",
+          "kode": "12.17.07.2001",
+          "nama": "Salaon Toba",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lintong_nihuta",
+          "kode": "12.17.07.2002",
+          "nama": "Lintong Nihuta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salaon_tonga_tonga",
+          "kode": "12.17.07.2003",
+          "nama": "Salaon Tonga Tonga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_salaon_dolok",
+          "kode": "12.17.07.2004",
+          "nama": "Salaon Dolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ronggur_nihuta",
+          "kode": "12.17.07.2005",
+          "nama": "Ronggur Nihuta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sabungan_nihuta",
+          "kode": "12.17.07.2006",
+          "nama": "Sabungan Nihuta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_paraduan",
+          "kode": "12.17.07.2007",
+          "nama": "Paraduan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sijambur",
+          "kode": "12.17.07.2008",
+          "nama": "Sijambur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_pangururan",
+      "kode": "12.17.08",
+      "nama": "Pangururan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pasar_pangururan",
+          "kode": "12.17.08.1026",
+          "nama": "Pasar Pangururan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pintu_sona",
+          "kode": "12.17.08.1027",
+          "nama": "Pintu Sona",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_siogung_ogung",
+          "kode": "12.17.08.1028",
+          "nama": "Siogung-Ogung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_lumban_ss_dolok",
+          "kode": "12.17.08.2001",
+          "nama": "Lumban SS Dolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_ss_torua",
+          "kode": "12.17.08.2002",
+          "nama": "Lumban SS Torua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parbaba_dolok",
+          "kode": "12.17.08.2003",
+          "nama": "Parbaba Dolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_huta_tinggi",
+          "kode": "12.17.08.2004",
+          "nama": "Huta Tinggi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parhorasan",
+          "kode": "12.17.08.2005",
+          "nama": "Parhorasan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pardomuan_nauli",
+          "kode": "12.17.08.2006",
+          "nama": "Pardomuan Nauli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parsaoran_i",
+          "kode": "12.17.08.2007",
+          "nama": "Parsaoran I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rianiate",
+          "kode": "12.17.08.2008",
+          "nama": "Rianiate",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_huta_bolon",
+          "kode": "12.17.08.2009",
+          "nama": "Huta Bolon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_panampangan",
+          "kode": "12.17.08.2010",
+          "nama": "Panampangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pardugul",
+          "kode": "12.17.08.2011",
+          "nama": "Pardugul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_huta_namora",
+          "kode": "12.17.08.2012",
+          "nama": "Huta Namora",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parlondut",
+          "kode": "12.17.08.2013",
+          "nama": "Parlondut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_bunga",
+          "kode": "12.17.08.2014",
+          "nama": "Tanjung Bunga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parmonangan",
+          "kode": "12.17.08.2015",
+          "nama": "Parmonangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sait_nihuta",
+          "kode": "12.17.08.2016",
+          "nama": "Sait Nihuta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_situngkir",
+          "kode": "12.17.08.2017",
+          "nama": "Situngkir",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sianting_anting",
+          "kode": "12.17.08.2018",
+          "nama": "Sianting-Anting",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sialanguan",
+          "kode": "12.17.08.2019",
+          "nama": "Sialanguan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lumban_pinggol",
+          "kode": "12.17.08.2020",
+          "nama": "Lumban Pinggol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pardomuan_i",
+          "kode": "12.17.08.2021",
+          "nama": "Pardomuan I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sitolu_huta",
+          "kode": "12.17.08.2022",
+          "nama": "Sitolu Huta",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinabulan",
+          "kode": "12.17.08.2023",
+          "nama": "Sinabulan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_aek_nauli",
+          "kode": "12.17.08.2024",
+          "nama": "Aek Nauli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siopat_sosor",
+          "kode": "12.17.08.2025",
+          "nama": "Siopat Sosor",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sitio_tio",
+      "kode": "12.17.09",
+      "nama": "Sitio-tio",
+      "desa_kelurahan": [
+        {
+          "key": "desa_holbung",
+          "kode": "12.17.09.2001",
+          "nama": "Holbung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_janji_raja",
+          "kode": "12.17.09.2002",
+          "nama": "Janji Raja",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sabulan",
+          "kode": "12.17.09.2003",
+          "nama": "Sabulan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buntu_mauli",
+          "kode": "12.17.09.2004",
+          "nama": "Buntu Mauli",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tamba_dolok",
+          "kode": "12.17.09.2005",
+          "nama": "Tamba Dolok",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cinta_maju",
+          "kode": "12.17.09.2006",
+          "nama": "Cinta Maju",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_parsaoran",
+          "kode": "12.17.09.2007",
+          "nama": "Parsaoran",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_janji_maria",
+          "kode": "12.17.09.2008",
+          "nama": "Janji Maria",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

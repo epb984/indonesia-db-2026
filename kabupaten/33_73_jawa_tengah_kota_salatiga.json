@@ -1,0 +1,187 @@
+{
+  "provinsi": {
+    "key": "jawa_tengah",
+    "kode": "33",
+    "nama": "Jawa Tengah"
+  },
+  "kabupaten_kota": {
+    "key": "kota_salatiga",
+    "kode": "33.73",
+    "nama": "Kota Salatiga",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 4,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 23,
+    "jumlah_desa_kelurahan": 23
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sidorejo",
+      "kode": "33.73.01",
+      "nama": "Sidorejo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_blotongan",
+          "kode": "33.73.01.1001",
+          "nama": "Blotongan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sidorejo_lor",
+          "kode": "33.73.01.1002",
+          "nama": "Sidorejo Lor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_salatiga",
+          "kode": "33.73.01.1003",
+          "nama": "Salatiga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bugel",
+          "kode": "33.73.01.1004",
+          "nama": "Bugel",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kauman_kidul",
+          "kode": "33.73.01.1005",
+          "nama": "Kauman Kidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pulutan",
+          "kode": "33.73.01.1006",
+          "nama": "Pulutan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_tingkir",
+      "kode": "33.73.02",
+      "nama": "Tingkir",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kutowinangun_kidul",
+          "kode": "33.73.02.1001",
+          "nama": "Kutowinangun Kidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gendongan",
+          "kode": "33.73.02.1002",
+          "nama": "Gendongan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sidorejo_kidul",
+          "kode": "33.73.02.1003",
+          "nama": "Sidorejo Kidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalibening",
+          "kode": "33.73.02.1004",
+          "nama": "Kalibening",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tingkir_lor",
+          "kode": "33.73.02.1005",
+          "nama": "Tingkir Lor",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tingkir_tengah",
+          "kode": "33.73.02.1006",
+          "nama": "Tingkir Tengah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kutowinangun_lor",
+          "kode": "33.73.02.1007",
+          "nama": "Kutowinangun Lor",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_argomulyo",
+      "kode": "33.73.03",
+      "nama": "Argomulyo",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_noborejo",
+          "kode": "33.73.03.1001",
+          "nama": "Noborejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ledok",
+          "kode": "33.73.03.1002",
+          "nama": "Ledok",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tegalrejo",
+          "kode": "33.73.03.1003",
+          "nama": "Tegalrejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kumpulrejo",
+          "kode": "33.73.03.1004",
+          "nama": "Kumpulrejo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_randuacir",
+          "kode": "33.73.03.1005",
+          "nama": "Randuacir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_cebongan",
+          "kode": "33.73.03.1006",
+          "nama": "Cebongan",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sidomukti",
+      "kode": "33.73.04",
+      "nama": "Sidomukti",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kecandran",
+          "kode": "33.73.04.1001",
+          "nama": "Kecandran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dukuh",
+          "kode": "33.73.04.1002",
+          "nama": "Dukuh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mangunsari",
+          "kode": "33.73.04.1003",
+          "nama": "Mangunsari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalicacing",
+          "kode": "33.73.04.1004",
+          "nama": "Kalicacing",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}

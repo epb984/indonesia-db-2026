@@ -1,0 +1,333 @@
+{
+  "provinsi": {
+    "key": "sumatera_selatan",
+    "kode": "16",
+    "nama": "Sumatera Selatan"
+  },
+  "kabupaten_kota": {
+    "key": "kota_prabumulih",
+    "kode": "16.74",
+    "nama": "Kota Prabumulih",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 6,
+    "jumlah_desa": 12,
+    "jumlah_kelurahan": 33,
+    "jumlah_desa_kelurahan": 45
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_prabumulih_barat",
+      "kode": "16.74.01",
+      "nama": "Prabumulih Barat",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_prabumulih",
+          "kode": "16.74.01.1001",
+          "nama": "Prabumulih",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_patih_galung",
+          "kode": "16.74.01.1007",
+          "nama": "Patih Galung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_muntang_tapus",
+          "kode": "16.74.01.1009",
+          "nama": "Muntang Tapus",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_kemala",
+          "kode": "16.74.01.1011",
+          "nama": "Gunung Kemala",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_payuputat",
+          "kode": "16.74.01.1012",
+          "nama": "Payuputat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tebing_tanah_puteh",
+          "kode": "16.74.01.1014",
+          "nama": "Tebing Tanah Puteh",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_tanjung_telang",
+          "kode": "16.74.01.2013",
+          "nama": "Tanjung Telang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_prabumulih_timur",
+      "kode": "16.74.02",
+      "nama": "Prabumulih Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_karang_raja",
+          "kode": "16.74.02.1003",
+          "nama": "Karang Raja",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tugu_kecil",
+          "kode": "16.74.02.1004",
+          "nama": "Tugu Kecil",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_prabu_jaya",
+          "kode": "16.74.02.1005",
+          "nama": "Prabu Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_muara_dua",
+          "kode": "16.74.02.1006",
+          "nama": "Muara Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_ibul",
+          "kode": "16.74.02.1007",
+          "nama": "Gunung Ibul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_ibul_barat",
+          "kode": "16.74.02.1008",
+          "nama": "Gunung Ibul Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukajadi",
+          "kode": "16.74.02.1009",
+          "nama": "Sukajadi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karang_jaya",
+          "kode": "16.74.02.1010",
+          "nama": "Karang Jaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_muara_dua_barat",
+          "kode": "16.74.02.1011",
+          "nama": "Muara Dua Barat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_ibul_timur",
+          "kode": "16.74.02.1012",
+          "nama": "Gunung Ibul Timur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_ibul_selatan",
+          "kode": "16.74.02.1013",
+          "nama": "Gunung Ibul Selatan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_gunung_ibul_utara",
+          "kode": "16.74.02.1014",
+          "nama": "Gunung Ibul Utara",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_arimbi_jaya",
+          "kode": "16.74.02.1015",
+          "nama": "Arimbi Jaya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_cambai",
+      "kode": "16.74.03",
+      "nama": "Cambai",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_cambai",
+          "kode": "16.74.03.1001",
+          "nama": "Cambai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sindur",
+          "kode": "16.74.03.1002",
+          "nama": "Sindur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungai_medang",
+          "kode": "16.74.03.1005",
+          "nama": "Sungai Medang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_pangkul",
+          "kode": "16.74.03.2003",
+          "nama": "Pangkul",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muara_sungai",
+          "kode": "16.74.03.2004",
+          "nama": "Muara Sungai",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_rambang_kapak_tengah",
+      "kode": "16.74.04",
+      "nama": "Rambang Kapak Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tanjung_rambang",
+          "kode": "16.74.04.1001",
+          "nama": "Tanjung Rambang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_karya_mulya",
+          "kode": "16.74.04.2003",
+          "nama": "Karya Mulya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_rambang_senuling",
+          "kode": "16.74.04.2005",
+          "nama": "Rambang Senuling",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_jungai",
+          "kode": "16.74.04.2006",
+          "nama": "Jungai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_talang_batu",
+          "kode": "16.74.04.2007",
+          "nama": "Talang Batu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karangan",
+          "kode": "16.74.04.2008",
+          "nama": "Karangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_karang_bindu",
+          "kode": "16.74.04.2009",
+          "nama": "Karang Bindu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinar_rambang",
+          "kode": "16.74.04.2010",
+          "nama": "Sinar Rambang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kemang_tanduk",
+          "kode": "16.74.04.2011",
+          "nama": "Kemang Tanduk",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_prabumulih_utara",
+      "kode": "16.74.05",
+      "nama": "Prabumulih Utara",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_pasar_prabumulih_i",
+          "kode": "16.74.05.1001",
+          "nama": "Pasar Prabumulih I",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pasar_prabumulih_ii",
+          "kode": "16.74.05.1002",
+          "nama": "Pasar Prabumulih II",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_wonosari",
+          "kode": "16.74.05.1003",
+          "nama": "Wonosari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_mangga_besar",
+          "kode": "16.74.05.1004",
+          "nama": "Mangga Besar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_anak_petai",
+          "kode": "16.74.05.1005",
+          "nama": "Anak Petai",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sidomulyo",
+          "kode": "16.74.05.1006",
+          "nama": "Sidomulyo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sidogede",
+          "kode": "16.74.05.1007",
+          "nama": "Sidogede",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_prabumulih_selatan",
+      "kode": "16.74.06",
+      "nama": "Prabumulih Selatan",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_majasari",
+          "kode": "16.74.06.1001",
+          "nama": "Majasari",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanjung_raman",
+          "kode": "16.74.06.1002",
+          "nama": "Tanjung Raman",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukaraja",
+          "kode": "16.74.06.1003",
+          "nama": "Sukaraja",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_tanjung_menang",
+          "kode": "16.74.06.2004",
+          "nama": "Tanjung Menang",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

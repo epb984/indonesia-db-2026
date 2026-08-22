@@ -1,0 +1,1338 @@
+{
+  "provinsi": {
+    "key": "sulawesi_utara",
+    "kode": "71",
+    "nama": "Sulawesi Utara"
+  },
+  "kabupaten_kota": {
+    "key": "kabupaten_bolaang_mongondow",
+    "kode": "71.01",
+    "nama": "Kabupaten Bolaang Mongondow",
+    "tipe": "kabupaten"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 15,
+    "jumlah_desa": 200,
+    "jumlah_kelurahan": 2,
+    "jumlah_desa_kelurahan": 202
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_sang_tombolang",
+      "kode": "71.01.05",
+      "nama": "Sang Tombolang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ayong",
+          "kode": "71.01.05.2001",
+          "nama": "Ayong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_babo",
+          "kode": "71.01.05.2002",
+          "nama": "Babo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bolangat",
+          "kode": "71.01.05.2003",
+          "nama": "Bolangat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_maelang",
+          "kode": "71.01.05.2004",
+          "nama": "Maelang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_domisil_moonow",
+          "kode": "71.01.05.2005",
+          "nama": "Domisil Moonow",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangi",
+          "kode": "71.01.05.2006",
+          "nama": "Pangi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolanan",
+          "kode": "71.01.05.2012",
+          "nama": "Lolanan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_cempaka",
+          "kode": "71.01.05.2015",
+          "nama": "Cempaka",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_batu_merah",
+          "kode": "71.01.05.2017",
+          "nama": "Batu Merah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pasir_putih",
+          "kode": "71.01.05.2018",
+          "nama": "Pasir Putih",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangi_timur",
+          "kode": "71.01.05.2019",
+          "nama": "Pangi Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bolangat_timur",
+          "kode": "71.01.05.2020",
+          "nama": "Bolangat Timur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dumoga_barat",
+      "kode": "71.01.09",
+      "nama": "Dumoga Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_matayangan",
+          "kode": "71.01.09.2001",
+          "nama": "Matayangan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_uuan",
+          "kode": "71.01.09.2002",
+          "nama": "Uuan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ikhwan",
+          "kode": "71.01.09.2003",
+          "nama": "Ikhwan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doloduo",
+          "kode": "71.01.09.2004",
+          "nama": "Doloduo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wangga_baru",
+          "kode": "71.01.09.2005",
+          "nama": "Wangga Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toraut",
+          "kode": "71.01.09.2010",
+          "nama": "Toraut",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mekaruo",
+          "kode": "71.01.09.2011",
+          "nama": "Mekaruo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toraut_utara",
+          "kode": "71.01.09.2017",
+          "nama": "Toraut Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doloduo_satu",
+          "kode": "71.01.09.2018",
+          "nama": "Doloduo Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doloduo_dua",
+          "kode": "71.01.09.2019",
+          "nama": "Doloduo Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_doloduo_tiga",
+          "kode": "71.01.09.2020",
+          "nama": "Doloduo Tiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toraut_tengah",
+          "kode": "71.01.09.2022",
+          "nama": "Toraut Tengah",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dumoga_timur",
+      "kode": "71.01.10",
+      "nama": "Dumoga Timur",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_imandi",
+          "kode": "71.01.10.1003",
+          "nama": "Imandi",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_tonom",
+          "kode": "71.01.10.2001",
+          "nama": "Tonom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mogoyunggung",
+          "kode": "71.01.10.2002",
+          "nama": "Mogoyunggung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_modomang",
+          "kode": "71.01.10.2004",
+          "nama": "Modomang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kembang_mertha",
+          "kode": "71.01.10.2005",
+          "nama": "Kembang Mertha",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dumoga",
+          "kode": "71.01.10.2006",
+          "nama": "Dumoga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pinonobatuan",
+          "kode": "71.01.10.2013",
+          "nama": "Pinonobatuan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dumoga_ii",
+          "kode": "71.01.10.2017",
+          "nama": "Dumoga II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pinonobatuan_barat",
+          "kode": "71.01.10.2018",
+          "nama": "Pinonobatuan Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_amertha_sari",
+          "kode": "71.01.10.2019",
+          "nama": "Amertha Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kembang_sari",
+          "kode": "71.01.10.2020",
+          "nama": "Kembang Sari",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_amertha_buana",
+          "kode": "71.01.10.2021",
+          "nama": "Amertha Buana",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mogoyunggung_satu",
+          "kode": "71.01.10.2023",
+          "nama": "Mogoyunggung Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mogoyunggung_dua",
+          "kode": "71.01.10.2024",
+          "nama": "Mogoyunggung Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dumoga_tiga",
+          "kode": "71.01.10.2025",
+          "nama": "Dumoga Tiga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dumoga_empat",
+          "kode": "71.01.10.2026",
+          "nama": "Dumoga Empat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dumoga_utara",
+      "kode": "71.01.11",
+      "nama": "Dumoga Utara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_tumokang_baru",
+          "kode": "71.01.11.2001",
+          "nama": "Tumokang Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mopugad_utara",
+          "kode": "71.01.11.2002",
+          "nama": "Mopugad Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mopugad_selatan",
+          "kode": "71.01.11.2003",
+          "nama": "Mopugad Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mopuya_utara",
+          "kode": "71.01.11.2004",
+          "nama": "Mopuya Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mopuya_selatan",
+          "kode": "71.01.11.2005",
+          "nama": "Mopuya Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dondomon",
+          "kode": "71.01.11.2007",
+          "nama": "Dondomon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mopugad_utara_satu",
+          "kode": "71.01.11.2014",
+          "nama": "Mopugad Utara Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mopugad_utara_dua",
+          "kode": "71.01.11.2015",
+          "nama": "Mopugad Utara Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mopugad_selatan_satu",
+          "kode": "71.01.11.2016",
+          "nama": "Mopugad Selatan Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mopuya_utara_satu",
+          "kode": "71.01.11.2017",
+          "nama": "Mopuya Utara Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mopuya_utara_dua",
+          "kode": "71.01.11.2018",
+          "nama": "Mopuya Utara Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mopuya_selatan_satu",
+          "kode": "71.01.11.2019",
+          "nama": "Mopuya Selatan Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mopuya_selatan_dua",
+          "kode": "71.01.11.2020",
+          "nama": "Mopuya Selatan Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dondomon_utara",
+          "kode": "71.01.11.2024",
+          "nama": "Dondomon Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dondomon_selatan",
+          "kode": "71.01.11.2025",
+          "nama": "Dondomon Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tumokang_timur",
+          "kode": "71.01.11.2026",
+          "nama": "Tumokang Timur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lolak",
+      "kode": "71.01.12",
+      "nama": "Lolak",
+      "desa_kelurahan": [
+        {
+          "key": "desa_totabuan",
+          "kode": "71.01.12.2001",
+          "nama": "Totabuan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pindol",
+          "kode": "71.01.12.2002",
+          "nama": "Pindol",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_solog",
+          "kode": "71.01.12.2003",
+          "nama": "Solog",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tandu",
+          "kode": "71.01.12.2004",
+          "nama": "Tandu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolak",
+          "kode": "71.01.12.2005",
+          "nama": "Lolak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_motabang",
+          "kode": "71.01.12.2006",
+          "nama": "Motabang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mongkoinit",
+          "kode": "71.01.12.2007",
+          "nama": "Mongkoinit",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_labuan_uki",
+          "kode": "71.01.12.2008",
+          "nama": "Labuan Uki",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pinogaluman",
+          "kode": "71.01.12.2009",
+          "nama": "Pinogaluman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sauk",
+          "kode": "71.01.12.2010",
+          "nama": "Sauk",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lalow",
+          "kode": "71.01.12.2011",
+          "nama": "Lalow",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buntalo",
+          "kode": "71.01.12.2012",
+          "nama": "Buntalo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bumbung",
+          "kode": "71.01.12.2013",
+          "nama": "Bumbung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baturapa",
+          "kode": "71.01.12.2014",
+          "nama": "Baturapa",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tuyat",
+          "kode": "71.01.12.2015",
+          "nama": "Tuyat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pindolili",
+          "kode": "71.01.12.2016",
+          "nama": "Pindolili",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolak_tombolango",
+          "kode": "71.01.12.2017",
+          "nama": "Lolak Tombolango",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolak_ii",
+          "kode": "71.01.12.2018",
+          "nama": "Lolak II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buntalo_timur",
+          "kode": "71.01.12.2019",
+          "nama": "Buntalo Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_buntalo_selatan",
+          "kode": "71.01.12.2020",
+          "nama": "Buntalo Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_baturapa_ii",
+          "kode": "71.01.12.2021",
+          "nama": "Baturapa II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_diat",
+          "kode": "71.01.12.2022",
+          "nama": "Diat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pinogaluman_timur",
+          "kode": "71.01.12.2023",
+          "nama": "Pinogaluman Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mongkoinit_barat",
+          "kode": "71.01.12.2024",
+          "nama": "Mongkoinit Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dulangon",
+          "kode": "71.01.12.2025",
+          "nama": "Dulangon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_padang_lalow",
+          "kode": "71.01.12.2026",
+          "nama": "Padang Lalow",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bolaang",
+      "kode": "71.01.13",
+      "nama": "Bolaang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_inobonto",
+          "kode": "71.01.13.1006",
+          "nama": "Inobonto",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "desa_komangaan",
+          "kode": "71.01.13.2001",
+          "nama": "Komangaan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_solimandungan_ii",
+          "kode": "71.01.13.2002",
+          "nama": "Solimandungan II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_solimandungan_i",
+          "kode": "71.01.13.2003",
+          "nama": "Solimandungan I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bangomulunow",
+          "kode": "71.01.13.2004",
+          "nama": "Bangomulunow",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langagon",
+          "kode": "71.01.13.2005",
+          "nama": "Langagon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_inobonto_ii",
+          "kode": "71.01.13.2007",
+          "nama": "Inobonto II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_inobonto",
+          "kode": "71.01.13.2014",
+          "nama": "Inobonto",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langagon_satu",
+          "kode": "71.01.13.2015",
+          "nama": "Langagon Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_langagon_dua",
+          "kode": "71.01.13.2016",
+          "nama": "Langagon Dua",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_solimandungan_baru",
+          "kode": "71.01.13.2017",
+          "nama": "Solimandungan Baru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_lolayan",
+      "kode": "71.01.14",
+      "nama": "Lolayan",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bombanon",
+          "kode": "71.01.14.2001",
+          "nama": "Bombanon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_abak",
+          "kode": "71.01.14.2002",
+          "nama": "Abak",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tapa_aog",
+          "kode": "71.01.14.2003",
+          "nama": "Tapa Aog",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mopusi",
+          "kode": "71.01.14.2004",
+          "nama": "Mopusi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_matali_baru",
+          "kode": "71.01.14.2005",
+          "nama": "Matali Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bakan",
+          "kode": "71.01.14.2006",
+          "nama": "Bakan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanoyan_selatan",
+          "kode": "71.01.14.2007",
+          "nama": "Tanoyan Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tungoi_i",
+          "kode": "71.01.14.2008",
+          "nama": "Tungoi I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolayan",
+          "kode": "71.01.14.2009",
+          "nama": "Lolayan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mopait",
+          "kode": "71.01.14.2010",
+          "nama": "Mopait",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kopandakan_ii",
+          "kode": "71.01.14.2017",
+          "nama": "Kopandakan II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanoyan_utara",
+          "kode": "71.01.14.2019",
+          "nama": "Tanoyan Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tungoi_ii",
+          "kode": "71.01.14.2020",
+          "nama": "Tungoi II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mengkang",
+          "kode": "71.01.14.2021",
+          "nama": "Mengkang",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_passi_barat",
+      "kode": "71.01.19",
+      "nama": "Passi Barat",
+      "desa_kelurahan": [
+        {
+          "key": "desa_muntoi",
+          "kode": "71.01.19.2001",
+          "nama": "Muntoi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_poyuyanan",
+          "kode": "71.01.19.2002",
+          "nama": "Poyuyanan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lobong",
+          "kode": "71.01.19.2003",
+          "nama": "Lobong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_passi",
+          "kode": "71.01.19.2004",
+          "nama": "Passi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bintau",
+          "kode": "71.01.19.2017",
+          "nama": "Bintau",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bulud",
+          "kode": "71.01.19.2018",
+          "nama": "Bulud",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_otam",
+          "kode": "71.01.19.2019",
+          "nama": "Otam",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wangga",
+          "kode": "71.01.19.2020",
+          "nama": "Wangga",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_inuai",
+          "kode": "71.01.19.2022",
+          "nama": "Inuai",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_passi_ii",
+          "kode": "71.01.19.2023",
+          "nama": "Passi II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_muntoi_timur",
+          "kode": "71.01.19.2024",
+          "nama": "Muntoi Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_otam_barat",
+          "kode": "71.01.19.2025",
+          "nama": "Otam Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wangga_satu",
+          "kode": "71.01.19.2026",
+          "nama": "Wangga Satu",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_poigar",
+      "kode": "71.01.20",
+      "nama": "Poigar",
+      "desa_kelurahan": [
+        {
+          "key": "desa_mariri_lama",
+          "kode": "71.01.20.2001",
+          "nama": "Mariri Lama",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mariri_baru",
+          "kode": "71.01.20.2002",
+          "nama": "Mariri Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nonapan_ii",
+          "kode": "71.01.20.2003",
+          "nama": "Nonapan II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nonapan_i",
+          "kode": "71.01.20.2004",
+          "nama": "Nonapan I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_wineru",
+          "kode": "71.01.20.2005",
+          "nama": "Wineru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_gogaluman",
+          "kode": "71.01.20.2006",
+          "nama": "Gogaluman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_poigar_i",
+          "kode": "71.01.20.2007",
+          "nama": "Poigar I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nanasi",
+          "kode": "71.01.20.2008",
+          "nama": "Nanasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pomoman",
+          "kode": "71.01.20.2009",
+          "nama": "Pomoman",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tiberias",
+          "kode": "71.01.20.2010",
+          "nama": "Tiberias",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mondatong",
+          "kode": "71.01.20.2011",
+          "nama": "Mondatong",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_poigar_ii",
+          "kode": "71.01.20.2012",
+          "nama": "Poigar II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_poigar_iii",
+          "kode": "71.01.20.2013",
+          "nama": "Poigar III",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mariri_ii",
+          "kode": "71.01.20.2014",
+          "nama": "Mariri II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mariri_i",
+          "kode": "71.01.20.2015",
+          "nama": "Mariri I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nonapan_baru",
+          "kode": "71.01.20.2016",
+          "nama": "Nonapan Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nanasi_timur",
+          "kode": "71.01.20.2017",
+          "nama": "Nanasi Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_nonapan",
+          "kode": "71.01.20.2018",
+          "nama": "Nonapan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tanjung_mariri",
+          "kode": "71.01.20.2019",
+          "nama": "Tanjung Mariri",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mondatong_baru",
+          "kode": "71.01.20.2020",
+          "nama": "Mondatong Baru",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_passi_timur",
+      "kode": "71.01.22",
+      "nama": "Passi Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_pangian",
+          "kode": "71.01.22.2003",
+          "nama": "Pangian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_poopo",
+          "kode": "71.01.22.2004",
+          "nama": "Poopo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_manembo",
+          "kode": "71.01.22.2005",
+          "nama": "Manembo",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinsingon",
+          "kode": "71.01.22.2006",
+          "nama": "Sinsingon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_insil",
+          "kode": "71.01.22.2007",
+          "nama": "Insil",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mobuya",
+          "kode": "71.01.22.2009",
+          "nama": "Mobuya",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_insil_baru",
+          "kode": "71.01.22.2012",
+          "nama": "Insil Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangian_tengah",
+          "kode": "71.01.22.2013",
+          "nama": "Pangian Tengah",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pangian_barat",
+          "kode": "71.01.22.2014",
+          "nama": "Pangian Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_poopo_barat",
+          "kode": "71.01.22.2015",
+          "nama": "Poopo Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_poopo_selatan",
+          "kode": "71.01.22.2016",
+          "nama": "Poopo Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinsingon_barat",
+          "kode": "71.01.22.2017",
+          "nama": "Sinsingon Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_sinsingon_timur",
+          "kode": "71.01.22.2018",
+          "nama": "Sinsingon Timur",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bolaang_timur",
+      "kode": "71.01.31",
+      "nama": "Bolaang Timur",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ambang_i",
+          "kode": "71.01.31.2001",
+          "nama": "Ambang I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ambang_ii",
+          "kode": "71.01.31.2002",
+          "nama": "Ambang II",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tadoy",
+          "kode": "71.01.31.2003",
+          "nama": "Tadoy",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bolaang",
+          "kode": "71.01.31.2004",
+          "nama": "Bolaang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bantik",
+          "kode": "71.01.31.2005",
+          "nama": "Bantik",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolan",
+          "kode": "71.01.31.2006",
+          "nama": "Lolan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tadoy_i",
+          "kode": "71.01.31.2007",
+          "nama": "Tadoy I",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bolaang_satu",
+          "kode": "71.01.31.2008",
+          "nama": "Bolaang Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_lolan_dua",
+          "kode": "71.01.31.2009",
+          "nama": "Lolan Dua",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bilalang",
+      "kode": "71.01.32",
+      "nama": "Bilalang",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bilalang_iii",
+          "kode": "71.01.32.2001",
+          "nama": "Bilalang III",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bilalang_iv",
+          "kode": "71.01.32.2002",
+          "nama": "Bilalang IV",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tudu_aog",
+          "kode": "71.01.32.2003",
+          "nama": "Tudu Aog",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tudu_aog_baru",
+          "kode": "71.01.32.2004",
+          "nama": "Tudu Aog Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kolinganga_an",
+          "kode": "71.01.32.2005",
+          "nama": "Kolinganga'an",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bilalang_iii_utara",
+          "kode": "71.01.32.2006",
+          "nama": "Bilalang III Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bilalang_baru",
+          "kode": "71.01.32.2007",
+          "nama": "Bilalang Baru",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_apado",
+          "kode": "71.01.32.2008",
+          "nama": "Apado",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dumoga",
+      "kode": "71.01.33",
+      "nama": "Dumoga",
+      "desa_kelurahan": [
+        {
+          "key": "desa_serasi",
+          "kode": "71.01.33.2001",
+          "nama": "Serasi",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kanaan",
+          "kode": "71.01.33.2002",
+          "nama": "Kanaan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_toruakat",
+          "kode": "71.01.33.2003",
+          "nama": "Toruakat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pusian",
+          "kode": "71.01.33.2004",
+          "nama": "Pusian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ponompiaan",
+          "kode": "71.01.33.2005",
+          "nama": "Ponompiaan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_mototabian",
+          "kode": "71.01.33.2006",
+          "nama": "Mototabian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_bumbungon",
+          "kode": "71.01.33.2007",
+          "nama": "Bumbungon",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siniyung",
+          "kode": "71.01.33.2008",
+          "nama": "Siniyung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_siniyung_satu",
+          "kode": "71.01.33.2009",
+          "nama": "Siniyung Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dumoga_satu",
+          "kode": "71.01.33.2010",
+          "nama": "Dumoga Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pusian_selatan",
+          "kode": "71.01.33.2011",
+          "nama": "Pusian Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_pusian_barat",
+          "kode": "71.01.33.2012",
+          "nama": "Pusian Barat",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dumoga_tenggara",
+      "kode": "71.01.34",
+      "nama": "Dumoga Tenggara",
+      "desa_kelurahan": [
+        {
+          "key": "desa_bonawang",
+          "kode": "71.01.34.2001",
+          "nama": "Bonawang",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tapadaka_satu",
+          "kode": "71.01.34.2002",
+          "nama": "Tapadaka Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tapadaka_utara",
+          "kode": "71.01.34.2003",
+          "nama": "Tapadaka Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_tapadaka_timur",
+          "kode": "71.01.34.2004",
+          "nama": "Tapadaka Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_konarom",
+          "kode": "71.01.34.2005",
+          "nama": "Konarom",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_konarom_barat",
+          "kode": "71.01.34.2006",
+          "nama": "Konarom Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_konarom_utara",
+          "kode": "71.01.34.2007",
+          "nama": "Konarom Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_osion",
+          "kode": "71.01.34.2008",
+          "nama": "Osion",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ikuna",
+          "kode": "71.01.34.2009",
+          "nama": "Ikuna",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_dumara",
+          "kode": "71.01.34.2010",
+          "nama": "Dumara",
+          "tipe": "desa"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_dumoga_tengah",
+      "kode": "71.01.35",
+      "nama": "Dumoga Tengah",
+      "desa_kelurahan": [
+        {
+          "key": "desa_ibolian",
+          "kode": "71.01.35.2001",
+          "nama": "Ibolian",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_ibolian_satu",
+          "kode": "71.01.35.2002",
+          "nama": "Ibolian Satu",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kinomaligan",
+          "kode": "71.01.35.2003",
+          "nama": "Kinomaligan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kosio",
+          "kode": "71.01.35.2004",
+          "nama": "Kosio",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kosio_timur",
+          "kode": "71.01.35.2005",
+          "nama": "Kosio Timur",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_kasio_barat",
+          "kode": "71.01.35.2006",
+          "nama": "Kasio Barat",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_werdhi_agung",
+          "kode": "71.01.35.2007",
+          "nama": "Werdhi Agung",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_werdhi_agung_selatan",
+          "kode": "71.01.35.2008",
+          "nama": "Werdhi Agung Selatan",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_werdhi_agung_utara",
+          "kode": "71.01.35.2009",
+          "nama": "Werdhi Agung Utara",
+          "tipe": "desa"
+        },
+        {
+          "key": "desa_werdhi_agung_timur",
+          "kode": "71.01.35.2010",
+          "nama": "Werdhi Agung Timur",
+          "tipe": "desa"
+        }
+      ]
+    }
+  ]
+}

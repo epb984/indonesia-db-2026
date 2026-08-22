@@ -1,0 +1,789 @@
+{
+  "provinsi": {
+    "key": "sumatera_selatan",
+    "kode": "16",
+    "nama": "Sumatera Selatan"
+  },
+  "kabupaten_kota": {
+    "key": "kota_palembang",
+    "kode": "16.71",
+    "nama": "Kota Palembang",
+    "tipe": "kota"
+  },
+  "ringkasan": {
+    "jumlah_kecamatan": 18,
+    "jumlah_desa": 0,
+    "jumlah_kelurahan": 107,
+    "jumlah_desa_kelurahan": 107
+  },
+  "kecamatan": [
+    {
+      "key": "kecamatan_ilir_barat_dua",
+      "kode": "16.71.01",
+      "nama": "Ilir Barat Dua",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_tiga_puluh_lima_ilir",
+          "kode": "16.71.01.1001",
+          "nama": "Tiga-puluh-lima Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tiga_puluh_dua_ilir",
+          "kode": "16.71.01.1002",
+          "nama": "Tiga-puluh-dua Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tiga_puluh_ilir",
+          "kode": "16.71.01.1003",
+          "nama": "Tiga-puluh Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dua_puluh_sembilan_ilir",
+          "kode": "16.71.01.1004",
+          "nama": "Dua-puluh-sembilan Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dua_puluh_delapan_ilir",
+          "kode": "16.71.01.1005",
+          "nama": "Dua-puluh-delapan Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dua_puluh_tujuh_ilir",
+          "kode": "16.71.01.1006",
+          "nama": "Dua-puluh-tujuh Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kemangmanis",
+          "kode": "16.71.01.1007",
+          "nama": "Kemangmanis",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_seberang_ulu_satu",
+      "kode": "16.71.02",
+      "nama": "Seberang Ulu Satu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_satu_ulu",
+          "kode": "16.71.02.1002",
+          "nama": "Satu Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dua_ulu",
+          "kode": "16.71.02.1003",
+          "nama": "Dua Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tiga_empat_ulu",
+          "kode": "16.71.02.1004",
+          "nama": "Tiga Empat Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lima_ulu",
+          "kode": "16.71.02.1005",
+          "nama": "Lima Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tujuh_ulu",
+          "kode": "16.71.02.1006",
+          "nama": "Tujuh Ulu",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_seberang_ulu_dua",
+      "kode": "16.71.03",
+      "nama": "Seberang Ulu Dua",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sebelas_ulu",
+          "kode": "16.71.03.1001",
+          "nama": "Sebelas Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dua_belas_ulu",
+          "kode": "16.71.03.1002",
+          "nama": "Dua-belas Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tiga_belas_ulu",
+          "kode": "16.71.03.1003",
+          "nama": "Tiga-belas Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_empat_belas_ulu",
+          "kode": "16.71.03.1004",
+          "nama": "Empat-belas Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_enam_belas_ulu",
+          "kode": "16.71.03.1005",
+          "nama": "Enam-belas Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tanggatakat",
+          "kode": "16.71.03.1006",
+          "nama": "Tanggatakat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sentosa",
+          "kode": "16.71.03.1007",
+          "nama": "Sentosa",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ilir_barat_satu",
+      "kode": "16.71.04",
+      "nama": "Ilir Barat Satu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bukitlama",
+          "kode": "16.71.04.1001",
+          "nama": "Bukitlama",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lorokpakjo",
+          "kode": "16.71.04.1002",
+          "nama": "Lorokpakjo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dua_puluh_enam_ilir_satu",
+          "kode": "16.71.04.1003",
+          "nama": "Dua-puluh-enam Ilir Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_siringagung",
+          "kode": "16.71.04.1004",
+          "nama": "Siringagung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_demang_lebardaun",
+          "kode": "16.71.04.1005",
+          "nama": "Demang-Lebardaun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_bukitbaru",
+          "kode": "16.71.04.1006",
+          "nama": "Bukitbaru",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ilir_timur_satu",
+      "kode": "16.71.05",
+      "nama": "Ilir Timur Satu",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_delapan_belas_ilir",
+          "kode": "16.71.05.1001",
+          "nama": "Delapan-belas Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_enam_belas_ilir",
+          "kode": "16.71.05.1002",
+          "nama": "Enam-belas Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tiga_belas_ilir",
+          "kode": "16.71.05.1003",
+          "nama": "Tiga-belas Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_empat_belas_ilir",
+          "kode": "16.71.05.1004",
+          "nama": "Empat-belas Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lima_belas_ilir",
+          "kode": "16.71.05.1005",
+          "nama": "Lima-belas Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tujuh_belas_ilir",
+          "kode": "16.71.05.1006",
+          "nama": "Tujuh-belas Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dua_puluh_ilir_tiga",
+          "kode": "16.71.05.1007",
+          "nama": "Dua-puluh Ilir Tiga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dua_puluh_ilir_empat",
+          "kode": "16.71.05.1008",
+          "nama": "Dua-puluh Ilir Empat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dua_puluh_ilir_satu",
+          "kode": "16.71.05.1009",
+          "nama": "Dua-puluh Ilir Satu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungaipangeran",
+          "kode": "16.71.05.1010",
+          "nama": "Sungaipangeran",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kepandean_baru",
+          "kode": "16.71.05.1011",
+          "nama": "Kepandean-Baru",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ilir_timur_dua",
+      "kode": "16.71.06",
+      "nama": "Ilir Timur Dua",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_lima_ilir",
+          "kode": "16.71.06.1005",
+          "nama": "Lima Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tiga_ilir",
+          "kode": "16.71.06.1006",
+          "nama": "Tiga Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_satu_ilir",
+          "kode": "16.71.06.1007",
+          "nama": "Satu Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dua_ilir",
+          "kode": "16.71.06.1008",
+          "nama": "Dua Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lawangkidul",
+          "kode": "16.71.06.1009",
+          "nama": "Lawangkidul",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungaibuah",
+          "kode": "16.71.06.1012",
+          "nama": "Sungaibuah",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sukarami",
+      "kode": "16.71.07",
+      "nama": "Sukarami",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_talangbetutu",
+          "kode": "16.71.07.1002",
+          "nama": "Talangbetutu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukajaya",
+          "kode": "16.71.07.1004",
+          "nama": "Sukajaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukarami",
+          "kode": "16.71.07.1005",
+          "nama": "Sukarami",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kebunbunga",
+          "kode": "16.71.07.1007",
+          "nama": "Kebunbunga",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukabangun",
+          "kode": "16.71.07.1009",
+          "nama": "Sukabangun",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_talangjambe",
+          "kode": "16.71.07.1010",
+          "nama": "Talangjambe",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukodadi",
+          "kode": "16.71.07.1011",
+          "nama": "Sukodadi",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sako",
+      "kode": "16.71.08",
+      "nama": "Sako",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sukamaju",
+          "kode": "16.71.08.1001",
+          "nama": "Sukamaju",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sako",
+          "kode": "16.71.08.1002",
+          "nama": "Sako",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sialang",
+          "kode": "16.71.08.1006",
+          "nama": "Sialang",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sako_baru",
+          "kode": "16.71.08.1007",
+          "nama": "Sako Baru",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kemuning",
+      "kode": "16.71.09",
+      "nama": "Kemuning",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_dua_puluh_ilir_dua",
+          "kode": "16.71.09.1001",
+          "nama": "Dua-puluh Ilir Dua",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_ario_kemuning",
+          "kode": "16.71.09.1002",
+          "nama": "Ario Kemuning",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sekipjaya",
+          "kode": "16.71.09.1003",
+          "nama": "Sekipjaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pahlawan",
+          "kode": "16.71.09.1004",
+          "nama": "Pahlawan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pipareja",
+          "kode": "16.71.09.1005",
+          "nama": "Pipareja",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_talangaman",
+          "kode": "16.71.09.1006",
+          "nama": "Talangaman",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kalidoni",
+      "kode": "16.71.10",
+      "nama": "Kalidoni",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_bukitsangkal",
+          "kode": "16.71.10.1001",
+          "nama": "Bukitsangkal",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kalidoni",
+          "kode": "16.71.10.1002",
+          "nama": "Kalidoni",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungaiselayur",
+          "kode": "16.71.10.1003",
+          "nama": "Sungaiselayur",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungaiselincah",
+          "kode": "16.71.10.1004",
+          "nama": "Sungaiselincah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sungailais",
+          "kode": "16.71.10.1005",
+          "nama": "Sungailais",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_bukitkecil",
+      "kode": "16.71.11",
+      "nama": "Bukitkecil",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_sembilan_belas_ilir",
+          "kode": "16.71.11.1001",
+          "nama": "Sembilan-belas Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dua_puluh_dua_ilir",
+          "kode": "16.71.11.1002",
+          "nama": "Dua-puluh-dua Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dua_puluh_tiga_ilir",
+          "kode": "16.71.11.1003",
+          "nama": "Dua-puluh-tiga Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dua_puluh_empat_ilir",
+          "kode": "16.71.11.1004",
+          "nama": "Dua-puluh-empat Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_dua_puluh_enam_ilir",
+          "kode": "16.71.11.1005",
+          "nama": "Dua-puluh-enam Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_talangsemut",
+          "kode": "16.71.11.1006",
+          "nama": "Talangsemut",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_gandus",
+      "kode": "16.71.12",
+      "nama": "Gandus",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_gandus",
+          "kode": "16.71.12.1001",
+          "nama": "Gandus",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karanganyar",
+          "kode": "16.71.12.1002",
+          "nama": "Karanganyar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tiga_puluh_enam_ilir",
+          "kode": "16.71.12.1003",
+          "nama": "Tiga-puluh-enam Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karangjaya",
+          "kode": "16.71.12.1004",
+          "nama": "Karangjaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_pulokerto",
+          "kode": "16.71.12.1005",
+          "nama": "Pulokerto",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_kertapati",
+      "kode": "16.71.13",
+      "nama": "Kertapati",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_kemasrindo",
+          "kode": "16.71.13.1001",
+          "nama": "Kemasrindo",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kemangagung",
+          "kode": "16.71.13.1002",
+          "nama": "Kemangagung",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_keramasan",
+          "kode": "16.71.13.1003",
+          "nama": "Keramasan",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kertapati",
+          "kode": "16.71.13.1004",
+          "nama": "Kertapati",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karyajaya",
+          "kode": "16.71.13.1005",
+          "nama": "Karyajaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_oganbaru",
+          "kode": "16.71.13.1006",
+          "nama": "Oganbaru",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_plaju",
+      "kode": "16.71.14",
+      "nama": "Plaju",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_plaju_ulu",
+          "kode": "16.71.14.1001",
+          "nama": "Plaju Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_plaju_darat",
+          "kode": "16.71.14.1002",
+          "nama": "Plaju Darat",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_plaju_ilir",
+          "kode": "16.71.14.1003",
+          "nama": "Plaju Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_baguskuning",
+          "kode": "16.71.14.1004",
+          "nama": "Baguskuning",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_komperta",
+          "kode": "16.71.14.1005",
+          "nama": "Komperta",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_talangputri",
+          "kode": "16.71.14.1006",
+          "nama": "Talangputri",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_talangbubuk",
+          "kode": "16.71.14.1007",
+          "nama": "Talangbubuk",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_alang_alang_lebar",
+      "kode": "16.71.15",
+      "nama": "Alang-alang Lebar",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_alang_alang_lebar",
+          "kode": "16.71.15.1001",
+          "nama": "Alang-Alang Lebar",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_srijaya",
+          "kode": "16.71.15.1002",
+          "nama": "Srijaya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_talangkelapa",
+          "kode": "16.71.15.1003",
+          "nama": "Talangkelapa",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karyabaru",
+          "kode": "16.71.15.1004",
+          "nama": "Karyabaru",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_sematangborang",
+      "kode": "16.71.16",
+      "nama": "Sematangborang",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_srimulya",
+          "kode": "16.71.16.1001",
+          "nama": "Srimulya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sukamulya",
+          "kode": "16.71.16.1002",
+          "nama": "Sukamulya",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lebung_gajah",
+          "kode": "16.71.16.1003",
+          "nama": "Lebung-Gajah",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_karyamulya",
+          "kode": "16.71.16.1005",
+          "nama": "Karyamulya",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_jakabaring",
+      "kode": "16.71.17",
+      "nama": "Jakabaring",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_delapan_ulu",
+          "kode": "16.71.17.1001",
+          "nama": "Delapan Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sembilan_sepuluh_ulu",
+          "kode": "16.71.17.1002",
+          "nama": "Sembilan Sepuluh Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_lima_belas_ulu",
+          "kode": "16.71.17.1003",
+          "nama": "Lima-belas Ulu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_silaberanti",
+          "kode": "16.71.17.1004",
+          "nama": "Silaberanti",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_tuankentang",
+          "kode": "16.71.17.1005",
+          "nama": "Tuankentang",
+          "tipe": "kelurahan"
+        }
+      ]
+    },
+    {
+      "key": "kecamatan_ilir_timur_tiga",
+      "kode": "16.71.18",
+      "nama": "Ilir Timur Tiga",
+      "desa_kelurahan": [
+        {
+          "key": "kelurahan_delapan_ilir",
+          "kode": "16.71.18.1001",
+          "nama": "Delapan Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sembilan_ilir",
+          "kode": "16.71.18.1002",
+          "nama": "Sembilan Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sepuluh_ilir",
+          "kode": "16.71.18.1003",
+          "nama": "Sepuluh Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_sebelas_ilir",
+          "kode": "16.71.18.1004",
+          "nama": "Sebelas Ilir",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_kutobatu",
+          "kode": "16.71.18.1005",
+          "nama": "Kutobatu",
+          "tipe": "kelurahan"
+        },
+        {
+          "key": "kelurahan_duku",
+          "kode": "16.71.18.1006",
+          "nama": "Duku",
+          "tipe": "kelurahan"
+        }
+      ]
+    }
+  ]
+}
